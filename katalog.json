@@ -7459,9 +7459,9 @@
     "status": "fehler",
     "prioritaet": "tief",
     "mechanismus": "Gehäufte Durchsetzungsentscheide der indischen Börsenaufsicht können das Vertrauen ausländischer Anleger in Schwellenländer kurzfristig dämpfen (EEM gegenüber dem Weltindex).",
-    "grund": "Ergänzt asic_medienmitteilungen und finma_durchsetzung_mitteilungen um Indien; hier HTTP 403 auf Unterseite, Erreichbarkeit über die Action prüfen; tief wegen fehlendem Indien-Ziel. (Lernrunde 2026-11-20) | Test 2026-11-21T00:15Z: Listenseite HTTP 200 (Orders of AO 12024 Eintraege ab Nov 2004, 481 Seiten zu 25); der Seitenwechsel (POST /sebiweb/ajax/home/getnewslistinfo.jsp) liefert bei direkter Anfrage die Firewall-Seite 'Unauthorized Request Blocked / Unauthorized Activity Has Been Detected' = Sperre. Ein Abruf mit Sitzungscookie und Referer wie im Browser wurde als Umgehung gewertet und nicht ausgefuehrt; Skript verworfen, keine Ablage. Vollabruf zudem nur in Etappen (481 Seiten) unter K7. Reto muss entscheiden, ob der Browserweg (Cookie der Listenseite) zulaessig ist; sonst ablehnen. | Test 2026-11-22T08:30Z: Listenseite HTTP 200; Seitenwechsel nicht erneut versucht, Entscheid Retos zum Browserweg steht aus. | Test 2026-11-23T20:30Z: Listenseite HTTP 200; Seitenwechsel nicht versucht, Entscheid Retos zum Browserweg steht weiter aus. | Erneut 2026-11-25T12:30Z: www.sebi.gov.in/enforcement/orders HTTP 403; nicht umgangen. | Test 2026-11-26T16:20Z: www.sebi.gov.in/enforcement/orders HTTP 403; nicht umgangen. | Erneut 2026-11-27T16:10Z: keine Verbindung (curl 000); nicht umgangen, nächster Lauf erneut.",
+    "grund": "Ergänzt asic_medienmitteilungen und finma_durchsetzung_mitteilungen um Indien; hier HTTP 403 auf Unterseite, Erreichbarkeit über die Action prüfen; tief wegen fehlendem Indien-Ziel. (Lernrunde 2026-11-20) | Test 2026-11-21T00:15Z: Listenseite HTTP 200 (Orders of AO 12024 Eintraege ab Nov 2004, 481 Seiten zu 25); der Seitenwechsel (POST /sebiweb/ajax/home/getnewslistinfo.jsp) liefert bei direkter Anfrage die Firewall-Seite 'Unauthorized Request Blocked / Unauthorized Activity Has Been Detected' = Sperre. Ein Abruf mit Sitzungscookie und Referer wie im Browser wurde als Umgehung gewertet und nicht ausgefuehrt; Skript verworfen, keine Ablage. Vollabruf zudem nur in Etappen (481 Seiten) unter K7. Reto muss entscheiden, ob der Browserweg (Cookie der Listenseite) zulaessig ist; sonst ablehnen. | Test 2026-11-22T08:30Z: Listenseite HTTP 200; Seitenwechsel nicht erneut versucht, Entscheid Retos zum Browserweg steht aus. | Test 2026-11-23T20:30Z: Listenseite HTTP 200; Seitenwechsel nicht versucht, Entscheid Retos zum Browserweg steht weiter aus. | Erneut 2026-11-25T12:30Z: www.sebi.gov.in/enforcement/orders HTTP 403; nicht umgangen. | Test 2026-11-26T16:20Z: www.sebi.gov.in/enforcement/orders HTTP 403; nicht umgangen. | Erneut 2026-11-27T16:10Z: keine Verbindung (curl 000); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T20:20Z: keine Verbindung (curl 000); nicht umgangen, nächster Lauf erneut.",
     "aufgenommen_utc": "2026-11-20T09:30:00Z",
-    "geprueft_utc": "2026-11-27T16:10Z"
+    "geprueft_utc": "2026-11-28T20:20Z"
   },
   {
     "id": "boc_leitzins_aenderungstage",
@@ -8346,10 +8346,10 @@
     "status": "fehler",
     "prioritaet": "tief",
     "mechanismus": "Dichte der Ad-hoc-Meldungen chilenischer Emittenten als Informationsfluss für Schwellenländer und Rohstoffe (Kupfer, Lithium; XLB, EEM) gegenüber dem Weltindex; unabhängige Replikation von cvm_ipe_fatos_relevantes in einem zweiten Land.",
-    "grund": "Eigene Recherche Lauf 2026-11-25T12:30Z. Portalseite HTTP 200, aber Suchmaske hechos.php und robots.txt liefern HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund). Kein offener Datensatz oder Massendownload gefunden (WebSearch); Abfrage nur mit Suchkriterien. Nächster Lauf erneut; nur weiterverfolgen, wenn ein Weg mit Datumsfilter und Historie ab spätestens 2015 offen ist. | Test 2026-11-26T16:20Z: hechos.php HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T16:10Z: hechos.php HTTP 403; nicht umgangen, nächster Lauf erneut.",
+    "grund": "Eigene Recherche Lauf 2026-11-25T12:30Z. Portalseite HTTP 200, aber Suchmaske hechos.php und robots.txt liefern HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund). Kein offener Datensatz oder Massendownload gefunden (WebSearch); Abfrage nur mit Suchkriterien. Nächster Lauf erneut; nur weiterverfolgen, wenn ein Weg mit Datumsfilter und Historie ab spätestens 2015 offen ist. | Test 2026-11-26T16:20Z: hechos.php HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T16:10Z: hechos.php HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T20:20Z: HTTP 403; nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-25T12:30Z",
-    "geprueft_utc": "2026-11-27T16:10Z"
+    "geprueft_utc": "2026-11-28T20:20Z"
   },
   {
     "id": "occ_infomemos_kontraktanpassungen",
@@ -8612,13 +8612,13 @@
     "url": "https://www.bfarm.de/DE/Arzneimittel/Pharmakovigilanz/Risikoinformationen/Rote-Hand-Briefe/_node.html",
     "domain": "www.bfarm.de",
     "bereich": "Firmenereignisse",
-    "status": "fehler",
+    "status": "abgelehnt",
     "prioritaet": "tief",
     "mechanismus": "Gehäufte Sicherheitswarnungen der deutschen Arzneimittelbehörde zu Wirkstoffen grosser Hersteller könnten Pharmawerte (XLV, EWG/EWL mit hohem Pharmagewicht) kurzfristig gegenüber dem Weltindex belasten; unabhängige Replikation von mhra_arzneimittel_sicherheitswarnungen.",
-    "grund": "Eigene Recherche Lauf 2026-11-26T16:20Z (alle Kandidaten SEC über die Action oder gesperrt). Test 2026-11-26T16:20Z: keine Verbindung zu www.bfarm.de (Tunnel geschlossen, curl Code 000), auch robots.txt nicht; nicht umgangen, nächster Lauf erneut. Historie und Nutzungsbedingungen noch ungeprüft. | Erneut 2026-11-27T16:10Z: bfarm.de Suche HTTP 403, robots.txt 404; nicht umgangen, nächster Lauf erneut.",
+    "grund": "Eigene Recherche Lauf 2026-11-26T16:20Z (alle Kandidaten SEC über die Action oder gesperrt). Test 2026-11-26T16:20Z: keine Verbindung zu www.bfarm.de (Tunnel geschlossen, curl Code 000), auch robots.txt nicht; nicht umgangen, nächster Lauf erneut. Historie und Nutzungsbedingungen noch ungeprüft. | Erneut 2026-11-27T16:10Z: bfarm.de Suche HTTP 403, robots.txt 404; nicht umgangen, nächster Lauf erneut. | Test 2026-11-28T20:20Z: Liste jetzt erreichbar (HTTP 200; 55 Seiten zu 10, rund 548 Briefe ab 09.02.2007). Abgelehnt K4: Das Listendatum ist das Datum der letzten Ergänzung, nicht der Erstveröffentlichung (Beispiel Rote-Hand-Brief Caelyx: Liste 30.10.2026, Detailseite «30.10.2026: Die Firma ... ergänzt eine zusätzliche Information»); der ursprüngliche Bekanntgabetag ist für ergänzte Briefe nicht belegbar, Ereignisse würden aus späterem Wissen datiert. Keine Ablage. Wieder öffnen nur, wenn ein Erstdatum je Brief (z.B. Archiv-PDF-Datum) belegt abrufbar ist. Ersatz: swissmedic_dhpc_sicherheitsmitteilungen (Aktualisierungen dort als eigener Eintrag).",
     "reihen": [],
     "aufgenommen_utc": "2026-11-26T16:20Z",
-    "geprueft_utc": "2026-11-27T16:10Z"
+    "geprueft_utc": "2026-11-28T20:20Z"
   },
   {
     "id": "fred_fx_schwellenlaender",
@@ -8721,10 +8721,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Dichte von Unternehmensmeldungen an der Singapurer Börse als Informationsfluss für den Markt Singapur (EWS) gegenüber dem Weltindex.",
-    "grund": "Eigene Recherche Lauf 2026-11-27T08:10Z. Schnittstelle der SGX-Webseite liefert HTTP 403 (Akamai Access Denied) von dieser Umgebung; Sperre nicht umgangen (Befund). Nutzungsbedingungen für automatischen Abruf zudem ungeklärt (K3). Nächster Lauf erneut.",
+    "grund": "Eigene Recherche Lauf 2026-11-27T08:10Z. Schnittstelle der SGX-Webseite liefert HTTP 403 (Akamai Access Denied) von dieser Umgebung; Sperre nicht umgangen (Befund). Nutzungsbedingungen für automatischen Abruf zudem ungeklärt (K3). Nächster Lauf erneut. | Erneut 2026-11-28T20:20Z: HTTP 403; nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-27T08:10Z",
-    "geprueft_utc": "2026-11-27T08:10Z"
+    "geprueft_utc": "2026-11-28T20:20Z"
   },
   {
     "id": "fcc_frequenzauktionen_termine",
@@ -8735,9 +8735,9 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Frequenzauktionen binden Milliardenbeträge der Netzbetreiber und legen Wettbewerb für Jahre fest; Abschlusstage mit hohem Erlös könnten Telekom (XLC) gegenüber dem Weltindex kurzfristig belasten (Cramton 1997 zu Erlösen und Bieterkosten).",
-    "grund": "Neuer Bereich «Staatliche Lizenzvergabe» (Lernrunde 2026-11-27, Schritt 5). Öffentlich ohne Login; in dieser Umgebung HTTP 403, Abruf über die Action. Tagesdatum der Schlussrunde ist am selben Tag öffentlich. Wenige Ereignisse (rund 100 Auktionen seit 1994), daher N_MIN zu prüfen. | Test 2026-11-27T12:25Z: www.fcc.gov/auctions, /auctions-summary und /robots.txt HTTP 403; auctiondata.fcc.gov/public/projects 404. Sperre nicht umgangen, nächster Lauf erneut (oder über die Action auf main).",
+    "grund": "Neuer Bereich «Staatliche Lizenzvergabe» (Lernrunde 2026-11-27, Schritt 5). Öffentlich ohne Login; in dieser Umgebung HTTP 403, Abruf über die Action. Tagesdatum der Schlussrunde ist am selben Tag öffentlich. Wenige Ereignisse (rund 100 Auktionen seit 1994), daher N_MIN zu prüfen. | Test 2026-11-27T12:25Z: www.fcc.gov/auctions, /auctions-summary und /robots.txt HTTP 403; auctiondata.fcc.gov/public/projects 404. Sperre nicht umgangen, nächster Lauf erneut (oder über die Action auf main). | Erneut 2026-11-28T20:20Z: HTTP 403; nicht umgangen, nächster Lauf erneut.",
     "aufgenommen_utc": "2026-11-27T09:30:00Z",
-    "geprueft_utc": "2026-11-27T12:25Z"
+    "geprueft_utc": "2026-11-28T20:20Z"
   },
   {
     "id": "boem_offshore_pachtauktionen",
@@ -8823,5 +8823,32 @@
     ],
     "aufgenommen_utc": "2026-11-28T16:10Z",
     "geprueft_utc": "2026-11-28T16:20Z"
+  },
+  {
+    "id": "swissmedic_dhpc_sicherheitsmitteilungen",
+    "name": "Swissmedic: Sicherheitsmitteilungen an Fachpersonen (DHPC/HPC) je Tag",
+    "url": "https://www.swissmedic.ch/swissmedic/de/home/humanarzneimittel/marktueberwachung/health-professional-communication--hpc-.html",
+    "domain": "swissmedic.ch",
+    "bereich": "Firmenereignisse",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "Gehäufte Sicherheitsmitteilungen der Schweizer Arzneimittelbehörde (neue Risiken, Qualitätsmängel, Zulassungswiderrufe) zu Präparaten grosser Hersteller könnten Pharmawerte und damit den pharmalastigen Schweizer Markt (EWL, KNIN.SW nicht betroffen) sowie XLV kurzfristig gegenüber dem Weltindex belasten; unabhängige Replikation von mhra_arzneimittel_sicherheitswarnungen und fda_drug_safety_communications in einem dritten Land.",
+    "grund": "Eigene Recherche Lauf 2026-11-28T20:20Z (Ersatz für bfarm_rote_hand_briefe, dort K4). K1 Tageszählung, 0 an Tagen ohne Mitteilung. K2 ab 2008-01-01, 6906 Zeilen (557 Mitteilungen an 516 Tagen; erste 07.03.2008). K3 öffentliche Webseite ohne Login, Teaser-Seitenfragmente der Seite selbst (paging-<n>.html), robots.txt 404 (keine Einschränkung). K4 Publikationsdatum je Mitteilung, Aktualisierungen als eigene Einträge, Archiv nur verschoben; Gegenprobe Excel-Liste Swissmedic 2018-2023 (123 Einträge) gegen Webarchiv (112): Grössenordnung gleich, Excel enthält zusätzlich Mehrfachzeilen. K5 bis gestern, letzte Mitteilung 04.11.2026, Liste laufend gepflegt. K6 neu (swissmedic_neuzulassungen misst Zulassungen). K7 16 KB, Abruf 2:16 min (Verbindung zu swissmedic.ch wackelt, Wiederholungen eingebaut; knapp unter 3 min). Prüfung: Min 0, Max 4, Summe 557; Anteil gleicher Folgewerte 86.6% (erwartet bei seltener Zählreihe, kein Fehler). Jahre: 2008 20, 2011 50, 2014 21, 2020-2023 je 13-15, 2026 35. verfuegbar_nach_tagen 1, publikation täglich.",
+    "reihen": [
+      "mitteilungen"
+    ],
+    "aufgenommen_utc": "2026-11-28T20:20Z",
+    "geprueft_utc": "2026-11-28T20:20Z",
+    "pruefung": {
+      "mitteilungen": {
+        "zeilen": 6906,
+        "erste": "2008-01-01",
+        "letzte": "2026-11-27",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.866,
+        "min": 0,
+        "max": 4
+      }
+    }
   }
 ]

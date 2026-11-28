@@ -1,0 +1,12 @@
+{
+  "mitteilungen": {
+    "beschreibung": "Taegliche Anzahl Sicherheitsmitteilungen an Fachpersonen (DHPC/HPC, frueher DDL/DDPL), die Swissmedic zu Humanarzneimitteln publiziert (neue Risiken, Qualitaetsmaengel, Indikationseinschraenkungen, Zulassungswiderrufe, einzelne Lieferengpaesse und Behoerdenhinweise); Archiv 2008-2023 und laufende Liste; 0 an Tagen ohne Mitteilung; ab 2008.",
+    "einheit": "Anzahl Mitteilungen",
+    "publikation": "taeglich: Swissmedic publiziert jede DHPC/HPC einzeln auf swissmedic.ch mit Publikationsdatum (teaserDate); Aktualisierungen erscheinen als eigener Eintrag mit neuem Datum, aeltere Eintraege werden nur ins Archiv verschoben; konservativ 1 Tag, da Uhrzeit unbekannt",
+    "quelle_url": "https://www.swissmedic.ch/swissmedic/de/home/humanarzneimittel/marktueberwachung/health-professional-communication--hpc-.html",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "Zaehlung der Mitteilungen je Kalendertag (teaserDate, Schweizer Ortszeit)",
+    "verfuegbar_nach_tagen": 1
+  }
+}
