@@ -1447,6 +1447,12 @@
    "erst_zeit": "2026-11-23T18:37Z",
    "beleg": "suche/laeufe/L20261123T154353Z.json"
   },
+  "neu_supreme_court_urteilstage_anzahl_urteile": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261128T134604Z",
+   "erst_zeit": "2026-11-28T16:04Z",
+   "beleg": "suche/laeufe/L20261128T134604Z.json"
+  },
   "neu_treasury_auktionen_bid_to_cover": {
    "erst_dokument": "S0009",
    "erst_lauf": null,
@@ -2516,8 +2522,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261127T142948Z",
-  "zeit_utc": "2026-11-27T18:32Z",
-  "grundreihen_n": 418
+  "lauf_id": "L20261128T134604Z",
+  "zeit_utc": "2026-11-28T16:04Z",
+  "grundreihen_n": 419
  }
 }

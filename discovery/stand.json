@@ -3341,6 +3341,15 @@
    "aufgenommen_utc": "2026-10-28T10:53:35Z",
    "lauf_id": "L20261028T105311Z"
   },
+  "n__neu__fedregister_cpsc_verbraucherprodukte__anzahl.csv.gz": {
+   "datei": "n__neu__fedregister_cpsc_verbraucherprodukte__anzahl.csv.gz@2a3a4bb7899ca656",
+   "sha": "2a3a4bb7899ca6568c0b7e948d6a0f84ee61b4830d40f97c4d3ddae1cbbf62e5",
+   "sha_inhalt": "70b1a35f167437ae2f50065f006bb345cfe56f324275bcb8046b1063e4119ae6",
+   "zeilen": 9497,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-11-28T13:46:27Z",
+   "lauf_id": "L20261128T134604Z"
+  },
   "n__neu__fedregister_dea_regeln__anzahl.csv.gz": {
    "datei": "n__neu__fedregister_dea_regeln__anzahl.csv.gz@0b6b23118ccbc5e3",
    "sha": "0b6b23118ccbc5e32fda44c0cb1bd8e8e584363574b152f8949c5bedabeec8f1",
@@ -3772,6 +3781,24 @@
    "datum": "iso:datum",
    "aufgenommen_utc": "2026-11-04T12:39:35Z",
    "lauf_id": "L20261104T123908Z"
+  },
+  "n__neu__fred_prime_aenderungstage__aenderung.csv.gz": {
+   "datei": "n__neu__fred_prime_aenderungstage__aenderung.csv.gz@61d1f0c627e4b746",
+   "sha": "61d1f0c627e4b7462ac31bd449177b48859b7c4df8a4824309b2b3b0dc5cb70d",
+   "sha_inhalt": "ca5e21d4a527254b35a6924d443b7b166c17df158a4d93554cf843111c956b6f",
+   "zeilen": 16673,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-11-28T13:46:29Z",
+   "lauf_id": "L20261128T134604Z"
+  },
+  "n__neu__fred_prime_aenderungstage__richtung.csv.gz": {
+   "datei": "n__neu__fred_prime_aenderungstage__richtung.csv.gz@3c13c4d948cdb006",
+   "sha": "3c13c4d948cdb0068f68c33197fd799b3859fc967919e4079753c525425abfa2",
+   "sha_inhalt": "33f0e35f9cd415b0bd224e7acf498b3a046ef1a0b7b60bfc2bc221a0bc48922a",
+   "zeilen": 16673,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-11-28T13:46:30Z",
+   "lauf_id": "L20261128T134604Z"
   },
   "n__neu__fred_propane__propan.csv.gz": {
    "datei": "n__neu__fred_propane__propan.csv.gz@02d727ad13a1e8da",
@@ -4267,6 +4294,33 @@
    "datum": "iso:datum",
    "aufgenommen_utc": "2026-11-18T13:33:01Z",
    "lauf_id": "L20261118T133228Z"
+  },
+  "n__neu__oira_regelpruefungen__anzahl.csv.gz": {
+   "datei": "n__neu__oira_regelpruefungen__anzahl.csv.gz@84d6043b5109f2f7",
+   "sha": "84d6043b5109f2f73b7f1ae8b0e00c150d38f7e33e0c1a15ef2b52917f58051b",
+   "sha_inhalt": "4af3f03c4e1424d0a3ef2c1cec43dbe8042ed8601649941820358b39f58e1e53",
+   "zeilen": 4383,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-11-28T13:46:32Z",
+   "lauf_id": "L20261128T134604Z"
+  },
+  "n__neu__oira_regelpruefungen__energie_umwelt.csv.gz": {
+   "datei": "n__neu__oira_regelpruefungen__energie_umwelt.csv.gz@61138a22d06a044f",
+   "sha": "61138a22d06a044f03acfed9db1dfadeefbc3fd72835e737e8037c137e6cb9f3",
+   "sha_inhalt": "9c425c7aa7a8f581ae4ce295cd8d04c034699138c4c0aca89d36211a8d65119f",
+   "zeilen": 4383,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-11-28T13:46:32Z",
+   "lauf_id": "L20261128T134604Z"
+  },
+  "n__neu__oira_regelpruefungen__gesundheit.csv.gz": {
+   "datei": "n__neu__oira_regelpruefungen__gesundheit.csv.gz@80ce8e648e03555d",
+   "sha": "80ce8e648e03555db7d32593e64edd9a5dee1720e927a5f3199246fecc323261",
+   "sha_inhalt": "cbd0aa4f977cdbc103d2394fa0d84bf9f044d529f19b4850ffeac6d5804607c3",
+   "zeilen": 4383,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-11-28T13:46:32Z",
+   "lauf_id": "L20261128T134604Z"
   },
   "n__neu__openmeteo_wetter_anbau__mais_guertel.csv.gz": {
    "datei": "n__neu__openmeteo_wetter_anbau__mais_guertel.csv.gz@3382750d485d104b",
@@ -5504,30 +5558,9 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-11-27T14:30:29Z",
- "dateien_n": 608,
+ "stand_utc": "2026-11-28T13:46:39Z",
+ "dateien_n": 614,
  "vorgemerkt": {
-  "n__neu__fedregister_cpsc_verbraucherprodukte__anzahl.csv.gz": {
-   "erstmals_utc": "2026-11-26T14:35:40Z",
-   "beste_werte": 425,
-   "frueheste_erste": "1995-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-11-26T14:35:40Z",
-     "lauf_id": "L20261126T143517Z",
-     "werte": 425,
-     "erste": "1995-01-01",
-     "sha_inhalt": "70b1a35f167437ae2f50065f006bb345cfe56f324275bcb8046b1063e4119ae6"
-    },
-    {
-     "utc": "2026-11-27T14:30:15Z",
-     "lauf_id": "L20261127T142948Z",
-     "werte": 425,
-     "erste": "1995-01-01",
-     "sha_inhalt": "70b1a35f167437ae2f50065f006bb345cfe56f324275bcb8046b1063e4119ae6"
-    }
-   ]
-  },
   "n__neu__fred_fx_schwellenlaender__usdinr.csv.gz": {
    "erstmals_utc": "2026-11-27T14:30:17Z",
    "beste_werte": 12034,
@@ -5536,6 +5569,13 @@
     {
      "utc": "2026-11-27T14:30:17Z",
      "lauf_id": "L20261127T142948Z",
+     "werte": 12034,
+     "erste": "1973-01-02",
+     "sha_inhalt": "f5be8f5f0500d98db7c883475b41cb88e1af3fed509983881ddf6b783f4215f3"
+    },
+    {
+     "utc": "2026-11-28T13:46:29Z",
+     "lauf_id": "L20261128T134604Z",
      "werte": 12034,
      "erste": "1973-01-02",
      "sha_inhalt": "f5be8f5f0500d98db7c883475b41cb88e1af3fed509983881ddf6b783f4215f3"
@@ -5553,6 +5593,13 @@
      "werte": 9928,
      "erste": "1981-04-13",
      "sha_inhalt": "4e043048d0aeefb1f9f9cc643cf23d0ea2784d50ca0b3c58213a56a242c89f7f"
+    },
+    {
+     "utc": "2026-11-28T13:46:29Z",
+     "lauf_id": "L20261128T134604Z",
+     "werte": 9928,
+     "erste": "1981-04-13",
+     "sha_inhalt": "4e043048d0aeefb1f9f9cc643cf23d0ea2784d50ca0b3c58213a56a242c89f7f"
     }
    ]
   },
@@ -5567,111 +5614,27 @@
      "werte": 10285,
      "erste": "1980-01-02",
      "sha_inhalt": "ff9d9b14354991fe524b61b72f09a7ad700ec57d61f36606b1131538652cdd54"
+    },
+    {
+     "utc": "2026-11-28T13:46:29Z",
+     "lauf_id": "L20261128T134604Z",
+     "werte": 10285,
+     "erste": "1980-01-02",
+     "sha_inhalt": "ff9d9b14354991fe524b61b72f09a7ad700ec57d61f36606b1131538652cdd54"
     }
    ]
   },
-  "n__neu__fred_prime_aenderungstage__aenderung.csv.gz": {
-   "erstmals_utc": "2026-11-26T14:35:42Z",
-   "beste_werte": 347,
-   "frueheste_erste": "1955-08-05",
+  "n__neu__supreme_court_urteilstage__anzahl_urteile.csv.gz": {
+   "erstmals_utc": "2026-11-28T13:46:33Z",
+   "beste_werte": 2542,
+   "frueheste_erste": "1946-11-18",
    "sichtungen": [
     {
-     "utc": "2026-11-26T14:35:42Z",
-     "lauf_id": "L20261126T143517Z",
-     "werte": 347,
-     "erste": "1955-08-05",
-     "sha_inhalt": "ca5e21d4a527254b35a6924d443b7b166c17df158a4d93554cf843111c956b6f"
-    },
-    {
-     "utc": "2026-11-27T14:30:18Z",
-     "lauf_id": "L20261127T142948Z",
-     "werte": 347,
-     "erste": "1955-08-05",
-     "sha_inhalt": "ca5e21d4a527254b35a6924d443b7b166c17df158a4d93554cf843111c956b6f"
-    }
-   ]
-  },
-  "n__neu__fred_prime_aenderungstage__richtung.csv.gz": {
-   "erstmals_utc": "2026-11-26T14:35:42Z",
-   "beste_werte": 347,
-   "frueheste_erste": "1955-08-05",
-   "sichtungen": [
-    {
-     "utc": "2026-11-26T14:35:42Z",
-     "lauf_id": "L20261126T143517Z",
-     "werte": 347,
-     "erste": "1955-08-05",
-     "sha_inhalt": "33f0e35f9cd415b0bd224e7acf498b3a046ef1a0b7b60bfc2bc221a0bc48922a"
-    },
-    {
-     "utc": "2026-11-27T14:30:18Z",
-     "lauf_id": "L20261127T142948Z",
-     "werte": 347,
-     "erste": "1955-08-05",
-     "sha_inhalt": "33f0e35f9cd415b0bd224e7acf498b3a046ef1a0b7b60bfc2bc221a0bc48922a"
-    }
-   ]
-  },
-  "n__neu__oira_regelpruefungen__anzahl.csv.gz": {
-   "erstmals_utc": "2026-11-26T14:35:45Z",
-   "beste_werte": 2218,
-   "frueheste_erste": "2009-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-11-26T14:35:45Z",
-     "lauf_id": "L20261126T143517Z",
-     "werte": 2218,
-     "erste": "2009-01-01",
-     "sha_inhalt": "4af3f03c4e1424d0a3ef2c1cec43dbe8042ed8601649941820358b39f58e1e53"
-    },
-    {
-     "utc": "2026-11-27T14:30:21Z",
-     "lauf_id": "L20261127T142948Z",
-     "werte": 2218,
-     "erste": "2009-01-01",
-     "sha_inhalt": "4af3f03c4e1424d0a3ef2c1cec43dbe8042ed8601649941820358b39f58e1e53"
-    }
-   ]
-  },
-  "n__neu__oira_regelpruefungen__energie_umwelt.csv.gz": {
-   "erstmals_utc": "2026-11-26T14:35:45Z",
-   "beste_werte": 773,
-   "frueheste_erste": "2009-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-11-26T14:35:45Z",
-     "lauf_id": "L20261126T143517Z",
-     "werte": 773,
-     "erste": "2009-01-01",
-     "sha_inhalt": "9c425c7aa7a8f581ae4ce295cd8d04c034699138c4c0aca89d36211a8d65119f"
-    },
-    {
-     "utc": "2026-11-27T14:30:21Z",
-     "lauf_id": "L20261127T142948Z",
-     "werte": 773,
-     "erste": "2009-01-01",
-     "sha_inhalt": "9c425c7aa7a8f581ae4ce295cd8d04c034699138c4c0aca89d36211a8d65119f"
-    }
-   ]
-  },
-  "n__neu__oira_regelpruefungen__gesundheit.csv.gz": {
-   "erstmals_utc": "2026-11-26T14:35:45Z",
-   "beste_werte": 795,
-   "frueheste_erste": "2009-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-11-26T14:35:45Z",
-     "lauf_id": "L20261126T143517Z",
-     "werte": 795,
-     "erste": "2009-01-01",
-     "sha_inhalt": "cbd0aa4f977cdbc103d2394fa0d84bf9f044d529f19b4850ffeac6d5804607c3"
-    },
-    {
-     "utc": "2026-11-27T14:30:21Z",
-     "lauf_id": "L20261127T142948Z",
-     "werte": 795,
-     "erste": "2009-01-01",
-     "sha_inhalt": "cbd0aa4f977cdbc103d2394fa0d84bf9f044d529f19b4850ffeac6d5804607c3"
+     "utc": "2026-11-28T13:46:33Z",
+     "lauf_id": "L20261128T134604Z",
+     "werte": 2542,
+     "erste": "1946-11-18",
+     "sha_inhalt": "dd37bb0895131f96daba5594c1c46ed3956774414fbef9cec77fb18f11ee9125"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "kumuliert": 854035,
+ "kumuliert": 856355,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -1251,6 +1251,11 @@
   "neu_spc_unwetter_meldungen_unwetter_meldungen_gesamt_stand",
   "neu_spc_unwetter_meldungen_unwetter_meldungen_gesamt_z252",
   "neu_ssa_zahltage_sozialversicherung_zahltag_mittwoch_stand",
+  "neu_supreme_court_urteilstage_anzahl_urteile_d1",
+  "neu_supreme_court_urteilstage_anzahl_urteile_d20",
+  "neu_supreme_court_urteilstage_anzahl_urteile_d5",
+  "neu_supreme_court_urteilstage_anzahl_urteile_stand",
+  "neu_supreme_court_urteilstage_anzahl_urteile_z252",
   "neu_treasury_auktionen_bid_to_cover_d1",
   "neu_treasury_auktionen_bid_to_cover_d20",
   "neu_treasury_auktionen_bid_to_cover_d5",
@@ -2353,9 +2358,15 @@
    "datei": "suche/S0081.json",
    "kandidaten": 515442,
    "in_db": false
+  },
+  {
+   "nr": 82,
+   "datei": "suche/S0082.json",
+   "kandidaten": 517762,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-11-27T18:32Z",
+ "letzter_suchlauf_utc": "2026-11-28T16:04Z",
  "pruefung_lernrunde_utc": "2026-11-28T10:00:00Z",
  "letzter_code_hash": "e3d001cba81fbfbd",
  "methode": "M4",
@@ -2909,11 +2920,19 @@
    "ergebnis_hash": "348924429e680e7d",
    "gesamt": "vollständig",
    "importierbar": true
+  },
+  {
+   "datei": "suche/laeufe/L20261128T134604Z.json",
+   "lauf_id": "L20261128T134604Z",
+   "s_dokument": "suche/S0082.json",
+   "ergebnis_hash": "72aa20e397670d6e",
+   "gesamt": "vollständig",
+   "importierbar": true
   }
  ],
- "letzter_lauf_utc": "2026-11-27T18:32Z",
- "letztes_vollarchiv": "suche/S0081_alle.csv.gz",
- "letzter_ergebnis_hash": "348924429e680e7d",
+ "letzter_lauf_utc": "2026-11-28T16:04Z",
+ "letztes_vollarchiv": "suche/S0082_alle.csv.gz",
+ "letzter_ergebnis_hash": "72aa20e397670d6e",
  "konflikte": [
   {
    "wo": "index",
@@ -5148,10 +5167,10 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 418,
-  "neu_in_diesem_lauf": 3
+  "grundreihen_n": 419,
+  "neu_in_diesem_lauf": 1
  },
- "letztes_vollarchiv_ergebnis_hash": "348924429e680e7d",
+ "letztes_vollarchiv_ergebnis_hash": "72aa20e397670d6e",
  "pruefungen_bestanden": {
   "pruef_hash": "f3557dd6a676a619",
   "lauf_id": "L20261123T154353Z",
@@ -5169,7 +5188,7 @@
   },
   "ausnahmen_abgedeckt": []
  },
- "letzter_eingabe_hash": "d22d6f025aca28d2",
- "letzter_gueltiger_lauf": "L20261127T142948Z",
- "letzter_entscheidung_hash": "118ff536b6d06754"
+ "letzter_eingabe_hash": "5e0b8b730baf408d",
+ "letzter_gueltiger_lauf": "L20261128T134604Z",
+ "letzter_entscheidung_hash": "aab5f6915fa876eb"
 }
