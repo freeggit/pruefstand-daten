@@ -1,0 +1,20 @@
+{
+  "meldungen": {
+    "beschreibung": "Anzahl oeffentlicher Netto-Leerverkaufsmeldungen in schwedischen Aktien je Positionsdatum (Schwellen 0,5 % und je 0,1 % darueber sowie Unterschreiten von 0,5 %), Dateien Historiska und Aktuella positioner, Doppel entfernt",
+    "einheit": "Anzahl Meldungen",
+    "publikation": "taeglich: Meldepflicht bis 15:30 Uhr des folgenden Handelstags nach Positionsdatum, FI veroeffentlicht die Meldungen danach im Blankningsregister (Art. 9 Abs. 2 VO (EU) 236/2012); 4 Tage decken Wochenende und Aktualisierungsstand ab",
+    "quelle_url": "https://www.fi.se/sv/vara-register/fis-marknadsregister/blankning/register/",
+    "revidiert": "nein: Meldungen sind Einzelangaben mit Positionsdatum; Korrekturen stehen als Kommentar, Emittenten nach Delisting bleiben im Register (geprueft: Oriflame, Nobina, Recipharm, SAS). Verspaetete Meldungen koennen einen vergangenen Tag nachtraeglich erhoehen.",
+    "verdichtung": "Anzahl Meldungen je Kalendertag (Positionsdatum), 0 an Tagen ohne Meldung",
+    "verfuegbar_nach_tagen": 4
+  },
+  "neue_positionen": {
+    "beschreibung": "Anzahl Meldungen, mit denen ein Halter in einer schwedischen Aktie erstmals oder nach Unterschreiten wieder 0,5 % netto leer verkauft ist",
+    "einheit": "Anzahl Meldungen",
+    "publikation": "taeglich: Meldepflicht bis 15:30 Uhr des folgenden Handelstags nach Positionsdatum, FI veroeffentlicht die Meldungen danach im Blankningsregister (Art. 9 Abs. 2 VO (EU) 236/2012); 4 Tage decken Wochenende und Aktualisierungsstand ab",
+    "quelle_url": "https://www.fi.se/sv/vara-register/fis-marknadsregister/blankning/register/",
+    "revidiert": "nein: Meldungen sind Einzelangaben mit Positionsdatum; Korrekturen stehen als Kommentar, Emittenten nach Delisting bleiben im Register (geprueft: Oriflame, Nobina, Recipharm, SAS). Verspaetete Meldungen koennen einen vergangenen Tag nachtraeglich erhoehen.",
+    "verdichtung": "Anzahl neuer Positionen je Kalendertag (Positionsdatum), 0 an Tagen ohne",
+    "verfuegbar_nach_tagen": 4
+  }
+}

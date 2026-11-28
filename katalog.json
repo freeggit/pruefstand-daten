@@ -8806,5 +8806,22 @@
     "reihen": [],
     "aufgenommen_utc": "2026-11-28T10:00:00Z",
     "geprueft_utc": "2026-11-28T12:25Z"
+  },
+  {
+    "id": "fi_blankning_schweden",
+    "name": "Finansinspektionen Blankningsregister: Netto-Leerverkaufsmeldungen in schwedischen Aktien je Positionsdatum",
+    "url": "https://www.fi.se/sv/vara-register/fis-marknadsregister/blankning/register/",
+    "domain": "www.fi.se",
+    "bereich": "Firmenereignisse",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "Häufungen neuer Leerverkaufspositionen informierter Halter (meist Hedgefonds) in schwedischen Aktien zeigen negative private Information (Jank, Roling und Smajlbegovic 2021 zu EU-Meldungen) und könnten Schweden (EWD) gegenüber dem Weltindex in 1 bis 20 Handelstagen schwächen; unabhängige Replikation von consob_leerverkaeufe in einem zweiten Land.",
+    "grund": "Eigene Recherche Lauf 2026-11-28T16:10Z (Zusatz 6 Punkt 5; offene Kandidaten EDGAR über die Action oder gesperrt). K1 täglich (Zählung, 0 an Tagen ohne Meldung, Median 1 Tag). K2 erster Wert 2012-11-01 (Inkrafttreten SSR; 4 Einzelmeldungen 2010/2012 davor ausgelassen), 5140 Zeilen. K3 offenes Register ohne Login, Dateien GetHistFile/GetAktuellFile (.ods), fi.se/robots.txt 404 (keine Sperre). K4 Einzelmeldungen mit Positionsdatum; Korrekturen nur als Kommentar; delistete Emittenten bleiben (Stichprobe Oriflame, Nobina, Recipharm, SAS), anders als afm_leerverkaeufe. Verspätete Meldungen können Vortage erhöhen (vermerkt). K5 letzter Wert 2026-11-27. K6 neu (kein Schweden-Register im Spiegel; fi_insynsregistret_schweden ist Insiderhandel). K7 2 Anfragen, 6 s, 15 kB. Prüfung: meldungen 39644 Meldungen, min 0, max 65 (2012-11-01 Erstmeldungen), gleiche Folgewerte 20.7 %; neue_positionen 5820, min 0, max 57, gleiche Folgewerte 38.7 % (Wochenendnullen, wie consob). verfuegbar_nach_tagen 4 (Meldefrist T+1 15:30, Wochenende). Hinweis: Server leitet bei Accept-Encoding identity auf 404 um; Skript fordert gzip an (keine Kennungsänderung). Aktiv: meldungen, neue_positionen.",
+    "reihen": [
+      "meldungen",
+      "neue_positionen"
+    ],
+    "aufgenommen_utc": "2026-11-28T16:10Z",
+    "geprueft_utc": "2026-11-28T16:20Z"
   }
 ]
