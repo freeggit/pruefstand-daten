@@ -8942,5 +8942,19 @@
     "aufgenommen_utc": "2026-11-29T08:15Z",
     "geprueft_utc": "2026-11-29T08:15Z",
     "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "usda_ams_schlachtzahlen_taeglich",
+    "name": "USDA AMS: geschätzte tägliche Schlachtungen unter Bundesaufsicht (Rinder, Schweine), Abweichung vom Vorjahrestag, ab 2001",
+    "url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports (Livestock Mandatory Reporting, öffentlich ohne Login; Tagesbericht «Estimated Daily Livestock Slaughter under Federal Inspection», SJ_LS710; Archiv https://www.ams.usda.gov/mnreports/sj_ls710.txt)",
+    "domain": "mpr.datamart.ams.usda.gov",
+    "bereich": "Agrar und Viehwirtschaft",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Plötzliche Einbrüche der Schlachtzahlen (Werkschliessungen, Brände, Cyberangriffe, Seuchen) verknappen Fleisch und senken die Futternachfrage; das bewegt Agrarrohstoffe (DBA) und Basiskonsum (XLP) kurzfristig gegenüber dem Weltindex.",
+    "grund": "Lernrunde 2026-11-29, neuer Bereich «Agrar und Viehwirtschaft» (fehlte; bisher nur Pflanzenbau und Wetter). Abruf getestet: Datamart-API HTTP 200 (Berichtsliste 69 KB), Archivtext HTTP 200. Publikation am selben Tag nachmittags (Central Time): verfuegbar_nach_tagen 1 setzen. Indikator als Abweichung vom gleichen Wochentag des Vorjahres, damit Feiertage nicht als Ereignis zählen. Historie vor 2001 nur monatlich (NASS Livestock Slaughter), daher nicht Schwerpunkt Historie. Abgrenzung: usda_hogs_pigs_termine misst nur Berichtstermine, hier Mengen.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-11-29T09:45Z",
+    "geprueft_utc": "2026-11-29T09:45Z"
   }
 ]
