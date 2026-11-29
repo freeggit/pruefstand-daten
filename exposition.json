@@ -853,6 +853,18 @@
    "erst_zeit": "30.9.2026, 20:13 (Europe/Zurich)",
    "beleg": "suche/S0016_alle.csv.gz"
   },
+  "neu_fi_blankning_schweden_meldungen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261129T135227Z",
+   "erst_zeit": "2026-11-29T16:07Z",
+   "beleg": "suche/laeufe/L20261129T135227Z.json"
+  },
+  "neu_fi_blankning_schweden_neue_positionen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261129T135227Z",
+   "erst_zeit": "2026-11-29T16:07Z",
+   "beleg": "suche/laeufe/L20261129T135227Z.json"
+  },
   "neu_fomc_dissens_historie_gegenstimmen": {
    "erst_dokument": null,
    "erst_lauf": "L20261117T135650Z",
@@ -1050,6 +1062,18 @@
    "erst_lauf": "L20261113T124343Z",
    "erst_zeit": "2026-11-13T15:59Z",
    "beleg": "suche/laeufe/L20261113T124343Z.json"
+  },
+  "neu_gcat_raketenstarts_fehlstarts": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261129T135227Z",
+   "erst_zeit": "2026-11-29T16:07Z",
+   "beleg": "suche/laeufe/L20261129T135227Z.json"
+  },
+  "neu_gcat_raketenstarts_orbitalstarts": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261129T135227Z",
+   "erst_zeit": "2026-11-29T16:07Z",
+   "beleg": "suche/laeufe/L20261129T135227Z.json"
   },
   "neu_gpr_geopolitisches_risiko_taeglich_gprd": {
    "erst_dokument": null,
@@ -1453,6 +1477,18 @@
    "erst_zeit": "2026-11-28T16:04Z",
    "beleg": "suche/laeufe/L20261128T134604Z.json"
   },
+  "neu_swissmedic_chargenrueckrufe_rueckrufe": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261129T135227Z",
+   "erst_zeit": "2026-11-29T16:07Z",
+   "beleg": "suche/laeufe/L20261129T135227Z.json"
+  },
+  "neu_swissmedic_dhpc_sicherheitsmitteilungen_mitteilungen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261129T135227Z",
+   "erst_zeit": "2026-11-29T16:07Z",
+   "beleg": "suche/laeufe/L20261129T135227Z.json"
+  },
   "neu_treasury_auktionen_bid_to_cover": {
    "erst_dokument": "S0009",
    "erst_lauf": null,
@@ -1596,6 +1632,18 @@
    "erst_lauf": "L20261017T051354Z",
    "erst_zeit": "2026-10-17T08:06Z",
    "beleg": "suche/laeufe/L20261017T051354Z.json"
+  },
+  "neu_usda_ams_schlachtzahlen_taeglich_rinder_geliefert": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261129T135227Z",
+   "erst_zeit": "2026-11-29T16:07Z",
+   "beleg": "suche/laeufe/L20261129T135227Z.json"
+  },
+  "neu_usda_ams_schlachtzahlen_taeglich_schweine_geschlachtet": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261129T135227Z",
+   "erst_zeit": "2026-11-29T16:07Z",
+   "beleg": "suche/laeufe/L20261129T135227Z.json"
   },
   "neu_usda_hogs_pigs_termine_hogs_pigs": {
    "erst_dokument": null,
@@ -2522,8 +2570,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261128T134604Z",
-  "zeit_utc": "2026-11-28T16:04Z",
-  "grundreihen_n": 419
+  "lauf_id": "L20261129T135227Z",
+  "zeit_utc": "2026-11-29T16:07Z",
+  "grundreihen_n": 427
  }
 }

@@ -3737,6 +3737,33 @@
    "aufgenommen_utc": "2026-10-28T10:53:37Z",
    "lauf_id": "L20261028T105311Z"
   },
+  "n__neu__fred_fx_schwellenlaender__usdinr.csv.gz": {
+   "datei": "n__neu__fred_fx_schwellenlaender__usdinr.csv.gz@c9252079608c53f4",
+   "sha": "c9252079608c53f4c14cac724822fee0d894179ae3324336949e77eaa6d8414d",
+   "sha_inhalt": "f5be8f5f0500d98db7c883475b41cb88e1af3fed509983881ddf6b783f4215f3",
+   "zeilen": 12034,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-11-29T13:52:47Z",
+   "lauf_id": "L20261129T135227Z"
+  },
+  "n__neu__fred_fx_schwellenlaender__usdkrw.csv.gz": {
+   "datei": "n__neu__fred_fx_schwellenlaender__usdkrw.csv.gz@cb86b7b4ca232fb4",
+   "sha": "cb86b7b4ca232fb4b6cd13f3379aff38e97afb6b2cb4d773432eba80fc64bf4e",
+   "sha_inhalt": "4e043048d0aeefb1f9f9cc643cf23d0ea2784d50ca0b3c58213a56a242c89f7f",
+   "zeilen": 9928,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-11-29T13:52:48Z",
+   "lauf_id": "L20261129T135227Z"
+  },
+  "n__neu__fred_fx_schwellenlaender__usdzar.csv.gz": {
+   "datei": "n__neu__fred_fx_schwellenlaender__usdzar.csv.gz@f6a4e1167b701ace",
+   "sha": "f6a4e1167b701ace14a8d764e01ad119c35ca77caa2e6bc864a7fcfe557f43b1",
+   "sha_inhalt": "ff9d9b14354991fe524b61b72f09a7ad700ec57d61f36606b1131538652cdd54",
+   "zeilen": 10285,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-11-29T13:52:48Z",
+   "lauf_id": "L20261129T135227Z"
+  },
   "n__neu__fred_heizoel_nyh_taeglich__heizoel.csv.gz": {
    "datei": "n__neu__fred_heizoel_nyh_taeglich__heizoel.csv.gz@f12e30023c8eb2fa",
    "sha": "f12e30023c8eb2fa86d28ae0e461c08e74f6648b4a5703258eda7d633414c53f",
@@ -5558,69 +5585,62 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-11-28T13:46:39Z",
- "dateien_n": 614,
+ "stand_utc": "2026-11-29T13:52:56Z",
+ "dateien_n": 617,
  "vorgemerkt": {
-  "n__neu__fred_fx_schwellenlaender__usdinr.csv.gz": {
-   "erstmals_utc": "2026-11-27T14:30:17Z",
-   "beste_werte": 12034,
-   "frueheste_erste": "1973-01-02",
+  "n__neu__fi_blankning_schweden__meldungen.csv.gz": {
+   "erstmals_utc": "2026-11-29T13:52:47Z",
+   "beste_werte": 2060,
+   "frueheste_erste": "2012-11-01",
    "sichtungen": [
     {
-     "utc": "2026-11-27T14:30:17Z",
-     "lauf_id": "L20261127T142948Z",
-     "werte": 12034,
-     "erste": "1973-01-02",
-     "sha_inhalt": "f5be8f5f0500d98db7c883475b41cb88e1af3fed509983881ddf6b783f4215f3"
-    },
-    {
-     "utc": "2026-11-28T13:46:29Z",
-     "lauf_id": "L20261128T134604Z",
-     "werte": 12034,
-     "erste": "1973-01-02",
-     "sha_inhalt": "f5be8f5f0500d98db7c883475b41cb88e1af3fed509983881ddf6b783f4215f3"
+     "utc": "2026-11-29T13:52:47Z",
+     "lauf_id": "L20261129T135227Z",
+     "werte": 2060,
+     "erste": "2012-11-01",
+     "sha_inhalt": "c35624d938d298d81d071beb348511b7facf888f9958d73209173e96f53614aa"
     }
    ]
   },
-  "n__neu__fred_fx_schwellenlaender__usdkrw.csv.gz": {
-   "erstmals_utc": "2026-11-27T14:30:17Z",
-   "beste_werte": 9928,
-   "frueheste_erste": "1981-04-13",
+  "n__neu__fi_blankning_schweden__neue_positionen.csv.gz": {
+   "erstmals_utc": "2026-11-29T13:52:47Z",
+   "beste_werte": 1283,
+   "frueheste_erste": "2012-11-01",
    "sichtungen": [
     {
-     "utc": "2026-11-27T14:30:17Z",
-     "lauf_id": "L20261127T142948Z",
-     "werte": 9928,
-     "erste": "1981-04-13",
-     "sha_inhalt": "4e043048d0aeefb1f9f9cc643cf23d0ea2784d50ca0b3c58213a56a242c89f7f"
-    },
-    {
-     "utc": "2026-11-28T13:46:29Z",
-     "lauf_id": "L20261128T134604Z",
-     "werte": 9928,
-     "erste": "1981-04-13",
-     "sha_inhalt": "4e043048d0aeefb1f9f9cc643cf23d0ea2784d50ca0b3c58213a56a242c89f7f"
+     "utc": "2026-11-29T13:52:47Z",
+     "lauf_id": "L20261129T135227Z",
+     "werte": 1283,
+     "erste": "2012-11-01",
+     "sha_inhalt": "9a0972aa0a7e73f3760da9fcff62dc1b42a9488e22c676eb28c6b7c73aad8171"
     }
    ]
   },
-  "n__neu__fred_fx_schwellenlaender__usdzar.csv.gz": {
-   "erstmals_utc": "2026-11-27T14:30:17Z",
-   "beste_werte": 10285,
-   "frueheste_erste": "1980-01-02",
+  "n__neu__gcat_raketenstarts__fehlstarts.csv.gz": {
+   "erstmals_utc": "2026-11-29T13:52:48Z",
+   "beste_werte": 449,
+   "frueheste_erste": "1957-10-04",
    "sichtungen": [
     {
-     "utc": "2026-11-27T14:30:17Z",
-     "lauf_id": "L20261127T142948Z",
-     "werte": 10285,
-     "erste": "1980-01-02",
-     "sha_inhalt": "ff9d9b14354991fe524b61b72f09a7ad700ec57d61f36606b1131538652cdd54"
-    },
+     "utc": "2026-11-29T13:52:48Z",
+     "lauf_id": "L20261129T135227Z",
+     "werte": 449,
+     "erste": "1957-10-04",
+     "sha_inhalt": "dd99834df17f474dd9a1f28718199b5f42951324bb71c59b5b5409616968a256"
+    }
+   ]
+  },
+  "n__neu__gcat_raketenstarts__orbitalstarts.csv.gz": {
+   "erstmals_utc": "2026-11-29T13:52:48Z",
+   "beste_werte": 5158,
+   "frueheste_erste": "1957-10-04",
+   "sichtungen": [
     {
-     "utc": "2026-11-28T13:46:29Z",
-     "lauf_id": "L20261128T134604Z",
-     "werte": 10285,
-     "erste": "1980-01-02",
-     "sha_inhalt": "ff9d9b14354991fe524b61b72f09a7ad700ec57d61f36606b1131538652cdd54"
+     "utc": "2026-11-29T13:52:48Z",
+     "lauf_id": "L20261129T135227Z",
+     "werte": 5158,
+     "erste": "1957-10-04",
+     "sha_inhalt": "1b1d7e4c14d468775ff6922b9fe0e32b40f48ff2a93fd2e87033b321a00f4821"
     }
    ]
   },
@@ -5635,6 +5655,69 @@
      "werte": 2542,
      "erste": "1946-11-18",
      "sha_inhalt": "dd37bb0895131f96daba5594c1c46ed3956774414fbef9cec77fb18f11ee9125"
+    },
+    {
+     "utc": "2026-11-29T13:52:51Z",
+     "lauf_id": "L20261129T135227Z",
+     "werte": 2542,
+     "erste": "1946-11-18",
+     "sha_inhalt": "dd37bb0895131f96daba5594c1c46ed3956774414fbef9cec77fb18f11ee9125"
+    }
+   ]
+  },
+  "n__neu__swissmedic_chargenrueckrufe__rueckrufe.csv.gz": {
+   "erstmals_utc": "2026-11-29T13:52:52Z",
+   "beste_werte": 290,
+   "frueheste_erste": "2008-01-10",
+   "sichtungen": [
+    {
+     "utc": "2026-11-29T13:52:52Z",
+     "lauf_id": "L20261129T135227Z",
+     "werte": 290,
+     "erste": "2008-01-10",
+     "sha_inhalt": "df4c9cf779210bd6c2cd4d056c9d7adbe4bf79764beab948651d51bfe6eeacc0"
+    }
+   ]
+  },
+  "n__neu__swissmedic_dhpc_sicherheitsmitteilungen__mitteilungen.csv.gz": {
+   "erstmals_utc": "2026-11-29T13:52:52Z",
+   "beste_werte": 387,
+   "frueheste_erste": "2008-01-01",
+   "sichtungen": [
+    {
+     "utc": "2026-11-29T13:52:52Z",
+     "lauf_id": "L20261129T135227Z",
+     "werte": 387,
+     "erste": "2008-01-01",
+     "sha_inhalt": "cad8ae6727f84d1fa037ee6ad72f4436bf399c1bd24016ffc6a4f99848f2c461"
+    }
+   ]
+  },
+  "n__neu__usda_ams_schlachtzahlen_taeglich__rinder_geliefert.csv.gz": {
+   "erstmals_utc": "2026-11-29T13:52:52Z",
+   "beste_werte": 4609,
+   "frueheste_erste": "2002-11-18",
+   "sichtungen": [
+    {
+     "utc": "2026-11-29T13:52:52Z",
+     "lauf_id": "L20261129T135227Z",
+     "werte": 4609,
+     "erste": "2002-11-18",
+     "sha_inhalt": "edb6b814cb08776a417b3f593241788c6cfce998acc4ebb4660b781dea48ed55"
+    }
+   ]
+  },
+  "n__neu__usda_ams_schlachtzahlen_taeglich__schweine_geschlachtet.csv.gz": {
+   "erstmals_utc": "2026-11-29T13:52:52Z",
+   "beste_werte": 4921,
+   "frueheste_erste": "2001-08-06",
+   "sichtungen": [
+    {
+     "utc": "2026-11-29T13:52:52Z",
+     "lauf_id": "L20261129T135227Z",
+     "werte": 4921,
+     "erste": "2001-08-06",
+     "sha_inhalt": "3220f2f0ddb1ec8671f7da6ba1ddbd346a4dc7cef0db9acb767cd7c4362802ff"
     }
    ]
   }

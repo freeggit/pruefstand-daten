@@ -1,5 +1,5 @@
 {
- "kumuliert": 856355,
+ "kumuliert": 869117,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -856,6 +856,16 @@
   "neu_fema_katastrophenerklaerungen_anzahl_stuerme_stand",
   "neu_fema_katastrophenerklaerungen_anzahl_stuerme_z252",
   "neu_fema_katastrophenerklaerungen_anzahl_z252",
+  "neu_fi_blankning_schweden_meldungen_d1",
+  "neu_fi_blankning_schweden_meldungen_d20",
+  "neu_fi_blankning_schweden_meldungen_d5",
+  "neu_fi_blankning_schweden_meldungen_stand",
+  "neu_fi_blankning_schweden_meldungen_z252",
+  "neu_fi_blankning_schweden_neue_positionen_d1",
+  "neu_fi_blankning_schweden_neue_positionen_d20",
+  "neu_fi_blankning_schweden_neue_positionen_d5",
+  "neu_fi_blankning_schweden_neue_positionen_stand",
+  "neu_fi_blankning_schweden_neue_positionen_z252",
   "neu_fomc_dissens_historie_gegenstimmen_d1",
   "neu_fomc_dissens_historie_gegenstimmen_d20",
   "neu_fomc_dissens_historie_gegenstimmen_d5",
@@ -1001,6 +1011,16 @@
   "neu_fussball_niederlagen_nationalteams_niederlage_che_stand",
   "neu_fussball_niederlagen_nationalteams_niederlage_deu_stand",
   "neu_fussball_niederlagen_nationalteams_niederlage_jpn_stand",
+  "neu_gcat_raketenstarts_fehlstarts_d1",
+  "neu_gcat_raketenstarts_fehlstarts_d20",
+  "neu_gcat_raketenstarts_fehlstarts_d5",
+  "neu_gcat_raketenstarts_fehlstarts_stand",
+  "neu_gcat_raketenstarts_fehlstarts_z252",
+  "neu_gcat_raketenstarts_orbitalstarts_d1",
+  "neu_gcat_raketenstarts_orbitalstarts_d20",
+  "neu_gcat_raketenstarts_orbitalstarts_d5",
+  "neu_gcat_raketenstarts_orbitalstarts_stand",
+  "neu_gcat_raketenstarts_orbitalstarts_z252",
   "neu_gpr_geopolitisches_risiko_taeglich_gprd_act_d1",
   "neu_gpr_geopolitisches_risiko_taeglich_gprd_act_d20",
   "neu_gpr_geopolitisches_risiko_taeglich_gprd_act_d5",
@@ -1260,6 +1280,16 @@
   "neu_supreme_court_urteilstage_anzahl_urteile_d5",
   "neu_supreme_court_urteilstage_anzahl_urteile_stand",
   "neu_supreme_court_urteilstage_anzahl_urteile_z252",
+  "neu_swissmedic_chargenrueckrufe_rueckrufe_d1",
+  "neu_swissmedic_chargenrueckrufe_rueckrufe_d20",
+  "neu_swissmedic_chargenrueckrufe_rueckrufe_d5",
+  "neu_swissmedic_chargenrueckrufe_rueckrufe_stand",
+  "neu_swissmedic_chargenrueckrufe_rueckrufe_z252",
+  "neu_swissmedic_dhpc_sicherheitsmitteilungen_mitteilungen_d1",
+  "neu_swissmedic_dhpc_sicherheitsmitteilungen_mitteilungen_d20",
+  "neu_swissmedic_dhpc_sicherheitsmitteilungen_mitteilungen_d5",
+  "neu_swissmedic_dhpc_sicherheitsmitteilungen_mitteilungen_stand",
+  "neu_swissmedic_dhpc_sicherheitsmitteilungen_mitteilungen_z252",
   "neu_treasury_auktionen_bid_to_cover_d1",
   "neu_treasury_auktionen_bid_to_cover_d20",
   "neu_treasury_auktionen_bid_to_cover_d5",
@@ -1328,6 +1358,16 @@
   "neu_uscg_nrc_meldungen_oel_chemie_anzahl_meldungen_z252",
   "neu_usda_acreage_grainstocks_termine_acreage_stand",
   "neu_usda_acreage_grainstocks_termine_grain_stocks_stand",
+  "neu_usda_ams_schlachtzahlen_taeglich_rinder_geliefert_d1",
+  "neu_usda_ams_schlachtzahlen_taeglich_rinder_geliefert_d20",
+  "neu_usda_ams_schlachtzahlen_taeglich_rinder_geliefert_d5",
+  "neu_usda_ams_schlachtzahlen_taeglich_rinder_geliefert_stand",
+  "neu_usda_ams_schlachtzahlen_taeglich_rinder_geliefert_z252",
+  "neu_usda_ams_schlachtzahlen_taeglich_schweine_geschlachtet_d1",
+  "neu_usda_ams_schlachtzahlen_taeglich_schweine_geschlachtet_d20",
+  "neu_usda_ams_schlachtzahlen_taeglich_schweine_geschlachtet_d5",
+  "neu_usda_ams_schlachtzahlen_taeglich_schweine_geschlachtet_stand",
+  "neu_usda_ams_schlachtzahlen_taeglich_schweine_geschlachtet_z252",
   "neu_usda_hogs_pigs_termine_hogs_pigs_stand",
   "neu_usda_wasde_veroeffentlichung_wasde_stand",
   "neu_usgs_erdbeben_anzahl_m5_d1",
@@ -2368,9 +2408,15 @@
    "datei": "suche/S0082.json",
    "kandidaten": 517762,
    "in_db": false
+  },
+  {
+   "nr": 83,
+   "datei": "suche/S0083.json",
+   "kandidaten": 530524,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-11-28T16:04Z",
+ "letzter_suchlauf_utc": "2026-11-29T16:07Z",
  "pruefung_lernrunde_utc": "2026-11-29T09:45:00Z",
  "letzter_code_hash": "e3d001cba81fbfbd",
  "methode": "M4",
@@ -2932,11 +2978,19 @@
    "ergebnis_hash": "72aa20e397670d6e",
    "gesamt": "vollständig",
    "importierbar": true
+  },
+  {
+   "datei": "suche/laeufe/L20261129T135227Z.json",
+   "lauf_id": "L20261129T135227Z",
+   "s_dokument": "suche/S0083.json",
+   "ergebnis_hash": "2833e460835b03d5",
+   "gesamt": "vollständig",
+   "importierbar": true
   }
  ],
- "letzter_lauf_utc": "2026-11-28T16:04Z",
- "letztes_vollarchiv": "suche/S0082_alle.csv.gz",
- "letzter_ergebnis_hash": "72aa20e397670d6e",
+ "letzter_lauf_utc": "2026-11-29T16:07Z",
+ "letztes_vollarchiv": "suche/S0083_alle.csv.gz",
+ "letzter_ergebnis_hash": "2833e460835b03d5",
  "konflikte": [
   {
    "wo": "index",
@@ -5171,10 +5225,10 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 419,
-  "neu_in_diesem_lauf": 1
+  "grundreihen_n": 427,
+  "neu_in_diesem_lauf": 8
  },
- "letztes_vollarchiv_ergebnis_hash": "72aa20e397670d6e",
+ "letztes_vollarchiv_ergebnis_hash": "2833e460835b03d5",
  "pruefungen_bestanden": {
   "pruef_hash": "f3557dd6a676a619",
   "lauf_id": "L20261123T154353Z",
@@ -5192,7 +5246,7 @@
   },
   "ausnahmen_abgedeckt": []
  },
- "letzter_eingabe_hash": "5e0b8b730baf408d",
- "letzter_gueltiger_lauf": "L20261128T134604Z",
- "letzter_entscheidung_hash": "aab5f6915fa876eb"
+ "letzter_eingabe_hash": "a3063396dc6d1c66",
+ "letzter_gueltiger_lauf": "L20261129T135227Z",
+ "letzter_entscheidung_hash": "a066c2c518d810f1"
 }
