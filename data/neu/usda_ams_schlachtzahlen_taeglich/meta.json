@@ -1,0 +1,22 @@
+{
+  "rinder_geliefert": {
+    "beschreibung": "Unter LMR gemeldete an Schlachthoefe gelieferte Schlachtrinder (Delivered, current_volume) des Vortags bzw. seit letztem Bericht, USA national (LM_CT106), Datum = Veroeffentlichungstag",
+    "einheit": "Kopf",
+    "lizenz": "US-Bundesbehoerde, gemeinfrei",
+    "publikation": "taeglich: LMR-Tagesberichte werden am Berichtstag vormittags (Central Time) veroeffentlicht (Feld published_date im Datamart, z.B. LM_HG201 ca. 10:00, LM_CT106 ca. 11:00 CT); Datum ist dieser Veroeffentlichungstag.",
+    "quelle_url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2656/Summary",
+    "revidiert": "selten: AMS veroeffentlicht gelegentlich Korrekturen (is_correction=Y), meist am selben Berichtstag; hier zaehlt die zuerst veroeffentlichte Zeile. Ein offensichtlicher Erfassungsfehler (Rinder 2011-07-01, 2 153 311 Kopf) ist weggelassen. Fruehe Jahre 2001-2003 wurden 2004 ins Datamart geladen (Werte der damaligen Berichte).",
+    "verdichtung": "keine; ein Tagesbericht je Handelstag, Datum = Veroeffentlichungstag; bei Korrekturzeilen zaehlt die zuerst veroeffentlichte Zeile",
+    "verfuegbar_nach_tagen": 0
+  },
+  "schweine_geschlachtet": {
+    "beschreibung": "Unter LMR gemeldete Schlachtung von Mastschweinen (Barrows/Gilts) der Packer am Vortag, USA national (LM_HG201), Datum = Veroeffentlichungstag",
+    "einheit": "Kopf",
+    "lizenz": "US-Bundesbehoerde, gemeinfrei",
+    "publikation": "taeglich: LMR-Tagesberichte werden am Berichtstag vormittags (Central Time) veroeffentlicht (Feld published_date im Datamart, z.B. LM_HG201 ca. 10:00, LM_CT106 ca. 11:00 CT); Datum ist dieser Veroeffentlichungstag.",
+    "quelle_url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2511/Summary",
+    "revidiert": "selten: AMS veroeffentlicht gelegentlich Korrekturen (is_correction=Y), meist am selben Berichtstag; hier zaehlt die zuerst veroeffentlichte Zeile. Ein offensichtlicher Erfassungsfehler (Rinder 2011-07-01, 2 153 311 Kopf) ist weggelassen. Fruehe Jahre 2001-2003 wurden 2004 ins Datamart geladen (Werte der damaligen Berichte).",
+    "verdichtung": "keine; ein Tagesbericht je Handelstag, Datum = Veroeffentlichungstag; bei Korrekturzeilen zaehlt die zuerst veroeffentlichte Zeile",
+    "verfuegbar_nach_tagen": 0
+  }
+}

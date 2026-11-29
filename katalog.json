@@ -8946,15 +8946,40 @@
   {
     "id": "usda_ams_schlachtzahlen_taeglich",
     "name": "USDA AMS: geschätzte tägliche Schlachtungen unter Bundesaufsicht (Rinder, Schweine), Abweichung vom Vorjahrestag, ab 2001",
-    "url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports (Livestock Mandatory Reporting, öffentlich ohne Login; Tagesbericht «Estimated Daily Livestock Slaughter under Federal Inspection», SJ_LS710; Archiv https://www.ams.usda.gov/mnreports/sj_ls710.txt)",
+    "url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2511/Summary und /2656/Summary (LMR Datamart, öffentlich ohne Login und ohne Schlüssel)",
     "domain": "mpr.datamart.ams.usda.gov",
     "bereich": "Agrar und Viehwirtschaft",
-    "status": "kandidat",
+    "status": "aktiv",
     "prioritaet": "normal",
     "mechanismus": "Plötzliche Einbrüche der Schlachtzahlen (Werkschliessungen, Brände, Cyberangriffe, Seuchen) verknappen Fleisch und senken die Futternachfrage; das bewegt Agrarrohstoffe (DBA) und Basiskonsum (XLP) kurzfristig gegenüber dem Weltindex.",
-    "grund": "Lernrunde 2026-11-29, neuer Bereich «Agrar und Viehwirtschaft» (fehlte; bisher nur Pflanzenbau und Wetter). Abruf getestet: Datamart-API HTTP 200 (Berichtsliste 69 KB), Archivtext HTTP 200. Publikation am selben Tag nachmittags (Central Time): verfuegbar_nach_tagen 1 setzen. Indikator als Abweichung vom gleichen Wochentag des Vorjahres, damit Feiertage nicht als Ereignis zählen. Historie vor 2001 nur monatlich (NASS Livestock Slaughter), daher nicht Schwerpunkt Historie. Abgrenzung: usda_hogs_pigs_termine misst nur Berichtstermine, hier Mengen.",
-    "reihen": [],
+    "grund": "Lernrunde 2026-11-29, neuer Bereich «Agrar und Viehwirtschaft» (fehlte; bisher nur Pflanzenbau und Wetter). Abruf getestet: Datamart-API HTTP 200 (Berichtsliste 69 KB), Archivtext HTTP 200. Publikation am selben Tag nachmittags (Central Time): verfuegbar_nach_tagen 1 setzen. Indikator als Abweichung vom gleichen Wochentag des Vorjahres, damit Feiertage nicht als Ereignis zählen. Historie vor 2001 nur monatlich (NASS Livestock Slaughter), daher nicht Schwerpunkt Historie. Abgrenzung: usda_hogs_pigs_termine misst nur Berichtstermine, hier Mengen. | Lauf 2026-11-29T12:10Z: aufgenommen. Der ursprünglich genannte Bericht SJ_LS710 (geschätzte Bundesschlachtung) ist seit 15.1.2024 als Text eingefroren und nur noch über MyMarketNews (Schlüssel) bzw. PDF erhältlich; darum stattdessen die LMR-Pflichtmeldungen aus dem Datamart: LM_HG201 (Mastschweine, Schlachtung Vortag, ab 2001-08) und LM_CT106 (gelieferte Schlachtrinder, ab 2002-11). Rohwerte als Kopfzahl, keine Vorjahresabweichung gebildet (Transformation macht die Suchmaschine). Datum = Veröffentlichungstag des Berichts (vormittags CT), verfuegbar_nach_tagen 0. K4: seltene Korrekturen (is_correction=Y) meist am selben Tag; es zählt die zuerst veröffentlichte Zeile. K1–K7 erfüllt, Abruf 8 s.",
+    "reihen": [
+      "schweine_geschlachtet",
+      "rinder_geliefert"
+    ],
     "aufgenommen_utc": "2026-11-29T09:45Z",
-    "geprueft_utc": "2026-11-29T09:45Z"
+    "geprueft_utc": "2026-11-29T12:15Z",
+    "pruefung": {
+      "schweine_geschlachtet": {
+        "zeilen": 6426,
+        "erste": "2001-08-06",
+        "letzte": "2026-11-27",
+        "median_abstand_tage": 1,
+        "anteil_gleicher_folgewerte": 0.0,
+        "min": 142259,
+        "max": 870061,
+        "bemerkung": "Montagsberichte enthalten Freitag+Samstag (bis ~870 000), Tage nach Feiertagen niedrig; Lücke 2013-09-30 bis 2013-10-18 = US-Shutdown (LMR ausgesetzt)"
+      },
+      "rinder_geliefert": {
+        "zeilen": 6115,
+        "erste": "2002-11-18",
+        "letzte": "2026-11-27",
+        "median_abstand_tage": 1,
+        "anteil_gleicher_folgewerte": 0.0,
+        "min": 13,
+        "max": "ca. 200 000",
+        "bemerkung": "sehr kleine Werte am Tag nach Feiertagen (keine Lieferungen) echt; ein Erfassungsfehler 2011-07-01 (2 153 311) weggelassen, nicht ersetzt; Lücke Shutdown Okt. 2013"
+      }
+    }
   }
 ]
