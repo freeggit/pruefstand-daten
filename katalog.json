@@ -9009,5 +9009,47 @@
     "reihen": [],
     "aufgenommen_utc": "2026-11-29T16:10Z",
     "geprueft_utc": "2026-11-29T16:10Z"
+  },
+  {
+    "id": "twse_mops_wesentliche_meldungen",
+    "name": "Taiwan MOPS: wesentliche Unternehmensmeldungen (重大訊息) je Tag",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st02",
+    "domain": "mopsov.twse.com.tw",
+    "bereich": "Firmenereignisse",
+    "status": "fehler",
+    "prioritaet": "normal",
+    "mechanismus": "Dichte der Ad-hoc-Meldungen taiwanischer Emittenten (stark Halbleiter) als Informationsfluss für Taiwan und Technologie (EWT, XLK) gegenüber dem Weltindex.",
+    "grund": "Eigene Recherche Lauf 2026-11-29T20:08Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action). mops.twse.com.tw und mopsov.twse.com.tw (auch robots.txt) liefern von dieser Umgebung nur die Sperrseite «FOR SECURITY REASONS, THIS PAGE cannot be displayed» (HTTP 200/307); Sperre nicht umgangen, nächster Lauf frühestens nach 24 h erneut.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-11-29T20:08Z",
+    "geprueft_utc": "2026-11-29T20:08Z"
+  },
+  {
+    "id": "finra_otc_daily_list",
+    "name": "FINRA OTC Daily List: Kapitalmassnahmen (Dividenden, Splits, Fusionen, Konkurse, Streichungen) je Tag",
+    "url": "https://api.finra.org/data/group/otcMarket/name/otcDailyList",
+    "domain": "api.finra.org",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "prioritaet": "normal",
+    "mechanismus": "Tageszahl von Konkurs-, Streichungs- und Reverse-Split-Meldungen ausserbörslicher Titel als Stressanzeiger für Kleinwerte und Finanzierungsbedingungen gegenüber dem Weltindex.",
+    "grund": "Eigene Recherche Lauf 2026-11-29T20:08Z. Öffentliche FINRA-Query-API ohne Schlüssel (HTTP 200, Feld calendarDay, 42 Meldungen am 2026-11-25). K2 verletzt: frühester Wert 2018-10-25 (Erstbestand, vorher record-total 0 für alle Monate 2016–2018). Keine Ablage.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-11-29T20:08Z",
+    "geprueft_utc": "2026-11-29T20:08Z"
+  },
+  {
+    "id": "finra_trace_marktbreite",
+    "name": "FINRA TRACE: Marktbreite Unternehmensanleihen (Steigende/Fallende, 52-Wochen-Hochs/-Tiefs) je Tag",
+    "url": "https://api.finra.org/data/group/fixedIncomeMarket/name/corporateMarketBreadth",
+    "domain": "api.finra.org",
+    "bereich": "Anleihen",
+    "status": "abgelehnt",
+    "prioritaet": "tief",
+    "mechanismus": "Breite der Kursbewegungen am US-Unternehmensanleihemarkt (Anteil fallender Titel, neue Tiefs) als Kreditstimmung, die Hochzins- und Finanzwerte gegenüber dem Weltindex vorauslaufen könnte.",
+    "grund": "Eigene Recherche Lauf 2026-11-29T20:08Z. Metadaten öffentlich, Datenabruf aber HTTP 401 «Failed to authenticate, check your authentication token» (K3, Konto/Token nötig). Keine Ablage.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-11-29T20:08Z",
+    "geprueft_utc": "2026-11-29T20:08Z"
   }
 ]
