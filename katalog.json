@@ -8788,10 +8788,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Häufungen von Angriffen auf Tanker und Frachter an Engpässen (Hormus, Golf von Aden, Rotes Meer) erhöhen Fracht- und Versicherungsprämien und die Risikoprämie im Öl; das kann Energie (XLE, USO) gegenüber dem Weltindex in den Folgetagen stützen.",
-    "grund": "Neuer Bereich «Seeschifffahrt-Sicherheit» (Lernrunde 2026-11-28, Schritt 5). Öffentliche API ohne Login, Historie ab 1978 (Schwerpunkt Historie vor 1990). Publikationsfrist zu prüfen: Meldungen erscheinen oft Tage nach dem Vorfall, daher Veröffentlichungs- statt Vorfalldatum oder konservative Frist. Test 2026-11-28 aus dieser Umgebung: HTTP 503, nächster Lauf erneut. | Test 2026-11-28T12:25Z: msi.nga.mil/api/publications/asam liefert HTTP 503 mit Sperrseite (apology_objects) von dieser Umgebung; Sperre nicht umgangen (Befund), naechster Lauf erneut, allenfalls Abruf ueber die Action.",
+    "grund": "Neuer Bereich «Seeschifffahrt-Sicherheit» (Lernrunde 2026-11-28, Schritt 5). Öffentliche API ohne Login, Historie ab 1978 (Schwerpunkt Historie vor 1990). Publikationsfrist zu prüfen: Meldungen erscheinen oft Tage nach dem Vorfall, daher Veröffentlichungs- statt Vorfalldatum oder konservative Frist. Test 2026-11-28 aus dieser Umgebung: HTTP 503, nächster Lauf erneut. | Test 2026-11-28T12:25Z: msi.nga.mil/api/publications/asam liefert HTTP 503 mit Sperrseite (apology_objects) von dieser Umgebung; Sperre nicht umgangen (Befund), naechster Lauf erneut, allenfalls Abruf ueber die Action. | Erneut 2026-11-29T16:10Z: msi.nga.mil weiterhin HTTP 503 mit Sperrseite (apology_objects); nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-28T10:00:00Z",
-    "geprueft_utc": "2026-11-28T12:25Z"
+    "geprueft_utc": "2026-11-29T16:10Z"
   },
   {
     "id": "marad_msci_warnungen",
@@ -8802,10 +8802,10 @@
     "status": "fehler",
     "prioritaet": "tief",
     "mechanismus": "Eine neue Warnung der US-Seefahrtsbehörde für ein Seegebiet ist ein amtliches Risikosignal mit Tagesdatum; es kann Öl (USO) und Energie (XLE) gegenüber dem Weltindex kurzfristig verteuern, weil Umwege und Prämien folgen.",
-    "grund": "Neuer Bereich «Seeschifffahrt-Sicherheit» (Lernrunde 2026-11-28, Schritt 5), unabhängig von NGA ASAM. Ausgabedatum ist am selben Tag öffentlich. Wenige Ereignisse und erst ab 2005, daher Priorität tief. Test 2026-11-28 aus dieser Umgebung: HTTP 403; Sperre nicht umgehen, Abruf allenfalls über die Action. | Test 2026-11-28T12:25Z: www.maritime.dot.gov/msci-advisories weiterhin HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), naechster Lauf erneut, allenfalls Abruf ueber die Action.",
+    "grund": "Neuer Bereich «Seeschifffahrt-Sicherheit» (Lernrunde 2026-11-28, Schritt 5), unabhängig von NGA ASAM. Ausgabedatum ist am selben Tag öffentlich. Wenige Ereignisse und erst ab 2005, daher Priorität tief. Test 2026-11-28 aus dieser Umgebung: HTTP 403; Sperre nicht umgehen, Abruf allenfalls über die Action. | Test 2026-11-28T12:25Z: www.maritime.dot.gov/msci-advisories weiterhin HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), naechster Lauf erneut, allenfalls Abruf ueber die Action. | Erneut 2026-11-29T16:10Z: www.maritime.dot.gov weiterhin HTTP 403 (Access Denied); nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-28T10:00:00Z",
-    "geprueft_utc": "2026-11-28T12:25Z"
+    "geprueft_utc": "2026-11-29T16:10Z"
   },
   {
     "id": "fi_blankning_schweden",
@@ -8981,5 +8981,33 @@
         "bemerkung": "sehr kleine Werte am Tag nach Feiertagen (keine Lieferungen) echt; ein Erfassungsfehler 2011-07-01 (2 153 311) weggelassen, nicht ersetzt; Lücke Shutdown Okt. 2013"
       }
     }
+  },
+  {
+    "id": "bafin_massnahmen_sanktionen",
+    "name": "BaFin: veröffentlichte Massnahmen und Sanktionen je Tag",
+    "url": "https://www.bafin.de/SiteGlobals/Forms/Suche/Massnahmen_Sanktionen/Massnahmen_Sanktionen_Formular.html",
+    "domain": "www.bafin.de",
+    "bereich": "Firmenereignisse",
+    "status": "fehler",
+    "prioritaet": "normal",
+    "mechanismus": "Häufung veröffentlichter Aufsichtsmassnahmen gegen Banken, Versicherer und Emittenten in Deutschland zeigt Aufsichtsdruck auf Finanzwerte (XLF, EWG) gegenüber dem Weltindex in den Folgetagen.",
+    "grund": "Eigene Recherche Lauf 2026-11-29T16:10Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action oder gesperrt). Test 2026-11-29T16:10Z: Suchformular liefert HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), nächster Lauf erneut. Historie und Veröffentlichungsdatum noch zu prüfen.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-11-29T16:10Z",
+    "geprueft_utc": "2026-11-29T16:10Z"
+  },
+  {
+    "id": "cisa_ics_advisories",
+    "name": "CISA ICS Advisories (Industriesteuerungen) je Tag",
+    "url": "https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml",
+    "domain": "www.cisa.gov",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "prioritaet": "tief",
+    "mechanismus": "Schwachstellenmeldungen zu Industriesteuerungen könnten Industrie (XLI) belasten; Mechanismus schwach, da Meldungen meist Hersteller ausserhalb der Indexschwergewichte betreffen.",
+    "grund": "Eigene Recherche Lauf 2026-11-29T16:10Z. www.cisa.gov liefert HTTP 403 (Akamai), nicht umgangen. Offizielles CISA-Repositorium github.com/cisagov/CSAF (raw HTTP 200) nennt das Veröffentlichungsdatum nur in jeder einzelnen Datei; Verzeichnisliste über die GitHub-API hier gesperrt, ganze Historie hiesse tausende Einzelabrufe (K7). Mechanismus schwach. Keine Ablage.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-11-29T16:10Z",
+    "geprueft_utc": "2026-11-29T16:10Z"
   }
 ]
