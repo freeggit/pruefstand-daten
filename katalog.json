@@ -8850,5 +8850,35 @@
         "max": 4
       }
     }
+  },
+  {
+    "id": "swissmedic_chargenrueckrufe",
+    "name": "Swissmedic: Chargenrückrufe von Humanarzneimitteln je Tag",
+    "url": "https://www.swissmedic.ch/swissmedic/de/home/humanarzneimittel/marktueberwachung/qualitaetsmaengel-und-chargenrueckrufe/chargenrueckrufe.html",
+    "domain": "www.swissmedic.ch",
+    "bereich": "Firmenereignisse",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "Chargenrückrufe wegen Qualitätsmängeln treffen Arzneimittelhersteller (Roche, Novartis machen rund ein Drittel von EWL aus; Generika- und Pharmafirmen in XLV); Häufungen können kurzfristig die Schweizer Pharma gegenüber dem Weltindex belasten.",
+    "grund": "Eigene Recherche Lauf 2026-11-29T00:10Z (Zusatz 6 Punkt 2 Rückrufe; offene Firmenereignis-Kandidaten alle EDGAR über die Action oder gesperrt; Prüfungen heute: ReliefWeb 403 appname, GDACS keine Verbindung, JFTC 403, LDA 503, BSE India 403, CNMV 403). Abgrenzung zu swissmedic_dhpc_sicherheitsmitteilungen (Sicherheitsinformationen, nicht Chargenrückrufe) und fda_rueckrufe_arzneimittel_enforcement (USA). K1 Tageszählung, 0 an Tagen ohne Rückruf, Median-Abstand 1. K2 erster Wert 2008-01-10, 6898 Zeilen (462 Rückrufe an 424 Tagen, je Jahr 13-34, keine Lücke). K3 öffentliche Webseite ohne Login, Teaser-Seitenfragmente der Seite selbst. K4 Publikationsdatum je Rückruf, alte Einträge werden nur ins Archiv verschoben (nicht revidiert). K5 Reihe bis gestern fortgeschrieben, letzter Rückruf 10.11.2026. K6 neu. K7 Abruf 47 s, wenige kB. Prüfung: Min 0, Max 4, Anteil gleicher Folgewerte 88.5% (dünne Ereignisreihe, erwartet). Aktiv: rueckrufe.",
+    "reihen": [
+      "rueckrufe"
+    ],
+    "aufgenommen_utc": "2026-11-29T00:10Z",
+    "geprueft_utc": "2026-11-29T00:10Z"
+  },
+  {
+    "id": "caa_japan_rueckrufe",
+    "name": "Japan Consumer Affairs Agency: Rückrufdatenbank (リコール情報サイト) je Tag",
+    "url": "https://www.recall.caa.go.jp/",
+    "domain": "www.recall.caa.go.jp",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "prioritaet": "tief",
+    "mechanismus": "Häufungen von Produktrückrufen japanischer Hersteller (Elektro, Fahrzeuge, Konsumgüter) könnten Japan (EWJ) und zyklischen Konsum gegenüber dem Weltindex belasten.",
+    "grund": "Eigene Recherche Lauf 2026-11-29T00:11Z. Seite HTTP 200 ohne Login. Ergebnislisten zeigen je Eintrag ein Aktualisierungsdatum (laufend geändert), das Datum der Erstveröffentlichung steht nur auf den Einzelseiten (rcl-Nummern bis rund 36000): ganze Historie nicht unter 3 Minuten abrufbar (K7); Einträge werden nachträglich aktualisiert und teils mit früherem Massnahmedatum (対応開始日) nachgetragen, Publikationstag damit nicht sicher (K4). Zudem Überschneidung mit japan_mlit_fahrzeugrueckrufe. Abgelehnt, keine Ablage.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-11-29T00:11Z",
+    "geprueft_utc": "2026-11-29T00:11Z"
   }
 ]

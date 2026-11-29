@@ -1,0 +1,12 @@
+{
+  "rueckrufe": {
+    "beschreibung": "Taegliche Anzahl Chargenrueckrufe von Humanarzneimitteln (Qualitaetsmaengel), die Swissmedic auf swissmedic.ch publiziert; Archiv-Teaserliste (bis 2017) und laufende Liste; 0 an Tagen ohne Rueckruf; ab erstem Archiv-Teaser (2008-01-10).",
+    "einheit": "Anzahl Chargenrueckrufe",
+    "publikation": "taeglich: Swissmedic publiziert jeden Chargenrueckruf einzeln mit Publikationsdatum (teaserDate) auf swissmedic.ch; aeltere Eintraege werden nur ins Archiv verschoben; konservativ 1 Tag, da Uhrzeit unbekannt",
+    "quelle_url": "https://www.swissmedic.ch/swissmedic/de/home/humanarzneimittel/marktueberwachung/qualitaetsmaengel-und-chargenrueckrufe/chargenrueckrufe.html",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "Zaehlung der Rueckrufe je Kalendertag (teaserDate, Schweizer Ortszeit)",
+    "verfuegbar_nach_tagen": 1
+  }
+}
