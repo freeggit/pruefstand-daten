@@ -1,0 +1,22 @@
+{
+  "fehlstarts": {
+    "beschreibung": "Weltweite Anzahl orbitaler Fehlstarts je UTC-Tag (GCAT launch.tsv, LaunchCode beginnt mit 'OF'), Teilmenge von orbitalstarts, 0 an Tagen ohne Fehlstart",
+    "einheit": "Anzahl Fehlstarts",
+    "lizenz": "CC-BY 4.0, Quelle: Jonathan C. McDowell, GCAT, planet4589.org/space/gcat",
+    "publikation": "taeglich: Raketenstarts und ihr Ausgang sind oeffentliche Ereignisse, am Starttag gemeldet; GCAT wird laufend nachgefuehrt (Kopfzeile 'Updated', beim Test am 29.11.2026 vom selben Tag). Zeitangaben in UTC; wegen spaeter UTC-Starts 1 Tag.",
+    "quelle_url": "https://planet4589.org/space/gcat/tsv/launch/launch.tsv",
+    "revidiert": "selten: GCAT korrigiert Einzelangaben (z.B. Startzeit, Fehlstartcode) nachtraeglich; Starttag und Zahl der Starts sind Zaehlungen, keine Wirtschaftsstatistik",
+    "verdichtung": "Summe je UTC-Kalendertag (Launch_Date)",
+    "verfuegbar_nach_tagen": 1
+  },
+  "orbitalstarts": {
+    "beschreibung": "Weltweite Anzahl orbitaler Startversuche je UTC-Tag (GCAT launch.tsv, LaunchCode beginnt mit 'O'), 0 an Tagen ohne Start",
+    "einheit": "Anzahl Startversuche",
+    "lizenz": "CC-BY 4.0, Quelle: Jonathan C. McDowell, General Catalog of Artificial Space Objects (GCAT), planet4589.org/space/gcat",
+    "publikation": "taeglich: Raketenstarts und ihr Ausgang sind oeffentliche Ereignisse, am Starttag gemeldet; GCAT wird laufend nachgefuehrt (Kopfzeile 'Updated', beim Test am 29.11.2026 vom selben Tag). Zeitangaben in UTC; wegen spaeter UTC-Starts 1 Tag.",
+    "quelle_url": "https://planet4589.org/space/gcat/tsv/launch/launch.tsv",
+    "revidiert": "selten: GCAT korrigiert Einzelangaben (z.B. Startzeit, Fehlstartcode) nachtraeglich; Starttag und Zahl der Starts sind Zaehlungen, keine Wirtschaftsstatistik",
+    "verdichtung": "Summe je UTC-Kalendertag (Launch_Date)",
+    "verfuegbar_nach_tagen": 1
+  }
+}
