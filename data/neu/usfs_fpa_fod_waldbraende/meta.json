@@ -1,0 +1,12 @@
+{
+ "wf_einsaetze_neu": {
+  "einheit": "Anzahl neu erfasster Waldbrand-Einsaetze je UTC-Tag",
+  "beschreibung": "Neu im US-Einsatzsystem IRWIN erfasste Wildfire-Einsaetze (WFIGS, Kategorie WF, ohne kontrollierte Braende RX), je Erfassungstag UTC, alle Groessen, nur Einsaetze mit Erfassung hoechstens 3 Tage nach Entdeckung (ohne Massenimporte). Abdeckung steigt bis 2020 (Einfuehrung IRWIN), Strukturbruch beachten.",
+  "quelle_url": "https://services3.arcgis.com/T4QMspbfLg3qTGWY/arcgis/rest/services/WFIGS_Incident_Locations/FeatureServer/0/query",
+  "verdichtung": "Summe (Anzahl Datensaetze mit Erfassung <= Entdeckung + 3 Tage) je UTC-Tag nach CreatedOnDateTime_dt; Tage ohne Erfassung 0",
+  "verfuegbar_nach_tagen": 1,
+  "revidiert": false,
+  "publikation": "taeglich: WFIGS-Dienst der NIFC wird laufend (alle paar Minuten) aus IRWIN aktualisiert (NIFC Open Data, WFIGS Incident Locations); oeffentliches Portal erst seit etwa 2020, Erfassungszeitpunkt selbst ist fest. Doppelerfassungen koennen nachtraeglich geloescht werden.",
+  "status": "aktiv"
+ }
+}
