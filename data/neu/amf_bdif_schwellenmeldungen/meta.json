@@ -1,0 +1,11 @@
+{
+  "schwellenmeldungen": {
+    "beschreibung": "AMF BDIF Frankreich: Anzahl aufgeschalteter Schwellenmeldungen (franchissements de seuils, typesInformation SPDE, typesDocument Declarations) je Tag",
+    "einheit": "Anzahl Meldungen",
+    "publikation": "taeglich: die AMF veroeffentlicht Schwellenmeldungen als Avis/Decision am Tag der Aufschaltung in BDIF (Code de commerce Art. L.233-7, Reglement general AMF Art. 223-14 f.); Tageszaehlung erst am Folgetag vollstaendig, darum 1 Tag",
+    "quelle_url": "https://bdif.amf-france.org/fr?typesInformation=SPDE",
+    "revidiert": false,
+    "verdichtung": "Anzahl Dokumente vom Typ Declarations je Kalendertag (Datum = dateMiseEnLigne), 0 an Tagen ohne Meldung",
+    "verfuegbar_nach_tagen": 1
+  }
+}

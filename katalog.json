@@ -8788,10 +8788,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Häufungen von Angriffen auf Tanker und Frachter an Engpässen (Hormus, Golf von Aden, Rotes Meer) erhöhen Fracht- und Versicherungsprämien und die Risikoprämie im Öl; das kann Energie (XLE, USO) gegenüber dem Weltindex in den Folgetagen stützen.",
-    "grund": "Neuer Bereich «Seeschifffahrt-Sicherheit» (Lernrunde 2026-11-28, Schritt 5). Öffentliche API ohne Login, Historie ab 1978 (Schwerpunkt Historie vor 1990). Publikationsfrist zu prüfen: Meldungen erscheinen oft Tage nach dem Vorfall, daher Veröffentlichungs- statt Vorfalldatum oder konservative Frist. Test 2026-11-28 aus dieser Umgebung: HTTP 503, nächster Lauf erneut. | Test 2026-11-28T12:25Z: msi.nga.mil/api/publications/asam liefert HTTP 503 mit Sperrseite (apology_objects) von dieser Umgebung; Sperre nicht umgangen (Befund), naechster Lauf erneut, allenfalls Abruf ueber die Action. | Erneut 2026-11-29T16:10Z: msi.nga.mil weiterhin HTTP 503 mit Sperrseite (apology_objects); nicht umgangen, nächster Lauf erneut.",
+    "grund": "Neuer Bereich «Seeschifffahrt-Sicherheit» (Lernrunde 2026-11-28, Schritt 5). Öffentliche API ohne Login, Historie ab 1978 (Schwerpunkt Historie vor 1990). Publikationsfrist zu prüfen: Meldungen erscheinen oft Tage nach dem Vorfall, daher Veröffentlichungs- statt Vorfalldatum oder konservative Frist. Test 2026-11-28 aus dieser Umgebung: HTTP 503, nächster Lauf erneut. | Test 2026-11-28T12:25Z: msi.nga.mil/api/publications/asam liefert HTTP 503 mit Sperrseite (apology_objects) von dieser Umgebung; Sperre nicht umgangen (Befund), naechster Lauf erneut, allenfalls Abruf ueber die Action. | Erneut 2026-11-29T16:10Z: msi.nga.mil weiterhin HTTP 503 mit Sperrseite (apology_objects); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T16:10Z: msi.nga.mil weiterhin HTTP 503 mit Sperrseite; nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-28T10:00:00Z",
-    "geprueft_utc": "2026-11-29T16:10Z"
+    "geprueft_utc": "2026-11-30T16:10Z"
   },
   {
     "id": "marad_msci_warnungen",
@@ -8802,10 +8802,10 @@
     "status": "fehler",
     "prioritaet": "tief",
     "mechanismus": "Eine neue Warnung der US-Seefahrtsbehörde für ein Seegebiet ist ein amtliches Risikosignal mit Tagesdatum; es kann Öl (USO) und Energie (XLE) gegenüber dem Weltindex kurzfristig verteuern, weil Umwege und Prämien folgen.",
-    "grund": "Neuer Bereich «Seeschifffahrt-Sicherheit» (Lernrunde 2026-11-28, Schritt 5), unabhängig von NGA ASAM. Ausgabedatum ist am selben Tag öffentlich. Wenige Ereignisse und erst ab 2005, daher Priorität tief. Test 2026-11-28 aus dieser Umgebung: HTTP 403; Sperre nicht umgehen, Abruf allenfalls über die Action. | Test 2026-11-28T12:25Z: www.maritime.dot.gov/msci-advisories weiterhin HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), naechster Lauf erneut, allenfalls Abruf ueber die Action. | Erneut 2026-11-29T16:10Z: www.maritime.dot.gov weiterhin HTTP 403 (Access Denied); nicht umgangen, nächster Lauf erneut.",
+    "grund": "Neuer Bereich «Seeschifffahrt-Sicherheit» (Lernrunde 2026-11-28, Schritt 5), unabhängig von NGA ASAM. Ausgabedatum ist am selben Tag öffentlich. Wenige Ereignisse und erst ab 2005, daher Priorität tief. Test 2026-11-28 aus dieser Umgebung: HTTP 403; Sperre nicht umgehen, Abruf allenfalls über die Action. | Test 2026-11-28T12:25Z: www.maritime.dot.gov/msci-advisories weiterhin HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), naechster Lauf erneut, allenfalls Abruf ueber die Action. | Erneut 2026-11-29T16:10Z: www.maritime.dot.gov weiterhin HTTP 403 (Access Denied); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T16:10Z: www.maritime.dot.gov weiterhin HTTP 403 (Access Denied); nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-28T10:00:00Z",
-    "geprueft_utc": "2026-11-29T16:10Z"
+    "geprueft_utc": "2026-11-30T16:10Z"
   },
   {
     "id": "fi_blankning_schweden",
@@ -8991,10 +8991,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Häufung veröffentlichter Aufsichtsmassnahmen gegen Banken, Versicherer und Emittenten in Deutschland zeigt Aufsichtsdruck auf Finanzwerte (XLF, EWG) gegenüber dem Weltindex in den Folgetagen.",
-    "grund": "Eigene Recherche Lauf 2026-11-29T16:10Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action oder gesperrt). Test 2026-11-29T16:10Z: Suchformular liefert HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), nächster Lauf erneut. Historie und Veröffentlichungsdatum noch zu prüfen.",
+    "grund": "Eigene Recherche Lauf 2026-11-29T16:10Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action oder gesperrt). Test 2026-11-29T16:10Z: Suchformular liefert HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), nächster Lauf erneut. Historie und Veröffentlichungsdatum noch zu prüfen. | Erneut 2026-11-30T16:10Z: Suchformular weiterhin HTTP 403 (nginx); nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-29T16:10Z",
-    "geprueft_utc": "2026-11-29T16:10Z"
+    "geprueft_utc": "2026-11-30T16:10Z"
   },
   {
     "id": "cisa_ics_advisories",
@@ -9149,5 +9149,33 @@
     ],
     "aufgenommen_utc": "2026-11-30T09:40Z",
     "geprueft_utc": "2026-11-30T12:10Z"
+  },
+  {
+    "id": "amf_bdif_schwellenmeldungen",
+    "name": "AMF Frankreich (BDIF): Schwellenmeldungen (franchissements de seuils) je Tag",
+    "url": "https://bdif.amf-france.org/back/api/v1/informations?typesInformation=SPDE",
+    "domain": "bdif.amf-france.org",
+    "bereich": "Firmenereignisse",
+    "status": "aktiv",
+    "prioritaet": "hoch",
+    "mechanismus": "Gehäufte Meldungen über das Überschreiten von Beteiligungsschwellen (5 %, 10 %, ... nach Art. L.233-7 Code de commerce) zeigen Beteiligungsaufbau von Aktivisten, strategischen Käufern und Fonds im französischen Markt; als Vorstufe von Übernahmen und Einflussnahme könnten sie französische bzw. europäische Aktien (EWG als nächster Länderfonds im Spiegel) und Finanzwerte (XLF) über 1 bis 20 Tage gegenüber dem Weltindex stützen (Literatur: Brav/Jiang/Partnoy/Thomas 2008 zu 13D-Meldungen). Paarvorschlag für Reto: afm_substantiele_deelnemingen gegen amf_bdif_schwellenmeldungen:schwellenmeldungen (gleiche Meldepflicht, zwei Länder).",
+    "grund": "Eigene Recherche Lauf 2026-11-30T16:10Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action oder gesperrt). Gleiche offene JSON-Schnittstelle wie amf_bdif_offres_publiques (ohne Login, ohne Schlüssel), Rubrik SPDE «Seuils et pactes, déclarations», Typ Declarations (AMF-Avis 2xxCxxxx zu Schwellenmeldungen und Absichtserklärungen); Pactes und ObligationDepotOP nicht gezählt. Abruf je Monat, rund 250 Anfragen, 52 s (K7). Datum = dateMiseEnLigne (ursprüngliches Aufschaltdatum, bei Altdokumenten 00:00; datePublication = Migrationsdatum 2021/22, nicht verwendet). Prüfung: 7595 Zeilen 2006-02-13 bis 2026-11-29, Median-Abstand 1 Tag, 22018 Meldungen (745 bis 1530 je Jahr, kein Bruch), Min 0, Max 29, Mittel 2.9; Anteil gleicher Folgewerte 25.4 % (über 20 %, erklärt durch Nullen an Wochenenden: Sa/So je 0 Meldungen). K4: Altbestand migriert, Datum fix, revidiert false. Publikation taeglich, verfuegbar_nach_tagen 1. Korrektur zum Eintrag amf_bdif_offres_publiques: Rubrik FT sind Final Terms (Warrants/Zertifikate), nicht Schwellenmeldungen; die Schwellenmeldungen stehen in SPDE. Geprüft und verworfen: Rubrik VAD (Leerverkaufspositionen) erst ab 2019 vollständig (2013: 11, 2017: 5 Dokumente), K2. Aktiv: schwellenmeldungen.",
+    "reihen": [
+      "schwellenmeldungen"
+    ],
+    "aufgenommen_utc": "2026-11-30T16:10Z",
+    "geprueft_utc": "2026-11-30T16:10Z",
+    "pruefung": {
+      "schwellenmeldungen": {
+        "zeilen": 7595,
+        "erste": "2006-02-13",
+        "letzte": "2026-11-29",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.254,
+        "min": 0,
+        "max": 29,
+        "ereignisse": 22018
+      }
+    }
   }
 ]
