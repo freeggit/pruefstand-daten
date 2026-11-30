@@ -4502,6 +4502,15 @@
    "aufgenommen_utc": "2026-11-24T15:25:02Z",
    "lauf_id": "L20261124T152433Z"
   },
+  "n__neu__supreme_court_urteilstage__anzahl_urteile.csv.gz": {
+   "datei": "n__neu__supreme_court_urteilstage__anzahl_urteile.csv.gz@7b1496fe2ad5b9ad",
+   "sha": "7b1496fe2ad5b9ada2d95b42b3f7f0582233b602595e7b69492a4d7bde7ce6a0",
+   "sha_inhalt": "dd37bb0895131f96daba5594c1c46ed3956774414fbef9cec77fb18f11ee9125",
+   "zeilen": 27073,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-11-30T16:38:49Z",
+   "lauf_id": "L20261130T163814Z"
+  },
   "n__neu__treasury_auktionen__bid_to_cover.csv.gz": {
    "datei": "n__neu__treasury_auktionen__bid_to_cover.csv.gz@b93b7d4c94b7b0a9",
    "sha": "b93b7d4c94b7b0a995e750956e2d56602a7003b0acd04867beb3b2ca525f3572",
@@ -5585,8 +5594,8 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-11-29T13:52:56Z",
- "dateien_n": 617,
+ "stand_utc": "2026-11-30T16:38:56Z",
+ "dateien_n": 618,
  "vorgemerkt": {
   "n__neu__fi_blankning_schweden__meldungen.csv.gz": {
    "erstmals_utc": "2026-11-29T13:52:47Z",
@@ -5596,6 +5605,13 @@
     {
      "utc": "2026-11-29T13:52:47Z",
      "lauf_id": "L20261129T135227Z",
+     "werte": 2060,
+     "erste": "2012-11-01",
+     "sha_inhalt": "c35624d938d298d81d071beb348511b7facf888f9958d73209173e96f53614aa"
+    },
+    {
+     "utc": "2026-11-30T16:38:42Z",
+     "lauf_id": "L20261130T163814Z",
      "werte": 2060,
      "erste": "2012-11-01",
      "sha_inhalt": "c35624d938d298d81d071beb348511b7facf888f9958d73209173e96f53614aa"
@@ -5613,6 +5629,13 @@
      "werte": 1283,
      "erste": "2012-11-01",
      "sha_inhalt": "9a0972aa0a7e73f3760da9fcff62dc1b42a9488e22c676eb28c6b7c73aad8171"
+    },
+    {
+     "utc": "2026-11-30T16:38:42Z",
+     "lauf_id": "L20261130T163814Z",
+     "werte": 1283,
+     "erste": "2012-11-01",
+     "sha_inhalt": "9a0972aa0a7e73f3760da9fcff62dc1b42a9488e22c676eb28c6b7c73aad8171"
     }
    ]
   },
@@ -5624,6 +5647,13 @@
     {
      "utc": "2026-11-29T13:52:48Z",
      "lauf_id": "L20261129T135227Z",
+     "werte": 449,
+     "erste": "1957-10-04",
+     "sha_inhalt": "dd99834df17f474dd9a1f28718199b5f42951324bb71c59b5b5409616968a256"
+    },
+    {
+     "utc": "2026-11-30T16:38:44Z",
+     "lauf_id": "L20261130T163814Z",
      "werte": 449,
      "erste": "1957-10-04",
      "sha_inhalt": "dd99834df17f474dd9a1f28718199b5f42951324bb71c59b5b5409616968a256"
@@ -5641,27 +5671,69 @@
      "werte": 5158,
      "erste": "1957-10-04",
      "sha_inhalt": "1b1d7e4c14d468775ff6922b9fe0e32b40f48ff2a93fd2e87033b321a00f4821"
+    },
+    {
+     "utc": "2026-11-30T16:38:44Z",
+     "lauf_id": "L20261130T163814Z",
+     "werte": 5158,
+     "erste": "1957-10-04",
+     "sha_inhalt": "1b1d7e4c14d468775ff6922b9fe0e32b40f48ff2a93fd2e87033b321a00f4821"
     }
    ]
   },
-  "n__neu__supreme_court_urteilstage__anzahl_urteile.csv.gz": {
-   "erstmals_utc": "2026-11-28T13:46:33Z",
-   "beste_werte": 2542,
-   "frueheste_erste": "1946-11-18",
+  "n__neu__nasdaq_handelsaussetzungen__nachrichten_halts.csv.gz": {
+   "erstmals_utc": "2026-11-30T16:38:46Z",
+   "beste_werte": 4082,
+   "frueheste_erste": "2003-01-02",
    "sichtungen": [
     {
-     "utc": "2026-11-28T13:46:33Z",
-     "lauf_id": "L20261128T134604Z",
-     "werte": 2542,
-     "erste": "1946-11-18",
-     "sha_inhalt": "dd37bb0895131f96daba5594c1c46ed3956774414fbef9cec77fb18f11ee9125"
-    },
+     "utc": "2026-11-30T16:38:46Z",
+     "lauf_id": "L20261130T163814Z",
+     "werte": 4082,
+     "erste": "2003-01-02",
+     "sha_inhalt": "80e7630b4ac4a7a39b869aaac4fbf9e430f8809c87c7ba46c9a0d3bcd79864b4"
+    }
+   ]
+  },
+  "n__neu__nasdaq_handelsaussetzungen__volatilitaets_pausen.csv.gz": {
+   "erstmals_utc": "2026-11-30T16:38:46Z",
+   "beste_werte": 2068,
+   "frueheste_erste": "2010-06-16",
+   "sichtungen": [
     {
-     "utc": "2026-11-29T13:52:51Z",
-     "lauf_id": "L20261129T135227Z",
-     "werte": 2542,
-     "erste": "1946-11-18",
-     "sha_inhalt": "dd37bb0895131f96daba5594c1c46ed3956774414fbef9cec77fb18f11ee9125"
+     "utc": "2026-11-30T16:38:46Z",
+     "lauf_id": "L20261130T163814Z",
+     "werte": 2068,
+     "erste": "2010-06-16",
+     "sha_inhalt": "22480dbee527ac096de9bc89ef0ef8366907dacadb56840f2a7668d0dca789f8"
+    }
+   ]
+  },
+  "n__neu__rrc_texas_bohrgenehmigungen__genehmigungen_alle.csv.gz": {
+   "erstmals_utc": "2026-11-30T16:38:48Z",
+   "beste_werte": 11499,
+   "frueheste_erste": "1977-06-01",
+   "sichtungen": [
+    {
+     "utc": "2026-11-30T16:38:48Z",
+     "lauf_id": "L20261130T163814Z",
+     "werte": 11499,
+     "erste": "1977-06-01",
+     "sha_inhalt": "b12043b80f53d273521d72cceb819c7a61413b65b843e7362de5694614e07f36"
+    }
+   ]
+  },
+  "n__neu__rrc_texas_bohrgenehmigungen__genehmigungen_neubohrung.csv.gz": {
+   "erstmals_utc": "2026-11-30T16:38:49Z",
+   "beste_werte": 11367,
+   "frueheste_erste": "1977-06-01",
+   "sichtungen": [
+    {
+     "utc": "2026-11-30T16:38:49Z",
+     "lauf_id": "L20261130T163814Z",
+     "werte": 11367,
+     "erste": "1977-06-01",
+     "sha_inhalt": "ba86fdb03107c7c9fe393882a8a8fa03b1a44bc54e914a01fb6f594a6d55c186"
     }
    ]
   },
@@ -5673,6 +5745,13 @@
     {
      "utc": "2026-11-29T13:52:52Z",
      "lauf_id": "L20261129T135227Z",
+     "werte": 290,
+     "erste": "2008-01-10",
+     "sha_inhalt": "df4c9cf779210bd6c2cd4d056c9d7adbe4bf79764beab948651d51bfe6eeacc0"
+    },
+    {
+     "utc": "2026-11-30T16:38:49Z",
+     "lauf_id": "L20261130T163814Z",
      "werte": 290,
      "erste": "2008-01-10",
      "sha_inhalt": "df4c9cf779210bd6c2cd4d056c9d7adbe4bf79764beab948651d51bfe6eeacc0"
@@ -5690,6 +5769,13 @@
      "werte": 387,
      "erste": "2008-01-01",
      "sha_inhalt": "cad8ae6727f84d1fa037ee6ad72f4436bf399c1bd24016ffc6a4f99848f2c461"
+    },
+    {
+     "utc": "2026-11-30T16:38:49Z",
+     "lauf_id": "L20261130T163814Z",
+     "werte": 387,
+     "erste": "2008-01-01",
+     "sha_inhalt": "cad8ae6727f84d1fa037ee6ad72f4436bf399c1bd24016ffc6a4f99848f2c461"
     }
    ]
   },
@@ -5701,6 +5787,13 @@
     {
      "utc": "2026-11-29T13:52:52Z",
      "lauf_id": "L20261129T135227Z",
+     "werte": 4609,
+     "erste": "2002-11-18",
+     "sha_inhalt": "edb6b814cb08776a417b3f593241788c6cfce998acc4ebb4660b781dea48ed55"
+    },
+    {
+     "utc": "2026-11-30T16:38:50Z",
+     "lauf_id": "L20261130T163814Z",
      "werte": 4609,
      "erste": "2002-11-18",
      "sha_inhalt": "edb6b814cb08776a417b3f593241788c6cfce998acc4ebb4660b781dea48ed55"
@@ -5718,6 +5811,27 @@
      "werte": 4921,
      "erste": "2001-08-06",
      "sha_inhalt": "3220f2f0ddb1ec8671f7da6ba1ddbd346a4dc7cef0db9acb767cd7c4362802ff"
+    },
+    {
+     "utc": "2026-11-30T16:38:51Z",
+     "lauf_id": "L20261130T163814Z",
+     "werte": 4921,
+     "erste": "2001-08-06",
+     "sha_inhalt": "3220f2f0ddb1ec8671f7da6ba1ddbd346a4dc7cef0db9acb767cd7c4362802ff"
+    }
+   ]
+  },
+  "n__neu__usfs_fpa_fod_waldbraende__wf_einsaetze_neu.csv.gz": {
+   "erstmals_utc": "2026-11-30T16:38:51Z",
+   "beste_werte": 2396,
+   "frueheste_erste": "2014-05-21",
+   "sichtungen": [
+    {
+     "utc": "2026-11-30T16:38:51Z",
+     "lauf_id": "L20261130T163814Z",
+     "werte": 2396,
+     "erste": "2014-05-21",
+     "sha_inhalt": "6c359867e43f1f1f1f28289b4feaf9a0cc3884799e446ffac835078277d7047c"
     }
    ]
   }

@@ -1207,6 +1207,18 @@
    "erst_zeit": "29.9.2026, 09:12 (Europe/Zurich)",
    "beleg": "suche/S0014_alle.csv.gz"
   },
+  "neu_nasdaq_handelsaussetzungen_nachrichten_halts": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261130T163814Z",
+   "erst_zeit": "2026-11-30T20:53Z",
+   "beleg": "suche/laeufe/L20261130T163814Z.json"
+  },
+  "neu_nasdaq_handelsaussetzungen_volatilitaets_pausen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261130T163814Z",
+   "erst_zeit": "2026-11-30T20:53Z",
+   "beleg": "suche/laeufe/L20261130T163814Z.json"
+  },
   "neu_nasdaq_handelsunterbrechungen_firmen": {
    "erst_dokument": null,
    "erst_lauf": "L20261111T121632Z",
@@ -1428,6 +1440,18 @@
    "erst_lauf": "L20261025T092904Z",
    "erst_zeit": "2026-10-25T12:20Z",
    "beleg": "suche/laeufe/L20261025T092904Z.json"
+  },
+  "neu_rrc_texas_bohrgenehmigungen_genehmigungen_alle": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261130T163814Z",
+   "erst_zeit": "2026-11-30T20:53Z",
+   "beleg": "suche/laeufe/L20261130T163814Z.json"
+  },
+  "neu_rrc_texas_bohrgenehmigungen_genehmigungen_neubohrung": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261130T163814Z",
+   "erst_zeit": "2026-11-30T20:53Z",
+   "beleg": "suche/laeufe/L20261130T163814Z.json"
   },
   "neu_sec_13f_einreichungsfristen_frist": {
    "erst_dokument": null,
@@ -1656,6 +1680,12 @@
    "erst_lauf": null,
    "erst_zeit": "27.9.2026, 12:59 (Europe/Zurich)",
    "beleg": "suche/S0012_alle.csv.gz"
+  },
+  "neu_usfs_fpa_fod_waldbraende_wf_einsaetze_neu": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261130T163814Z",
+   "erst_zeit": "2026-11-30T20:53Z",
+   "beleg": "suche/laeufe/L20261130T163814Z.json"
   },
   "neu_usgs_erdbeben_anzahl_m5": {
    "erst_dokument": "S0009",
@@ -2570,8 +2600,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261129T135227Z",
-  "zeit_utc": "2026-11-29T16:07Z",
-  "grundreihen_n": 427
+  "lauf_id": "L20261130T163814Z",
+  "zeit_utc": "2026-11-30T20:53Z",
+  "grundreihen_n": 432
  }
 }

@@ -1,5 +1,5 @@
 {
- "kumuliert": 869117,
+ "kumuliert": 876954,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -1099,6 +1099,16 @@
   "neu_msha_bergbauunfaelle_gesamt_d5",
   "neu_msha_bergbauunfaelle_gesamt_stand",
   "neu_msha_bergbauunfaelle_gesamt_z252",
+  "neu_nasdaq_handelsaussetzungen_nachrichten_halts_d1",
+  "neu_nasdaq_handelsaussetzungen_nachrichten_halts_d20",
+  "neu_nasdaq_handelsaussetzungen_nachrichten_halts_d5",
+  "neu_nasdaq_handelsaussetzungen_nachrichten_halts_stand",
+  "neu_nasdaq_handelsaussetzungen_nachrichten_halts_z252",
+  "neu_nasdaq_handelsaussetzungen_volatilitaets_pausen_d1",
+  "neu_nasdaq_handelsaussetzungen_volatilitaets_pausen_d20",
+  "neu_nasdaq_handelsaussetzungen_volatilitaets_pausen_d5",
+  "neu_nasdaq_handelsaussetzungen_volatilitaets_pausen_stand",
+  "neu_nasdaq_handelsaussetzungen_volatilitaets_pausen_z252",
   "neu_nasdaq_handelsunterbrechungen_firmen_d1",
   "neu_nasdaq_handelsunterbrechungen_firmen_d20",
   "neu_nasdaq_handelsunterbrechungen_firmen_d5",
@@ -1256,6 +1266,16 @@
   "neu_ramadan_beginn_ende_eid_stand",
   "neu_rbnz_ocr_entscheidtage_aenderungstage_stand",
   "neu_riksbank_leitzins_entscheidtage_aenderungstage_stand",
+  "neu_rrc_texas_bohrgenehmigungen_genehmigungen_alle_d1",
+  "neu_rrc_texas_bohrgenehmigungen_genehmigungen_alle_d20",
+  "neu_rrc_texas_bohrgenehmigungen_genehmigungen_alle_d5",
+  "neu_rrc_texas_bohrgenehmigungen_genehmigungen_alle_stand",
+  "neu_rrc_texas_bohrgenehmigungen_genehmigungen_alle_z252",
+  "neu_rrc_texas_bohrgenehmigungen_genehmigungen_neubohrung_d1",
+  "neu_rrc_texas_bohrgenehmigungen_genehmigungen_neubohrung_d20",
+  "neu_rrc_texas_bohrgenehmigungen_genehmigungen_neubohrung_d5",
+  "neu_rrc_texas_bohrgenehmigungen_genehmigungen_neubohrung_stand",
+  "neu_rrc_texas_bohrgenehmigungen_genehmigungen_neubohrung_z252",
   "neu_sec_13f_einreichungsfristen_frist_stand",
   "neu_snb_saron_saron_d1",
   "neu_snb_saron_saron_d20",
@@ -1374,6 +1394,11 @@
   "neu_usda_ams_schlachtzahlen_taeglich_schweine_geschlachtet_z252",
   "neu_usda_hogs_pigs_termine_hogs_pigs_stand",
   "neu_usda_wasde_veroeffentlichung_wasde_stand",
+  "neu_usfs_fpa_fod_waldbraende_wf_einsaetze_neu_d1",
+  "neu_usfs_fpa_fod_waldbraende_wf_einsaetze_neu_d20",
+  "neu_usfs_fpa_fod_waldbraende_wf_einsaetze_neu_d5",
+  "neu_usfs_fpa_fod_waldbraende_wf_einsaetze_neu_stand",
+  "neu_usfs_fpa_fod_waldbraende_wf_einsaetze_neu_z252",
   "neu_usgs_erdbeben_anzahl_m5_d1",
   "neu_usgs_erdbeben_anzahl_m5_d20",
   "neu_usgs_erdbeben_anzahl_m5_d5",
@@ -2418,9 +2443,15 @@
    "datei": "suche/S0083.json",
    "kandidaten": 530524,
    "in_db": false
+  },
+  {
+   "nr": 84,
+   "datei": "suche/S0084.json",
+   "kandidaten": 538361,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-11-29T16:07Z",
+ "letzter_suchlauf_utc": "2026-11-30T20:53Z",
  "pruefung_lernrunde_utc": "2026-11-30T09:40:00Z",
  "letzter_code_hash": "e3d001cba81fbfbd",
  "methode": "M4",
@@ -2990,11 +3021,19 @@
    "ergebnis_hash": "2833e460835b03d5",
    "gesamt": "vollständig",
    "importierbar": true
+  },
+  {
+   "datei": "suche/laeufe/L20261130T163814Z.json",
+   "lauf_id": "L20261130T163814Z",
+   "s_dokument": "suche/S0084.json",
+   "ergebnis_hash": "8d9079c16bd42c87",
+   "gesamt": "teilweise",
+   "importierbar": false
   }
  ],
- "letzter_lauf_utc": "2026-11-29T16:07Z",
- "letztes_vollarchiv": "suche/S0083_alle.csv.gz",
- "letzter_ergebnis_hash": "2833e460835b03d5",
+ "letzter_lauf_utc": "2026-11-30T20:53Z",
+ "letztes_vollarchiv": "suche/S0084_alle.csv.gz",
+ "letzter_ergebnis_hash": "8d9079c16bd42c87",
  "konflikte": [
   {
    "wo": "index",
@@ -5229,20 +5268,20 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 427,
-  "neu_in_diesem_lauf": 8
+  "grundreihen_n": 432,
+  "neu_in_diesem_lauf": 5
  },
- "letztes_vollarchiv_ergebnis_hash": "2833e460835b03d5",
+ "letztes_vollarchiv_ergebnis_hash": "8d9079c16bd42c87",
  "pruefungen_bestanden": {
   "pruef_hash": "f3557dd6a676a619",
-  "lauf_id": "L20261123T154353Z",
-  "zeit_utc": "2026-11-23T19:20:11Z",
-  "eingabe_hash": "9952a108a14f359a",
+  "lauf_id": "L20261130T163814Z",
+  "zeit_utc": "2026-11-30T21:53:32Z",
+  "eingabe_hash": "96c983a3c9e8b3f8",
   "umgebung": {
    "python": "3.12.15",
    "NPY_DISABLE_CPU_FEATURES": "X86_V4 AVX512_ICL AVX512_SPR",
    "ImageOS": "ubuntu24",
-   "ImageVersion": "20261116.376.1",
+   "ImageVersion": "20261122.23.1",
    "numpy": "2.5.4",
    "pandas": "3.0.6",
    "python-dateutil": "4.0.0",
@@ -5252,5 +5291,5 @@
  },
  "letzter_eingabe_hash": "a3063396dc6d1c66",
  "letzter_gueltiger_lauf": "L20261129T135227Z",
- "letzter_entscheidung_hash": "a066c2c518d810f1"
+ "letzter_entscheidung_hash": "065d188b0fdea78f"
 }
