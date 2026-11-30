@@ -1,0 +1,20 @@
+{
+  "meldungen": {
+    "beschreibung": "Anzahl oeffentlicher Netto-Leerverkaufsmeldungen in finnischen Aktien je Positionsdatum (Schwellen 0,5 % und je 0,1 % darueber sowie Unterschreiten von 0,5 %), FIN-FSA Historic net short positions, Doppel entfernt",
+    "einheit": "Anzahl Meldungen",
+    "publikation": "taeglich: Meldepflicht bis 15:30 Uhr des folgenden Handelstags nach Positionsdatum (Art. 9 Abs. 2 VO (EU) 236/2012); FIN-FSA aktualisiert die Tabelle laut Seite taeglich nach 10 und nach 17 Uhr; 4 Tage decken Wochenende und Aktualisierungsstand ab",
+    "quelle_url": "https://www.finanssivalvonta.fi/en/financial-market-participants/capital-markets/issuers-and-investors/short-positions/Historic-net-short-positions/",
+    "revidiert": "nein: Einzelmeldungen mit Positionsdatum; verspaetete Meldungen koennen einen vergangenen Tag nachtraeglich erhoehen.",
+    "verdichtung": "Anzahl Meldungen je Kalendertag (Positionsdatum), 0 an Tagen ohne Meldung",
+    "verfuegbar_nach_tagen": 4
+  },
+  "neue_positionen": {
+    "beschreibung": "Anzahl Meldungen, mit denen ein Halter in einer finnischen Aktie erstmals oder nach Unterschreiten wieder 0,5 % netto leer verkauft ist",
+    "einheit": "Anzahl Meldungen",
+    "publikation": "taeglich: Meldepflicht bis 15:30 Uhr des folgenden Handelstags nach Positionsdatum (Art. 9 Abs. 2 VO (EU) 236/2012); FIN-FSA aktualisiert die Tabelle laut Seite taeglich nach 10 und nach 17 Uhr; 4 Tage decken Wochenende und Aktualisierungsstand ab",
+    "quelle_url": "https://www.finanssivalvonta.fi/en/financial-market-participants/capital-markets/issuers-and-investors/short-positions/Historic-net-short-positions/",
+    "revidiert": "nein: Einzelmeldungen mit Positionsdatum; verspaetete Meldungen koennen einen vergangenen Tag nachtraeglich erhoehen.",
+    "verdichtung": "Anzahl neuer Positionen je Kalendertag (Positionsdatum), 0 an Tagen ohne",
+    "verfuegbar_nach_tagen": 4
+  }
+}

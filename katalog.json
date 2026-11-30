@@ -9019,10 +9019,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Dichte der Ad-hoc-Meldungen taiwanischer Emittenten (stark Halbleiter) als Informationsfluss für Taiwan und Technologie (EWT, XLK) gegenüber dem Weltindex.",
-    "grund": "Eigene Recherche Lauf 2026-11-29T20:08Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action). mops.twse.com.tw und mopsov.twse.com.tw (auch robots.txt) liefern von dieser Umgebung nur die Sperrseite «FOR SECURITY REASONS, THIS PAGE cannot be displayed» (HTTP 200/307); Sperre nicht umgangen, nächster Lauf frühestens nach 24 h erneut.",
+    "grund": "Eigene Recherche Lauf 2026-11-29T20:08Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action). mops.twse.com.tw und mopsov.twse.com.tw (auch robots.txt) liefern von dieser Umgebung nur die Sperrseite «FOR SECURITY REASONS, THIS PAGE cannot be displayed» (HTTP 200/307); Sperre nicht umgangen, nächster Lauf frühestens nach 24 h erneut. | Erneut 2026-11-30T20:10Z: mopsov.twse.com.tw und robots.txt weiterhin Sperrseite «FOR SECURITY REASONS» (HTTP 200); nicht umgangen, nächster Lauf frühestens nach 24 h.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-29T20:08Z",
-    "geprueft_utc": "2026-11-29T20:08Z"
+    "geprueft_utc": "2026-11-30T20:10Z"
   },
   {
     "id": "finra_otc_daily_list",
@@ -9177,5 +9177,22 @@
         "ereignisse": 22018
       }
     }
+  },
+  {
+    "id": "finfsa_shortselling_finnland",
+    "name": "Finanssivalvonta (FIN-FSA): Netto-Leerverkaufsmeldungen in finnischen Aktien je Positionsdatum",
+    "url": "https://www.finanssivalvonta.fi/en/financial-market-participants/capital-markets/issuers-and-investors/short-positions/Historic-net-short-positions/",
+    "domain": "www.finanssivalvonta.fi",
+    "bereich": "Firmenereignisse",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "Häufungen neuer Leerverkaufspositionen informierter Halter in finnischen Aktien zeigen negative private Information (Jank, Roling und Smajlbegovic 2021 zu EU-Meldungen) und könnten Finnland (EFNL) bzw. die dort schweren Sektoren Industrie und Grundstoffe gegenüber dem Weltindex in 1 bis 20 Handelstagen schwächen; dritte unabhängige Replikation nach consob_leerverkaeufe und fi_blankning_schweden.",
+    "grund": "Eigene Recherche Lauf 2026-11-30T20:10Z (Zusatz 6 Punkt 5; offene Kandidaten EDGAR über die Action oder gesperrt; twse_mops erneut Sperrseite). K1 täglich (Zählung, 0 an Tagen ohne Meldung, Median 1 Tag). K2 erster Wert 2012-11-01 (Inkrafttreten SSR), 5139 Zeilen. K3 offene Tabelle ohne Login; Daten über die DataTables-Schnittstelle der Seite (POST /api/shortselling/datatable/all), robots.txt «Allow: /». Befund: eine unvollständige Anfrage ohne Spaltenangaben lieferte die Firewall-Seite (WAF); mit denselben Parametern wie die Seite selbst HTTP 200 JSON (keine Kennungsänderung, 12 Seiten zu 1000 Zeilen, 1 s Pause). K4 Einzelmeldungen mit Positionsdatum; delistete Emittenten bleiben (Stichprobe Cramo 2014/15, Caverion 2020); verspätete Meldungen können Vortage erhöhen (vermerkt). K5 letzter Wert 2026-11-26. K6 neu (kein Finnland-Register im Spiegel). K7 12 Anfragen, 22 s, 26 kB. Prüfung: meldungen 11060 Meldungen, min 0, max 36 (2012-11-01 Erstmeldungen), gleiche Folgewerte 28.5 % (Wochenendnullen); neue_positionen 1604 Ereignisse, min 0, max 36, gleiche Folgewerte 63.5 % (dünne Ereigniszählung, meist 0). Jahressummen meldungen 410 (2021) bis 1096 (2015), keine Lücke. verfuegbar_nach_tagen 4 (Meldefrist T+1 15:30, Aktualisierung nach 10 und 17 Uhr, Wochenende). Aktiv: meldungen, neue_positionen. Paar-Vorschlag für Reto (nur Hinweis): keiner.",
+    "reihen": [
+      "meldungen",
+      "neue_positionen"
+    ],
+    "aufgenommen_utc": "2026-11-30T20:20Z",
+    "geprueft_utc": "2026-11-30T20:20Z"
   }
 ]
