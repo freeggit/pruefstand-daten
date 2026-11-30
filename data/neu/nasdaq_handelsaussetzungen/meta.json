@@ -1,0 +1,22 @@
+{
+ "nachrichten_halts": {
+  "einheit": "Anzahl Handelsunterbrueche je Handelstag",
+  "beschreibung": "Nachrichtenbedingte Handelsunterbrueche (Codes T1 News Pending, T2, T3 News and Resumption) an US-Boersen laut Nasdaq-Trader-Archiv, je Halt-Datum (US-Handelstag, Mo-Fr).",
+  "quelle_url": "https://www.nasdaqtrader.com/rss.aspx?feed=tradehalts&haltdate=MMDDYYYY",
+  "verdichtung": "Anzahl je Halt-Datum (Zaehlung der Eintraege), nur Werktage; Feiertage 0",
+  "verfuegbar_nach_tagen": 0,
+  "revidiert": false,
+  "publikation": "taeglich: Nasdaq Trader veroeffentlicht Handelsunterbrueche laufend im RSS-Feed (Trade Halts, nasdaqtrader.com); Tagessumme nach Handelsschluss vollstaendig",
+  "status": "aktiv"
+ },
+ "volatilitaets_pausen": {
+  "einheit": "Anzahl Handelspausen je Handelstag",
+  "beschreibung": "Volatilitaetspausen (Codes LUDP, LUDS Limit Up-Limit Down, M Volatility Trading Pause) laut Nasdaq-Trader-Archiv, je Halt-Datum, ab dem ersten Tag mit solchem Code.",
+  "quelle_url": "https://www.nasdaqtrader.com/rss.aspx?feed=tradehalts&haltdate=MMDDYYYY",
+  "verdichtung": "Anzahl je Halt-Datum (Zaehlung der Eintraege), nur Werktage; Feiertage 0",
+  "verfuegbar_nach_tagen": 0,
+  "revidiert": false,
+  "publikation": "taeglich: Nasdaq Trader veroeffentlicht Handelsunterbrueche laufend im RSS-Feed (Trade Halts, nasdaqtrader.com); Tagessumme nach Handelsschluss vollstaendig",
+  "status": "aktiv"
+ }
+}
