@@ -9133,5 +9133,18 @@
     ],
     "aufgenommen_utc": "2026-11-30T08:25Z",
     "geprueft_utc": "2026-11-30T08:25Z"
+  },
+  {
+    "id": "usfs_fpa_fod_waldbraende",
+    "name": "US Forest Service FPA-FOD: Waldbrände in den USA je Entdeckungstag (1992 bis 2020) plus NIFC WFIGS (ab 2014)",
+    "url": "https://www.fs.usda.gov/rds/archive/catalog/RDS-2013-0009.6 (Archiv-Download ohne Login); Fortschreibung: https://services3.arcgis.com/T4QMspbfLg3qTGWY/arcgis/rest/services/WFIGS_Incident_Locations/FeatureServer/0/query",
+    "domain": "www.fs.usda.gov",
+    "bereich": "Waldbrände und Versicherungsschäden",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Gehäufte Grossbrände im Westen der USA erhöhen kurzfristig Haftungs- und Schadenrisiken für Versorger (Brandauslösung durch Leitungen, z.B. PG&E 2017 bis 2019) und Sach-Versicherer, was XLU und XLF gegenüber dem Weltindex über 1 bis 20 Tage belasten kann.",
+    "grund": "Lernrunde 2026-11-30: neuer Bereich (Pflicht je Runde, Schritt 5). Unabhängig von calfire_waldbraende (abgelehnt wegen robots.txt, nur ab 2013). Tageszählung Brände und verbrannte Fläche ab 1000 acres je Entdeckungsdatum; Historie ab 1992, Fortschreibung über WFIGS (ArcGIS REST, öffentlich). Seiten am 2026-11-30 erreichbar (HTTP 200). Zweite Priorität nach Firmenereignissen (Zusatz 8). Literatur: Versorger-Haftung nach Waldbränden (Kalifornien 2017 bis 2019) ist dokumentiert; kein Ergebnis gesehen.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-11-30T09:40Z"
   }
 ]
