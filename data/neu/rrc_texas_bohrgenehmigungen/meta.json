@@ -1,0 +1,20 @@
+{
+  "genehmigungen_alle": {
+    "beschreibung": "Taegliche Anzahl der von der Texas Railroad Commission erteilten Bohrgenehmigungen (Form W-1, alle Antragsarten: Neubohrung, Vertiefung, Wiedereintritt, Rekomplettierung u.a.), Datum = Erteilungsdatum, 0 an Tagen ohne Erteilung (Wochenenden, Feiertage)",
+    "einheit": "Anzahl erteilte Genehmigungen",
+    "publikation": "taeglich: die RRC erteilt W-1-Genehmigungen an Werktagen; erteilte Genehmigungen erscheinen sofort im oeffentlichen Online-Register (Drilling Permit Query) und naechtlich in der Tagesdatei daf420.dat (Datensatzseite der RRC: 'Nightly'); verfuegbar_nach_tagen 2, da die Tagesdatei am Folgetag noch Nachzuegler des Vortags enthalten kann (letzter Tag im Abruf teils unvollstaendig)",
+    "quelle_url": "https://www.rrc.texas.gov/resource-center/research/data-sets-available-for-download/",
+    "revidiert": "nein fuer das Datum: das Erteilungsdatum eines Antrags bleibt im Register stehen; spaeter widerrufene, verfallene oder zurueckgezogene Genehmigungen behalten ihr Erteilungsdatum (eigene Felder), Aenderungsantraege zaehlen am Tag ihrer eigenen Erteilung. Einzelne Antraege werden selten nachtraeglich korrigiert.",
+    "verdichtung": "Anzahl Antraege je Erteilungstag (DA-PERMIT-ISSUED-DATE, Satz 02)",
+    "verfuegbar_nach_tagen": 2
+  },
+  "genehmigungen_neubohrung": {
+    "beschreibung": "Teilmenge von genehmigungen_alle: nur Antragsart 01 (Drill, neue Bohrung), Datum = Erteilungsdatum, 0 an Tagen ohne Erteilung",
+    "einheit": "Anzahl erteilte Genehmigungen",
+    "publikation": "taeglich: die RRC erteilt W-1-Genehmigungen an Werktagen; erteilte Genehmigungen erscheinen sofort im oeffentlichen Online-Register (Drilling Permit Query) und naechtlich in der Tagesdatei daf420.dat (Datensatzseite der RRC: 'Nightly'); verfuegbar_nach_tagen 2, da die Tagesdatei am Folgetag noch Nachzuegler des Vortags enthalten kann (letzter Tag im Abruf teils unvollstaendig)",
+    "quelle_url": "https://www.rrc.texas.gov/resource-center/research/data-sets-available-for-download/",
+    "revidiert": "nein fuer das Datum: das Erteilungsdatum eines Antrags bleibt im Register stehen; spaeter widerrufene, verfallene oder zurueckgezogene Genehmigungen behalten ihr Erteilungsdatum (eigene Felder), Aenderungsantraege zaehlen am Tag ihrer eigenen Erteilung. Einzelne Antraege werden selten nachtraeglich korrigiert.",
+    "verdichtung": "Anzahl Antraege mit DA-TYPE-APPLICATION '01' je Erteilungstag",
+    "verfuegbar_nach_tagen": 2
+  }
+}

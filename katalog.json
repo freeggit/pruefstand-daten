@@ -9051,5 +9051,42 @@
     "reihen": [],
     "aufgenommen_utc": "2026-11-29T20:08Z",
     "geprueft_utc": "2026-11-29T20:08Z"
+  },
+  {
+    "id": "rrc_texas_bohrgenehmigungen",
+    "name": "Texas Railroad Commission: erteilte Bohrgenehmigungen (Form W-1) je Tag",
+    "url": "https://www.rrc.texas.gov/resource-center/research/data-sets-available-for-download/ (Drilling Permit Master daf804.txt.gz + Daily File daf420.dat auf mft.rrc.texas.gov)",
+    "domain": "rrc.texas.gov",
+    "bereich": "Firmenereignisse",
+    "status": "aktiv",
+    "prioritaet": "hoch",
+    "mechanismus": "Die Zahl der täglich erteilten Bohrgenehmigungen im grössten US-Förderstaat misst zeitnah die Investitionsbereitschaft der Öl- und Gasförderer (Genehmigung vor Bohrbeginn, Vorlauf zu Rig Count und Förderung); Häufungen oder Einbrüche könnten Energie (XLE) und Öl (USO) gegenüber dem Weltindex in 1 bis 20 Handelstagen anzeigen.",
+    "grund": "Eigene Recherche Lauf 2026-11-30T00:12Z (Zusatz 6 Punkt 5, Firmen- und Branchenereignisse; offene Kandidaten alle EDGAR über die Action oder gesperrt). Amtliche Datensätze der RRC, öffentlich ohne Login und ohne Schlüssel (Download-Server GoAnywhere Public GoDrive; Abruf über den Download-Knopf der Dateiliste mit Sitzungs-Cookie der Listenseite, keine Sperre, keine Umgehung). Monatsdatei (alle W-1-Anträge seit 1976, 79 MB gz) plus nächtliche Tagesdatei (Anträge mit Bewegung seit Monatsstand); Abruf 36 s (K7). Satzformat RRC-Handbuch OGA049, Satz 02, Erteilungsdatum Spalte 130-137. Prüfung genehmigungen_alle: 18075 Zeilen 1977-06-01 bis 2026-11-25, Median-Abstand 1, gleiche Folgewerte 14.9 % (Wochenend-Nullen), min 0, max 1976; genehmigungen_neubohrung (nur Antragsart 01): 18075 Zeilen, gleiche Folgewerte 15.4 %, max 1685. Jahressummen plausibel (Spitze 1981 42758, Einbruch 1986, Spitze 2014 29656, Einbruch 2015/16, Tief 2020 7964; 2025 9279; Median Werktag 2025 = 25). Auffällige Sammeltage: 31.12.1979-1984 (1982: 1976 Genehmigungen, Eingang Dez. 1982, Jahresendandrang) und 31.12.2018 (1064, Eingänge über 2018 verteilt, vermutlich Abbau Pendenzen); nicht verändert, nur vermerkt. Vor 1.6.1977 nur 11 vereinzelte Altanträge (Registerbeginn 1977), darum Beginn 1.6.1977, damit Nullen nicht fehlende Abdeckung bedeuten. Datum = Erteilungsdatum (öffentlich im Online-Register der RRC); verfuegbar_nach_tagen 2, da der letzte Tag der Tagesdatei teils unvollständig ist (letzter Wert 25.11.2026 = 1 vor Thanksgiving). Revision: Erteilungsdatum bleibt bei späterem Widerruf/Verfall stehen; Änderungsanträge zählen am eigenen Erteilungstag. Beginn vor 1990 (Familie Langzeit, E11). Reihen aktiv: genehmigungen_alle, genehmigungen_neubohrung (Teilmenge, 2 Reihen, Zusatz 3 eingehalten). Paarvorschlag für Reto: keiner.",
+    "reihen": [
+      "genehmigungen_alle",
+      "genehmigungen_neubohrung"
+    ],
+    "aufgenommen_utc": "2026-11-30T00:12Z",
+    "geprueft_utc": "2026-11-30T00:12Z",
+    "pruefung": {
+      "genehmigungen_alle": {
+        "zeilen": 18075,
+        "erste": "1977-06-01",
+        "letzte": "2026-11-25",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.149,
+        "min": 0,
+        "max": 1976
+      },
+      "genehmigungen_neubohrung": {
+        "zeilen": 18075,
+        "erste": "1977-06-01",
+        "letzte": "2026-11-25",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.154,
+        "min": 0,
+        "max": 1685
+      }
+    }
   }
 ]
