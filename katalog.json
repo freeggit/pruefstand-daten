@@ -2531,9 +2531,9 @@
     "bereich": "Firmenereignisse",
     "prioritaet": "hoch",
     "mechanismus": "Haeufungen von SEC-Handelsaussetzungen zeigen Betrugs- und Manipulationswellen bei Kleinwerten und erhoehen die Risikoscheu, was defensive Sektoren (XLP, XLU) kurzfristig gegenueber dem Weltindex stuetzen kann.",
-    "grund": "Test 2026-09-30T12:28Z: sec.gov liefert HTTP 403 ('Request Rate Threshold Exceeded') von dieser Umgebung; Zusatz 6: EDGAR/SEC-Quellen nicht selbst versuchen, SEC-Beschaffung nur ueber GitHub Action auf main. Nicht umgangen.",
+    "grund": "Test 2026-09-30T12:28Z: sec.gov liefert HTTP 403 ('Request Rate Threshold Exceeded') von dieser Umgebung; Zusatz 6: EDGAR/SEC-Quellen nicht selbst versuchen, SEC-Beschaffung nur ueber GitHub Action auf main. Nicht umgangen. | Erneut 2026-11-30T04:30Z: HTTP 403; nicht umgangen, nächster Lauf erneut.",
     "status": "fehler",
-    "geprueft_utc": "2026-09-30T12:28Z"
+    "geprueft_utc": "2026-11-30T04:30Z"
   },
   {
     "id": "fema_katastrophenerklaerungen",
@@ -4626,9 +4626,9 @@
     "bereich": "Firmenereignisse",
     "mechanismus": "Tage mit gehäuften Quartalszahlen bündeln Unsicherheit und Gewinnüberraschungen, das bewegt Sektoren (XLK, XLF) kurzfristig gegenüber dem Weltindex.",
     "prioritaet": "hoch",
-    "grund": "Firmenereignisse sind erste Priorität (Zusatz 8). Aggregiert zu Tagesdichte, keine Einzelfirma. Herkunft: Vorratsauffüllung, Lernrunde 03.11.2026; L3. | 2026-11-03T12:27Z: api.nasdaq.com keine Verbindung (curl 000) wie bei den anderen Nasdaq-Quellen; nicht umgangen, nächster Lauf erneut. | 2026-11-05T04Z: Test: api.nasdaq.com keine Verbindung (curl 000); nicht umgangen | Test 2026-11-08T08:21Z: keine Verbindung (000) von dieser Umgebung; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-10T20:26Z: api.nasdaq.com keine Verbindung (Code 000), nicht umgangen; naechster Lauf erneut. | Erneut 2026-11-12T00:25Z: api.nasdaq.com keine Verbindung (Code 000), nicht umgangen; naechster Lauf erneut. | Erneut 2026-11-13T04:30Z: api.nasdaq.com keine Verbindung (HTTP/2 INTERNAL_ERROR, Code 000), nicht umgangen; naechster Lauf erneut. | Erneut 2026-11-14T08:40Z: api.nasdaq.com weiterhin keine Verbindung (curl Code 000/Exit 92); nicht umgangen, naechster Lauf erneut. | Test 2026-11-15T12:15Z: weiterhin keine Verbindung (curl Code 000); nicht umgangen, naechster Lauf erneut. | Erneut 2026-11-16T16:08Z: api.nasdaq.com keine Verbindung (curl 000); nächster Lauf erneut. | Erneut 2026-11-18T04:25Z: api.nasdaq.com keine Verbindung (curl 000); nicht umgangen, naechster Lauf erneut. | Erneut 2026-11-20T00:25Z: api.nasdaq.com keine Verbindung (curl 000); nicht umgangen, naechster Lauf erneut. | Erneut 2026-11-22T04:25Z: api.nasdaq.com weiter keine Verbindung (curl 000). | Erneut 2026-11-23T08:15Z: api.nasdaq.com ohne Antwort (Zeitlimit 30 s, keine Verbindung); nicht umgangen. | Test 2026-11-25T04:05Z: api.nasdaq.com keine Verbindung (curl Code 000); Sperre nicht umgangen, nächster Lauf erneut. | Test 2026-11-26T04:10Z: api.nasdaq.com keine Verbindung (curl 000); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T08:10Z: api.nasdaq.com keine Verbindung (curl 000); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T16:08Z: api.nasdaq.com keine Verbindung (curl 000); nicht umgangen, nächster Lauf erneut.",
+    "grund": "Firmenereignisse sind erste Priorität (Zusatz 8). Aggregiert zu Tagesdichte, keine Einzelfirma. Herkunft: Vorratsauffüllung, Lernrunde 03.11.2026; L3. | 2026-11-03T12:27Z: api.nasdaq.com keine Verbindung (curl 000) wie bei den anderen Nasdaq-Quellen; nicht umgangen, nächster Lauf erneut. | 2026-11-05T04Z: Test: api.nasdaq.com keine Verbindung (curl 000); nicht umgangen | Test 2026-11-08T08:21Z: keine Verbindung (000) von dieser Umgebung; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-10T20:26Z: api.nasdaq.com keine Verbindung (Code 000), nicht umgangen; naechster Lauf erneut. | Erneut 2026-11-12T00:25Z: api.nasdaq.com keine Verbindung (Code 000), nicht umgangen; naechster Lauf erneut. | Erneut 2026-11-13T04:30Z: api.nasdaq.com keine Verbindung (HTTP/2 INTERNAL_ERROR, Code 000), nicht umgangen; naechster Lauf erneut. | Erneut 2026-11-14T08:40Z: api.nasdaq.com weiterhin keine Verbindung (curl Code 000/Exit 92); nicht umgangen, naechster Lauf erneut. | Test 2026-11-15T12:15Z: weiterhin keine Verbindung (curl Code 000); nicht umgangen, naechster Lauf erneut. | Erneut 2026-11-16T16:08Z: api.nasdaq.com keine Verbindung (curl 000); nächster Lauf erneut. | Erneut 2026-11-18T04:25Z: api.nasdaq.com keine Verbindung (curl 000); nicht umgangen, naechster Lauf erneut. | Erneut 2026-11-20T00:25Z: api.nasdaq.com keine Verbindung (curl 000); nicht umgangen, naechster Lauf erneut. | Erneut 2026-11-22T04:25Z: api.nasdaq.com weiter keine Verbindung (curl 000). | Erneut 2026-11-23T08:15Z: api.nasdaq.com ohne Antwort (Zeitlimit 30 s, keine Verbindung); nicht umgangen. | Test 2026-11-25T04:05Z: api.nasdaq.com keine Verbindung (curl Code 000); Sperre nicht umgangen, nächster Lauf erneut. | Test 2026-11-26T04:10Z: api.nasdaq.com keine Verbindung (curl 000); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T08:10Z: api.nasdaq.com keine Verbindung (curl 000); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T16:08Z: api.nasdaq.com keine Verbindung (curl 000); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T04:30Z: HTTP keine Verbindung (000); nicht umgangen, nächster Lauf erneut.",
     "status": "fehler",
-    "geprueft_utc": "2026-11-28T16:08Z"
+    "geprueft_utc": "2026-11-30T04:30Z"
   },
   {
     "id": "aar_bahnverkehr_woechentlich",
@@ -5465,10 +5465,10 @@
     "bereich": "Firmenereignisse",
     "status": "fehler",
     "mechanismus": "Haeufungen von Orphan-Designationen und -Zulassungen veraendern kurzfristig die Erwartungen an Biotech-Pipelines und koennen IBB/XLV gegenueber dem Weltindex bewegen.",
-    "grund": "Lauf 2026-11-13T12:30Z: accessdata.fda.gov leitet die Abfrage auf /apology_objects/abuse-detection-apology.html um (HTTP 404, Missbrauchserkennung der FDA) = Sperre wie 403; nicht umgangen, naechster Lauf erneut. Vorher: Historie ab 1983, Datum der Designation je Eintrag. | Vorher: Lernrunde 2026-11-13: Firmenereignisse erste Prioritaet (Zusatz 8); Historie ab 1983 (vor 1990, zweite Prioritaet); Datum der Designation je Eintrag, Export als Tabelle; HTTP 302 auf Suchmaske, aus dieser Umgebung erreichbar. Unabhaengig von fda_zulassungen (eigene Datenbank). | Erneut 2026-11-14T04:20Z: weiterhin Umleitung auf abuse-detection-apology (Sperre), nicht umgangen. | Test 2026-11-15T00:10Z: accessdata.fda.gov leitet weiterhin um (HTTP 302, Missbrauchserkennung); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-16T04:20Z: accessdata.fda.gov leitet weiterhin auf abuse-detection-apology um (HTTP 302); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-17T08:17Z: accessdata.fda.gov weiterhin Umleitung auf abuse-detection-apology (404); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-18T08:15Z: accessdata.fda.gov weiterhin Umleitung auf abuse-detection-apology (HTTP 302); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-19T08:20Z: weiterhin Umleitung auf abuse-detection-apology (Sperre); nicht umgangen, naechster Lauf erneut. | Test 2026-11-20T16:10Z: weiterhin HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, naechster Lauf erneut. | Erneut 2026-11-22T04:25Z: weiter Umleitung auf abuse-detection-apology (Sperre), nicht umgangen. | Erneut 2026-11-23T08:15Z: weiter Umleitung (302) auf abuse-detection-apology (Sperre), nicht umgangen. | Erneut 2026-11-24T20:30Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-26T00:15Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T08:10Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T16:08Z: HTTP 302 auf abuse-detection-apology; nicht umgangen, nächster Lauf erneut.",
+    "grund": "Lauf 2026-11-13T12:30Z: accessdata.fda.gov leitet die Abfrage auf /apology_objects/abuse-detection-apology.html um (HTTP 404, Missbrauchserkennung der FDA) = Sperre wie 403; nicht umgangen, naechster Lauf erneut. Vorher: Historie ab 1983, Datum der Designation je Eintrag. | Vorher: Lernrunde 2026-11-13: Firmenereignisse erste Prioritaet (Zusatz 8); Historie ab 1983 (vor 1990, zweite Prioritaet); Datum der Designation je Eintrag, Export als Tabelle; HTTP 302 auf Suchmaske, aus dieser Umgebung erreichbar. Unabhaengig von fda_zulassungen (eigene Datenbank). | Erneut 2026-11-14T04:20Z: weiterhin Umleitung auf abuse-detection-apology (Sperre), nicht umgangen. | Test 2026-11-15T00:10Z: accessdata.fda.gov leitet weiterhin um (HTTP 302, Missbrauchserkennung); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-16T04:20Z: accessdata.fda.gov leitet weiterhin auf abuse-detection-apology um (HTTP 302); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-17T08:17Z: accessdata.fda.gov weiterhin Umleitung auf abuse-detection-apology (404); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-18T08:15Z: accessdata.fda.gov weiterhin Umleitung auf abuse-detection-apology (HTTP 302); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-19T08:20Z: weiterhin Umleitung auf abuse-detection-apology (Sperre); nicht umgangen, naechster Lauf erneut. | Test 2026-11-20T16:10Z: weiterhin HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, naechster Lauf erneut. | Erneut 2026-11-22T04:25Z: weiter Umleitung auf abuse-detection-apology (Sperre), nicht umgangen. | Erneut 2026-11-23T08:15Z: weiter Umleitung (302) auf abuse-detection-apology (Sperre), nicht umgangen. | Erneut 2026-11-24T20:30Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-26T00:15Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T08:10Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T16:08Z: HTTP 302 auf abuse-detection-apology; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T04:30Z: HTTP 302 (Umleitung Missbrauchserkennung); nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-13T09:50Z",
-    "geprueft_utc": "2026-11-28T16:08Z",
+    "geprueft_utc": "2026-11-30T04:30Z",
     "prioritaet": "hoch"
   },
   {
@@ -6833,10 +6833,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Indexaenderungen erzwingen Umschichtungen der Indexfonds zwischen Bekanntgabe und Stichtag; Nachfragedruck in grossen Euro-Titeln kann EWU und EWG gegenueber dem Weltindex kurzfristig verschieben.",
-    "grund": "Lernrunde 2026-11-18 (Vorrat auf 15). Replikation von sp500_index_aenderungen und dax_indexaenderungen in einem dritten Markt. Indexeffekt veroeffentlicht (Shleifer 1986, Harris und Gurel 1986), seither schwaecher. HTTP 200 geprueft. | Scout 2026-11-18T20:35Z: fehler. Wikipedia EN/DE/FR/ES/IT fuehren keine Aenderungsliste des EURO STOXX 50 (nur aktuelle Zusammensetzung), damit keine offene Ersatzquelle; amtliches Archiv stoxx.com/news-archive antwortet HTTP 403 (Befund, nicht umgangen). Naechster Lauf erneut; ohne zugaengliches STOXX-Archiv spaeter abzulehnen (K3). | Erneut 2026-11-20T00:25Z: www.stoxx.com/news-archive HTTP 403 (stoxx.com/news-archive/ 404); nicht umgangen. Weiterhin keine offene Ersatzquelle. | Erneut 2026-11-22T00:14Z: stoxx.com/news-archive weiterhin HTTP 403; nicht umgangen. | Erneut 2026-11-23T04:35Z: stoxx.com/news-archive weiterhin HTTP 403; nicht umgangen. | Erneut 2026-11-24T20:30Z: stoxx.com/news-archive HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-26T00:15Z: stoxx.com/news-archive HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T08:10Z: stoxx.com/news-archive HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T16:08Z: stoxx.com/news-archive HTTP 403; nicht umgangen, nächster Lauf erneut.",
+    "grund": "Lernrunde 2026-11-18 (Vorrat auf 15). Replikation von sp500_index_aenderungen und dax_indexaenderungen in einem dritten Markt. Indexeffekt veroeffentlicht (Shleifer 1986, Harris und Gurel 1986), seither schwaecher. HTTP 200 geprueft. | Scout 2026-11-18T20:35Z: fehler. Wikipedia EN/DE/FR/ES/IT fuehren keine Aenderungsliste des EURO STOXX 50 (nur aktuelle Zusammensetzung), damit keine offene Ersatzquelle; amtliches Archiv stoxx.com/news-archive antwortet HTTP 403 (Befund, nicht umgangen). Naechster Lauf erneut; ohne zugaengliches STOXX-Archiv spaeter abzulehnen (K3). | Erneut 2026-11-20T00:25Z: www.stoxx.com/news-archive HTTP 403 (stoxx.com/news-archive/ 404); nicht umgangen. Weiterhin keine offene Ersatzquelle. | Erneut 2026-11-22T00:14Z: stoxx.com/news-archive weiterhin HTTP 403; nicht umgangen. | Erneut 2026-11-23T04:35Z: stoxx.com/news-archive weiterhin HTTP 403; nicht umgangen. | Erneut 2026-11-24T20:30Z: stoxx.com/news-archive HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-26T00:15Z: stoxx.com/news-archive HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T08:10Z: stoxx.com/news-archive HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T16:08Z: stoxx.com/news-archive HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T04:30Z: HTTP 429; nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-18T09:45Z",
-    "geprueft_utc": "2026-11-28T16:08Z"
+    "geprueft_utc": "2026-11-30T04:30Z"
   },
   {
     "id": "hang_seng_indexaenderungen",
@@ -7055,12 +7055,12 @@
     "domain": "www.accessdata.fda.gov",
     "bereich": "Firmenereignisse",
     "status": "fehler",
-    "grund": "Lernrunde 2026-11-19 (Zusatz Vorrat; Zusatz 8: Firmenereignisse zuerst). Neuer Firmenereignis-Typ, kein Doppel zu fda_warning_letters (andere Massnahme). Liste offen, HTTP 200; Datum je Alert «Date Published» bzw. «Last Updated» prüfen (K4). | Lauf 2026-11-19T12:30Z: www.accessdata.fda.gov/cms_ia/ialist.html leitet auf /apology_objects/abuse-detection-apology.html um (HTTP 404, Missbrauchserkennung), wie bei fda_orphan_designationen. Sperre nicht umgangen (Befund), naechster Lauf erneut. | Test 2026-11-20T16:10Z: weiterhin HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, naechster Lauf erneut. | Erneut 2026-11-22T00:14Z: weiterhin HTTP 302 auf abuse-detection-apology; nicht umgangen. | Erneut 2026-11-23T04:35Z: weiterhin HTTP 302 auf abuse-detection-apology; nicht umgangen. | Erneut 2026-11-24T20:30Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-26T00:15Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T08:10Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T16:08Z: HTTP 302 auf abuse-detection-apology; nicht umgangen, nächster Lauf erneut.",
+    "grund": "Lernrunde 2026-11-19 (Zusatz Vorrat; Zusatz 8: Firmenereignisse zuerst). Neuer Firmenereignis-Typ, kein Doppel zu fda_warning_letters (andere Massnahme). Liste offen, HTTP 200; Datum je Alert «Date Published» bzw. «Last Updated» prüfen (K4). | Lauf 2026-11-19T12:30Z: www.accessdata.fda.gov/cms_ia/ialist.html leitet auf /apology_objects/abuse-detection-apology.html um (HTTP 404, Missbrauchserkennung), wie bei fda_orphan_designationen. Sperre nicht umgangen (Befund), naechster Lauf erneut. | Test 2026-11-20T16:10Z: weiterhin HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, naechster Lauf erneut. | Erneut 2026-11-22T00:14Z: weiterhin HTTP 302 auf abuse-detection-apology; nicht umgangen. | Erneut 2026-11-23T04:35Z: weiterhin HTTP 302 auf abuse-detection-apology; nicht umgangen. | Erneut 2026-11-24T20:30Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-26T00:15Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T08:10Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T16:08Z: HTTP 302 auf abuse-detection-apology; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T04:30Z: HTTP 302 (Umleitung Missbrauchserkennung); nicht umgangen, nächster Lauf erneut.",
     "mechanismus": "Einfuhrsperren gegen Arzneimittel- und Lebensmittelwerke (oft Indien, China) unterbrechen Lieferketten von Pharma und Nahrung und können XLV, IBB und DBA kurzfristig gegenüber dem Weltindex bewegen.",
     "prioritaet": "normal",
     "reihen": [],
     "aufgenommen_utc": "2026-11-19T10:00Z",
-    "geprueft_utc": "2026-11-28T16:08Z"
+    "geprueft_utc": "2026-11-30T04:30Z"
   },
   {
     "id": "swissmedic_neuzulassungen",
@@ -7279,10 +7279,10 @@
     "status": "fehler",
     "prioritaet": "tief",
     "mechanismus": "Haeufung von Disziplinarmassnahmen gegen Broker-Dealer zeigt Aufsichtsdruck auf Finanzfirmen (XLF) gegenueber dem Weltindex.",
-    "grund": "Eigene Recherche Lauf 2026-11-20T08:20Z: Seite HTTP 200, Liste wird nur per JavaScript geladen (kein Tabelleninhalt im HTML, kein dokumentierter offener Endpunkt); robots.txt sperrt /sites/default/files/fda_documents/. Nicht weiter verfolgt; naechster Lauf allenfalls offenen Endpunkt pruefen. Daneben getestet: FCA Final Notices (www.fca.org.uk Suche HTTP 403, nicht umgangen). | Test 2026-11-24T04:05Z: Seite HTTP 200, weiter kein offener Endpunkt mit Tagesliste gefunden; bleibt fehler. | Test 2026-11-25T16:15Z: Seite HTTP 200, weiter kein offener Endpunkt mit Tagesliste; bleibt fehler. | Erneut 2026-11-26T20:20Z: Seite HTTP 200, Liste weiter nur per JavaScript, kein offener Endpunkt. | Erneut 2026-11-28T00:10Z: Seite HTTP 200, Liste weiter nur per JavaScript, kein offener Endpunkt.",
+    "grund": "Eigene Recherche Lauf 2026-11-20T08:20Z: Seite HTTP 200, Liste wird nur per JavaScript geladen (kein Tabelleninhalt im HTML, kein dokumentierter offener Endpunkt); robots.txt sperrt /sites/default/files/fda_documents/. Nicht weiter verfolgt; naechster Lauf allenfalls offenen Endpunkt pruefen. Daneben getestet: FCA Final Notices (www.fca.org.uk Suche HTTP 403, nicht umgangen). | Test 2026-11-24T04:05Z: Seite HTTP 200, weiter kein offener Endpunkt mit Tagesliste gefunden; bleibt fehler. | Test 2026-11-25T16:15Z: Seite HTTP 200, weiter kein offener Endpunkt mit Tagesliste; bleibt fehler. | Erneut 2026-11-26T20:20Z: Seite HTTP 200, Liste weiter nur per JavaScript, kein offener Endpunkt. | Erneut 2026-11-28T00:10Z: Seite HTTP 200, Liste weiter nur per JavaScript, kein offener Endpunkt. | Erneut 2026-11-30T04:30Z: HTTP 200, Liste weiter nur per JavaScript; nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-20T08:20Z",
-    "geprueft_utc": "2026-11-28T00:10Z"
+    "geprueft_utc": "2026-11-30T04:30Z"
   },
   {
     "id": "sec_424b_emissionen_dichte",
@@ -7459,9 +7459,9 @@
     "status": "fehler",
     "prioritaet": "tief",
     "mechanismus": "Gehäufte Durchsetzungsentscheide der indischen Börsenaufsicht können das Vertrauen ausländischer Anleger in Schwellenländer kurzfristig dämpfen (EEM gegenüber dem Weltindex).",
-    "grund": "Ergänzt asic_medienmitteilungen und finma_durchsetzung_mitteilungen um Indien; hier HTTP 403 auf Unterseite, Erreichbarkeit über die Action prüfen; tief wegen fehlendem Indien-Ziel. (Lernrunde 2026-11-20) | Test 2026-11-21T00:15Z: Listenseite HTTP 200 (Orders of AO 12024 Eintraege ab Nov 2004, 481 Seiten zu 25); der Seitenwechsel (POST /sebiweb/ajax/home/getnewslistinfo.jsp) liefert bei direkter Anfrage die Firewall-Seite 'Unauthorized Request Blocked / Unauthorized Activity Has Been Detected' = Sperre. Ein Abruf mit Sitzungscookie und Referer wie im Browser wurde als Umgehung gewertet und nicht ausgefuehrt; Skript verworfen, keine Ablage. Vollabruf zudem nur in Etappen (481 Seiten) unter K7. Reto muss entscheiden, ob der Browserweg (Cookie der Listenseite) zulaessig ist; sonst ablehnen. | Test 2026-11-22T08:30Z: Listenseite HTTP 200; Seitenwechsel nicht erneut versucht, Entscheid Retos zum Browserweg steht aus. | Test 2026-11-23T20:30Z: Listenseite HTTP 200; Seitenwechsel nicht versucht, Entscheid Retos zum Browserweg steht weiter aus. | Erneut 2026-11-25T12:30Z: www.sebi.gov.in/enforcement/orders HTTP 403; nicht umgangen. | Test 2026-11-26T16:20Z: www.sebi.gov.in/enforcement/orders HTTP 403; nicht umgangen. | Erneut 2026-11-27T16:10Z: keine Verbindung (curl 000); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T20:20Z: keine Verbindung (curl 000); nicht umgangen, nächster Lauf erneut.",
+    "grund": "Ergänzt asic_medienmitteilungen und finma_durchsetzung_mitteilungen um Indien; hier HTTP 403 auf Unterseite, Erreichbarkeit über die Action prüfen; tief wegen fehlendem Indien-Ziel. (Lernrunde 2026-11-20) | Test 2026-11-21T00:15Z: Listenseite HTTP 200 (Orders of AO 12024 Eintraege ab Nov 2004, 481 Seiten zu 25); der Seitenwechsel (POST /sebiweb/ajax/home/getnewslistinfo.jsp) liefert bei direkter Anfrage die Firewall-Seite 'Unauthorized Request Blocked / Unauthorized Activity Has Been Detected' = Sperre. Ein Abruf mit Sitzungscookie und Referer wie im Browser wurde als Umgehung gewertet und nicht ausgefuehrt; Skript verworfen, keine Ablage. Vollabruf zudem nur in Etappen (481 Seiten) unter K7. Reto muss entscheiden, ob der Browserweg (Cookie der Listenseite) zulaessig ist; sonst ablehnen. | Test 2026-11-22T08:30Z: Listenseite HTTP 200; Seitenwechsel nicht erneut versucht, Entscheid Retos zum Browserweg steht aus. | Test 2026-11-23T20:30Z: Listenseite HTTP 200; Seitenwechsel nicht versucht, Entscheid Retos zum Browserweg steht weiter aus. | Erneut 2026-11-25T12:30Z: www.sebi.gov.in/enforcement/orders HTTP 403; nicht umgangen. | Test 2026-11-26T16:20Z: www.sebi.gov.in/enforcement/orders HTTP 403; nicht umgangen. | Erneut 2026-11-27T16:10Z: keine Verbindung (curl 000); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T20:20Z: keine Verbindung (curl 000); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T04:30Z: HTTP 200 für die Listenseite; Abruf der Historie nicht erneut versucht (Zeitbudget); nicht umgangen, nächster Lauf erneut.",
     "aufgenommen_utc": "2026-11-20T09:30:00Z",
-    "geprueft_utc": "2026-11-28T20:20Z"
+    "geprueft_utc": "2026-11-30T04:30Z"
   },
   {
     "id": "boc_leitzins_aenderungstage",
@@ -7531,10 +7531,10 @@
     "status": "fehler",
     "prioritaet": "tief",
     "mechanismus": "Sanktionen gegen Abschlussprüfer wecken Zweifel an der Bilanzqualität geprüfter Firmen (Dee, Lulseged und Zhang 2011); Häufungen könnten Finanzwerte (XLF) kurzfristig gegenüber dem Weltindex belasten.",
-    "grund": "Test 2026-11-21: HTTP 403 von dieser Umgebung (nicht umgangen); Scout prüft erneut. Ab 2005. | Erneut 2026-11-21T16:15Z: pcaobus.org weiterhin HTTP 403 von dieser Umgebung; nicht umgangen, naechster Lauf erneut. | Erneut 2026-11-23T04:35Z: pcaobus.org weiterhin HTTP 403; nicht umgangen, naechster Lauf erneut. | Erneut 2026-11-24T20:30Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-26T00:15Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T08:10Z: pcaobus.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T16:08Z: pcaobus.org HTTP 403; nicht umgangen, nächster Lauf erneut.",
+    "grund": "Test 2026-11-21: HTTP 403 von dieser Umgebung (nicht umgangen); Scout prüft erneut. Ab 2005. | Erneut 2026-11-21T16:15Z: pcaobus.org weiterhin HTTP 403 von dieser Umgebung; nicht umgangen, naechster Lauf erneut. | Erneut 2026-11-23T04:35Z: pcaobus.org weiterhin HTTP 403; nicht umgangen, naechster Lauf erneut. | Erneut 2026-11-24T20:30Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-26T00:15Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T08:10Z: pcaobus.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T16:08Z: pcaobus.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T04:30Z: HTTP 403; nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-21T10:30Z",
-    "geprueft_utc": "2026-11-28T16:08Z",
+    "geprueft_utc": "2026-11-30T04:30Z",
     "herkunft": "Lernrunde 2026-11-21"
   },
   {
@@ -7654,10 +7654,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Zulassungen von Biosimilars bedrohen Umsaetze grosser Biologika-Hersteller und koennten Gesundheit (XLV) gegenueber dem Weltindex in den folgenden Tagen bewegen; ergaenzt fda_zulassungen (CDER) um CBER-Lizenzen.",
-    "grund": "Eigene Recherche 2026-11-22T04:25Z: Download-Seite leitet aus dieser Umgebung auf /apology_objects/abuse-detection-apology.html (HTTP 404, Missbrauchserkennung der FDA) = Sperre; nicht umgangen, naechster Lauf erneut. Offen: Datum der Bekanntgabe (Lizenzdatum vs. Pressemitteilung) und Vollstaendigkeit historischer Eintraege pruefen. | Erneut 2026-11-23T08:15Z: weiter Umleitung (302) auf abuse-detection-apology (Sperre), nicht umgangen. | Erneut 2026-11-24T20:30Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-26T00:15Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T08:10Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T16:08Z: HTTP 302 auf abuse-detection-apology; nicht umgangen, nächster Lauf erneut.",
+    "grund": "Eigene Recherche 2026-11-22T04:25Z: Download-Seite leitet aus dieser Umgebung auf /apology_objects/abuse-detection-apology.html (HTTP 404, Missbrauchserkennung der FDA) = Sperre; nicht umgangen, naechster Lauf erneut. Offen: Datum der Bekanntgabe (Lizenzdatum vs. Pressemitteilung) und Vollstaendigkeit historischer Eintraege pruefen. | Erneut 2026-11-23T08:15Z: weiter Umleitung (302) auf abuse-detection-apology (Sperre), nicht umgangen. | Erneut 2026-11-24T20:30Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-26T00:15Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T08:10Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T16:08Z: HTTP 302 auf abuse-detection-apology; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T04:30Z: HTTP 302 (Umleitung); nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-22T04:25Z",
-    "geprueft_utc": "2026-11-28T16:08Z"
+    "geprueft_utc": "2026-11-30T04:30Z"
   },
   {
     "id": "usda_export_sales_tagesmeldungen",
@@ -7668,10 +7668,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Grosse gemeldete Exportverkaeufe (meist Mais, Soja, Weizen nach China) werden am naechsten Werktag 9 Uhr ET publiziert und bewegen Getreidepreise und damit DBA gegenueber dem Weltindex kurzfristig.",
-    "grund": "Eigene Recherche Lauf 2026-11-22T08:30Z (kein offener Firmenereignis-Kandidat erreichbar). apps.fas.usda.gov/export-sales/dailyrpt.htm und dailyarc.htm HTTP 404, www.fas.usda.gov HTTP 403 von dieser Umgebung (nicht umgangen). Kein Massenarchiv der Tagesmeldungen gefunden; neues Abfragesystem ESRQS (offen seit 26.3.2026) und ESR Data API noch auf Schluesselpflicht und Historie der Tagesmeldungen pruefen. Abgrenzung: usda_export_sales_woechentlich (abgelehnt) ist der Wochenbericht. | Erneut 2026-11-24T20:30Z: www.fas.usda.gov HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-26T00:15Z: www.fas.usda.gov HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T08:10Z: www.fas.usda.gov HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T16:08Z: www.fas.usda.gov HTTP 403; nicht umgangen, nächster Lauf erneut.",
+    "grund": "Eigene Recherche Lauf 2026-11-22T08:30Z (kein offener Firmenereignis-Kandidat erreichbar). apps.fas.usda.gov/export-sales/dailyrpt.htm und dailyarc.htm HTTP 404, www.fas.usda.gov HTTP 403 von dieser Umgebung (nicht umgangen). Kein Massenarchiv der Tagesmeldungen gefunden; neues Abfragesystem ESRQS (offen seit 26.3.2026) und ESR Data API noch auf Schluesselpflicht und Historie der Tagesmeldungen pruefen. Abgrenzung: usda_export_sales_woechentlich (abgelehnt) ist der Wochenbericht. | Erneut 2026-11-24T20:30Z: www.fas.usda.gov HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-26T00:15Z: www.fas.usda.gov HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T08:10Z: www.fas.usda.gov HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T16:08Z: www.fas.usda.gov HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T04:30Z: HTTP 403; nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-22T08:30Z",
-    "geprueft_utc": "2026-11-28T16:08Z"
+    "geprueft_utc": "2026-11-30T04:30Z"
   },
   {
     "id": "sec_8k_item202_ergebnisdichte",
@@ -7850,10 +7850,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Die taeglich um 17 Uhr ET veroeffentlichten Grossauftraege des Pentagons sind Firmenereignisse mit Bekanntgabedatum; eine Haeufung grosser Auftraege koennte Ruestung und Industrie (ITA, XLI) kurzfristig gegenueber dem Weltindex bewegen. Anders als usaspending_dod_grossauftraege_taeglich (abgelehnt, Vergabedatum und Revision) zaehlt hier der Tag der Pressemeldung.",
-    "grund": "Eigene Recherche Lauf 2026-11-23T08:15Z: www.defense.gov/News/Contracts/ antwortet aus dieser Umgebung mit HTTP 403 (Sperre); nicht umgangen, naechster Lauf erneut. Offen: K7 (eine Seite je Geschaeftstag seit etwa 1994, nur in Etappen je Jahr machbar). | Erneut 2026-11-24T20:30Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-26T00:15Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T08:10Z: www.defense.gov HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T16:08Z: www.defense.gov HTTP 403; nicht umgangen, nächster Lauf erneut.",
+    "grund": "Eigene Recherche Lauf 2026-11-23T08:15Z: www.defense.gov/News/Contracts/ antwortet aus dieser Umgebung mit HTTP 403 (Sperre); nicht umgangen, naechster Lauf erneut. Offen: K7 (eine Seite je Geschaeftstag seit etwa 1994, nur in Etappen je Jahr machbar). | Erneut 2026-11-24T20:30Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-26T00:15Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T08:10Z: www.defense.gov HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T16:08Z: www.defense.gov HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T04:30Z: HTTP 403; nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-23T08:15Z",
-    "geprueft_utc": "2026-11-28T16:08Z"
+    "geprueft_utc": "2026-11-30T04:30Z"
   },
   {
     "id": "sec_form10_abspaltungen",
@@ -8086,10 +8086,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Dividendenjäger kaufen vor dem Ex-Tag und verkaufen danach; gehäufte Ex-Tage in dividendenstarken Sektoren (XLU, XLRE, XLP) erzeugen kurzfristigen Nachfragedruck gegenüber dem Weltindex.",
-    "grund": "Lernrunde 2026-11-24, Vorrat, Firmenereignisse (Unternehmenskalender). Abgrenzung zu dividendenerhoehungen_sp500_dichte (Erhöhungen, nicht Ex-Tage). Dividendenmonat-Prämie veröffentlicht (Hartzmark und Solomon 2013), evtl. abgeschwächt (L3). | Test 2026-11-24T12:20Z: api.nasdaq.com keine Verbindung (curl 000, Zeitlimit 30 s), wie nasdaq_ipo_kalender und nasdaq_earnings_kalender_dichte; Historie und Nutzungsbedingungen damit nicht prüfbar; Sperre nicht umgangen, nächster Lauf erneut. Ersatz über SEC-Formulare nur via Action auf main. | Erneut 2026-11-26T00:15Z: api.nasdaq.com keine Verbindung (Code 000); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T08:10Z: api.nasdaq.com keine Verbindung (curl 000); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T16:08Z: api.nasdaq.com keine Verbindung (curl 000); nicht umgangen, nächster Lauf erneut.",
+    "grund": "Lernrunde 2026-11-24, Vorrat, Firmenereignisse (Unternehmenskalender). Abgrenzung zu dividendenerhoehungen_sp500_dichte (Erhöhungen, nicht Ex-Tage). Dividendenmonat-Prämie veröffentlicht (Hartzmark und Solomon 2013), evtl. abgeschwächt (L3). | Test 2026-11-24T12:20Z: api.nasdaq.com keine Verbindung (curl 000, Zeitlimit 30 s), wie nasdaq_ipo_kalender und nasdaq_earnings_kalender_dichte; Historie und Nutzungsbedingungen damit nicht prüfbar; Sperre nicht umgangen, nächster Lauf erneut. Ersatz über SEC-Formulare nur via Action auf main. | Erneut 2026-11-26T00:15Z: api.nasdaq.com keine Verbindung (Code 000); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T08:10Z: api.nasdaq.com keine Verbindung (curl 000); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T16:08Z: api.nasdaq.com keine Verbindung (curl 000); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T04:30Z: HTTP keine Verbindung (000); nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-24T10:30Z",
-    "geprueft_utc": "2026-11-28T16:08Z"
+    "geprueft_utc": "2026-11-30T04:30Z"
   },
   {
     "id": "us_praesidenten_reden_dichte",
@@ -8346,10 +8346,10 @@
     "status": "fehler",
     "prioritaet": "tief",
     "mechanismus": "Dichte der Ad-hoc-Meldungen chilenischer Emittenten als Informationsfluss für Schwellenländer und Rohstoffe (Kupfer, Lithium; XLB, EEM) gegenüber dem Weltindex; unabhängige Replikation von cvm_ipe_fatos_relevantes in einem zweiten Land.",
-    "grund": "Eigene Recherche Lauf 2026-11-25T12:30Z. Portalseite HTTP 200, aber Suchmaske hechos.php und robots.txt liefern HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund). Kein offener Datensatz oder Massendownload gefunden (WebSearch); Abfrage nur mit Suchkriterien. Nächster Lauf erneut; nur weiterverfolgen, wenn ein Weg mit Datumsfilter und Historie ab spätestens 2015 offen ist. | Test 2026-11-26T16:20Z: hechos.php HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T16:10Z: hechos.php HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T20:20Z: HTTP 403; nicht umgangen, nächster Lauf erneut.",
+    "grund": "Eigene Recherche Lauf 2026-11-25T12:30Z. Portalseite HTTP 200, aber Suchmaske hechos.php und robots.txt liefern HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund). Kein offener Datensatz oder Massendownload gefunden (WebSearch); Abfrage nur mit Suchkriterien. Nächster Lauf erneut; nur weiterverfolgen, wenn ein Weg mit Datumsfilter und Historie ab spätestens 2015 offen ist. | Test 2026-11-26T16:20Z: hechos.php HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T16:10Z: hechos.php HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T20:20Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T04:30Z: HTTP keine Verbindung (000); nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-25T12:30Z",
-    "geprueft_utc": "2026-11-28T20:20Z"
+    "geprueft_utc": "2026-11-30T04:30Z"
   },
   {
     "id": "occ_infomemos_kontraktanpassungen",
@@ -8721,10 +8721,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Dichte von Unternehmensmeldungen an der Singapurer Börse als Informationsfluss für den Markt Singapur (EWS) gegenüber dem Weltindex.",
-    "grund": "Eigene Recherche Lauf 2026-11-27T08:10Z. Schnittstelle der SGX-Webseite liefert HTTP 403 (Akamai Access Denied) von dieser Umgebung; Sperre nicht umgangen (Befund). Nutzungsbedingungen für automatischen Abruf zudem ungeklärt (K3). Nächster Lauf erneut. | Erneut 2026-11-28T20:20Z: HTTP 403; nicht umgangen, nächster Lauf erneut.",
+    "grund": "Eigene Recherche Lauf 2026-11-27T08:10Z. Schnittstelle der SGX-Webseite liefert HTTP 403 (Akamai Access Denied) von dieser Umgebung; Sperre nicht umgangen (Befund). Nutzungsbedingungen für automatischen Abruf zudem ungeklärt (K3). Nächster Lauf erneut. | Erneut 2026-11-28T20:20Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T04:30Z: HTTP 403; nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-27T08:10Z",
-    "geprueft_utc": "2026-11-28T20:20Z"
+    "geprueft_utc": "2026-11-30T04:30Z"
   },
   {
     "id": "fcc_frequenzauktionen_termine",
@@ -8735,9 +8735,9 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Frequenzauktionen binden Milliardenbeträge der Netzbetreiber und legen Wettbewerb für Jahre fest; Abschlusstage mit hohem Erlös könnten Telekom (XLC) gegenüber dem Weltindex kurzfristig belasten (Cramton 1997 zu Erlösen und Bieterkosten).",
-    "grund": "Neuer Bereich «Staatliche Lizenzvergabe» (Lernrunde 2026-11-27, Schritt 5). Öffentlich ohne Login; in dieser Umgebung HTTP 403, Abruf über die Action. Tagesdatum der Schlussrunde ist am selben Tag öffentlich. Wenige Ereignisse (rund 100 Auktionen seit 1994), daher N_MIN zu prüfen. | Test 2026-11-27T12:25Z: www.fcc.gov/auctions, /auctions-summary und /robots.txt HTTP 403; auctiondata.fcc.gov/public/projects 404. Sperre nicht umgangen, nächster Lauf erneut (oder über die Action auf main). | Erneut 2026-11-28T20:20Z: HTTP 403; nicht umgangen, nächster Lauf erneut.",
+    "grund": "Neuer Bereich «Staatliche Lizenzvergabe» (Lernrunde 2026-11-27, Schritt 5). Öffentlich ohne Login; in dieser Umgebung HTTP 403, Abruf über die Action. Tagesdatum der Schlussrunde ist am selben Tag öffentlich. Wenige Ereignisse (rund 100 Auktionen seit 1994), daher N_MIN zu prüfen. | Test 2026-11-27T12:25Z: www.fcc.gov/auctions, /auctions-summary und /robots.txt HTTP 403; auctiondata.fcc.gov/public/projects 404. Sperre nicht umgangen, nächster Lauf erneut (oder über die Action auf main). | Erneut 2026-11-28T20:20Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T04:30Z: HTTP 403; nicht umgangen, nächster Lauf erneut.",
     "aufgenommen_utc": "2026-11-27T09:30:00Z",
-    "geprueft_utc": "2026-11-28T20:20Z"
+    "geprueft_utc": "2026-11-30T04:30Z"
   },
   {
     "id": "boem_offshore_pachtauktionen",
@@ -9088,5 +9088,33 @@
         "max": 1685
       }
     }
+  },
+  {
+    "id": "amf_positions_courtes_frankreich",
+    "name": "AMF Frankreich: veröffentlichte Netto-Leerverkaufspositionen je Tag (ab 1.11.2012)",
+    "url": "https://www.data.gouv.fr/datasets/62738e33f1be79935d3e5553",
+    "domain": "data.gouv.fr",
+    "bereich": "Firmenereignisse",
+    "status": "fehler",
+    "prioritaet": "normal",
+    "mechanismus": "Häufung neuer veröffentlichter Leerverkaufspositionen (ab 0,5 %) auf französische Titel zeigt Druck institutioneller Verkäufer auf Frankreich (EWQ) gegenüber dem Weltindex; Gegenstück zu den bestehenden Reihen aus DE, IT, NL, UK, SE.",
+    "grund": "Eigene Recherche Lauf 2026-11-30T04:20Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action). Datensatz «Historique des positions courtes nettes» auf data.gouv.fr (Licence Ouverte, CSV, ab 1.11.2012, Start- und Enddatum je Position, täglich ergänzt). Test: www.data.gouv.fr und static.data.gouv.fr aus dieser Umgebung nicht erreichbar (Verbindung vom Proxy geschlossen, curl Code 000/35); www.amf-france.org antwortet HTTP 200, verlinkt die Datei aber nur über data.gouv.fr. Datensatzseite meldete zudem einen Aktualisierungsstau seit 17.08. (K5 offen). Nicht umgangen, keine Drittspiegel (QuiVad); nächster Lauf erneut.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-11-30T04:20Z",
+    "geprueft_utc": "2026-11-30T04:20Z"
+  },
+  {
+    "id": "finanstilsynet_shortsalg_norwegen",
+    "name": "Finanstilsynet Norwegen: Leerverkaufsregister (SSR) je Tag",
+    "url": "https://ssr.finanstilsynet.no/api/v2/instruments",
+    "domain": "ssr.finanstilsynet.no",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "prioritaet": "tief",
+    "mechanismus": "Neue veröffentlichte Leerverkaufspositionen auf Oslo-Titel (Energie, Schifffahrt, Lachs) als Verkaufsdruck auf Norwegen bzw. XLE-nahe Titel gegenüber dem Weltindex.",
+    "grund": "K2 verletzt (Test 2026-11-30T04:20Z): öffentliche JSON-Schnittstelle ohne Schlüssel antwortet HTTP 200 (1,5 MB, 106 Titel, 3447 Ereignisse), aber erstes Ereignis 2024-12-02, älteste aktive Position 2023-03-24; ältere Historie nicht abrufbar. Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-11-30T04:20Z",
+    "geprueft_utc": "2026-11-30T04:20Z"
   }
 ]
