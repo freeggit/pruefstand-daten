@@ -9194,5 +9194,46 @@
     ],
     "aufgenommen_utc": "2026-11-30T20:20Z",
     "geprueft_utc": "2026-11-30T20:20Z"
+  },
+  {
+    "id": "six_offenlegung_beteiligungen",
+    "name": "SIX Exchange Regulation: Offenlegung von Beteiligungen (Schwellenmeldungen Schweiz) je Tag",
+    "url": "https://www.ser-ag.com/sheldon/significant_shareholders/v1/overview.json",
+    "domain": "www.ser-ag.com",
+    "bereich": "Firmenereignisse",
+    "status": "aktiv",
+    "prioritaet": "hoch",
+    "mechanismus": "Gehaeufte Meldungen ueber das Ueber- oder Unterschreiten von Stimmrechtsschwellen (Art. 120 FinfraG) zeigen Beteiligungsaufbau von Aktivisten, strategischen Kaeufern und Fonds in kotierten Schweizer Gesellschaften; als Vorstufe von Uebernahmen und Einflussnahme koennten sie den Schweizer Markt (EWL) ueber 1 bis 20 Tage gegenueber dem Weltindex stuetzen (Literatur: Brav/Jiang/Partnoy/Thomas 2008 zu 13D-Meldungen). Paarvorschlag fuer Reto: amf_bdif_schwellenmeldungen:schwellenmeldungen gegen six_offenlegung_beteiligungen:meldungen (gleiche Meldepflicht, zwei Laender).",
+    "grund": "Eigene Recherche Lauf 2026-12-01T00:10Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR ueber die Action oder ohne Datumsfilter). Offene JSON-Schnittstelle der SER-Webseite (gleiche Familie wie six_management_transaktionen, aber hier volle Historie ab 1998: totalCount 32538), ohne Login, ohne Schluessel, robots.txt sperrt /sheldon nicht; 33 Seiten zu 1000, 4 parallel, 22 s (K7). Datum = publicationDate; die Daten liegen nur Di-Sa (Mo 1057, So 39 von 32538), also einen Kalendertag nach dem Geschaeftstag der Aufschaltung, eher spaet als frueh. Gezaehlt ohne Korrekturen (correcteeId, 1039) und Loeschmeldungen (Kategorie D, 84); geloeschte Originalmeldungen scheinen aus der Datenbank entfernt (deleteeId nie gesetzt), also geringe Revision moeglich (84 von 32538). Medianer Abstand Transaktion -> Publikation 6 Tage (p90 12). Pruefung: 10536 Zeilen, erste 1998-01-26, letzte 2026-11-30, Median-Abstand 1 Tag, gleiche Folgewerte 27.8% (ueber 20%, erklaert durch die stets leeren So/Mo, Nullanteil 38.5%), Min 0, Max 38 plausibel. Schwellen 2007/2016 gesenkt bzw. ergaenzt (BEHG -> FinfraG), Niveausprung moeglich.",
+    "reihen": [
+      "meldungen"
+    ],
+    "aufgenommen_utc": "2026-12-01T00:15Z",
+    "geprueft_utc": "2026-12-01T00:15Z",
+    "herkunft": "eigene Recherche",
+    "pruefung": {
+      "zeilen": 10536,
+      "erste": "1998-01-26",
+      "letzte": "2026-11-30",
+      "median_abstand_tage": 1,
+      "anteil_gleiche_folgewerte": 0.278,
+      "min": 0,
+      "max": 38.0
+    }
+  },
+  {
+    "id": "apple_produktevents_wikipedia",
+    "name": "Apple-Produktpraesentationen (Keynotes, WWDC) als 0/1-Ereignisreihe aus Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_Apple_Inc._media_events",
+    "domain": "en.wikipedia.org",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "prioritaet": "tief",
+    "mechanismus": "Apple ist das groesste Gewicht in XLK; an vorab angekuendigten Keynote-Tagen ('sell the news') koennte XLK gegenueber dem Weltindex kurzfristig schwaecher laufen.",
+    "grund": "Eigene Recherche Lauf 2026-12-01T00:12Z. Erster Abruf 429 (Wikipedia-Rate-Limit, waehrend run_all Wikipedia abfragte), zweiter Abruf (action=raw) HTTP 200. 95 von 110 Abschnitten mit Tagesdatum, rund 4 Ereignisse pro Jahr. Abgelehnt wegen Datenqualitaet: der Artikel ist als 'Incomplete list' markiert (z.B. WWDC 2002 fehlt, Macworld 2001 und Oktober 2005 ohne Tag) und nennt nachweislich falsche Tage (Macworld San Francisco 2003: 20.1. statt Keynote 7.1.2003; Macworld 2008: 16.1. statt Keynote 15.1.2008). Keine Primaerquelle mit vollstaendiger Terminliste gefunden; zudem nur eine Firma. Keine Ablage.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-01T00:15Z",
+    "geprueft_utc": "2026-12-01T00:15Z",
+    "herkunft": "eigene Recherche"
   }
 ]

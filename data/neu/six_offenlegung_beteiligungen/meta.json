@@ -1,0 +1,11 @@
+{
+  "meldungen": {
+    "beschreibung": "SIX Exchange Regulation, Offenlegungsstelle: Anzahl veroeffentlichter Meldungen bedeutender Aktionaere (Schwellen nach Art. 120 FinfraG / frueher Art. 20 BEHG) je Tag, ohne Korrektur- und Loeschmeldungen",
+    "einheit": "Anzahl Meldungen",
+    "publikation": "taeglich: die Offenlegungsstelle der SIX veroeffentlicht Meldungen bedeutender Aktionaere laufend auf ihrer Plattform (Art. 120 FinfraG); jede Meldung traegt ihr Veroeffentlichungsdatum; publicationDate liegt Di-Sa, also einen Tag nach dem Geschaeftstag; Tageszaehlung erst am Folgetag vollstaendig, darum 1 Tag",
+    "quelle_url": "https://www.ser-ag.com/en/resources/notifications-market-participants/significant-shareholders.html",
+    "revidiert": false,
+    "verdichtung": "Anzahl Meldungen je Kalendertag (Datum = publicationDate), 0 an Tagen ohne Meldung; Korrekturen (correcteeId) und Loeschungen (Kategorie D) nicht gezaehlt",
+    "verfuegbar_nach_tagen": 1
+  }
+}
