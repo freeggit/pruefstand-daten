@@ -8788,10 +8788,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Häufungen von Angriffen auf Tanker und Frachter an Engpässen (Hormus, Golf von Aden, Rotes Meer) erhöhen Fracht- und Versicherungsprämien und die Risikoprämie im Öl; das kann Energie (XLE, USO) gegenüber dem Weltindex in den Folgetagen stützen.",
-    "grund": "Neuer Bereich «Seeschifffahrt-Sicherheit» (Lernrunde 2026-11-28, Schritt 5). Öffentliche API ohne Login, Historie ab 1978 (Schwerpunkt Historie vor 1990). Publikationsfrist zu prüfen: Meldungen erscheinen oft Tage nach dem Vorfall, daher Veröffentlichungs- statt Vorfalldatum oder konservative Frist. Test 2026-11-28 aus dieser Umgebung: HTTP 503, nächster Lauf erneut. | Test 2026-11-28T12:25Z: msi.nga.mil/api/publications/asam liefert HTTP 503 mit Sperrseite (apology_objects) von dieser Umgebung; Sperre nicht umgangen (Befund), naechster Lauf erneut, allenfalls Abruf ueber die Action. | Erneut 2026-11-29T16:10Z: msi.nga.mil weiterhin HTTP 503 mit Sperrseite (apology_objects); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T16:10Z: msi.nga.mil weiterhin HTTP 503 mit Sperrseite; nicht umgangen, nächster Lauf erneut.",
+    "grund": "Neuer Bereich «Seeschifffahrt-Sicherheit» (Lernrunde 2026-11-28, Schritt 5). Öffentliche API ohne Login, Historie ab 1978 (Schwerpunkt Historie vor 1990). Publikationsfrist zu prüfen: Meldungen erscheinen oft Tage nach dem Vorfall, daher Veröffentlichungs- statt Vorfalldatum oder konservative Frist. Test 2026-11-28 aus dieser Umgebung: HTTP 503, nächster Lauf erneut. | Test 2026-11-28T12:25Z: msi.nga.mil/api/publications/asam liefert HTTP 503 mit Sperrseite (apology_objects) von dieser Umgebung; Sperre nicht umgangen (Befund), naechster Lauf erneut, allenfalls Abruf ueber die Action. | Erneut 2026-11-29T16:10Z: msi.nga.mil weiterhin HTTP 503 mit Sperrseite (apology_objects); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T16:10Z: msi.nga.mil weiterhin HTTP 503 mit Sperrseite; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-01T20:10Z: HTTP 503 Sperrseite; nicht umgangen, naechster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-28T10:00:00Z",
-    "geprueft_utc": "2026-11-30T16:10Z"
+    "geprueft_utc": "2026-12-01T20:10Z"
   },
   {
     "id": "marad_msci_warnungen",
@@ -8802,10 +8802,10 @@
     "status": "fehler",
     "prioritaet": "tief",
     "mechanismus": "Eine neue Warnung der US-Seefahrtsbehörde für ein Seegebiet ist ein amtliches Risikosignal mit Tagesdatum; es kann Öl (USO) und Energie (XLE) gegenüber dem Weltindex kurzfristig verteuern, weil Umwege und Prämien folgen.",
-    "grund": "Neuer Bereich «Seeschifffahrt-Sicherheit» (Lernrunde 2026-11-28, Schritt 5), unabhängig von NGA ASAM. Ausgabedatum ist am selben Tag öffentlich. Wenige Ereignisse und erst ab 2005, daher Priorität tief. Test 2026-11-28 aus dieser Umgebung: HTTP 403; Sperre nicht umgehen, Abruf allenfalls über die Action. | Test 2026-11-28T12:25Z: www.maritime.dot.gov/msci-advisories weiterhin HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), naechster Lauf erneut, allenfalls Abruf ueber die Action. | Erneut 2026-11-29T16:10Z: www.maritime.dot.gov weiterhin HTTP 403 (Access Denied); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T16:10Z: www.maritime.dot.gov weiterhin HTTP 403 (Access Denied); nicht umgangen, nächster Lauf erneut.",
+    "grund": "Neuer Bereich «Seeschifffahrt-Sicherheit» (Lernrunde 2026-11-28, Schritt 5), unabhängig von NGA ASAM. Ausgabedatum ist am selben Tag öffentlich. Wenige Ereignisse und erst ab 2005, daher Priorität tief. Test 2026-11-28 aus dieser Umgebung: HTTP 403; Sperre nicht umgehen, Abruf allenfalls über die Action. | Test 2026-11-28T12:25Z: www.maritime.dot.gov/msci-advisories weiterhin HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), naechster Lauf erneut, allenfalls Abruf ueber die Action. | Erneut 2026-11-29T16:10Z: www.maritime.dot.gov weiterhin HTTP 403 (Access Denied); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T16:10Z: www.maritime.dot.gov weiterhin HTTP 403 (Access Denied); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-01T20:10Z: HTTP 403 Access Denied; nicht umgangen, naechster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-28T10:00:00Z",
-    "geprueft_utc": "2026-11-30T16:10Z"
+    "geprueft_utc": "2026-12-01T20:10Z"
   },
   {
     "id": "fi_blankning_schweden",
@@ -8991,10 +8991,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Häufung veröffentlichter Aufsichtsmassnahmen gegen Banken, Versicherer und Emittenten in Deutschland zeigt Aufsichtsdruck auf Finanzwerte (XLF, EWG) gegenüber dem Weltindex in den Folgetagen.",
-    "grund": "Eigene Recherche Lauf 2026-11-29T16:10Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action oder gesperrt). Test 2026-11-29T16:10Z: Suchformular liefert HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), nächster Lauf erneut. Historie und Veröffentlichungsdatum noch zu prüfen. | Erneut 2026-11-30T16:10Z: Suchformular weiterhin HTTP 403 (nginx); nicht umgangen, nächster Lauf erneut.",
+    "grund": "Eigene Recherche Lauf 2026-11-29T16:10Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action oder gesperrt). Test 2026-11-29T16:10Z: Suchformular liefert HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), nächster Lauf erneut. Historie und Veröffentlichungsdatum noch zu prüfen. | Erneut 2026-11-30T16:10Z: Suchformular weiterhin HTTP 403 (nginx); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-01T20:10Z: HTTP 404 (MassnahmenInfo); nicht umgangen, naechster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-29T16:10Z",
-    "geprueft_utc": "2026-11-30T16:10Z"
+    "geprueft_utc": "2026-12-01T20:10Z"
   },
   {
     "id": "cisa_ics_advisories",
@@ -9019,10 +9019,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Dichte der Ad-hoc-Meldungen taiwanischer Emittenten (stark Halbleiter) als Informationsfluss für Taiwan und Technologie (EWT, XLK) gegenüber dem Weltindex.",
-    "grund": "Eigene Recherche Lauf 2026-11-29T20:08Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action). mops.twse.com.tw und mopsov.twse.com.tw (auch robots.txt) liefern von dieser Umgebung nur die Sperrseite «FOR SECURITY REASONS, THIS PAGE cannot be displayed» (HTTP 200/307); Sperre nicht umgangen, nächster Lauf frühestens nach 24 h erneut. | Erneut 2026-11-30T20:10Z: mopsov.twse.com.tw und robots.txt weiterhin Sperrseite «FOR SECURITY REASONS» (HTTP 200); nicht umgangen, nächster Lauf frühestens nach 24 h.",
+    "grund": "Eigene Recherche Lauf 2026-11-29T20:08Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action). mops.twse.com.tw und mopsov.twse.com.tw (auch robots.txt) liefern von dieser Umgebung nur die Sperrseite «FOR SECURITY REASONS, THIS PAGE cannot be displayed» (HTTP 200/307); Sperre nicht umgangen, nächster Lauf frühestens nach 24 h erneut. | Erneut 2026-11-30T20:10Z: mopsov.twse.com.tw und robots.txt weiterhin Sperrseite «FOR SECURITY REASONS» (HTTP 200); nicht umgangen, nächster Lauf frühestens nach 24 h. | Erneut 2026-12-01T20:10Z: robots.txt weiterhin JavaScript-Sperrseite; nicht umgangen, naechster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-29T20:08Z",
-    "geprueft_utc": "2026-11-30T20:10Z"
+    "geprueft_utc": "2026-12-01T20:10Z"
   },
   {
     "id": "finra_otc_daily_list",
@@ -9309,5 +9309,58 @@
     "reihen": [],
     "aufgenommen_utc": "2026-12-01T09:55Z",
     "geprueft_utc": "2026-12-01T12:20Z"
+  },
+  {
+    "id": "wikidata_flugunfaelle",
+    "name": "Flugunfälle je Tag (Wikidata)",
+    "url": "https://query.wikidata.org/sparql",
+    "domain": "query.wikidata.org",
+    "bereich": "Firmenereignisse",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "Grosse Flugzeugabstürze drücken laut Kaplanski/Levy (2010, JFE) über Stimmung den Gesamtmarkt für 1-2 Tage und treffen Fluggesellschaften und Flugzeugbauer (XLI, Boeing/Airbus) direkt; die Reihe kann damit kurzfristig Industrie gegenüber Weltindex erklären.",
+    "grund": "Eigene Recherche Lauf 2026-12-01T20:05Z (Zusatz 6 Punkt 5: Flugzeugunfälle). Ersatz für aviation_safety_network_unfaelle (403). Wikidata CC0, SPARQL-Endpunkt ohne Login/Schlüssel, ein Abruf ~2 s. K1 Tageszählung (0 an Tagen ohne Eintrag), K2 ab 1920 (Langzeit-Familie, vor 1990), K5 laufend (letzter Unfall 2026-11-17), K6 neu, K7 je ~85 kB. K4: Liste wird nachträglich ergänzt (revidiert=true), v.a. kleine Unfälle; darum zusätzlich anzahl_ab_50_tote (sofort weltweit Nachricht). Datum = Unfalltag (= Tag der Bekanntgabe bei grossen Abstürzen), nicht rückdatiert. Gleiche Folgewerte 86% bzw. 98% erwartet für seltene Ereignisse. Nur 15 Tage mit 50+ Toten seit 2015 – Reihe vor allem für Langzeit-Familie nützlich. Hinweis: WDQS drosselt zeitweise (429, 1 Anfrage/Minute während Störung); Skript wiederholt bei 403/429 nicht.",
+    "reihen": [
+      "anzahl_alle",
+      "anzahl_ab_50_tote"
+    ],
+    "aufgenommen_utc": "2026-12-01T20:06Z",
+    "geprueft_utc": "2026-12-01T20:06Z",
+    "pruefung": {
+      "anzahl_alle": {
+        "zeilen": 38801,
+        "erste": "1920-09-07",
+        "letzte": "2026-11-30",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.857,
+        "min": 0,
+        "max": 4,
+        "tage_mit_ereignis": 3055
+      },
+      "anzahl_ab_50_tote": {
+        "zeilen": 37601,
+        "erste": "1923-12-21",
+        "letzte": "2026-11-30",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.976,
+        "min": 0,
+        "max": 3,
+        "tage_mit_ereignis": 456
+      }
+    }
+  },
+  {
+    "id": "wikidata_streiks",
+    "name": "Streiks je Tag (Wikidata Q49776, Beginn P580)",
+    "url": "https://query.wikidata.org/sparql",
+    "domain": "query.wikidata.org",
+    "bereich": "Firmenereignisse",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Streikbeginne in Industrie, Verkehr und Häfen stören Produktion und Lieferketten und können Industrie- und Konsumsektoren (XLI, XLY) bzw. einzelne Länder gegenüber dem Weltindex für einige Tage belasten.",
+    "grund": "Eigene Recherche Lauf 2026-12-01T20:07Z (Zusatz 6 Punkt 5, Ersatz für bls_arbeitskampf_streiks 403). Erster Test: WDQS HTTP 429 (Drosselung 1/min wegen Störung); nicht umgangen, nächster Lauf erneut. Daneben getestet: Q3839081 industrial disaster 16466 tagesgenaue Einträge, aber sehr heterogen (Brände, Explosionen aller Art) – vorerst nicht aufgenommen; Q1056901 mining accident nur 2 Einträge (abgelehnt als Idee, nicht katalogisiert).",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-01T20:07Z",
+    "geprueft_utc": "2026-12-01T20:07Z"
   }
 ]

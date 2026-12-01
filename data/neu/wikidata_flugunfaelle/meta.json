@@ -1,0 +1,22 @@
+{
+  "anzahl_alle": {
+    "einheit": "Anzahl Unfaelle",
+    "beschreibung": "Flugunfaelle je Tag (Wikidata Q744913 inkl. Unterklassen, Datum P585 tagesgenau), 0 an Tagen ohne Eintrag",
+    "quelle_url": "https://query.wikidata.org/sparql",
+    "verdichtung": "Summe je Kalendertag (Unfalldatum)",
+    "verfuegbar_nach_tagen": 2,
+    "publikation": "verzoegert: Wikidata wird von Freiwilligen gepflegt; grosse Abstuerze sind am selben Tag in den Nachrichten und meist binnen 1-2 Tagen erfasst, kleinere Unfaelle werden teils Jahre spaeter nachgetragen (Bearbeitungshistorie Wikidata).",
+    "revidiert": true,
+    "status": "aktiv"
+  },
+  "anzahl_ab_50_tote": {
+    "einheit": "Anzahl Unfaelle",
+    "beschreibung": "Flugunfaelle mit mindestens 50 Todesopfern (P1120) je Tag, 0 an Tagen ohne Eintrag",
+    "quelle_url": "https://query.wikidata.org/sparql",
+    "verdichtung": "Summe je Kalendertag (Unfalldatum)",
+    "verfuegbar_nach_tagen": 1,
+    "publikation": "taeglich: Abstuerze mit 50+ Toten sind am Unfalltag weltweit Nachricht (Kaplanski/Levy 2010 nutzen das Unfalldatum als Ereignistag); Wikidata-Eintrag meist binnen 1 Tag.",
+    "revidiert": true,
+    "status": "aktiv"
+  }
+}
