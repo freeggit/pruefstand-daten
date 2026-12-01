@@ -9235,5 +9235,47 @@
     "aufgenommen_utc": "2026-12-01T00:15Z",
     "geprueft_utc": "2026-12-01T00:15Z",
     "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "fsma_leerverkaeufe_belgien",
+    "name": "FSMA Belgien: Netto-Leerverkaufspositionen (Historie)",
+    "url": "https://www.fsma.be/en/de-shortselling-history?page&_format=csv",
+    "domain": "www.fsma.be",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "grund": "Eigene Recherche Lauf 2026-12-01T04:10Z (Zusatz 6 Punkt 5; offene Kandidaten EDGAR über die Action oder gesperrt). CSV-Export ohne Login HTTP 200 (robots.txt erlaubt, Crawl-delay 30), 1548 Meldungen, aktuell bis 2026-11-27. K2 verletzt: erste Positionsmeldung 2021-12-01 (Archiv nur rollierend ca. 5 Jahre: 2021 19, 2022 311, 2023 194, 2024 314, 2025 371, 2026 340). Keine Historie abgelegt.",
+    "mechanismus": "Häufung neuer Leerverkaufsmeldungen in belgischen Titeln (Solvay, UCB, AB InBev) könnte über 1-20 Tage Druck auf Belgien bzw. die betroffenen Sektoren (XLB, XLV, XLP) gegenüber dem Weltindex anzeigen.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-01T04:20Z",
+    "geprueft_utc": "2026-12-01T04:20Z",
+    "prioritaet": "normal"
+  },
+  {
+    "id": "cbi_leerverkaeufe_irland",
+    "name": "Central Bank of Ireland: Significant Net Short Positions",
+    "url": "https://centralbank.ie/regulation/industry-market-sectors/securities-markets/short-selling-regulation/public-net-short-positions",
+    "domain": "centralbank.ie",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "grund": "Eigene Recherche Lauf 2026-12-01T04:12Z. XLSX ohne Login HTTP 200, Blatt Historie 564 Meldungen, letzte Positionsmeldung 2026-11-26. K2 verletzt: erste Meldung 2020-01-23; zudem dünn (2025: 47, 2026: 27 Meldungen). Keine Historie abgelegt.",
+    "mechanismus": "Leerverkaufsaufbau in irischen Grosswerten (CRH, Kerry, Flutter, Ryanair) könnte kurzfristig Sektordruck (XLB, XLP, XLY) anzeigen.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-01T04:20Z",
+    "geprueft_utc": "2026-12-01T04:20Z",
+    "prioritaet": "normal"
+  },
+  {
+    "id": "dfsa_leerverkaeufe_daenemark",
+    "name": "Finanstilsynet Dänemark: veröffentlichte Netto-Leerverkaufspositionen",
+    "url": "https://www.dfsa.dk/financial-themes/capital-market/short-selling/published-net-short-positions",
+    "domain": "www.dfsa.dk",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "grund": "Eigene Recherche Lauf 2026-12-01T04:12Z. Listen als XLSX ohne Login (Positionen ab 2012-11-01), aber nur monatlich fortgeschrieben: neueste Datei 2026-10-ss-over-05-pct.xlsx (Stand Ende Oktober) am 2026-12-01 -> K5 verletzt (letzter Wert über 30 Tage alt), zudem Publikation verzögert. Laufende Einzelmeldungen nur im OAM-Register (oam.finanstilsynet.dk), nicht geprüft. Keine Historie abgelegt.",
+    "mechanismus": "Leerverkaufsaufbau in dänischen Grosswerten (Novo Nordisk, Maersk, Vestas) könnte über 1-20 Tage XLV, XLI bzw. Dänemark gegenüber dem Weltindex anzeigen.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-01T04:20Z",
+    "geprueft_utc": "2026-12-01T04:20Z",
+    "prioritaet": "normal"
   }
 ]
