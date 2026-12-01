@@ -9295,5 +9295,18 @@
     ],
     "aufgenommen_utc": "2026-12-01T08:35Z",
     "geprueft_utc": "2026-12-01T08:35Z"
+  },
+  {
+    "id": "bafu_rhein_basel_pegel",
+    "name": "BAFU Hydrologie: Pegel und Abfluss des Rheins bei Basel (Station 2289, Rheinhalle) je Tag",
+    "url": "https://www.hydrodaten.admin.ch/de/seen-und-fluesse/stationen-und-daten/2289 (aktuell); Historie: BAFU-Datenbezug Hydrologie bzw. opendata.swiss (Tageswerte Abfluss); Gegenprobe api.existenz.ch/apiv1/hydro (BAFU-Spiegel, aus dieser Umgebung unzuverlässig)",
+    "domain": "www.hydrodaten.admin.ch",
+    "bereich": "Binnenschifffahrt",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Niedrigwasser am Rhein verteuert und begrenzt den Schiffstransport von Chemie-Grundstoffen, Kohle und Heizöl für Deutschland und die Schweiz; das kann deutsche und Schweizer Industrie- und Chemiewerte (EWG, EWL, XLB) gegenüber dem Weltindex über 5 bis 20 Handelstage belasten.",
+    "grund": "Lernrunde 2026-12-01: neuer Bereich (Pflicht je Runde, Schritt 5), aus der Fachliteratur (L3): Ademmer, Jannsen, Mösle (IfW Kiel 2020), Niedrigwasser am Rhein senkt die deutsche Industrieproduktion messbar (2018: Chemie, Kokerei). Unabhängig von donau_pegel und usgs_mississippi (beide abgelehnt: keine freie Historie bzw. vorläufige Werte). Zu prüfen: (1) freie Tageshistorie vor 2016 ohne Login (BAFU liefert Historie teils nur auf Bestellung); (2) Revision: vorläufige Werte am aktuellen Rand (K4/K5 wie bei usgs_mississippi); (3) Ereignis = Unterschreiten einer festen, vorab gesetzten Pegelschwelle oder Tagesstand. Basel statt Kaub, weil Kaub (pegelonline) keine Historie liefert. Nicht nach Sicht auf Ergebnisse gewählt.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-01T09:55Z"
   }
 ]
