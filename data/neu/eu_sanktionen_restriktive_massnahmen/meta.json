@@ -1,0 +1,29 @@
+{
+  "akte_alle": {
+    "beschreibung": "Taegliche Anzahl EU-Rechtsakte zu restriktiven Massnahmen (Sanktionen: GASP-Beschluesse, Verordnungen, Durchfuehrungsakte inkl. Listennachtraege) im Amtsblatt, alle Regime. 0 = keiner.",
+    "einheit": "Anzahl Rechtsakte",
+    "publikation": "taeglich: das Amtsblatt der EU erscheint werktags online (EUR-Lex), der Akt ist am Veroeffentlichungstag oeffentlich; Datum = cdm:official-journal-act_date_publication bzw. Datum der Amtsblatt-Ausgabe",
+    "quelle_url": "https://publications.europa.eu/webapi/rdf/sparql",
+    "revidiert": false,
+    "verdichtung": "Zaehlung je Veroeffentlichungstag im Amtsblatt: Werke mit englischem Titel '(Council|Commission) [Implementing|Delegated] Regulation|Decision ... restrictive measures', ohne Berichtigungen und Vorschlaege",
+    "verfuegbar_nach_tagen": 0
+  },
+  "iran": {
+    "beschreibung": "Wie akte_alle, nur Akte mit Iran im Titel. 0 = keiner.",
+    "einheit": "Anzahl Rechtsakte",
+    "publikation": "taeglich: das Amtsblatt der EU erscheint werktags online (EUR-Lex), der Akt ist am Veroeffentlichungstag oeffentlich; Datum = cdm:official-journal-act_date_publication bzw. Datum der Amtsblatt-Ausgabe",
+    "quelle_url": "https://publications.europa.eu/webapi/rdf/sparql",
+    "revidiert": false,
+    "verdichtung": "Zaehlung je Veroeffentlichungstag im Amtsblatt: Werke mit englischem Titel '(Council|Commission) [Implementing|Delegated] Regulation|Decision ... restrictive measures', ohne Berichtigungen und Vorschlaege",
+    "verfuegbar_nach_tagen": 0
+  },
+  "russland_ukraine": {
+    "beschreibung": "Wie akte_alle, nur Akte mit Russland/Ukraine/Krim/Sewastopol im Titel. 0 = keiner.",
+    "einheit": "Anzahl Rechtsakte",
+    "publikation": "taeglich: das Amtsblatt der EU erscheint werktags online (EUR-Lex), der Akt ist am Veroeffentlichungstag oeffentlich; Datum = cdm:official-journal-act_date_publication bzw. Datum der Amtsblatt-Ausgabe",
+    "quelle_url": "https://publications.europa.eu/webapi/rdf/sparql",
+    "revidiert": false,
+    "verdichtung": "Zaehlung je Veroeffentlichungstag im Amtsblatt: Werke mit englischem Titel '(Council|Commission) [Implementing|Delegated] Regulation|Decision ... restrictive measures', ohne Berichtigungen und Vorschlaege",
+    "verfuegbar_nach_tagen": 0
+  }
+}
