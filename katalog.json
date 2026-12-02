@@ -8788,10 +8788,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Häufungen von Angriffen auf Tanker und Frachter an Engpässen (Hormus, Golf von Aden, Rotes Meer) erhöhen Fracht- und Versicherungsprämien und die Risikoprämie im Öl; das kann Energie (XLE, USO) gegenüber dem Weltindex in den Folgetagen stützen.",
-    "grund": "Neuer Bereich «Seeschifffahrt-Sicherheit» (Lernrunde 2026-11-28, Schritt 5). Öffentliche API ohne Login, Historie ab 1978 (Schwerpunkt Historie vor 1990). Publikationsfrist zu prüfen: Meldungen erscheinen oft Tage nach dem Vorfall, daher Veröffentlichungs- statt Vorfalldatum oder konservative Frist. Test 2026-11-28 aus dieser Umgebung: HTTP 503, nächster Lauf erneut. | Test 2026-11-28T12:25Z: msi.nga.mil/api/publications/asam liefert HTTP 503 mit Sperrseite (apology_objects) von dieser Umgebung; Sperre nicht umgangen (Befund), naechster Lauf erneut, allenfalls Abruf ueber die Action. | Erneut 2026-11-29T16:10Z: msi.nga.mil weiterhin HTTP 503 mit Sperrseite (apology_objects); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T16:10Z: msi.nga.mil weiterhin HTTP 503 mit Sperrseite; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-01T20:10Z: HTTP 503 Sperrseite; nicht umgangen, naechster Lauf erneut.",
+    "grund": "Neuer Bereich «Seeschifffahrt-Sicherheit» (Lernrunde 2026-11-28, Schritt 5). Öffentliche API ohne Login, Historie ab 1978 (Schwerpunkt Historie vor 1990). Publikationsfrist zu prüfen: Meldungen erscheinen oft Tage nach dem Vorfall, daher Veröffentlichungs- statt Vorfalldatum oder konservative Frist. Test 2026-11-28 aus dieser Umgebung: HTTP 503, nächster Lauf erneut. | Test 2026-11-28T12:25Z: msi.nga.mil/api/publications/asam liefert HTTP 503 mit Sperrseite (apology_objects) von dieser Umgebung; Sperre nicht umgangen (Befund), naechster Lauf erneut, allenfalls Abruf ueber die Action. | Erneut 2026-11-29T16:10Z: msi.nga.mil weiterhin HTTP 503 mit Sperrseite (apology_objects); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T16:10Z: msi.nga.mil weiterhin HTTP 503 mit Sperrseite; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-01T20:10Z: HTTP 503 Sperrseite; nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-02T20:15Z: keine Verbindung (curl Code 000); nicht umgangen, naechster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-28T10:00:00Z",
-    "geprueft_utc": "2026-12-01T20:10Z"
+    "geprueft_utc": "2026-12-02T20:15Z"
   },
   {
     "id": "marad_msci_warnungen",
@@ -8802,10 +8802,10 @@
     "status": "fehler",
     "prioritaet": "tief",
     "mechanismus": "Eine neue Warnung der US-Seefahrtsbehörde für ein Seegebiet ist ein amtliches Risikosignal mit Tagesdatum; es kann Öl (USO) und Energie (XLE) gegenüber dem Weltindex kurzfristig verteuern, weil Umwege und Prämien folgen.",
-    "grund": "Neuer Bereich «Seeschifffahrt-Sicherheit» (Lernrunde 2026-11-28, Schritt 5), unabhängig von NGA ASAM. Ausgabedatum ist am selben Tag öffentlich. Wenige Ereignisse und erst ab 2005, daher Priorität tief. Test 2026-11-28 aus dieser Umgebung: HTTP 403; Sperre nicht umgehen, Abruf allenfalls über die Action. | Test 2026-11-28T12:25Z: www.maritime.dot.gov/msci-advisories weiterhin HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), naechster Lauf erneut, allenfalls Abruf ueber die Action. | Erneut 2026-11-29T16:10Z: www.maritime.dot.gov weiterhin HTTP 403 (Access Denied); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T16:10Z: www.maritime.dot.gov weiterhin HTTP 403 (Access Denied); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-01T20:10Z: HTTP 403 Access Denied; nicht umgangen, naechster Lauf erneut.",
+    "grund": "Neuer Bereich «Seeschifffahrt-Sicherheit» (Lernrunde 2026-11-28, Schritt 5), unabhängig von NGA ASAM. Ausgabedatum ist am selben Tag öffentlich. Wenige Ereignisse und erst ab 2005, daher Priorität tief. Test 2026-11-28 aus dieser Umgebung: HTTP 403; Sperre nicht umgehen, Abruf allenfalls über die Action. | Test 2026-11-28T12:25Z: www.maritime.dot.gov/msci-advisories weiterhin HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), naechster Lauf erneut, allenfalls Abruf ueber die Action. | Erneut 2026-11-29T16:10Z: www.maritime.dot.gov weiterhin HTTP 403 (Access Denied); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T16:10Z: www.maritime.dot.gov weiterhin HTTP 403 (Access Denied); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-01T20:10Z: HTTP 403 Access Denied; nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-02T20:15Z: HTTP 403 Access Denied; nicht umgangen, naechster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-28T10:00:00Z",
-    "geprueft_utc": "2026-12-01T20:10Z"
+    "geprueft_utc": "2026-12-02T20:15Z"
   },
   {
     "id": "fi_blankning_schweden",
@@ -8991,10 +8991,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Häufung veröffentlichter Aufsichtsmassnahmen gegen Banken, Versicherer und Emittenten in Deutschland zeigt Aufsichtsdruck auf Finanzwerte (XLF, EWG) gegenüber dem Weltindex in den Folgetagen.",
-    "grund": "Eigene Recherche Lauf 2026-11-29T16:10Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action oder gesperrt). Test 2026-11-29T16:10Z: Suchformular liefert HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), nächster Lauf erneut. Historie und Veröffentlichungsdatum noch zu prüfen. | Erneut 2026-11-30T16:10Z: Suchformular weiterhin HTTP 403 (nginx); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-01T20:10Z: HTTP 404 (MassnahmenInfo); nicht umgangen, naechster Lauf erneut.",
+    "grund": "Eigene Recherche Lauf 2026-11-29T16:10Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action oder gesperrt). Test 2026-11-29T16:10Z: Suchformular liefert HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), nächster Lauf erneut. Historie und Veröffentlichungsdatum noch zu prüfen. | Erneut 2026-11-30T16:10Z: Suchformular weiterhin HTTP 403 (nginx); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-01T20:10Z: HTTP 404 (MassnahmenInfo); nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-02T20:15Z: keine Verbindung (curl Code 000); nicht umgangen, naechster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-29T16:10Z",
-    "geprueft_utc": "2026-12-01T20:10Z"
+    "geprueft_utc": "2026-12-02T20:15Z"
   },
   {
     "id": "cisa_ics_advisories",
@@ -9019,10 +9019,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Dichte der Ad-hoc-Meldungen taiwanischer Emittenten (stark Halbleiter) als Informationsfluss für Taiwan und Technologie (EWT, XLK) gegenüber dem Weltindex.",
-    "grund": "Eigene Recherche Lauf 2026-11-29T20:08Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action). mops.twse.com.tw und mopsov.twse.com.tw (auch robots.txt) liefern von dieser Umgebung nur die Sperrseite «FOR SECURITY REASONS, THIS PAGE cannot be displayed» (HTTP 200/307); Sperre nicht umgangen, nächster Lauf frühestens nach 24 h erneut. | Erneut 2026-11-30T20:10Z: mopsov.twse.com.tw und robots.txt weiterhin Sperrseite «FOR SECURITY REASONS» (HTTP 200); nicht umgangen, nächster Lauf frühestens nach 24 h. | Erneut 2026-12-01T20:10Z: robots.txt weiterhin JavaScript-Sperrseite; nicht umgangen, naechster Lauf erneut.",
+    "grund": "Eigene Recherche Lauf 2026-11-29T20:08Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action). mops.twse.com.tw und mopsov.twse.com.tw (auch robots.txt) liefern von dieser Umgebung nur die Sperrseite «FOR SECURITY REASONS, THIS PAGE cannot be displayed» (HTTP 200/307); Sperre nicht umgangen, nächster Lauf frühestens nach 24 h erneut. | Erneut 2026-11-30T20:10Z: mopsov.twse.com.tw und robots.txt weiterhin Sperrseite «FOR SECURITY REASONS» (HTTP 200); nicht umgangen, nächster Lauf frühestens nach 24 h. | Erneut 2026-12-01T20:10Z: robots.txt weiterhin JavaScript-Sperrseite; nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-02T20:15Z: robots.txt HTTP 307 JavaScript-Sperrseite; nicht umgangen, naechster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-29T20:08Z",
-    "geprueft_utc": "2026-12-01T20:10Z"
+    "geprueft_utc": "2026-12-02T20:15Z"
   },
   {
     "id": "finra_otc_daily_list",
@@ -9482,5 +9482,19 @@
         "max": 126246.0
       }
     }
+  },
+  {
+    "id": "fcc_geraetezulassungen",
+    "name": "FCC Equipment Authorization (EAS) – Zulassungen/Registrierungen je Tag",
+    "url": "https://opendata.fcc.gov/d/3b3k-34jp",
+    "domain": "opendata.fcc.gov",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "mechanismus": "Neue Funkgeräte-Zulassungen (FCC ID) als Frühindikator für Produkteinführungen der Technik- und Kommunikationsbranche (XLK, XLC) gegenüber dem Weltindex.",
+    "grund": "Eigene Recherche Lauf 2026-12-02T20:15Z (Zusatz 6 Punkt 5; offene Kandidaten nur EDGAR über die Action, fehler-Kandidaten erneut gesperrt). Offener Datensatz 3b3k-34jp (Socrata, ohne Schlüssel) enthält nur Grantee-Registrierungen (Firmen, Feld date_received), keine Produktzulassungen; letzte Aktualisierung 2021-03-22 -> K5 verletzt, Mechanismus auf Produktebene nicht abbildbar. Produktzulassungen nur über die Suchmaske apps.fcc.gov/oetcf/eas (kein offener Massendownload). Keine Ablage.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-02T20:20Z",
+    "geprueft_utc": "2026-12-02T20:20Z",
+    "prioritaet": "normal"
   }
 ]
