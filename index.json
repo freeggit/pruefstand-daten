@@ -1,5 +1,5 @@
 {
- "kumuliert": 876954,
+ "kumuliert": 890634,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -362,6 +362,11 @@
   "neu_amf_bdif_offres_publiques_dokumente_d5",
   "neu_amf_bdif_offres_publiques_dokumente_stand",
   "neu_amf_bdif_offres_publiques_dokumente_z252",
+  "neu_amf_bdif_schwellenmeldungen_schwellenmeldungen_d1",
+  "neu_amf_bdif_schwellenmeldungen_schwellenmeldungen_d20",
+  "neu_amf_bdif_schwellenmeldungen_schwellenmeldungen_d5",
+  "neu_amf_bdif_schwellenmeldungen_schwellenmeldungen_stand",
+  "neu_amf_bdif_schwellenmeldungen_schwellenmeldungen_z252",
   "neu_asic_medienmitteilungen_anzahl_durchsetzung_d1",
   "neu_asic_medienmitteilungen_anzahl_durchsetzung_d20",
   "neu_asic_medienmitteilungen_anzahl_durchsetzung_d5",
@@ -602,6 +607,21 @@
   "neu_eu_handelsschutz_antidumping_massnahmen_d5",
   "neu_eu_handelsschutz_antidumping_massnahmen_stand",
   "neu_eu_handelsschutz_antidumping_massnahmen_z252",
+  "neu_eu_sanktionen_restriktive_massnahmen_akte_alle_d1",
+  "neu_eu_sanktionen_restriktive_massnahmen_akte_alle_d20",
+  "neu_eu_sanktionen_restriktive_massnahmen_akte_alle_d5",
+  "neu_eu_sanktionen_restriktive_massnahmen_akte_alle_stand",
+  "neu_eu_sanktionen_restriktive_massnahmen_akte_alle_z252",
+  "neu_eu_sanktionen_restriktive_massnahmen_iran_d1",
+  "neu_eu_sanktionen_restriktive_massnahmen_iran_d20",
+  "neu_eu_sanktionen_restriktive_massnahmen_iran_d5",
+  "neu_eu_sanktionen_restriktive_massnahmen_iran_stand",
+  "neu_eu_sanktionen_restriktive_massnahmen_iran_z252",
+  "neu_eu_sanktionen_restriktive_massnahmen_russland_ukraine_d1",
+  "neu_eu_sanktionen_restriktive_massnahmen_russland_ukraine_d20",
+  "neu_eu_sanktionen_restriktive_massnahmen_russland_ukraine_d5",
+  "neu_eu_sanktionen_restriktive_massnahmen_russland_ukraine_stand",
+  "neu_eu_sanktionen_restriktive_massnahmen_russland_ukraine_z252",
   "neu_eu_wettbewerbsentscheide_fusionskontrolle_d1",
   "neu_eu_wettbewerbsentscheide_fusionskontrolle_d20",
   "neu_eu_wettbewerbsentscheide_fusionskontrolle_d5",
@@ -874,6 +894,16 @@
   "neu_fi_blankning_schweden_neue_positionen_d5",
   "neu_fi_blankning_schweden_neue_positionen_stand",
   "neu_fi_blankning_schweden_neue_positionen_z252",
+  "neu_finfsa_shortselling_finnland_meldungen_d1",
+  "neu_finfsa_shortselling_finnland_meldungen_d20",
+  "neu_finfsa_shortselling_finnland_meldungen_d5",
+  "neu_finfsa_shortselling_finnland_meldungen_stand",
+  "neu_finfsa_shortselling_finnland_meldungen_z252",
+  "neu_finfsa_shortselling_finnland_neue_positionen_d1",
+  "neu_finfsa_shortselling_finnland_neue_positionen_d20",
+  "neu_finfsa_shortselling_finnland_neue_positionen_d5",
+  "neu_finfsa_shortselling_finnland_neue_positionen_stand",
+  "neu_finfsa_shortselling_finnland_neue_positionen_z252",
   "neu_fomc_dissens_historie_gegenstimmen_d1",
   "neu_fomc_dissens_historie_gegenstimmen_d20",
   "neu_fomc_dissens_historie_gegenstimmen_d5",
@@ -1281,6 +1311,11 @@
   "neu_rrc_texas_bohrgenehmigungen_genehmigungen_neubohrung_stand",
   "neu_rrc_texas_bohrgenehmigungen_genehmigungen_neubohrung_z252",
   "neu_sec_13f_einreichungsfristen_frist_stand",
+  "neu_six_offenlegung_beteiligungen_meldungen_d1",
+  "neu_six_offenlegung_beteiligungen_meldungen_d20",
+  "neu_six_offenlegung_beteiligungen_meldungen_d5",
+  "neu_six_offenlegung_beteiligungen_meldungen_stand",
+  "neu_six_offenlegung_beteiligungen_meldungen_z252",
   "neu_snb_saron_saron_d1",
   "neu_snb_saron_saron_d20",
   "neu_snb_saron_saron_d5",
@@ -1414,6 +1449,16 @@
   "neu_voteview_gesetzesabstimmungen_abstimmungen_d5",
   "neu_voteview_gesetzesabstimmungen_abstimmungen_stand",
   "neu_voteview_gesetzesabstimmungen_abstimmungen_z252",
+  "neu_wikidata_flugunfaelle_anzahl_ab_50_tote_d1",
+  "neu_wikidata_flugunfaelle_anzahl_ab_50_tote_d20",
+  "neu_wikidata_flugunfaelle_anzahl_ab_50_tote_d5",
+  "neu_wikidata_flugunfaelle_anzahl_ab_50_tote_stand",
+  "neu_wikidata_flugunfaelle_anzahl_ab_50_tote_z252",
+  "neu_wikidata_flugunfaelle_anzahl_alle_d1",
+  "neu_wikidata_flugunfaelle_anzahl_alle_d20",
+  "neu_wikidata_flugunfaelle_anzahl_alle_d5",
+  "neu_wikidata_flugunfaelle_anzahl_alle_stand",
+  "neu_wikidata_flugunfaelle_anzahl_alle_z252",
   "neu_wikipedia_weitere_duerre_d1",
   "neu_wikipedia_weitere_duerre_d20",
   "neu_wikipedia_weitere_duerre_d5",
@@ -2453,9 +2498,15 @@
    "datei": "suche/S0084.json",
    "kandidaten": 538361,
    "in_db": false
+  },
+  {
+   "nr": 85,
+   "datei": "suche/S0085.json",
+   "kandidaten": 552041,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-11-30T20:53Z",
+ "letzter_suchlauf_utc": "2026-12-02T01:45Z",
  "pruefung_lernrunde_utc": "2026-12-01T09:45:00Z",
  "letzter_code_hash": "e3d001cba81fbfbd",
  "methode": "M4",
@@ -3033,11 +3084,19 @@
    "ergebnis_hash": "8d9079c16bd42c87",
    "gesamt": "teilweise",
    "importierbar": false
+  },
+  {
+   "datei": "suche/laeufe/L20261201T231854Z.json",
+   "lauf_id": "L20261201T231854Z",
+   "s_dokument": "suche/S0085.json",
+   "ergebnis_hash": "803bed4fd4dcae59",
+   "gesamt": "vollständig",
+   "importierbar": true
   }
  ],
- "letzter_lauf_utc": "2026-11-30T20:53Z",
- "letztes_vollarchiv": "suche/S0084_alle.csv.gz",
- "letzter_ergebnis_hash": "8d9079c16bd42c87",
+ "letzter_lauf_utc": "2026-12-02T01:45Z",
+ "letztes_vollarchiv": "suche/S0085_alle.csv.gz",
+ "letzter_ergebnis_hash": "803bed4fd4dcae59",
  "konflikte": [
   {
    "wo": "index",
@@ -5272,10 +5331,10 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 432,
-  "neu_in_diesem_lauf": 5
+  "grundreihen_n": 441,
+  "neu_in_diesem_lauf": 9
  },
- "letztes_vollarchiv_ergebnis_hash": "8d9079c16bd42c87",
+ "letztes_vollarchiv_ergebnis_hash": "803bed4fd4dcae59",
  "pruefungen_bestanden": {
   "pruef_hash": "f3557dd6a676a619",
   "lauf_id": "L20261130T163814Z",
@@ -5293,7 +5352,7 @@
   },
   "ausnahmen_abgedeckt": []
  },
- "letzter_eingabe_hash": "a3063396dc6d1c66",
- "letzter_gueltiger_lauf": "L20261129T135227Z",
- "letzter_entscheidung_hash": "065d188b0fdea78f"
+ "letzter_eingabe_hash": "8721cb74b0617b5d",
+ "letzter_gueltiger_lauf": "L20261201T231854Z",
+ "letzter_entscheidung_hash": "d05f6f996f7d7558"
 }
