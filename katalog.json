@@ -9421,5 +9421,19 @@
     "reihen": [],
     "aufgenommen_utc": "2026-12-02T04:25Z",
     "geprueft_utc": "2026-12-02T04:25Z"
+  },
+  {
+    "id": "sec_8k_dividendenmeldungen_dichte",
+    "name": "SEC EDGAR Volltextsuche: 8-K mit Dividendenbeschluss (Item 8.01/Ex. 99, «declared … dividend») je Tag, getrennt Erhöhung/Senkung",
+    "url": "https://efts.sec.gov/LATEST/search-index?q=%22declared%20a%20quarterly%20dividend%22&forms=8-K&dateRange=custom&startdt={von}&enddt={bis} (Zählung je Tag; Volltext ab 2001; Varianten «increase»/«reduce» für Erhöhung/Senkung)",
+    "domain": "efts.sec.gov",
+    "bereich": "Cashflow-Nachrichten",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Dividendenbeschlüsse sind tägliche Cashflow-Nachrichten; gebündelte Erhöhungen oder Senkungen zeigen die Ertragslage früher als Quartalszahlen und treffen ausschüttungsstarke Sektoren (XLU, XLP, XLF, XLE) stärker als den Weltindex.",
+    "grund": "Neuer Bereich (Lernrunde 2026-12-02). Literatur: Pettenuzzo, Sabbatucci und Timmermann (2020, Journal of Finance), tägliche Cashflow-Reihe aus Dividendenmeldungen; Asquith und Mullins (1983) zur Ankündigungsrendite. Veröffentlichter Effekt, evtl. abgeschwächt (L3). Unabhängig von den gesperrten Nasdaq-Dividendenkalendern (fehler/abgelehnt). Nur über die SEC-Action auf main (Zusatz 6).",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-02T10:30Z",
+    "geprueft_utc": "2026-12-02T10:30Z"
   }
 ]

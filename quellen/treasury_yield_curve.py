@@ -12,7 +12,15 @@ from datetime import date
 ID = "treasury_yield_curve"
 UA = "pruefstand-daten/1.2 (public research mirror; github.com/freeggit/pruefstand-daten)"
 OUT_DIR = os.path.join(os.path.dirname(__file__), "..", "data", "neu", ID)
-BASE = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/%d/all"
+# Seit Ende Nov. 2026 liefert home.treasury.gov den alten CSV-Pfad nicht mehr (404,
+# Website-Umbau). Gleiche Werte (H.15/CMT aus der Treasury-Par-Kurve) ueber FRED.
+BASE = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=%s"
+TENOR_TO_FRED = {
+    "1 Mo": "DGS1MO", "3 Mo": "DGS3MO", "6 Mo": "DGS6MO", "1 Yr": "DGS1",
+    "2 Yr": "DGS2", "3 Yr": "DGS3", "5 Yr": "DGS5", "7 Yr": "DGS7",
+    "10 Yr": "DGS10", "20 Yr": "DGS20", "30 Yr": "DGS30",
+}
+QUELLE_URL = "https://fred.stlouisfed.org/series/DGS1MO (Treasury Par Yield Curve via FRED/H.15)"
 
 # "10 Yr" wird als eigene Reihe ausgeschlossen (Dublette zu FRED DGS10, bereits im
 # Indikatorraum U2), bleibt aber intern fuer die Berechnung von "niveau"/"steilheit" erhalten.
@@ -33,15 +41,12 @@ NIVEAU_TENOR = "10 Yr"
 STEIL_KURZ_TENOR = "2 Yr"
 
 
-def fetch_year(year, attempts=3):
-    url = BASE % year + (
-        "?type=daily_treasury_yield_curve&field_tdr_date_value=%d&page&_format=csv" % year
-    )
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+def fetch_tenor(fred_id, attempts=3):
+    req = urllib.request.Request(BASE % fred_id, headers={"User-Agent": UA})
     last_exc = None
     for attempt in range(attempts):
         try:
-            with urllib.request.urlopen(req, timeout=30) as resp:
+            with urllib.request.urlopen(req, timeout=60) as resp:
                 text = resp.read().decode("utf-8-sig")
             break
         except Exception as exc:
@@ -49,48 +54,43 @@ def fetch_year(year, attempts=3):
             if attempt < attempts - 1:
                 time.sleep(2 * (attempt + 1))
     else:
-        raise RuntimeError("Jahr %d nach %d Versuchen fehlgeschlagen: %s" % (year, attempts, last_exc))
+        raise RuntimeError("%s nach %d Versuchen fehlgeschlagen: %s" % (fred_id, attempts, last_exc))
     rows = list(csv.reader(io.StringIO(text)))
-    if not rows:
-        return {}
-    header = [h.strip().strip('"') for h in rows[0]]
-    by_tenor = {h: {} for h in header[1:]}
+    out = {}
     for r in rows[1:]:
-        if not r or not r[0]:
+        if len(r) < 2 or not r[0]:
             continue
-        m, d, y = r[0].split("/")
-        iso = "%04d-%02d-%02d" % (int(y), int(m), int(d))
-        for i, tenor in enumerate(header[1:], start=1):
-            if i < len(r) and r[i].strip() != "":
-                by_tenor[tenor][iso] = float(r[i])
-    return by_tenor
+        v = r[1].strip()
+        if v in ("", "."):
+            continue
+        if r[0] < "1990-01-01":
+            continue
+        if fred_id == "DGS30" and "2002-02-19" <= r[0] <= "2006-02-08":
+            # Treasury publizierte die 30J-Rendite in dieser Zeit nicht;
+            # FRED-Werte dort nicht uebernehmen (wie bisherige Treasury-Quelle).
+            continue
+        out[r[0]] = float(v)
+    if not out:
+        raise RuntimeError("%s: keine Werte" % fred_id)
+    return out
 
 
 def fetch_all():
     combined = {}
-    this_year = date.today().year
-    years = list(range(1990, this_year + 1))
-    with ThreadPoolExecutor(max_workers=12) as pool:
-        futures = {pool.submit(fetch_year, y): y for y in years}
-        failed = []
+    failed = []
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        futures = {pool.submit(fetch_tenor, f): t for t, f in TENOR_TO_FRED.items()}
         for fut in as_completed(futures):
-            year = futures[fut]
+            tenor = futures[fut]
             try:
-                by_tenor = fut.result()
+                combined[tenor] = fut.result()
             except Exception as exc:
-                failed.append((year, exc))
-                continue
-            for tenor, series in by_tenor.items():
-                # EXCLUDE_TENORS wird erst beim Schreiben einzelner Reihen
-                # angewendet; "10 Yr" bleibt hier fuer "niveau" erhalten.
-                combined.setdefault(tenor, {}).update(series)
+                failed.append((tenor, exc))
     if failed:
-        # Kein Teilergebnis schreiben: bestehende Dateien sollen bei Fehlern
-        # unveraendert stehen bleiben (siehe run_all.py), statt sie durch eine
-        # unvollstaendige Historie (z.B. fehlendes laufendes Jahr) zu ersetzen.
+        # Kein Teilergebnis schreiben: bestehende Dateien bleiben unveraendert.
         raise RuntimeError(
-            "Abruf unvollstaendig, %d Jahr(e) fehlgeschlagen: %s"
-            % (len(failed), ", ".join("%d (%s)" % (y, e) for y, e in failed))
+            "Abruf unvollstaendig, %d Laufzeit(en) fehlgeschlagen: %s"
+            % (len(failed), ", ".join("%s (%s)" % (t, e) for t, e in failed))
         )
     return combined
 
@@ -136,9 +136,9 @@ def main():
         meta[reihe_id] = {
             "einheit": "Prozent p.a.",
             "beschreibung": "US-Treasury Par-Zinsstrukturkurve, Laufzeit %s (CMT, taeglicher Schlusswert)" % tenor,
-            "quelle_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv",
+            "quelle_url": QUELLE_URL,
             "verdichtung": "keine (bereits taeglicher Einzelwert)",
-            "publikation": 'taeglich (Daily Treasury Par Yield Curve Rates, Veroeffentlichung am selben Geschaeftstagabend)',
+            "publikation": 'taeglich (Daily Treasury Par Yield Curve Rates, Veroeffentlichung am selben Geschaeftstagabend; Abruf ueber FRED am Folgetag)',
             "verfuegbar_nach_tagen": 1,
             "revidiert": False,
             "status": "ruhend",
@@ -166,9 +166,9 @@ def main():
         meta[reihe_id] = {
             "einheit": "Prozent p.a." if reihe_id != "steilheit" else "Prozentpunkte",
             "beschreibung": beschr,
-            "quelle_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv",
+            "quelle_url": QUELLE_URL,
             "verdichtung": "keine (Differenz zweier taeglicher Einzelwerte)" if reihe_id == "steilheit" else "keine (bereits taeglicher Einzelwert)",
-            "publikation": 'taeglich (Daily Treasury Par Yield Curve Rates, Veroeffentlichung am selben Geschaeftstagabend)',
+            "publikation": 'taeglich (Daily Treasury Par Yield Curve Rates, Veroeffentlichung am selben Geschaeftstagabend; Abruf ueber FRED am Folgetag)',
             "verfuegbar_nach_tagen": 1,
             "revidiert": False,
             "status": status,
