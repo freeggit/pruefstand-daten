@@ -1,0 +1,29 @@
+{
+  "abcp_aa_usd": {
+    "beschreibung": "Neu ausgegebenes Commercial Paper, AA forderungsbesicherte Papiere (ABCP), Nennwert aller Emissionen des Tages (Summe der sechs Laufzeitklassen 1-4, 5-9, 10-20, 21-40, 41-80, >80 Tage; Fed-Commercial-Paper-Release, Volumenstatistik aus DTC-Abwicklungsdaten).",
+    "einheit": "Mio. USD je Tag",
+    "publikation": "taeglich (Fed Commercial Paper Release, werktags am naechsten Geschaeftstag um ca. 13 Uhr ET veroeffentlicht; Beleg: federalreserve.gov/releases/cp/about.htm)",
+    "quelle_url": "https://www.federalreserve.gov/datadownload/Output.aspx?rel=CP&filetype=zip",
+    "revidiert": false,
+    "verdichtung": "Summe der sechs Laufzeitklassen desselben Tages; Tage mit fehlender Klasse (Status ND) ausgelassen",
+    "verfuegbar_nach_tagen": 1
+  },
+  "fin_aa_usd": {
+    "beschreibung": "Neu ausgegebenes Commercial Paper, AA-Finanzemittenten (Banken, Finanzgesellschaften), Nennwert aller Emissionen des Tages (Summe der sechs Laufzeitklassen 1-4, 5-9, 10-20, 21-40, 41-80, >80 Tage; Fed-Commercial-Paper-Release, Volumenstatistik aus DTC-Abwicklungsdaten).",
+    "einheit": "Mio. USD je Tag",
+    "publikation": "taeglich (Fed Commercial Paper Release, werktags am naechsten Geschaeftstag um ca. 13 Uhr ET veroeffentlicht; Beleg: federalreserve.gov/releases/cp/about.htm)",
+    "quelle_url": "https://www.federalreserve.gov/datadownload/Output.aspx?rel=CP&filetype=zip",
+    "revidiert": false,
+    "verdichtung": "Summe der sechs Laufzeitklassen desselben Tages; Tage mit fehlender Klasse (Status ND) ausgelassen",
+    "verfuegbar_nach_tagen": 1
+  },
+  "nonfin_aa_usd": {
+    "beschreibung": "Neu ausgegebenes Commercial Paper, AA-Nichtfinanzemittenten (Industrie, Handel, Versorger), Nennwert aller Emissionen des Tages (Summe der sechs Laufzeitklassen 1-4, 5-9, 10-20, 21-40, 41-80, >80 Tage; Fed-Commercial-Paper-Release, Volumenstatistik aus DTC-Abwicklungsdaten).",
+    "einheit": "Mio. USD je Tag",
+    "publikation": "taeglich (Fed Commercial Paper Release, werktags am naechsten Geschaeftstag um ca. 13 Uhr ET veroeffentlicht; Beleg: federalreserve.gov/releases/cp/about.htm)",
+    "quelle_url": "https://www.federalreserve.gov/datadownload/Output.aspx?rel=CP&filetype=zip",
+    "revidiert": false,
+    "verdichtung": "Summe der sechs Laufzeitklassen desselben Tages; Tage mit fehlender Klasse (Status ND) ausgelassen",
+    "verfuegbar_nach_tagen": 1
+  }
+}
