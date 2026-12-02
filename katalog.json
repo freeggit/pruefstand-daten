@@ -9355,12 +9355,12 @@
     "url": "https://query.wikidata.org/sparql",
     "domain": "query.wikidata.org",
     "bereich": "Firmenereignisse",
-    "status": "kandidat",
+    "status": "abgelehnt",
     "prioritaet": "normal",
     "mechanismus": "Streikbeginne in Industrie, Verkehr und Häfen stören Produktion und Lieferketten und können Industrie- und Konsumsektoren (XLI, XLY) bzw. einzelne Länder gegenüber dem Weltindex für einige Tage belasten.",
-    "grund": "Eigene Recherche Lauf 2026-12-01T20:07Z (Zusatz 6 Punkt 5, Ersatz für bls_arbeitskampf_streiks 403). Erster Test: WDQS HTTP 429 (Drosselung 1/min wegen Störung); nicht umgangen, nächster Lauf erneut. Daneben getestet: Q3839081 industrial disaster 16466 tagesgenaue Einträge, aber sehr heterogen (Brände, Explosionen aller Art) – vorerst nicht aufgenommen; Q1056901 mining accident nur 2 Einträge (abgelehnt als Idee, nicht katalogisiert).",
+    "grund": "Eigene Recherche Lauf 2026-12-01T20:07Z (Zusatz 6 Punkt 5, Ersatz für bls_arbeitskampf_streiks 403). Erster Test: WDQS HTTP 429 (Drosselung 1/min wegen Störung); nicht umgangen, nächster Lauf erneut. Daneben getestet: Q3839081 industrial disaster 16466 tagesgenaue Einträge, aber sehr heterogen (Brände, Explosionen aller Art) – vorerst nicht aufgenommen; Q1056901 mining accident nur 2 Einträge (abgelehnt als Idee, nicht katalogisiert). | Lauf 2026-12-02T00:10Z: WDQS antwortet wieder (HTTP 200). Befund: nur 291 Streiks (Q49776 inkl. Unterklassen) mit tagesgenauem Beginn P580 seit 1766, davon 2010-2026 je Jahr 1 bis 11 (2015: 2, 2016: 1). Abgelehnt: zu dünn für eine Tageszählung (über 99% Nulltage, K2-Mindestumfang an Ereignissen faktisch nicht erreicht) und K4 verletzt – Einträge werden nachträglich angelegt, Startdatum = Streikbeginn statt Bekanntgabe, Bestand rückwirkend ergänzt. Keine Ablage.",
     "reihen": [],
     "aufgenommen_utc": "2026-12-01T20:07Z",
-    "geprueft_utc": "2026-12-01T20:07Z"
+    "geprueft_utc": "2026-12-02T00:10Z"
   }
 ]
