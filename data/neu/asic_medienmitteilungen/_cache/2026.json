@@ -1459,6 +1459,11 @@
 "quelle": "displayDate",
 "titel": "26-292MR ASIC complaints probe uncovers potential audit-related issues at Big Four | ASIC"
 },
+"https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-293mr-asic-disqualifies-adam-gillett-from-managing-corporations-for-five-years": {
+"datum": "2026-12-01",
+"quelle": "displayDate",
+"titel": "26-293MR ASIC disqualifies Adam Gillett from managing corporations for five years | ASIC"
+},
 "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-294mr-asic-sues-aig-over-alleged-complaints-handling-failures-that-left-some-customers-waiting-months-for-answers": {
 "datum": "2026-11-26",
 "quelle": "displayDate",
@@ -1478,5 +1483,20 @@
 "datum": "2026-12-01",
 "quelle": "displayDate",
 "titel": "26-297MR ASIC warns Australians about AI bots calling to talk about superannuation | ASIC"
+},
+"https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-298mr-asic-flags-conflict-risks-in-burgeoning-separately-managed-account-market": {
+"datum": "2026-12-02",
+"quelle": "displayDate",
+"titel": "26-298MR ASIC flags conflict risks in burgeoning separately managed account market | ASIC"
+},
+"https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-299mr-asic-warns-consumers-about-ai-generated-cold-calls-from-super-support-australia-and-national-super-support": {
+"datum": "2026-12-02",
+"quelle": "displayDate",
+"titel": "26-299MR ASIC warns consumers about AI-generated cold calls from Super Support Australia and National Super Support | ASIC"
+},
+"https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-300mr-asic-bans-former-financial-services-group-australia-adviser-isber-durbali-for-five-years": {
+"datum": "2026-12-02",
+"quelle": "displayDate",
+"titel": "26-300MR ASIC bans former Financial Services Group Australia adviser Isber Durbali for five years | ASIC"
 }
 }

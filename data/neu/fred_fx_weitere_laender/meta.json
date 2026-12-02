@@ -1,0 +1,29 @@
+{
+  "usdmxn": {
+    "beschreibung": "USD/MXN-Wechselkurs Mexiko (Federal Reserve H.10, Noon Buying Rate in New York), taeglich an US-Bankarbeitstagen (Serie DEXMXUS, ab 1993).",
+    "einheit": "MXN je USD",
+    "publikation": "woechentlich (Fed H.10 Devisenkurse DEXMXUS/DEXTAUS/DEXSDUS: H.10 erscheint seit 2009 woechentlich montags mit den Tageskursen der Vorwoche, Beleg federalreserve.gov/releases/h10, wie fred_fx_lang; geprueft 02.12.2026)",
+    "quelle_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXMXUS",
+    "revidiert": false,
+    "verdichtung": "keine (bereits taeglich)",
+    "verfuegbar_nach_tagen": 8
+  },
+  "usdsek": {
+    "beschreibung": "USD/SEK-Wechselkurs Schweden (Federal Reserve H.10, Noon Buying Rate in New York), taeglich an US-Bankarbeitstagen (Serie DEXSDUS, ab 1971).",
+    "einheit": "SEK je USD",
+    "publikation": "woechentlich (Fed H.10 Devisenkurse DEXMXUS/DEXTAUS/DEXSDUS: H.10 erscheint seit 2009 woechentlich montags mit den Tageskursen der Vorwoche, Beleg federalreserve.gov/releases/h10, wie fred_fx_lang; geprueft 02.12.2026)",
+    "quelle_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXSDUS",
+    "revidiert": false,
+    "verdichtung": "keine (bereits taeglich)",
+    "verfuegbar_nach_tagen": 8
+  },
+  "usdtwd": {
+    "beschreibung": "USD/TWD-Wechselkurs Taiwan (Federal Reserve H.10, Noon Buying Rate in New York), taeglich an US-Bankarbeitstagen (Serie DEXTAUS, ab 1983).",
+    "einheit": "TWD je USD",
+    "publikation": "woechentlich (Fed H.10 Devisenkurse DEXMXUS/DEXTAUS/DEXSDUS: H.10 erscheint seit 2009 woechentlich montags mit den Tageskursen der Vorwoche, Beleg federalreserve.gov/releases/h10, wie fred_fx_lang; geprueft 02.12.2026)",
+    "quelle_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS",
+    "revidiert": false,
+    "verdichtung": "keine (bereits taeglich)",
+    "verfuegbar_nach_tagen": 8
+  }
+}

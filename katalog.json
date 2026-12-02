@@ -9362,5 +9362,64 @@
     "reihen": [],
     "aufgenommen_utc": "2026-12-01T20:07Z",
     "geprueft_utc": "2026-12-02T00:10Z"
+  },
+  {
+    "id": "fred_fx_weitere_laender",
+    "name": "FRED H.10 Wechselkurse USD/MXN, USD/TWD, USD/SEK",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXMXUS (DEXTAUS, DEXSDUS)",
+    "domain": "fred.stlouisfed.org",
+    "bereich": "Währung",
+    "status": "aktiv",
+    "prioritaet": "hoch",
+    "mechanismus": "Abwertungsschübe des Peso, Taiwan-Dollar und der Krone zeigen Kapitalabflüsse bzw. Exportpreisvorteile an und können Mexiko (EWW), Taiwan bzw. Halbleiter (EWT, XLK) und Schweden/europäische Zykliker (EWD) über 1 bis 20 Tage gegenüber dem Weltindex bewegen.",
+    "grund": "Eigene Recherche Lauf 2026-12-02T04:05Z; kein erreichbarer Firmenereignis-Kandidat offen (offene Kandidaten alle SEC/EDGAR über die Action, fehler-Quellen jünger als 24 h; nvd_cve_veroeffentlichungen K7 abgelehnt) -> Zusatz 4 (E11, FRED-Tagesreihen vor 1990). K1 Median-Abstand 1 Tag; K2 erste Werte usdsek 1971-01-04 (14014 Zeilen), usdtwd 1983-10-03 (10528), usdmxn 1993-11-08 (8283), alle vor 1995 (Langzeit-Familie); K3 öffentliche fredgraph.csv ohne Schlüssel; K4 H.10-Tageskurse nicht revidiert; K5 letzter Wert 2026-11-23 (9 Tage, H.10 wöchentlich); K6 nicht im Spiegel und nicht im Bestand (dort JPY, CHF, GBP, CAD, AUD, KRW, INR, ZAR, EUR-Kreuze); K7 je Datei unter 100 KB, Abruf wenige Sekunden. Drei verschiedene Länder (Ausnahme Zusatz 3). Anteil gleicher Folgewerte: usdmxn 1.1%, usdtwd 14.1% (verwalteter Kurs 1980er), usdsek 1.9%. Min/Max plausibel: MXN 3.10-25.13 (Neuer Peso ab 1993, Tequila-Krise 1994/95), TWD 24.51-40.60, SEK 3.87-11.35. Publikation wöchentlich (H.10 seit 2009 montags), verfuegbar_nach_tagen 8 wie fred_fx_lang. Paarvorschlag für Reto: usdtwd gegen fred_fx_schwellenlaender:usdkrw (Halbleiter-Exporteure Taiwan/Korea).",
+    "reihen": [
+      {
+        "reihe": "usdmxn",
+        "zeilen": 8283,
+        "erste": "1993-11-08",
+        "letzte": "2026-11-23",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.0109,
+        "min": 3.1022,
+        "max": 25.132
+      },
+      {
+        "reihe": "usdtwd",
+        "zeilen": 10528,
+        "erste": "1983-10-03",
+        "letzte": "2026-11-23",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.1408,
+        "min": 24.507,
+        "max": 40.6
+      },
+      {
+        "reihe": "usdsek",
+        "zeilen": 14014,
+        "erste": "1971-01-04",
+        "letzte": "2026-11-23",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.0191,
+        "min": 3.867,
+        "max": 11.345
+      }
+    ],
+    "aufgenommen_utc": "2026-12-02T04:25Z",
+    "geprueft_utc": "2026-12-02T04:25Z"
+  },
+  {
+    "id": "nvd_cve_veroeffentlichungen",
+    "name": "NVD: Anzahl neu veröffentlichter Schwachstellen (CVE) je Tag",
+    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+    "domain": "nvd.nist.gov",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "prioritaet": "normal",
+    "mechanismus": "(siehe nvd_kritische_schwachstellen) Häufungen veröffentlichter Software-Schwachstellen erhöhen Nachrichten- und Haftungsrisiko für Software und Cybersicherheit (XLK).",
+    "grund": "K6: Doppel. Dieselbe Grösse (alle neu veröffentlichten CVE je Tag, ab 2006) liegt schon als nvd_kritische_schwachstellen:anzahl_neu im Bestand (aktiv seit 12.11.2026, über die NVD-Jahresdateien statt der API). Erst nach dem API-Test erkannt (Test 2026-12-02T04:10Z: API ohne Schlüssel HTTP 200, aber 9.6 MB/43 s je Seite, Erstabruf über die API wäre K7-widrig). Hinweis: nvd_kritische_schwachstellen überschritt im Lauf 2026-12-02T04:05Z das Zeitlimit von 180 s (alte Datei bleibt). Keine Ablage.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-02T04:25Z",
+    "geprueft_utc": "2026-12-02T04:25Z"
   }
 ]
