@@ -1,0 +1,29 @@
+{
+  "usdbrl": {
+    "beschreibung": "USD/BRL-Wechselkurs Brasilien (Federal Reserve H.10, Noon Buying Rate in New York), taeglich an US-Bankarbeitstagen (Serie DEXBZUS, ab 1995).",
+    "einheit": "BRL je USD",
+    "publikation": "woechentlich (Fed H.10 Devisenkurse DEXCHUS/DEXNOUS/DEXBZUS: H.10 erscheint seit 2009 woechentlich montags mit den Tageskursen der Vorwoche, Beleg federalreserve.gov/releases/h10, wie fred_fx_lang; geprueft 03.12.2026)",
+    "quelle_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXBZUS",
+    "revidiert": false,
+    "verdichtung": "keine (bereits taeglich)",
+    "verfuegbar_nach_tagen": 8
+  },
+  "usdcny": {
+    "beschreibung": "USD/CNY-Wechselkurs China (Federal Reserve H.10, Noon Buying Rate in New York), taeglich an US-Bankarbeitstagen (Serie DEXCHUS, ab 1981).",
+    "einheit": "CNY je USD",
+    "publikation": "woechentlich (Fed H.10 Devisenkurse DEXCHUS/DEXNOUS/DEXBZUS: H.10 erscheint seit 2009 woechentlich montags mit den Tageskursen der Vorwoche, Beleg federalreserve.gov/releases/h10, wie fred_fx_lang; geprueft 03.12.2026)",
+    "quelle_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXCHUS",
+    "revidiert": false,
+    "verdichtung": "keine (bereits taeglich)",
+    "verfuegbar_nach_tagen": 8
+  },
+  "usdnok": {
+    "beschreibung": "USD/NOK-Wechselkurs Norwegen (Federal Reserve H.10, Noon Buying Rate in New York), taeglich an US-Bankarbeitstagen (Serie DEXNOUS, ab 1971).",
+    "einheit": "NOK je USD",
+    "publikation": "woechentlich (Fed H.10 Devisenkurse DEXCHUS/DEXNOUS/DEXBZUS: H.10 erscheint seit 2009 woechentlich montags mit den Tageskursen der Vorwoche, Beleg federalreserve.gov/releases/h10, wie fred_fx_lang; geprueft 03.12.2026)",
+    "quelle_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXNOUS",
+    "revidiert": false,
+    "verdichtung": "keine (bereits taeglich)",
+    "verfuegbar_nach_tagen": 8
+  }
+}
