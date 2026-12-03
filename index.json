@@ -1,5 +1,5 @@
 {
- "kumuliert": 902864,
+ "kumuliert": 910018,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -416,6 +416,21 @@
   "neu_bodacc_insolvenzen_frankreich_verfahren_alle_stand",
   "neu_bodacc_insolvenzen_frankreich_verfahren_alle_z252",
   "neu_boe_bankrate_aenderungstage_aenderungstage_stand",
+  "neu_boe_gilt_kurve_kurz_1j_d1",
+  "neu_boe_gilt_kurve_kurz_1j_d20",
+  "neu_boe_gilt_kurve_kurz_1j_d5",
+  "neu_boe_gilt_kurve_kurz_1j_stand",
+  "neu_boe_gilt_kurve_kurz_1j_z252",
+  "neu_boe_gilt_kurve_niveau_d1",
+  "neu_boe_gilt_kurve_niveau_d20",
+  "neu_boe_gilt_kurve_niveau_d5",
+  "neu_boe_gilt_kurve_niveau_stand",
+  "neu_boe_gilt_kurve_niveau_z252",
+  "neu_boe_gilt_kurve_steilheit_d1",
+  "neu_boe_gilt_kurve_steilheit_d20",
+  "neu_boe_gilt_kurve_steilheit_d5",
+  "neu_boe_gilt_kurve_steilheit_stand",
+  "neu_boe_gilt_kurve_steilheit_z252",
   "neu_boe_sonia_sonia_d1",
   "neu_boe_sonia_sonia_d20",
   "neu_boe_sonia_sonia_d5",
@@ -2548,9 +2563,15 @@
    "datei": "suche/S0086.json",
    "kandidaten": 564271,
    "in_db": false
+  },
+  {
+   "nr": 87,
+   "datei": "suche/S0087.json",
+   "kandidaten": 571425,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-12-03T03:20Z",
+ "letzter_suchlauf_utc": "2026-12-03T09:02Z",
  "pruefung_lernrunde_utc": "2026-12-03T09:45:00Z",
  "letzter_code_hash": "f06902066d5b0e82",
  "methode": "M4",
@@ -3144,11 +3165,19 @@
    "ergebnis_hash": "15b24a1fbe931bd5",
    "gesamt": "teilweise",
    "importierbar": false
+  },
+  {
+   "datei": "suche/laeufe/L20261203T042657Z.json",
+   "lauf_id": "L20261203T042657Z",
+   "s_dokument": "suche/S0087.json",
+   "ergebnis_hash": "15a1a3ad4ff533b0",
+   "gesamt": "teilweise",
+   "importierbar": false
   }
  ],
- "letzter_lauf_utc": "2026-12-03T03:20Z",
- "letztes_vollarchiv": "suche/S0086_alle.csv.gz",
- "letzter_ergebnis_hash": "15b24a1fbe931bd5",
+ "letzter_lauf_utc": "2026-12-03T09:02Z",
+ "letztes_vollarchiv": "suche/S0087_alle.csv.gz",
+ "letzter_ergebnis_hash": "15a1a3ad4ff533b0",
  "konflikte": [
   {
    "wo": "index",
@@ -5383,10 +5412,10 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 447,
-  "neu_in_diesem_lauf": 6
+  "grundreihen_n": 450,
+  "neu_in_diesem_lauf": 3
  },
- "letztes_vollarchiv_ergebnis_hash": "15b24a1fbe931bd5",
+ "letztes_vollarchiv_ergebnis_hash": "15a1a3ad4ff533b0",
  "pruefungen_bestanden": {
   "pruef_hash": "0958728d1c709cd1",
   "lauf_id": "L20261202T225607Z",
@@ -5406,5 +5435,5 @@
  },
  "letzter_eingabe_hash": "8721cb74b0617b5d",
  "letzter_gueltiger_lauf": "L20261201T231854Z",
- "letzter_entscheidung_hash": "aacaba7bc00e072a"
+ "letzter_entscheidung_hash": "2a5688b7b339e74d"
 }

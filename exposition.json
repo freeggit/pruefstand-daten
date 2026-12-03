@@ -235,6 +235,24 @@
    "erst_zeit": "27.9.2026, 07:33 (Europe/Zurich)",
    "beleg": "suche/S0011_alle.csv.gz"
   },
+  "neu_boe_gilt_kurve_kurz_1j": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261203T042657Z",
+   "erst_zeit": "2026-12-03T09:02Z",
+   "beleg": "suche/laeufe/L20261203T042657Z.json"
+  },
+  "neu_boe_gilt_kurve_niveau": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261203T042657Z",
+   "erst_zeit": "2026-12-03T09:02Z",
+   "beleg": "suche/laeufe/L20261203T042657Z.json"
+  },
+  "neu_boe_gilt_kurve_steilheit": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261203T042657Z",
+   "erst_zeit": "2026-12-03T09:02Z",
+   "beleg": "suche/laeufe/L20261203T042657Z.json"
+  },
   "neu_boe_sonia_sonia": {
    "erst_dokument": "S0009",
    "erst_lauf": null,
@@ -2690,8 +2708,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261202T225607Z",
-  "zeit_utc": "2026-12-03T03:20Z",
-  "grundreihen_n": 447
+  "lauf_id": "L20261203T042657Z",
+  "zeit_utc": "2026-12-03T09:02Z",
+  "grundreihen_n": 450
  }
 }

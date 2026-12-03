@@ -5711,7 +5711,7 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-12-02T22:56:50Z",
+ "stand_utc": "2026-12-03T04:27:41Z",
  "dateien_n": 631,
  "vorgemerkt": {
   "n__neu__amf_bdif_schwellenmeldungen__schwellenmeldungen.csv.gz": {
@@ -5732,6 +5732,48 @@
      "werte": 3538,
      "erste": "2006-02-13",
      "sha_inhalt": "441cee4065ce34e9c303b5a27eff185ac8d189908042fc0fd6ae2fb8ce29ee8e"
+    }
+   ]
+  },
+  "n__neu__boe_gilt_kurve__kurz_1j.csv.gz": {
+   "erstmals_utc": "2026-12-03T04:27:21Z",
+   "beste_werte": 10603,
+   "frueheste_erste": "1979-01-02",
+   "sichtungen": [
+    {
+     "utc": "2026-12-03T04:27:21Z",
+     "lauf_id": "L20261203T042657Z",
+     "werte": 10603,
+     "erste": "1979-01-02",
+     "sha_inhalt": "3c5611acbd0f1f255a26867f543e3e06f2b9da8b9003dbe934d55250ec4c5cd7"
+    }
+   ]
+  },
+  "n__neu__boe_gilt_kurve__niveau.csv.gz": {
+   "erstmals_utc": "2026-12-03T04:27:21Z",
+   "beste_werte": 10618,
+   "frueheste_erste": "1979-01-02",
+   "sichtungen": [
+    {
+     "utc": "2026-12-03T04:27:21Z",
+     "lauf_id": "L20261203T042657Z",
+     "werte": 10618,
+     "erste": "1979-01-02",
+     "sha_inhalt": "6fd853811f8ed181a3fe3c6abfdb36910723fa38fd9715b99530633481904faf"
+    }
+   ]
+  },
+  "n__neu__boe_gilt_kurve__steilheit.csv.gz": {
+   "erstmals_utc": "2026-12-03T04:27:21Z",
+   "beste_werte": 10618,
+   "frueheste_erste": "1979-01-02",
+   "sichtungen": [
+    {
+     "utc": "2026-12-03T04:27:21Z",
+     "lauf_id": "L20261203T042657Z",
+     "werte": 10618,
+     "erste": "1979-01-02",
+     "sha_inhalt": "5293df1a10dd2f92caff3436ee5548d38b897f153359fc73ff999e6c2aded966"
     }
    ]
   },
