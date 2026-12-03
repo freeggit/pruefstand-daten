@@ -1,0 +1,29 @@
+{
+  "nzdusd": {
+    "beschreibung": "NZD/USD-Wechselkurs Neuseeland (Federal Reserve H.10, Noon Buying Rate in New York), taeglich an US-Bankarbeitstagen (Serie DEXUSNZ, ab 1971).",
+    "einheit": "USD je NZD",
+    "publikation": "woechentlich (Fed H.10 Devisenkurse DEXSIUS/DEXTHUS/DEXUSNZ: H.10 erscheint seit 2009 woechentlich montags mit den Tageskursen der Vorwoche, Beleg federalreserve.gov/releases/h10, wie fred_fx_lang; geprueft 03.12.2026)",
+    "quelle_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSNZ",
+    "revidiert": false,
+    "verdichtung": "keine (bereits taeglich)",
+    "verfuegbar_nach_tagen": 8
+  },
+  "usdsgd": {
+    "beschreibung": "USD/SGD-Wechselkurs Singapur (Federal Reserve H.10, Noon Buying Rate in New York), taeglich an US-Bankarbeitstagen (Serie DEXSIUS, ab 1981).",
+    "einheit": "SGD je USD",
+    "publikation": "woechentlich (Fed H.10 Devisenkurse DEXSIUS/DEXTHUS/DEXUSNZ: H.10 erscheint seit 2009 woechentlich montags mit den Tageskursen der Vorwoche, Beleg federalreserve.gov/releases/h10, wie fred_fx_lang; geprueft 03.12.2026)",
+    "quelle_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXSIUS",
+    "revidiert": false,
+    "verdichtung": "keine (bereits taeglich)",
+    "verfuegbar_nach_tagen": 8
+  },
+  "usdthb": {
+    "beschreibung": "USD/THB-Wechselkurs Thailand (Federal Reserve H.10, Noon Buying Rate in New York), taeglich an US-Bankarbeitstagen (Serie DEXTHUS, ab 1981).",
+    "einheit": "THB je USD",
+    "publikation": "woechentlich (Fed H.10 Devisenkurse DEXSIUS/DEXTHUS/DEXUSNZ: H.10 erscheint seit 2009 woechentlich montags mit den Tageskursen der Vorwoche, Beleg federalreserve.gov/releases/h10, wie fred_fx_lang; geprueft 03.12.2026)",
+    "quelle_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTHUS",
+    "revidiert": false,
+    "verdichtung": "keine (bereits taeglich)",
+    "verfuegbar_nach_tagen": 8
+  }
+}
