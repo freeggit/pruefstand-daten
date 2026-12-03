@@ -9624,5 +9624,19 @@
     "reihen": [],
     "aufgenommen_utc": "2026-12-03T08:20Z",
     "geprueft_utc": "2026-12-03T08:20Z"
+  },
+  {
+    "id": "gfz_geomagnetik_kp_ap",
+    "name": "GFZ Potsdam: geomagnetischer Tagesindex Ap und Kp (Sturmtage ab Ap 30 bzw. Kp ab 5), ab 1932",
+    "url": "https://kp.gfz.de/app/files/Kp_ap_Ap_SN_F107_since_1932.txt (Textdatei ohne Login, HTTP 200 getestet 3.12.2026; Spalten Jahr, Monat, Tag, 8 Kp-Werte, 8 ap-Werte, Ap, Sonnenflecken, F10.7, Kennzeichen D=0/1/2 vorläufig/definitiv)",
+    "domain": "kp.gfz.de",
+    "bereich": "Weltraumwetter",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Geomagnetische Stürme stören Stromnetze, Satelliten und Funk (Versorger, Telekom) und gehen in der Literatur mit tieferer Risikobereitschaft in den Folgetagen einher; das trifft defensive gegen zyklische Sektoren und Anleihen gegenüber dem Weltindex verschieden.",
+    "grund": "Neuer Bereich «Weltraumwetter» (Lernrunde 2026-12-03, Schritt 5: fehlender Bereich). Literatur: Krivelyova und Robotti (2003, Federal Reserve Bank of Atlanta Working Paper 2003-5), tiefere Renditen nach Sturmtagen. Veröffentlichter Effekt, danach oft schwächer (L3). Unabhängig von silso_sonnenflecken (Sonnenflecken messen den Zyklus, nicht einzelne Sturmtage). Historie ab 1932 (zweite Priorität vor 1990). Frist: Tageswert am Folgetag vorläufig, definitiv monatlich; nur Werte mit Kennzeichen definitiv oder Frist 30 Tage verwenden (K4).",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-03T10:30Z",
+    "geprueft_utc": "2026-12-03T10:30Z"
   }
 ]

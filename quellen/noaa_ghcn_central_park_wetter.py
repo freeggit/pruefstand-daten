@@ -7,6 +7,8 @@ import gzip
 import io
 import json
 import os
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -38,8 +40,17 @@ def fetch():
     }
     url = BASE + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return resp.read().decode("utf-8")
+    # Lernrunde 2026-12-03: Vollhistorie ab 1869 (ca. 57000 Tage) braucht oft
+    # mehr als 30 s; zwei Laeufe brachen mit Read-Timeout ab. Darum 120 s und
+    # bis zu drei Versuche.
+    for i in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                return resp.read().decode("utf-8")
+        except (urllib.error.URLError, TimeoutError):
+            if i == 2:
+                raise
+            time.sleep(5 * (i + 1))
 
 
 def gzip_write(path, rows):
