@@ -1,0 +1,32 @@
+{
+  "kurz_1j": {
+    "beschreibung": "UK-Staatsanleihen, Spotzins 1 Jahr (BoE GLC nominal; 3 Monate nur lueckenhaft verfuegbar)",
+    "einheit": "Prozent",
+    "publikation": "taeglich: Die Bank of England aktualisiert die GLC-Zinskurven werktaeglich mit einem Werktag Verzug (latest-yield-curve-data.zip, Seite Statistics > Yield curves).",
+    "quelle_url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/glcnominalddata.zip",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (Tageswert)",
+    "verfuegbar_nach_tagen": 1
+  },
+  "niveau": {
+    "beschreibung": "UK-Staatsanleihen, Nullkupon-Spotzins 10 Jahre (BoE GLC nominal)",
+    "einheit": "Prozent",
+    "publikation": "taeglich: Die Bank of England aktualisiert die GLC-Zinskurven werktaeglich mit einem Werktag Verzug (latest-yield-curve-data.zip, Seite Statistics > Yield curves).",
+    "quelle_url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/glcnominalddata.zip",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (Tageswert)",
+    "verfuegbar_nach_tagen": 1
+  },
+  "steilheit": {
+    "beschreibung": "UK-Staatsanleihen, Spotzins 10 Jahre minus 2 Jahre (BoE GLC nominal)",
+    "einheit": "Prozentpunkte",
+    "publikation": "taeglich: Die Bank of England aktualisiert die GLC-Zinskurven werktaeglich mit einem Werktag Verzug (latest-yield-curve-data.zip, Seite Statistics > Yield curves).",
+    "quelle_url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/glcnominalddata.zip",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (Tageswert, Differenz gleicher Tag)",
+    "verfuegbar_nach_tagen": 1
+  }
+}

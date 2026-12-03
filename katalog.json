@@ -9496,5 +9496,58 @@
     "aufgenommen_utc": "2026-12-02T20:20Z",
     "geprueft_utc": "2026-12-02T20:20Z",
     "prioritaet": "normal"
+  },
+  {
+    "id": "boe_gilt_kurve",
+    "name": "Bank of England: nominale Zinskurve britischer Staatsanleihen (GLC-Spotkurve), verdichtet auf niveau/steilheit/kurz",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/glcnominalddata.zip",
+    "domain": "www.bankofengland.co.uk",
+    "bereich": "Zinsen",
+    "status": "aktiv",
+    "prioritaet": "hoch",
+    "mechanismus": "Steigende britische Langfristzinsen oder eine sich drehende Gilt-Kurve (Pfund- und Gilt-Stress wie 2022) koennen britische Aktien (EWU) und Banken gegenueber dem Weltindex innert Tagen bewegen und laufen US-Treasuries (TLT) teils voraus; die Steilheit ist ein Ertragstreiber fuer Banken (XLF) und ein Rezessionssignal.",
+    "grund": "Eigene Recherche Lauf 2026-12-03T00:10Z (Zusatz 6 Rueckfall: offene Firmenereignis-Kandidaten nur EDGAR ueber die Action, fehler-Kandidaten alle <24 h geprueft; Zusatz 4: Tagesreihe mit Beginn vor 1990, Prioritaet hoch). Quelle offizielle BoE-Zinskurven (Archiv-ZIP mit Excel je Zeitraum ab 2.1.1979 plus latest-yield-curve-data.zip fuer den laufenden Monat), ohne Login/Schluessel, Abruf ~6 s, Excel mit Standardbibliothek gelesen. Zusatz 3: genau 3 Reihen: niveau = Spot 10 J., steilheit = Spot 10 J. minus 2 J. (gleicher Tag), kurz_1j = Spot 1 J. (3 Monate im Blatt 'spot, short end' nur lueckenhaft: 1979-1994 unter 6 % der Tage, 2016-2026 ~1 %, darum Regel 'sonst 1 Jahr'). Uebrige Laufzeiten nicht abgelegt. IADB-Codes geprueft: IUDMNZC/IUDSNZC erst ab 1982, keine 2-J.-Reihe in der IADB gefunden, darum Archivdateien. K6: keine UK-Zinskurve im Spiegel (boe_sonia = Overnight, boe_bankrate = Leitzins). K4: Modellschaetzung (VRP-Spline) aus Marktpreisen, werktaeglich publiziert, keine dokumentierte Revision; Archivdateien 1979-2015 tragen Dateidatum 4.10.2022 (Neuverpackung) - bei kuenftigen Laeufen Altwerte gegen diesen Stand vergleichen. Publikation taeglich mit 1 Werktag Verzug (Datei vom 2.12. enthaelt Wert 1.12.), verfuegbar_nach_tagen 1. Pruefung: niveau 12112 Zeilen 1979-01-02..2026-12-01, Median 1 Tag, gleiche Folgewerte 0.00 %, Min 0.1114 Max 15.5571; steilheit 12112 Zeilen 1979-01-02..2026-12-01, Median 1 Tag, gleiche Folgewerte 0.00 %, Min -2.1573 Max 3.0496; kurz_1j 12097 Zeilen 1979-01-02..2026-12-01, Median 1.0 Tag, gleiche Folgewerte 0.00 %, Min -0.1504 Max 15.3849. Werte plausibel (Hochzinsphase 1979-81, Negativzinsen 2020). Paarvorschlag fuer Reto (nur Vorschlag): boe_gilt_kurve:niveau minus FRED DGS10 (UK-US-Zinsdifferenz, Mechanismus EWU und Pfund gegen Weltindex).",
+    "reihen": [
+      "niveau",
+      "steilheit",
+      "kurz_1j"
+    ],
+    "reihen_aktiv": [
+      "niveau",
+      "steilheit",
+      "kurz_1j"
+    ],
+    "reihen_ruhend": [],
+    "aufgenommen_utc": "2026-12-03T00:20Z",
+    "geprueft_utc": "2026-12-03T00:20Z",
+    "pruefung": {
+      "niveau": {
+        "zeilen": 12112,
+        "erste": "1979-01-02",
+        "letzte": "2026-12-01",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.0,
+        "min": 0.1114,
+        "max": 15.5571
+      },
+      "steilheit": {
+        "zeilen": 12112,
+        "erste": "1979-01-02",
+        "letzte": "2026-12-01",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.0,
+        "min": -2.1573,
+        "max": 3.0496
+      },
+      "kurz_1j": {
+        "zeilen": 12097,
+        "erste": "1979-01-02",
+        "letzte": "2026-12-01",
+        "median_abstand_tage": 1.0,
+        "anteil_gleiche_folgewerte": 0.0,
+        "min": -0.1504,
+        "max": 15.3849
+      }
+    }
   }
 ]
