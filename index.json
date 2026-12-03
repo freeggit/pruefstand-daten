@@ -1,5 +1,5 @@
 {
- "kumuliert": 890634,
+ "kumuliert": 902864,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -657,6 +657,21 @@
   "neu_fdic_bankausfaelle_anzahl_stand",
   "neu_fdic_bankausfaelle_anzahl_z252",
   "neu_fed_beige_book_termine_termine_stand",
+  "neu_fed_cp_emissionen_abcp_aa_usd_d1",
+  "neu_fed_cp_emissionen_abcp_aa_usd_d20",
+  "neu_fed_cp_emissionen_abcp_aa_usd_d5",
+  "neu_fed_cp_emissionen_abcp_aa_usd_stand",
+  "neu_fed_cp_emissionen_abcp_aa_usd_z252",
+  "neu_fed_cp_emissionen_fin_aa_usd_d1",
+  "neu_fed_cp_emissionen_fin_aa_usd_d20",
+  "neu_fed_cp_emissionen_fin_aa_usd_d5",
+  "neu_fed_cp_emissionen_fin_aa_usd_stand",
+  "neu_fed_cp_emissionen_fin_aa_usd_z252",
+  "neu_fed_cp_emissionen_nonfin_aa_usd_d1",
+  "neu_fed_cp_emissionen_nonfin_aa_usd_d20",
+  "neu_fed_cp_emissionen_nonfin_aa_usd_d5",
+  "neu_fed_cp_emissionen_nonfin_aa_usd_stand",
+  "neu_fed_cp_emissionen_nonfin_aa_usd_z252",
   "neu_fed_enforcement_massnahmen_institutionen_d1",
   "neu_fed_enforcement_massnahmen_institutionen_d20",
   "neu_fed_enforcement_massnahmen_institutionen_d5",
@@ -989,6 +1004,21 @@
   "neu_fred_fx_schwellenlaender_usdzar_d5",
   "neu_fred_fx_schwellenlaender_usdzar_stand",
   "neu_fred_fx_schwellenlaender_usdzar_z252",
+  "neu_fred_fx_weitere_laender_usdmxn_d1",
+  "neu_fred_fx_weitere_laender_usdmxn_d20",
+  "neu_fred_fx_weitere_laender_usdmxn_d5",
+  "neu_fred_fx_weitere_laender_usdmxn_stand",
+  "neu_fred_fx_weitere_laender_usdmxn_z252",
+  "neu_fred_fx_weitere_laender_usdsek_d1",
+  "neu_fred_fx_weitere_laender_usdsek_d20",
+  "neu_fred_fx_weitere_laender_usdsek_d5",
+  "neu_fred_fx_weitere_laender_usdsek_stand",
+  "neu_fred_fx_weitere_laender_usdsek_z252",
+  "neu_fred_fx_weitere_laender_usdtwd_d1",
+  "neu_fred_fx_weitere_laender_usdtwd_d20",
+  "neu_fred_fx_weitere_laender_usdtwd_d5",
+  "neu_fred_fx_weitere_laender_usdtwd_stand",
+  "neu_fred_fx_weitere_laender_usdtwd_z252",
   "neu_fred_heizoel_nyh_taeglich_heizoel_d1",
   "neu_fred_heizoel_nyh_taeglich_heizoel_d20",
   "neu_fred_heizoel_nyh_taeglich_heizoel_d5",
@@ -2508,11 +2538,17 @@
    "datei": "suche/S0085.json",
    "kandidaten": 552041,
    "in_db": false
+  },
+  {
+   "nr": 86,
+   "datei": "suche/S0086.json",
+   "kandidaten": 564271,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-12-02T01:45Z",
+ "letzter_suchlauf_utc": "2026-12-03T03:20Z",
  "pruefung_lernrunde_utc": "2026-12-02T10:40:00Z",
- "letzter_code_hash": "e3d001cba81fbfbd",
+ "letzter_code_hash": "f06902066d5b0e82",
  "methode": "M4",
  "vorreg": [
   {
@@ -3096,11 +3132,19 @@
    "ergebnis_hash": "803bed4fd4dcae59",
    "gesamt": "vollständig",
    "importierbar": true
+  },
+  {
+   "datei": "suche/laeufe/L20261202T225607Z.json",
+   "lauf_id": "L20261202T225607Z",
+   "s_dokument": "suche/S0086.json",
+   "ergebnis_hash": "15b24a1fbe931bd5",
+   "gesamt": "teilweise",
+   "importierbar": false
   }
  ],
- "letzter_lauf_utc": "2026-12-02T01:45Z",
- "letztes_vollarchiv": "suche/S0085_alle.csv.gz",
- "letzter_ergebnis_hash": "803bed4fd4dcae59",
+ "letzter_lauf_utc": "2026-12-03T03:20Z",
+ "letztes_vollarchiv": "suche/S0086_alle.csv.gz",
+ "letzter_ergebnis_hash": "15b24a1fbe931bd5",
  "konflikte": [
   {
    "wo": "index",
@@ -5335,15 +5379,15 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 441,
-  "neu_in_diesem_lauf": 9
+  "grundreihen_n": 447,
+  "neu_in_diesem_lauf": 6
  },
- "letztes_vollarchiv_ergebnis_hash": "803bed4fd4dcae59",
+ "letztes_vollarchiv_ergebnis_hash": "15b24a1fbe931bd5",
  "pruefungen_bestanden": {
-  "pruef_hash": "f3557dd6a676a619",
-  "lauf_id": "L20261130T163814Z",
-  "zeit_utc": "2026-11-30T21:53:32Z",
-  "eingabe_hash": "96c983a3c9e8b3f8",
+  "pruef_hash": "0958728d1c709cd1",
+  "lauf_id": "L20261202T225607Z",
+  "zeit_utc": "2026-12-03T04:21:01Z",
+  "eingabe_hash": "1657c08008bf6922",
   "umgebung": {
    "python": "3.12.15",
    "NPY_DISABLE_CPU_FEATURES": "X86_V4 AVX512_ICL AVX512_SPR",
@@ -5358,5 +5402,5 @@
  },
  "letzter_eingabe_hash": "8721cb74b0617b5d",
  "letzter_gueltiger_lauf": "L20261201T231854Z",
- "letzter_entscheidung_hash": "d05f6f996f7d7558"
+ "letzter_entscheidung_hash": "aacaba7bc00e072a"
 }

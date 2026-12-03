@@ -595,6 +595,24 @@
    "erst_zeit": "2026-10-10T07:47Z",
    "beleg": "suche/laeufe/L20261010T050359Z.json"
   },
+  "neu_fed_cp_emissionen_abcp_aa_usd": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261202T225607Z",
+   "erst_zeit": "2026-12-03T03:20Z",
+   "beleg": "suche/laeufe/L20261202T225607Z.json"
+  },
+  "neu_fed_cp_emissionen_fin_aa_usd": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261202T225607Z",
+   "erst_zeit": "2026-12-03T03:20Z",
+   "beleg": "suche/laeufe/L20261202T225607Z.json"
+  },
+  "neu_fed_cp_emissionen_nonfin_aa_usd": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261202T225607Z",
+   "erst_zeit": "2026-12-03T03:20Z",
+   "beleg": "suche/laeufe/L20261202T225607Z.json"
+  },
   "neu_fed_enforcement_massnahmen_institutionen": {
    "erst_dokument": null,
    "erst_lauf": "L20261111T121632Z",
@@ -1002,6 +1020,24 @@
    "erst_lauf": "L20261127T142948Z",
    "erst_zeit": "2026-11-27T18:32Z",
    "beleg": "suche/laeufe/L20261127T142948Z.json"
+  },
+  "neu_fred_fx_weitere_laender_usdmxn": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261202T225607Z",
+   "erst_zeit": "2026-12-03T03:20Z",
+   "beleg": "suche/laeufe/L20261202T225607Z.json"
+  },
+  "neu_fred_fx_weitere_laender_usdsek": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261202T225607Z",
+   "erst_zeit": "2026-12-03T03:20Z",
+   "beleg": "suche/laeufe/L20261202T225607Z.json"
+  },
+  "neu_fred_fx_weitere_laender_usdtwd": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261202T225607Z",
+   "erst_zeit": "2026-12-03T03:20Z",
+   "beleg": "suche/laeufe/L20261202T225607Z.json"
   },
   "neu_fred_heizoel_nyh_taeglich_heizoel": {
    "erst_dokument": null,
@@ -2654,8 +2690,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261201T231854Z",
-  "zeit_utc": "2026-12-02T01:45Z",
-  "grundreihen_n": 441
+  "lauf_id": "L20261202T225607Z",
+  "zeit_utc": "2026-12-03T03:20Z",
+  "grundreihen_n": 447
  }
 }

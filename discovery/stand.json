@@ -4142,6 +4142,24 @@
    "aufgenommen_utc": "2026-10-28T10:53:38Z",
    "lauf_id": "L20261028T105311Z"
   },
+  "n__neu__nasdaq_handelsaussetzungen__nachrichten_halts.csv.gz": {
+   "datei": "n__neu__nasdaq_handelsaussetzungen__nachrichten_halts.csv.gz@3b4a90638588665b",
+   "sha": "3b4a90638588665b00515ac3ef0672352e11faecaaf933cdab6c8e18db8bb917",
+   "sha_inhalt": "80e7630b4ac4a7a39b869aaac4fbf9e430f8809c87c7ba46c9a0d3bcd79864b4",
+   "zeilen": 4696,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-02T22:56:40Z",
+   "lauf_id": "L20261202T225607Z"
+  },
+  "n__neu__nasdaq_handelsaussetzungen__volatilitaets_pausen.csv.gz": {
+   "datei": "n__neu__nasdaq_handelsaussetzungen__volatilitaets_pausen.csv.gz@300d45b5747bde68",
+   "sha": "300d45b5747bde685328a382db9f3fa1c9e3a6d9c506b7fbf16d5a2bdd2239e6",
+   "sha_inhalt": "22480dbee527ac096de9bc89ef0ef8366907dacadb56840f2a7668d0dca789f8",
+   "zeilen": 2752,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-02T22:56:40Z",
+   "lauf_id": "L20261202T225607Z"
+  },
   "n__neu__nasdaq_handelsunterbrechungen__firmen.csv.gz": {
    "datei": "n__neu__nasdaq_handelsunterbrechungen__firmen.csv.gz@c4edd31e4b4852ec",
    "sha": "c4edd31e4b4852ecb5b87fb97c7528cfe171294fd5aec3f6405d6efdb5e3346e",
@@ -4474,6 +4492,24 @@
    "datum": "iso:datum",
    "aufgenommen_utc": "2026-10-28T10:53:39Z",
    "lauf_id": "L20261028T105311Z"
+  },
+  "n__neu__rrc_texas_bohrgenehmigungen__genehmigungen_alle.csv.gz": {
+   "datei": "n__neu__rrc_texas_bohrgenehmigungen__genehmigungen_alle.csv.gz@bb520aecaf5a740a",
+   "sha": "bb520aecaf5a740aeb2a3f7dbef636ee75030d966f0850e98c5ce56cf4be583e",
+   "sha_inhalt": "c27a05ae9206ca37f4661207eb008718b7314052671456d176d68030dd40c333",
+   "zeilen": 15920,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-02T22:56:43Z",
+   "lauf_id": "L20261202T225607Z"
+  },
+  "n__neu__rrc_texas_bohrgenehmigungen__genehmigungen_neubohrung.csv.gz": {
+   "datei": "n__neu__rrc_texas_bohrgenehmigungen__genehmigungen_neubohrung.csv.gz@1462f2aeb08b013b",
+   "sha": "1462f2aeb08b013b7f8b18e703038bc73c836907851b4b0f730e07d279ea3fcf",
+   "sha_inhalt": "a5727116269b035993425fc4123b05ab8435be462d41b81ec3e921c76e38eb53",
+   "zeilen": 15920,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-02T22:56:43Z",
+   "lauf_id": "L20261202T225607Z"
   },
   "n__neu__sec_13f_einreichungsfristen__frist.csv.gz": {
    "datei": "n__neu__sec_13f_einreichungsfristen__frist.csv.gz@8539f678255236e1",
@@ -4822,6 +4858,15 @@
    "nachfuehrung": "N0001",
    "vorher_sha": "5c98fe829f2e1a40b048ed38ffd8371a364ddf5fd4389473c81da48347663af5",
    "erstmals_aufgenommen_utc": "2026-10-28T10:53:40Z"
+  },
+  "n__neu__usfs_fpa_fod_waldbraende__wf_einsaetze_neu.csv.gz": {
+   "datei": "n__neu__usfs_fpa_fod_waldbraende__wf_einsaetze_neu.csv.gz@57b48525b56932e4",
+   "sha": "57b48525b56932e4f5e5838a971073b61cccb38ffcf09f871c9eb349d3232cdb",
+   "sha_inhalt": "6c359867e43f1f1f1f28289b4feaf9a0cc3884799e446ffac835078277d7047c",
+   "zeilen": 2417,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-02T22:56:45Z",
+   "lauf_id": "L20261202T225607Z"
   },
   "n__neu__usgs_erdbeben__anzahl_m5.csv.gz": {
    "datei": "n__neu__usgs_erdbeben__anzahl_m5.csv.gz@4beb27ffd3513c32",
@@ -5666,8 +5711,8 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-12-01T23:19:32Z",
- "dateien_n": 626,
+ "stand_utc": "2026-12-02T22:56:50Z",
+ "dateien_n": 631,
  "vorgemerkt": {
   "n__neu__amf_bdif_schwellenmeldungen__schwellenmeldungen.csv.gz": {
    "erstmals_utc": "2026-12-01T23:19:14Z",
@@ -5677,6 +5722,13 @@
     {
      "utc": "2026-12-01T23:19:14Z",
      "lauf_id": "L20261201T231854Z",
+     "werte": 3538,
+     "erste": "2006-02-13",
+     "sha_inhalt": "441cee4065ce34e9c303b5a27eff185ac8d189908042fc0fd6ae2fb8ce29ee8e"
+    },
+    {
+     "utc": "2026-12-02T22:56:30Z",
+     "lauf_id": "L20261202T225607Z",
      "werte": 3538,
      "erste": "2006-02-13",
      "sha_inhalt": "441cee4065ce34e9c303b5a27eff185ac8d189908042fc0fd6ae2fb8ce29ee8e"
@@ -5694,6 +5746,13 @@
      "werte": 882,
      "erste": "2002-01-01",
      "sha_inhalt": "eb4769da5a5a90717cc561255a486fa7c943a25df3764d1a4d9814f3593f9262"
+    },
+    {
+     "utc": "2026-12-02T22:56:33Z",
+     "lauf_id": "L20261202T225607Z",
+     "werte": 882,
+     "erste": "2002-01-01",
+     "sha_inhalt": "eb4769da5a5a90717cc561255a486fa7c943a25df3764d1a4d9814f3593f9262"
     }
    ]
   },
@@ -5705,6 +5764,13 @@
     {
      "utc": "2026-12-01T23:19:16Z",
      "lauf_id": "L20261201T231854Z",
+     "werte": 65,
+     "erste": "2002-01-01",
+     "sha_inhalt": "10f2cc06ec8175b3a2ecef6001835673f1cb479b40350424a3b07eba9c07cc70"
+    },
+    {
+     "utc": "2026-12-02T22:56:33Z",
+     "lauf_id": "L20261202T225607Z",
      "werte": 65,
      "erste": "2002-01-01",
      "sha_inhalt": "10f2cc06ec8175b3a2ecef6001835673f1cb479b40350424a3b07eba9c07cc70"
@@ -5722,6 +5788,55 @@
      "werte": 72,
      "erste": "2002-01-01",
      "sha_inhalt": "9b7be5c794b93ce1032ac7a0cae9671ada5b09a4ab73597ac633a0b65e370410"
+    },
+    {
+     "utc": "2026-12-02T22:56:33Z",
+     "lauf_id": "L20261202T225607Z",
+     "werte": 72,
+     "erste": "2002-01-01",
+     "sha_inhalt": "9b7be5c794b93ce1032ac7a0cae9671ada5b09a4ab73597ac633a0b65e370410"
+    }
+   ]
+  },
+  "n__neu__fed_cp_emissionen__abcp_aa_usd.csv.gz": {
+   "erstmals_utc": "2026-12-02T22:56:33Z",
+   "beste_werte": 5010,
+   "frueheste_erste": "2001-01-02",
+   "sichtungen": [
+    {
+     "utc": "2026-12-02T22:56:33Z",
+     "lauf_id": "L20261202T225607Z",
+     "werte": 5010,
+     "erste": "2001-01-02",
+     "sha_inhalt": "70216f3772aee9ca03859be917695b8058dfbece01454730c9fb5113cb3c8996"
+    }
+   ]
+  },
+  "n__neu__fed_cp_emissionen__fin_aa_usd.csv.gz": {
+   "erstmals_utc": "2026-12-02T22:56:33Z",
+   "beste_werte": 5018,
+   "frueheste_erste": "2001-01-02",
+   "sichtungen": [
+    {
+     "utc": "2026-12-02T22:56:33Z",
+     "lauf_id": "L20261202T225607Z",
+     "werte": 5018,
+     "erste": "2001-01-02",
+     "sha_inhalt": "9347805613752842273637ad71790f216f2c08534e245b69703f72c64021e9f8"
+    }
+   ]
+  },
+  "n__neu__fed_cp_emissionen__nonfin_aa_usd.csv.gz": {
+   "erstmals_utc": "2026-12-02T22:56:34Z",
+   "beste_werte": 5010,
+   "frueheste_erste": "2001-01-02",
+   "sichtungen": [
+    {
+     "utc": "2026-12-02T22:56:34Z",
+     "lauf_id": "L20261202T225607Z",
+     "werte": 5010,
+     "erste": "2001-01-02",
+     "sha_inhalt": "71958fcd14657629996fb475144a92015420fd7be540019cc3b3e8f263e1a887"
     }
    ]
   },
@@ -5733,6 +5848,13 @@
     {
      "utc": "2026-12-01T23:19:19Z",
      "lauf_id": "L20261201T231854Z",
+     "werte": 1965,
+     "erste": "2012-11-01",
+     "sha_inhalt": "6319d98b9d28191b25dd788e12dfb99aefdfedae1054e20e995140b8d22d13f5"
+    },
+    {
+     "utc": "2026-12-02T22:56:36Z",
+     "lauf_id": "L20261202T225607Z",
      "werte": 1965,
      "erste": "2012-11-01",
      "sha_inhalt": "6319d98b9d28191b25dd788e12dfb99aefdfedae1054e20e995140b8d22d13f5"
@@ -5750,90 +5872,55 @@
      "werte": 708,
      "erste": "2012-11-01",
      "sha_inhalt": "0d7a78255df9d4cee8e44d3fc613ffbcba36bbb110008aa22306ed43daddde5e"
+    },
+    {
+     "utc": "2026-12-02T22:56:36Z",
+     "lauf_id": "L20261202T225607Z",
+     "werte": 708,
+     "erste": "2012-11-01",
+     "sha_inhalt": "0d7a78255df9d4cee8e44d3fc613ffbcba36bbb110008aa22306ed43daddde5e"
     }
    ]
   },
-  "n__neu__nasdaq_handelsaussetzungen__nachrichten_halts.csv.gz": {
-   "erstmals_utc": "2026-11-30T16:38:46Z",
-   "beste_werte": 4082,
-   "frueheste_erste": "2003-01-02",
+  "n__neu__fred_fx_weitere_laender__usdmxn.csv.gz": {
+   "erstmals_utc": "2026-12-02T22:56:37Z",
+   "beste_werte": 6810,
+   "frueheste_erste": "1993-11-08",
    "sichtungen": [
     {
-     "utc": "2026-11-30T16:38:46Z",
-     "lauf_id": "L20261130T163814Z",
-     "werte": 4082,
-     "erste": "2003-01-02",
-     "sha_inhalt": "80e7630b4ac4a7a39b869aaac4fbf9e430f8809c87c7ba46c9a0d3bcd79864b4"
-    },
-    {
-     "utc": "2026-12-01T23:19:21Z",
-     "lauf_id": "L20261201T231854Z",
-     "werte": 4082,
-     "erste": "2003-01-02",
-     "sha_inhalt": "80e7630b4ac4a7a39b869aaac4fbf9e430f8809c87c7ba46c9a0d3bcd79864b4"
+     "utc": "2026-12-02T22:56:37Z",
+     "lauf_id": "L20261202T225607Z",
+     "werte": 6810,
+     "erste": "1993-11-08",
+     "sha_inhalt": "c5dff2b74bf7da98bd33222e6df8e65f5e313591510bd00f5c1ba60c754b56ab"
     }
    ]
   },
-  "n__neu__nasdaq_handelsaussetzungen__volatilitaets_pausen.csv.gz": {
-   "erstmals_utc": "2026-11-30T16:38:46Z",
-   "beste_werte": 2068,
-   "frueheste_erste": "2010-06-16",
+  "n__neu__fred_fx_weitere_laender__usdsek.csv.gz": {
+   "erstmals_utc": "2026-12-02T22:56:37Z",
+   "beste_werte": 12541,
+   "frueheste_erste": "1971-01-04",
    "sichtungen": [
     {
-     "utc": "2026-11-30T16:38:46Z",
-     "lauf_id": "L20261130T163814Z",
-     "werte": 2068,
-     "erste": "2010-06-16",
-     "sha_inhalt": "22480dbee527ac096de9bc89ef0ef8366907dacadb56840f2a7668d0dca789f8"
-    },
-    {
-     "utc": "2026-12-01T23:19:21Z",
-     "lauf_id": "L20261201T231854Z",
-     "werte": 2068,
-     "erste": "2010-06-16",
-     "sha_inhalt": "22480dbee527ac096de9bc89ef0ef8366907dacadb56840f2a7668d0dca789f8"
+     "utc": "2026-12-02T22:56:37Z",
+     "lauf_id": "L20261202T225607Z",
+     "werte": 12541,
+     "erste": "1971-01-04",
+     "sha_inhalt": "5cb7248a92f51e9cbb56719075418406a095271c965c00c2c3484587866fb05d"
     }
    ]
   },
-  "n__neu__rrc_texas_bohrgenehmigungen__genehmigungen_alle.csv.gz": {
-   "erstmals_utc": "2026-11-30T16:38:48Z",
-   "beste_werte": 11499,
-   "frueheste_erste": "1977-06-01",
+  "n__neu__fred_fx_weitere_laender__usdtwd.csv.gz": {
+   "erstmals_utc": "2026-12-02T22:56:37Z",
+   "beste_werte": 9055,
+   "frueheste_erste": "1983-10-03",
    "sichtungen": [
     {
-     "utc": "2026-11-30T16:38:48Z",
-     "lauf_id": "L20261130T163814Z",
-     "werte": 11499,
-     "erste": "1977-06-01",
-     "sha_inhalt": "b12043b80f53d273521d72cceb819c7a61413b65b843e7362de5694614e07f36"
-    },
-    {
-     "utc": "2026-12-01T23:19:23Z",
-     "lauf_id": "L20261201T231854Z",
-     "werte": 11499,
-     "erste": "1977-06-01",
-     "sha_inhalt": "7b33f8522f25b745cc5ad64b4912dda69b6675ef9260f3510221dee5466240d2"
-    }
-   ]
-  },
-  "n__neu__rrc_texas_bohrgenehmigungen__genehmigungen_neubohrung.csv.gz": {
-   "erstmals_utc": "2026-11-30T16:38:49Z",
-   "beste_werte": 11367,
-   "frueheste_erste": "1977-06-01",
-   "sichtungen": [
-    {
-     "utc": "2026-11-30T16:38:49Z",
-     "lauf_id": "L20261130T163814Z",
-     "werte": 11367,
-     "erste": "1977-06-01",
-     "sha_inhalt": "ba86fdb03107c7c9fe393882a8a8fa03b1a44bc54e914a01fb6f594a6d55c186"
-    },
-    {
-     "utc": "2026-12-01T23:19:24Z",
-     "lauf_id": "L20261201T231854Z",
-     "werte": 11367,
-     "erste": "1977-06-01",
-     "sha_inhalt": "965d4207c8e8e8646f1eb3ede9d58b65bc4ed6c3f7b16251e462548c5d9465e8"
+     "utc": "2026-12-02T22:56:37Z",
+     "lauf_id": "L20261202T225607Z",
+     "werte": 9055,
+     "erste": "1983-10-03",
+     "sha_inhalt": "51b8c2a015c745b7d7c64e595ee4aa8682bf09b9acf6bbc58dd139f546a513b6"
     }
    ]
   },
@@ -5848,27 +5935,13 @@
      "werte": 4940,
      "erste": "1998-01-26",
      "sha_inhalt": "621d82719f86796b37fc973a21e9d121f1ab5ba115d8f58f353aa3604efb0b96"
-    }
-   ]
-  },
-  "n__neu__usfs_fpa_fod_waldbraende__wf_einsaetze_neu.csv.gz": {
-   "erstmals_utc": "2026-11-30T16:38:51Z",
-   "beste_werte": 2396,
-   "frueheste_erste": "2014-05-21",
-   "sichtungen": [
-    {
-     "utc": "2026-11-30T16:38:51Z",
-     "lauf_id": "L20261130T163814Z",
-     "werte": 2396,
-     "erste": "2014-05-21",
-     "sha_inhalt": "6c359867e43f1f1f1f28289b4feaf9a0cc3884799e446ffac835078277d7047c"
     },
     {
-     "utc": "2026-12-01T23:19:25Z",
-     "lauf_id": "L20261201T231854Z",
-     "werte": 2396,
-     "erste": "2014-05-21",
-     "sha_inhalt": "6c359867e43f1f1f1f28289b4feaf9a0cc3884799e446ffac835078277d7047c"
+     "utc": "2026-12-02T22:56:43Z",
+     "lauf_id": "L20261202T225607Z",
+     "werte": 4940,
+     "erste": "1998-01-26",
+     "sha_inhalt": "621d82719f86796b37fc973a21e9d121f1ab5ba115d8f58f353aa3604efb0b96"
     }
    ]
   },
@@ -5883,6 +5956,13 @@
      "werte": 449,
      "erste": "1923-12-21",
      "sha_inhalt": "9ce5a4cb5cf1be38e215a292a5752ce027909c94d3ea048790213ae8b437f23b"
+    },
+    {
+     "utc": "2026-12-02T22:56:45Z",
+     "lauf_id": "L20261202T225607Z",
+     "werte": 449,
+     "erste": "1923-12-21",
+     "sha_inhalt": "9ce5a4cb5cf1be38e215a292a5752ce027909c94d3ea048790213ae8b437f23b"
     }
    ]
   },
@@ -5894,6 +5974,13 @@
     {
      "utc": "2026-12-01T23:19:26Z",
      "lauf_id": "L20261201T231854Z",
+     "werte": 2898,
+     "erste": "1920-09-07",
+     "sha_inhalt": "067686f52938c91a6cc487a30bea005cbe8d34cbf87dffe7f04b0b5193f45075"
+    },
+    {
+     "utc": "2026-12-02T22:56:46Z",
+     "lauf_id": "L20261202T225607Z",
      "werte": 2898,
      "erste": "1920-09-07",
      "sha_inhalt": "067686f52938c91a6cc487a30bea005cbe8d34cbf87dffe7f04b0b5193f45075"
