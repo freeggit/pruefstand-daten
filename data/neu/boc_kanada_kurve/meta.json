@@ -1,0 +1,32 @@
+{
+  "kurz": {
+    "beschreibung": "Kanada, Rendite Treasury Bill 3 Monate, Mittelkurs (Bank of Canada)",
+    "einheit": "Prozent",
+    "publikation": "taeglich: Die Bank of Canada veroeffentlicht die Benchmark-Renditen und T-Bill-Renditen werktaeglich in der Valet-API (Frequenz 'Business daily'), in der Regel am Abend des Handelstags bzw. am folgenden Morgen; darum 1 Tag.",
+    "quelle_url": "https://www.bankofcanada.ca/valet/observations/TB.CDN.90D.MID/csv",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (Tageswert)",
+    "verfuegbar_nach_tagen": 1
+  },
+  "niveau": {
+    "beschreibung": "Kanada, Rendite der 10-jaehrigen Benchmark-Staatsanleihe (Bank of Canada)",
+    "einheit": "Prozent",
+    "publikation": "taeglich: Die Bank of Canada veroeffentlicht die Benchmark-Renditen und T-Bill-Renditen werktaeglich in der Valet-API (Frequenz 'Business daily'), in der Regel am Abend des Handelstags bzw. am folgenden Morgen; darum 1 Tag.",
+    "quelle_url": "https://www.bankofcanada.ca/valet/observations/BD.CDN.10YR.DQ.YLD/csv",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (Tageswert)",
+    "verfuegbar_nach_tagen": 1
+  },
+  "steilheit": {
+    "beschreibung": "Kanada, Benchmark-Rendite 10 Jahre minus 2 Jahre (Bank of Canada)",
+    "einheit": "Prozentpunkte",
+    "publikation": "taeglich: Die Bank of Canada veroeffentlicht die Benchmark-Renditen und T-Bill-Renditen werktaeglich in der Valet-API (Frequenz 'Business daily'), in der Regel am Abend des Handelstags bzw. am folgenden Morgen; darum 1 Tag.",
+    "quelle_url": "https://www.bankofcanada.ca/valet/observations/BD.CDN.2YR.DQ.YLD/csv",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (Tageswert, Differenz gleicher Tag)",
+    "verfuegbar_nach_tagen": 1
+  }
+}

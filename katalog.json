@@ -9549,5 +9549,66 @@
         "max": 15.3849
       }
     }
+  },
+  {
+    "id": "boc_kanada_kurve",
+    "name": "Bank of Canada: Renditen kanadischer Staatsanleihen (Benchmark 10 J., 2 J., T-Bill 3 Mt.), verdichtet auf niveau/steilheit/kurz",
+    "url": "https://www.bankofcanada.ca/valet/observations/BD.CDN.10YR.DQ.YLD/csv",
+    "domain": "www.bankofcanada.ca",
+    "bereich": "Zinsen",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "Kanadische Langfristzinsen und die Steilheit der Kurve treiben die Erträge der grossen kanadischen Banken und rohstofflastiger Werte; Bewegungen der kanadischen Kurve gegenüber der US-Kurve (Paar-Vorschlag: boc_kanada_kurve:niveau minus FRED DGS10, Zinsdifferenz als Treiber von CAD und Rohstoffaktien) können in 1-20 Tagen Finanzwerte (XLF), Energie (XLE) und Anleihen (TLT) gegenüber dem Weltindex anzeigen.",
+    "grund": "Eigene Recherche Lauf 2026-12-03T04:20Z (Zusatz 6 Rückfall: offene Firmenereignis-Kandidaten nur EDGAR über die Action, fehler-Kandidaten alle <24 h geprüft; neue Firmenquelle adlc_wettbewerbsentscheide abgelehnt). Valet-API der Bank of Canada offen ohne Login/Schlüssel, Bedingungen bankofcanada.ca/terms erlauben Nutzung mit Quellenangabe; Abruf 1.2 s. Zusatz 3: genau 3 Reihen: niveau = BD.CDN.10YR.DQ.YLD, steilheit = 10 J. minus BD.CDN.2YR.DQ.YLD (gleicher Tag), kurz = TB.CDN.90D.MID (3 Monate); keine weiteren Laufzeiten abgelegt. Zusatz 4: Valet-Tagesreihen beginnen erst 2001-01-02 (vorher nur Monatswerte in StatCan/V-Reihen), darum nicht für die Familie Langzeit. Prüfung: niveau 6480 Zeilen 2001-01-02..2026-12-01, Median-Abstand 1 Tag, gleiche Folgewerte 8.8 %, Min 0.43 Max 5.99; steilheit 6479 Zeilen, 16.3 %, Min -1.32 Max 2.44; kurz 6478 Zeilen, Median 1 Tag, gleiche Folgewerte 37.5 % (über 20 %, geprüft: Werte mit 2 Nachkommastellen, 3-Monats-Satz klebt am Leitzins; 2013 70 %, 2022-2023 13-19 %; die letzten Wochen ändern sich täglich – keine Fortschreibung alter Werte), Min 0.00 Max 5.46. K4 Marktrenditen, nicht revidiert. K5 letzter Wert 2026-12-01 (2 Tage). K6 neu (keine Kanada-Zinsen im Spiegel; boc_overnight und boc_leitzins_aenderungstage abgelehnt, betreffen den Zielsatz). K7 je ~22 kB. Publikation täglich (verfuegbar_nach_tagen 1).",
+    "reihen": [
+      "niveau",
+      "steilheit",
+      "kurz"
+    ],
+    "aufgenommen_utc": "2026-12-03T04:20Z",
+    "geprueft_utc": "2026-12-03T04:20Z",
+    "pruefung": {
+      "niveau": {
+        "zeilen": 6480,
+        "erste": "2001-01-02",
+        "letzte": "2026-12-01",
+        "median_abstand_tage": 1,
+        "anteil_gleich": 0.088,
+        "min": 0.43,
+        "max": 5.99
+      },
+      "steilheit": {
+        "zeilen": 6479,
+        "erste": "2001-01-02",
+        "letzte": "2026-12-01",
+        "median_abstand_tage": 1,
+        "anteil_gleich": 0.163,
+        "min": -1.32,
+        "max": 2.44
+      },
+      "kurz": {
+        "zeilen": 6478,
+        "erste": "2001-01-02",
+        "letzte": "2026-12-01",
+        "median_abstand_tage": 1,
+        "anteil_gleich": 0.375,
+        "min": 0.0,
+        "max": 5.46
+      }
+    }
+  },
+  {
+    "id": "adlc_wettbewerbsentscheide",
+    "name": "Autorité de la concurrence (Frankreich): Entscheide und Gutachten je Tag",
+    "url": "https://www.autoritedelaconcurrence.fr/fr/liste-des-decisions-et-avis",
+    "domain": "www.autoritedelaconcurrence.fr",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "prioritaet": "normal",
+    "mechanismus": "Kartellbussen und Fusionsentscheide gegen grosse französische und europäische Konzerne verändern Margen- und Synergieerwartungen; unabhängige Replikation des Beinahe-Treffers eu_wettbewerbsentscheide.",
+    "grund": "Eigene Recherche Lauf 2026-12-03T04:20Z (Zusatz 6 Punkt 5, Kartellentscheide; Replikation nach Regel L1 mit unabhängiger Quelle). Liste HTTP 200, robots.txt erlaubt, ca. 131 Seiten mit Feld field_date_decision. Abgelehnt: das einzige Datum ist das Entscheiddatum, nicht der Tag der Veröffentlichung; Entscheide werden erst Wochen später (geschwärzt) publiziert – neuester Eintrag am 2026-12-03 ist 26-D-10 vom 2026-10-22 (42 Tage alt). Damit K5 verletzt und Bekanntgabetag nicht belegbar (Zusatz 6: nie aus späterem Wissen rückdatieren). Fusionskontrolle zudem nicht in dieser Liste. Kein erneuter Test nötig.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-03T04:20Z",
+    "geprueft_utc": "2026-12-03T04:20Z"
   }
 ]
