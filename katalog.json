@@ -9610,5 +9610,19 @@
     "reihen": [],
     "aufgenommen_utc": "2026-12-03T04:20Z",
     "geprueft_utc": "2026-12-03T04:20Z"
+  },
+  {
+    "id": "jpx_delistings_japan",
+    "name": "JPX: Liste der Dekotierungen (上場廃止銘柄一覧) mit Grund (MBO, Übernahme, Kriterien)",
+    "url": "https://www.jpx.co.jp/listing/stocks/delisted/index.html",
+    "domain": "jpx.co.jp",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "prioritaet": "normal",
+    "mechanismus": "Häufungen von Übernahme- und MBO-Dekotierungen zeigen Übernahmeprämien und Kapitalrückflüsse im japanischen Markt (EWJ) gegenüber dem Weltindex.",
+    "grund": "Eigene Recherche Lauf 2026-12-03T08:10Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action oder gesperrt). Seite und Archiv archives-01..09 HTTP 200, aber nur Dekotierungsdatum (Wirksamkeit, teils in der Zukunft, z.B. 2027/04/01), kein Datum der Bekanntgabe; Zusatz 6 verlangt Tag der öffentlichen Bekanntgabe. Zudem K2: ältester Eintrag 2017-01-16. Keine Ablage.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-03T08:20Z",
+    "geprueft_utc": "2026-12-03T08:20Z"
   }
 ]
