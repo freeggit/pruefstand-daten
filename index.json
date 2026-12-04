@@ -1,5 +1,5 @@
 {
- "kumuliert": 910018,
+ "kumuliert": 928965,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -405,6 +405,21 @@
   "neu_bitcoin_onchain_transaktionen_z252",
   "neu_bls_jolts_veroeffentlichung_termine_jolts_stand",
   "neu_bls_ppi_termine_ppi_stand",
+  "neu_boc_kanada_kurve_kurz_d1",
+  "neu_boc_kanada_kurve_kurz_d20",
+  "neu_boc_kanada_kurve_kurz_d5",
+  "neu_boc_kanada_kurve_kurz_stand",
+  "neu_boc_kanada_kurve_kurz_z252",
+  "neu_boc_kanada_kurve_niveau_d1",
+  "neu_boc_kanada_kurve_niveau_d20",
+  "neu_boc_kanada_kurve_niveau_d5",
+  "neu_boc_kanada_kurve_niveau_stand",
+  "neu_boc_kanada_kurve_niveau_z252",
+  "neu_boc_kanada_kurve_steilheit_d1",
+  "neu_boc_kanada_kurve_steilheit_d20",
+  "neu_boc_kanada_kurve_steilheit_d5",
+  "neu_boc_kanada_kurve_steilheit_stand",
+  "neu_boc_kanada_kurve_steilheit_z252",
   "neu_bodacc_insolvenzen_frankreich_liquidationen_eroeffnet_d1",
   "neu_bodacc_insolvenzen_frankreich_liquidationen_eroeffnet_d20",
   "neu_bodacc_insolvenzen_frankreich_liquidationen_eroeffnet_d5",
@@ -993,6 +1008,36 @@
   "neu_fred_equity_uncertainty_index_d5",
   "neu_fred_equity_uncertainty_index_stand",
   "neu_fred_equity_uncertainty_index_z252",
+  "neu_fred_fx_asien_pazifik_nzdusd_d1",
+  "neu_fred_fx_asien_pazifik_nzdusd_d20",
+  "neu_fred_fx_asien_pazifik_nzdusd_d5",
+  "neu_fred_fx_asien_pazifik_nzdusd_stand",
+  "neu_fred_fx_asien_pazifik_nzdusd_z252",
+  "neu_fred_fx_asien_pazifik_usdsgd_d1",
+  "neu_fred_fx_asien_pazifik_usdsgd_d20",
+  "neu_fred_fx_asien_pazifik_usdsgd_d5",
+  "neu_fred_fx_asien_pazifik_usdsgd_stand",
+  "neu_fred_fx_asien_pazifik_usdsgd_z252",
+  "neu_fred_fx_asien_pazifik_usdthb_d1",
+  "neu_fred_fx_asien_pazifik_usdthb_d20",
+  "neu_fred_fx_asien_pazifik_usdthb_d5",
+  "neu_fred_fx_asien_pazifik_usdthb_stand",
+  "neu_fred_fx_asien_pazifik_usdthb_z252",
+  "neu_fred_fx_cny_nok_brl_usdbrl_d1",
+  "neu_fred_fx_cny_nok_brl_usdbrl_d20",
+  "neu_fred_fx_cny_nok_brl_usdbrl_d5",
+  "neu_fred_fx_cny_nok_brl_usdbrl_stand",
+  "neu_fred_fx_cny_nok_brl_usdbrl_z252",
+  "neu_fred_fx_cny_nok_brl_usdcny_d1",
+  "neu_fred_fx_cny_nok_brl_usdcny_d20",
+  "neu_fred_fx_cny_nok_brl_usdcny_d5",
+  "neu_fred_fx_cny_nok_brl_usdcny_stand",
+  "neu_fred_fx_cny_nok_brl_usdcny_z252",
+  "neu_fred_fx_cny_nok_brl_usdnok_d1",
+  "neu_fred_fx_cny_nok_brl_usdnok_d20",
+  "neu_fred_fx_cny_nok_brl_usdnok_d5",
+  "neu_fred_fx_cny_nok_brl_usdnok_stand",
+  "neu_fred_fx_cny_nok_brl_usdnok_z252",
   "neu_fred_fx_lang_audusd_d1",
   "neu_fred_fx_lang_audusd_d20",
   "neu_fred_fx_lang_audusd_d5",
@@ -1142,6 +1187,11 @@
   "neu_healthcanada_noc_zulassungen_nas_zulassungen_d5",
   "neu_healthcanada_noc_zulassungen_nas_zulassungen_stand",
   "neu_healthcanada_noc_zulassungen_nas_zulassungen_z252",
+  "neu_house_ptr_meldungen_ptr_meldungen_d1",
+  "neu_house_ptr_meldungen_ptr_meldungen_d20",
+  "neu_house_ptr_meldungen_ptr_meldungen_d5",
+  "neu_house_ptr_meldungen_ptr_meldungen_stand",
+  "neu_house_ptr_meldungen_ptr_meldungen_z252",
   "neu_indien_rbi_repo_entscheide_erklaerung_stand",
   "neu_japan_mlit_fahrzeugrueckrufe_rueckruf_meldungen_d1",
   "neu_japan_mlit_fahrzeugrueckrufe_rueckruf_meldungen_d20",
@@ -2569,9 +2619,15 @@
    "datei": "suche/S0087.json",
    "kandidaten": 571425,
    "in_db": false
+  },
+  {
+   "nr": 88,
+   "datei": "suche/S0088.json",
+   "kandidaten": 590372,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-12-03T09:02Z",
+ "letzter_suchlauf_utc": "2026-12-04T08:18Z",
  "pruefung_lernrunde_utc": "2026-12-03T09:45:00Z",
  "letzter_code_hash": "f06902066d5b0e82",
  "methode": "M4",
@@ -3173,11 +3229,19 @@
    "ergebnis_hash": "15a1a3ad4ff533b0",
    "gesamt": "teilweise",
    "importierbar": false
+  },
+  {
+   "datei": "suche/laeufe/L20261204T053942Z.json",
+   "lauf_id": "L20261204T053942Z",
+   "s_dokument": "suche/S0088.json",
+   "ergebnis_hash": "5e8697ebc28ad56e",
+   "gesamt": "vollständig",
+   "importierbar": true
   }
  ],
- "letzter_lauf_utc": "2026-12-03T09:02Z",
- "letztes_vollarchiv": "suche/S0087_alle.csv.gz",
- "letzter_ergebnis_hash": "15a1a3ad4ff533b0",
+ "letzter_lauf_utc": "2026-12-04T08:18Z",
+ "letztes_vollarchiv": "suche/S0088_alle.csv.gz",
+ "letzter_ergebnis_hash": "5e8697ebc28ad56e",
  "konflikte": [
   {
    "wo": "index",
@@ -5412,10 +5476,10 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 450,
-  "neu_in_diesem_lauf": 3
+  "grundreihen_n": 460,
+  "neu_in_diesem_lauf": 10
  },
- "letztes_vollarchiv_ergebnis_hash": "15a1a3ad4ff533b0",
+ "letztes_vollarchiv_ergebnis_hash": "5e8697ebc28ad56e",
  "pruefungen_bestanden": {
   "pruef_hash": "0958728d1c709cd1",
   "lauf_id": "L20261202T225607Z",
@@ -5433,7 +5497,7 @@
   },
   "ausnahmen_abgedeckt": []
  },
- "letzter_eingabe_hash": "8721cb74b0617b5d",
- "letzter_gueltiger_lauf": "L20261201T231854Z",
- "letzter_entscheidung_hash": "2a5688b7b339e74d"
+ "letzter_eingabe_hash": "7571d1560bd68b74",
+ "letzter_gueltiger_lauf": "L20261204T053942Z",
+ "letzter_entscheidung_hash": "06f273464f99920f"
 }

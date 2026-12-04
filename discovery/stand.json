@@ -2576,6 +2576,15 @@
    "aufgenommen_utc": "2026-11-27T14:30:11Z",
    "lauf_id": "L20261127T142948Z"
   },
+  "n__neu__amf_bdif_schwellenmeldungen__schwellenmeldungen.csv.gz": {
+   "datei": "n__neu__amf_bdif_schwellenmeldungen__schwellenmeldungen.csv.gz@cdedc5912c563bab",
+   "sha": "cdedc5912c563bab5ad2924d033bc6a96e5580cb224f52d7d4220ff0da23ccb3",
+   "sha_inhalt": "441cee4065ce34e9c303b5a27eff185ac8d189908042fc0fd6ae2fb8ce29ee8e",
+   "zeilen": 5436,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-04T05:40:02Z",
+   "lauf_id": "L20261204T053942Z"
+  },
   "n__neu__asic_medienmitteilungen__anzahl_durchsetzung.csv.gz": {
    "datei": "n__neu__asic_medienmitteilungen__anzahl_durchsetzung.csv.gz@578d96605eb0bea2",
    "sha": "578d96605eb0bea2af28bf4a17690b7456d36d0991e5e35307cc180187e677cc",
@@ -3125,6 +3134,33 @@
    "aufgenommen_utc": "2026-10-28T10:53:34Z",
    "lauf_id": "L20261028T105311Z"
   },
+  "n__neu__eu_sanktionen_restriktive_massnahmen__akte_alle.csv.gz": {
+   "datei": "n__neu__eu_sanktionen_restriktive_massnahmen__akte_alle.csv.gz@fe757e7a1abcb094",
+   "sha": "fe757e7a1abcb094d7dc8dcac692617e2c178338dbfb457d7c4d553bb0f465db",
+   "sha_inhalt": "eb4769da5a5a90717cc561255a486fa7c943a25df3764d1a4d9814f3593f9262",
+   "zeilen": 6940,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-04T05:40:04Z",
+   "lauf_id": "L20261204T053942Z"
+  },
+  "n__neu__eu_sanktionen_restriktive_massnahmen__iran.csv.gz": {
+   "datei": "n__neu__eu_sanktionen_restriktive_massnahmen__iran.csv.gz@b4e5236adaff3bef",
+   "sha": "b4e5236adaff3bef4c0a4d211835358bd679eb948f18ce47e92c4628c61d60b1",
+   "sha_inhalt": "10f2cc06ec8175b3a2ecef6001835673f1cb479b40350424a3b07eba9c07cc70",
+   "zeilen": 6940,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-04T05:40:04Z",
+   "lauf_id": "L20261204T053942Z"
+  },
+  "n__neu__eu_sanktionen_restriktive_massnahmen__russland_ukraine.csv.gz": {
+   "datei": "n__neu__eu_sanktionen_restriktive_massnahmen__russland_ukraine.csv.gz@ad85c58f2588e640",
+   "sha": "ad85c58f2588e640a8855abcdab4389b5bfc3b4460d392fa4cd9a48c2f69d2d3",
+   "sha_inhalt": "9b7be5c794b93ce1032ac7a0cae9671ada5b09a4ab73597ac633a0b65e370410",
+   "zeilen": 6940,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-04T05:40:04Z",
+   "lauf_id": "L20261204T053942Z"
+  },
   "n__neu__eu_wettbewerbsentscheide__fusionskontrolle.csv.gz": {
    "datei": "n__neu__eu_wettbewerbsentscheide__fusionskontrolle.csv.gz@a3424447ce457586",
    "sha": "a3424447ce457586bd8eff9b17794d754fecd4e2305d08173da1e1573f839ad5",
@@ -3628,6 +3664,24 @@
    "datum": "iso:datum",
    "aufgenommen_utc": "2026-12-01T23:19:19Z",
    "lauf_id": "L20261201T231854Z"
+  },
+  "n__neu__finfsa_shortselling_finnland__meldungen.csv.gz": {
+   "datei": "n__neu__finfsa_shortselling_finnland__meldungen.csv.gz@665a93195cf8cb0c",
+   "sha": "665a93195cf8cb0c3f226d24214be9ec5218e33c227af9e40bc9ac5c888c234a",
+   "sha_inhalt": "6319d98b9d28191b25dd788e12dfb99aefdfedae1054e20e995140b8d22d13f5",
+   "zeilen": 2983,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-04T05:40:07Z",
+   "lauf_id": "L20261204T053942Z"
+  },
+  "n__neu__finfsa_shortselling_finnland__neue_positionen.csv.gz": {
+   "datei": "n__neu__finfsa_shortselling_finnland__neue_positionen.csv.gz@c7964ad95da08b6c",
+   "sha": "c7964ad95da08b6cb666e541adb559b634bb74545dda9cfdd998f8cb9fa6a695",
+   "sha_inhalt": "0d7a78255df9d4cee8e44d3fc613ffbcba36bbb110008aa22306ed43daddde5e",
+   "zeilen": 2983,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-04T05:40:07Z",
+   "lauf_id": "L20261204T053942Z"
   },
   "n__neu__fomc_dissens_historie__gegenstimmen.csv.gz": {
    "datei": "n__neu__fomc_dissens_historie__gegenstimmen.csv.gz@eb44fe5d58e67bd3",
@@ -4520,6 +4574,15 @@
    "aufgenommen_utc": "2026-11-19T14:00:33Z",
    "lauf_id": "L20261119T140005Z"
   },
+  "n__neu__six_offenlegung_beteiligungen__meldungen.csv.gz": {
+   "datei": "n__neu__six_offenlegung_beteiligungen__meldungen.csv.gz@1b4177b2ac673819",
+   "sha": "1b4177b2ac6738197984bf467d2a1338af303ba07c06e582ca93564c4d70e8e4",
+   "sha_inhalt": "621d82719f86796b37fc973a21e9d121f1ab5ba115d8f58f353aa3604efb0b96",
+   "zeilen": 8376,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-04T05:40:13Z",
+   "lauf_id": "L20261204T053942Z"
+  },
   "n__neu__snb_saron__saron.csv.gz": {
    "datei": "n__neu__snb_saron__saron.csv.gz@b796bb59f5a899fa",
    "sha": "b796bb59f5a899fad0e53d117e2971551500be06ac9d7aa11746c404548e28d9",
@@ -4894,6 +4957,24 @@
    "datum": "iso:datum",
    "aufgenommen_utc": "2026-11-25T15:05:40Z",
    "lauf_id": "L20261125T150510Z"
+  },
+  "n__neu__wikidata_flugunfaelle__anzahl_ab_50_tote.csv.gz": {
+   "datei": "n__neu__wikidata_flugunfaelle__anzahl_ab_50_tote.csv.gz@59a6ed16d1aa5395",
+   "sha": "59a6ed16d1aa53950429cd2ff535b110b4deb6c3e8892cd14d92552a5539dec1",
+   "sha_inhalt": "9ce5a4cb5cf1be38e215a292a5752ce027909c94d3ea048790213ae8b437f23b",
+   "zeilen": 35441,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-04T05:40:14Z",
+   "lauf_id": "L20261204T053942Z"
+  },
+  "n__neu__wikidata_flugunfaelle__anzahl_alle.csv.gz": {
+   "datei": "n__neu__wikidata_flugunfaelle__anzahl_alle.csv.gz@de9f56215ce9d167",
+   "sha": "de9f56215ce9d1670beab071fff44b1416e420ac556453c3c582852880e0ee9a",
+   "sha_inhalt": "067686f52938c91a6cc487a30bea005cbe8d34cbf87dffe7f04b0b5193f45075",
+   "zeilen": 36641,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-04T05:40:15Z",
+   "lauf_id": "L20261204T053942Z"
   },
   "n__neu__wikipedia_weitere__duerre.csv.gz": {
    "datei": "n__neu__wikipedia_weitere__duerre.csv.gz@96994e8cb24d8678",
@@ -5711,27 +5792,48 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-12-03T04:27:41Z",
- "dateien_n": 631,
+ "stand_utc": "2026-12-04T05:40:19Z",
+ "dateien_n": 640,
  "vorgemerkt": {
-  "n__neu__amf_bdif_schwellenmeldungen__schwellenmeldungen.csv.gz": {
-   "erstmals_utc": "2026-12-01T23:19:14Z",
-   "beste_werte": 3538,
-   "frueheste_erste": "2006-02-13",
+  "n__neu__boc_kanada_kurve__kurz.csv.gz": {
+   "erstmals_utc": "2026-12-04T05:40:02Z",
+   "beste_werte": 5005,
+   "frueheste_erste": "2001-01-02",
    "sichtungen": [
     {
-     "utc": "2026-12-01T23:19:14Z",
-     "lauf_id": "L20261201T231854Z",
-     "werte": 3538,
-     "erste": "2006-02-13",
-     "sha_inhalt": "441cee4065ce34e9c303b5a27eff185ac8d189908042fc0fd6ae2fb8ce29ee8e"
-    },
+     "utc": "2026-12-04T05:40:02Z",
+     "lauf_id": "L20261204T053942Z",
+     "werte": 5005,
+     "erste": "2001-01-02",
+     "sha_inhalt": "20123e5d31952356e2b4ade6f150b1ef33b36e90facc3386eb80420617e0c495"
+    }
+   ]
+  },
+  "n__neu__boc_kanada_kurve__niveau.csv.gz": {
+   "erstmals_utc": "2026-12-04T05:40:02Z",
+   "beste_werte": 5007,
+   "frueheste_erste": "2001-01-02",
+   "sichtungen": [
     {
-     "utc": "2026-12-02T22:56:30Z",
-     "lauf_id": "L20261202T225607Z",
-     "werte": 3538,
-     "erste": "2006-02-13",
-     "sha_inhalt": "441cee4065ce34e9c303b5a27eff185ac8d189908042fc0fd6ae2fb8ce29ee8e"
+     "utc": "2026-12-04T05:40:02Z",
+     "lauf_id": "L20261204T053942Z",
+     "werte": 5007,
+     "erste": "2001-01-02",
+     "sha_inhalt": "b9ce39b362cd8839384b562385a1027e6d5c61ec02182918b413fe7ddd67a4ba"
+    }
+   ]
+  },
+  "n__neu__boc_kanada_kurve__steilheit.csv.gz": {
+   "erstmals_utc": "2026-12-04T05:40:02Z",
+   "beste_werte": 4997,
+   "frueheste_erste": "2001-01-02",
+   "sichtungen": [
+    {
+     "utc": "2026-12-04T05:40:02Z",
+     "lauf_id": "L20261204T053942Z",
+     "werte": 4997,
+     "erste": "2001-01-02",
+     "sha_inhalt": "08ba96895f89bf45955768fc8dd48dffd9455275a124e0abc1e80ac0f70c100a"
     }
    ]
   },
@@ -5743,6 +5845,13 @@
     {
      "utc": "2026-12-03T04:27:21Z",
      "lauf_id": "L20261203T042657Z",
+     "werte": 10603,
+     "erste": "1979-01-02",
+     "sha_inhalt": "3c5611acbd0f1f255a26867f543e3e06f2b9da8b9003dbe934d55250ec4c5cd7"
+    },
+    {
+     "utc": "2026-12-04T05:40:03Z",
+     "lauf_id": "L20261204T053942Z",
      "werte": 10603,
      "erste": "1979-01-02",
      "sha_inhalt": "3c5611acbd0f1f255a26867f543e3e06f2b9da8b9003dbe934d55250ec4c5cd7"
@@ -5760,6 +5869,13 @@
      "werte": 10618,
      "erste": "1979-01-02",
      "sha_inhalt": "6fd853811f8ed181a3fe3c6abfdb36910723fa38fd9715b99530633481904faf"
+    },
+    {
+     "utc": "2026-12-04T05:40:03Z",
+     "lauf_id": "L20261204T053942Z",
+     "werte": 10618,
+     "erste": "1979-01-02",
+     "sha_inhalt": "6fd853811f8ed181a3fe3c6abfdb36910723fa38fd9715b99530633481904faf"
     }
    ]
   },
@@ -5774,69 +5890,13 @@
      "werte": 10618,
      "erste": "1979-01-02",
      "sha_inhalt": "5293df1a10dd2f92caff3436ee5548d38b897f153359fc73ff999e6c2aded966"
-    }
-   ]
-  },
-  "n__neu__eu_sanktionen_restriktive_massnahmen__akte_alle.csv.gz": {
-   "erstmals_utc": "2026-12-01T23:19:16Z",
-   "beste_werte": 882,
-   "frueheste_erste": "2002-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-01T23:19:16Z",
-     "lauf_id": "L20261201T231854Z",
-     "werte": 882,
-     "erste": "2002-01-01",
-     "sha_inhalt": "eb4769da5a5a90717cc561255a486fa7c943a25df3764d1a4d9814f3593f9262"
     },
     {
-     "utc": "2026-12-02T22:56:33Z",
-     "lauf_id": "L20261202T225607Z",
-     "werte": 882,
-     "erste": "2002-01-01",
-     "sha_inhalt": "eb4769da5a5a90717cc561255a486fa7c943a25df3764d1a4d9814f3593f9262"
-    }
-   ]
-  },
-  "n__neu__eu_sanktionen_restriktive_massnahmen__iran.csv.gz": {
-   "erstmals_utc": "2026-12-01T23:19:16Z",
-   "beste_werte": 65,
-   "frueheste_erste": "2002-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-01T23:19:16Z",
-     "lauf_id": "L20261201T231854Z",
-     "werte": 65,
-     "erste": "2002-01-01",
-     "sha_inhalt": "10f2cc06ec8175b3a2ecef6001835673f1cb479b40350424a3b07eba9c07cc70"
-    },
-    {
-     "utc": "2026-12-02T22:56:33Z",
-     "lauf_id": "L20261202T225607Z",
-     "werte": 65,
-     "erste": "2002-01-01",
-     "sha_inhalt": "10f2cc06ec8175b3a2ecef6001835673f1cb479b40350424a3b07eba9c07cc70"
-    }
-   ]
-  },
-  "n__neu__eu_sanktionen_restriktive_massnahmen__russland_ukraine.csv.gz": {
-   "erstmals_utc": "2026-12-01T23:19:16Z",
-   "beste_werte": 72,
-   "frueheste_erste": "2002-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-01T23:19:16Z",
-     "lauf_id": "L20261201T231854Z",
-     "werte": 72,
-     "erste": "2002-01-01",
-     "sha_inhalt": "9b7be5c794b93ce1032ac7a0cae9671ada5b09a4ab73597ac633a0b65e370410"
-    },
-    {
-     "utc": "2026-12-02T22:56:33Z",
-     "lauf_id": "L20261202T225607Z",
-     "werte": 72,
-     "erste": "2002-01-01",
-     "sha_inhalt": "9b7be5c794b93ce1032ac7a0cae9671ada5b09a4ab73597ac633a0b65e370410"
+     "utc": "2026-12-04T05:40:03Z",
+     "lauf_id": "L20261204T053942Z",
+     "werte": 10618,
+     "erste": "1979-01-02",
+     "sha_inhalt": "5293df1a10dd2f92caff3436ee5548d38b897f153359fc73ff999e6c2aded966"
     }
    ]
   },
@@ -5848,6 +5908,13 @@
     {
      "utc": "2026-12-02T22:56:33Z",
      "lauf_id": "L20261202T225607Z",
+     "werte": 5010,
+     "erste": "2001-01-02",
+     "sha_inhalt": "70216f3772aee9ca03859be917695b8058dfbece01454730c9fb5113cb3c8996"
+    },
+    {
+     "utc": "2026-12-04T05:40:05Z",
+     "lauf_id": "L20261204T053942Z",
      "werte": 5010,
      "erste": "2001-01-02",
      "sha_inhalt": "70216f3772aee9ca03859be917695b8058dfbece01454730c9fb5113cb3c8996"
@@ -5865,6 +5932,13 @@
      "werte": 5018,
      "erste": "2001-01-02",
      "sha_inhalt": "9347805613752842273637ad71790f216f2c08534e245b69703f72c64021e9f8"
+    },
+    {
+     "utc": "2026-12-04T05:40:05Z",
+     "lauf_id": "L20261204T053942Z",
+     "werte": 5018,
+     "erste": "2001-01-02",
+     "sha_inhalt": "9347805613752842273637ad71790f216f2c08534e245b69703f72c64021e9f8"
     }
    ]
   },
@@ -5879,48 +5953,97 @@
      "werte": 5010,
      "erste": "2001-01-02",
      "sha_inhalt": "71958fcd14657629996fb475144a92015420fd7be540019cc3b3e8f263e1a887"
+    },
+    {
+     "utc": "2026-12-04T05:40:05Z",
+     "lauf_id": "L20261204T053942Z",
+     "werte": 5010,
+     "erste": "2001-01-02",
+     "sha_inhalt": "71958fcd14657629996fb475144a92015420fd7be540019cc3b3e8f263e1a887"
     }
    ]
   },
-  "n__neu__finfsa_shortselling_finnland__meldungen.csv.gz": {
-   "erstmals_utc": "2026-12-01T23:19:19Z",
-   "beste_werte": 1965,
-   "frueheste_erste": "2012-11-01",
+  "n__neu__fred_fx_asien_pazifik__nzdusd.csv.gz": {
+   "erstmals_utc": "2026-12-04T05:40:07Z",
+   "beste_werte": 12526,
+   "frueheste_erste": "1971-01-04",
    "sichtungen": [
     {
-     "utc": "2026-12-01T23:19:19Z",
-     "lauf_id": "L20261201T231854Z",
-     "werte": 1965,
-     "erste": "2012-11-01",
-     "sha_inhalt": "6319d98b9d28191b25dd788e12dfb99aefdfedae1054e20e995140b8d22d13f5"
-    },
-    {
-     "utc": "2026-12-02T22:56:36Z",
-     "lauf_id": "L20261202T225607Z",
-     "werte": 1965,
-     "erste": "2012-11-01",
-     "sha_inhalt": "6319d98b9d28191b25dd788e12dfb99aefdfedae1054e20e995140b8d22d13f5"
+     "utc": "2026-12-04T05:40:07Z",
+     "lauf_id": "L20261204T053942Z",
+     "werte": 12526,
+     "erste": "1971-01-04",
+     "sha_inhalt": "c11b4e6db35e6902ea329f3ec8c9dfa96a7d2ddb75689a845eb2cc4ad23ec07a"
     }
    ]
   },
-  "n__neu__finfsa_shortselling_finnland__neue_positionen.csv.gz": {
-   "erstmals_utc": "2026-12-01T23:19:19Z",
-   "beste_werte": 708,
-   "frueheste_erste": "2012-11-01",
+  "n__neu__fred_fx_asien_pazifik__usdsgd.csv.gz": {
+   "erstmals_utc": "2026-12-04T05:40:08Z",
+   "beste_werte": 10041,
+   "frueheste_erste": "1981-01-02",
    "sichtungen": [
     {
-     "utc": "2026-12-01T23:19:19Z",
-     "lauf_id": "L20261201T231854Z",
-     "werte": 708,
-     "erste": "2012-11-01",
-     "sha_inhalt": "0d7a78255df9d4cee8e44d3fc613ffbcba36bbb110008aa22306ed43daddde5e"
-    },
+     "utc": "2026-12-04T05:40:08Z",
+     "lauf_id": "L20261204T053942Z",
+     "werte": 10041,
+     "erste": "1981-01-02",
+     "sha_inhalt": "8b9aabad842d005bcc237fca2b56ee64cafa06cb8128d2b8efc6fb39277be8d4"
+    }
+   ]
+  },
+  "n__neu__fred_fx_asien_pazifik__usdthb.csv.gz": {
+   "erstmals_utc": "2026-12-04T05:40:08Z",
+   "beste_werte": 9961,
+   "frueheste_erste": "1981-01-02",
+   "sichtungen": [
     {
-     "utc": "2026-12-02T22:56:36Z",
-     "lauf_id": "L20261202T225607Z",
-     "werte": 708,
-     "erste": "2012-11-01",
-     "sha_inhalt": "0d7a78255df9d4cee8e44d3fc613ffbcba36bbb110008aa22306ed43daddde5e"
+     "utc": "2026-12-04T05:40:08Z",
+     "lauf_id": "L20261204T053942Z",
+     "werte": 9961,
+     "erste": "1981-01-02",
+     "sha_inhalt": "1ca18b6beeed13982eeab1a6d51219756168c9f87c7c546b4bcfe858bf3d15d1"
+    }
+   ]
+  },
+  "n__neu__fred_fx_cny_nok_brl__usdbrl.csv.gz": {
+   "erstmals_utc": "2026-12-04T05:40:08Z",
+   "beste_werte": 6525,
+   "frueheste_erste": "1995-01-02",
+   "sichtungen": [
+    {
+     "utc": "2026-12-04T05:40:08Z",
+     "lauf_id": "L20261204T053942Z",
+     "werte": 6525,
+     "erste": "1995-01-02",
+     "sha_inhalt": "17fa8005c043d4de16c4b7eb70e256deb98c4430e86939d0039472e832d498c5"
+    }
+   ]
+  },
+  "n__neu__fred_fx_cny_nok_brl__usdcny.csv.gz": {
+   "erstmals_utc": "2026-12-04T05:40:08Z",
+   "beste_werte": 9982,
+   "frueheste_erste": "1981-01-02",
+   "sichtungen": [
+    {
+     "utc": "2026-12-04T05:40:08Z",
+     "lauf_id": "L20261204T053942Z",
+     "werte": 9982,
+     "erste": "1981-01-02",
+     "sha_inhalt": "4ec6e691500d9067a307911fa8dcbb78adfbd92380025d43edb55b4afc7b9146"
+    }
+   ]
+  },
+  "n__neu__fred_fx_cny_nok_brl__usdnok.csv.gz": {
+   "erstmals_utc": "2026-12-04T05:40:08Z",
+   "beste_werte": 12541,
+   "frueheste_erste": "1971-01-04",
+   "sichtungen": [
+    {
+     "utc": "2026-12-04T05:40:08Z",
+     "lauf_id": "L20261204T053942Z",
+     "werte": 12541,
+     "erste": "1971-01-04",
+     "sha_inhalt": "92763427a095f9e0b8c012803030ee2d2c9fffeb05b7f6e63043afd10c993b11"
     }
    ]
   },
@@ -5932,6 +6055,13 @@
     {
      "utc": "2026-12-02T22:56:37Z",
      "lauf_id": "L20261202T225607Z",
+     "werte": 6810,
+     "erste": "1993-11-08",
+     "sha_inhalt": "c5dff2b74bf7da98bd33222e6df8e65f5e313591510bd00f5c1ba60c754b56ab"
+    },
+    {
+     "utc": "2026-12-04T05:40:08Z",
+     "lauf_id": "L20261204T053942Z",
      "werte": 6810,
      "erste": "1993-11-08",
      "sha_inhalt": "c5dff2b74bf7da98bd33222e6df8e65f5e313591510bd00f5c1ba60c754b56ab"
@@ -5949,6 +6079,13 @@
      "werte": 12541,
      "erste": "1971-01-04",
      "sha_inhalt": "5cb7248a92f51e9cbb56719075418406a095271c965c00c2c3484587866fb05d"
+    },
+    {
+     "utc": "2026-12-04T05:40:08Z",
+     "lauf_id": "L20261204T053942Z",
+     "werte": 12541,
+     "erste": "1971-01-04",
+     "sha_inhalt": "5cb7248a92f51e9cbb56719075418406a095271c965c00c2c3484587866fb05d"
     }
    ]
   },
@@ -5963,69 +6100,27 @@
      "werte": 9055,
      "erste": "1983-10-03",
      "sha_inhalt": "51b8c2a015c745b7d7c64e595ee4aa8682bf09b9acf6bbc58dd139f546a513b6"
+    },
+    {
+     "utc": "2026-12-04T05:40:08Z",
+     "lauf_id": "L20261204T053942Z",
+     "werte": 9055,
+     "erste": "1983-10-03",
+     "sha_inhalt": "51b8c2a015c745b7d7c64e595ee4aa8682bf09b9acf6bbc58dd139f546a513b6"
     }
    ]
   },
-  "n__neu__six_offenlegung_beteiligungen__meldungen.csv.gz": {
-   "erstmals_utc": "2026-12-01T23:19:24Z",
-   "beste_werte": 4940,
-   "frueheste_erste": "1998-01-26",
+  "n__neu__house_ptr_meldungen__ptr_meldungen.csv.gz": {
+   "erstmals_utc": "2026-12-04T05:40:09Z",
+   "beste_werte": 1827,
+   "frueheste_erste": "2014-01-02",
    "sichtungen": [
     {
-     "utc": "2026-12-01T23:19:24Z",
-     "lauf_id": "L20261201T231854Z",
-     "werte": 4940,
-     "erste": "1998-01-26",
-     "sha_inhalt": "621d82719f86796b37fc973a21e9d121f1ab5ba115d8f58f353aa3604efb0b96"
-    },
-    {
-     "utc": "2026-12-02T22:56:43Z",
-     "lauf_id": "L20261202T225607Z",
-     "werte": 4940,
-     "erste": "1998-01-26",
-     "sha_inhalt": "621d82719f86796b37fc973a21e9d121f1ab5ba115d8f58f353aa3604efb0b96"
-    }
-   ]
-  },
-  "n__neu__wikidata_flugunfaelle__anzahl_ab_50_tote.csv.gz": {
-   "erstmals_utc": "2026-12-01T23:19:26Z",
-   "beste_werte": 449,
-   "frueheste_erste": "1923-12-21",
-   "sichtungen": [
-    {
-     "utc": "2026-12-01T23:19:26Z",
-     "lauf_id": "L20261201T231854Z",
-     "werte": 449,
-     "erste": "1923-12-21",
-     "sha_inhalt": "9ce5a4cb5cf1be38e215a292a5752ce027909c94d3ea048790213ae8b437f23b"
-    },
-    {
-     "utc": "2026-12-02T22:56:45Z",
-     "lauf_id": "L20261202T225607Z",
-     "werte": 449,
-     "erste": "1923-12-21",
-     "sha_inhalt": "9ce5a4cb5cf1be38e215a292a5752ce027909c94d3ea048790213ae8b437f23b"
-    }
-   ]
-  },
-  "n__neu__wikidata_flugunfaelle__anzahl_alle.csv.gz": {
-   "erstmals_utc": "2026-12-01T23:19:26Z",
-   "beste_werte": 2898,
-   "frueheste_erste": "1920-09-07",
-   "sichtungen": [
-    {
-     "utc": "2026-12-01T23:19:26Z",
-     "lauf_id": "L20261201T231854Z",
-     "werte": 2898,
-     "erste": "1920-09-07",
-     "sha_inhalt": "067686f52938c91a6cc487a30bea005cbe8d34cbf87dffe7f04b0b5193f45075"
-    },
-    {
-     "utc": "2026-12-02T22:56:46Z",
-     "lauf_id": "L20261202T225607Z",
-     "werte": 2898,
-     "erste": "1920-09-07",
-     "sha_inhalt": "067686f52938c91a6cc487a30bea005cbe8d34cbf87dffe7f04b0b5193f45075"
+     "utc": "2026-12-04T05:40:09Z",
+     "lauf_id": "L20261204T053942Z",
+     "werte": 1827,
+     "erste": "2014-01-02",
+     "sha_inhalt": "a2037742c439d52fb6b8c9a868139c491398a2932c697643166350526f649337"
     }
    ]
   }

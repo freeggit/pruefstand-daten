@@ -217,6 +217,24 @@
    "erst_zeit": "2026-10-28T13:44Z",
    "beleg": "suche/laeufe/L20261028T105311Z.json"
   },
+  "neu_boc_kanada_kurve_kurz": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261204T053942Z",
+   "erst_zeit": "2026-12-04T08:18Z",
+   "beleg": "suche/laeufe/L20261204T053942Z.json"
+  },
+  "neu_boc_kanada_kurve_niveau": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261204T053942Z",
+   "erst_zeit": "2026-12-04T08:18Z",
+   "beleg": "suche/laeufe/L20261204T053942Z.json"
+  },
+  "neu_boc_kanada_kurve_steilheit": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261204T053942Z",
+   "erst_zeit": "2026-12-04T08:18Z",
+   "beleg": "suche/laeufe/L20261204T053942Z.json"
+  },
   "neu_bodacc_insolvenzen_frankreich_liquidationen_eroeffnet": {
    "erst_dokument": null,
    "erst_lauf": "L20261124T152433Z",
@@ -1003,6 +1021,42 @@
    "erst_zeit": "25.9.2026, 15:23 (Europe/Zurich)",
    "beleg": "suche/S0009_alle.csv.gz"
   },
+  "neu_fred_fx_asien_pazifik_nzdusd": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261204T053942Z",
+   "erst_zeit": "2026-12-04T08:18Z",
+   "beleg": "suche/laeufe/L20261204T053942Z.json"
+  },
+  "neu_fred_fx_asien_pazifik_usdsgd": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261204T053942Z",
+   "erst_zeit": "2026-12-04T08:18Z",
+   "beleg": "suche/laeufe/L20261204T053942Z.json"
+  },
+  "neu_fred_fx_asien_pazifik_usdthb": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261204T053942Z",
+   "erst_zeit": "2026-12-04T08:18Z",
+   "beleg": "suche/laeufe/L20261204T053942Z.json"
+  },
+  "neu_fred_fx_cny_nok_brl_usdbrl": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261204T053942Z",
+   "erst_zeit": "2026-12-04T08:18Z",
+   "beleg": "suche/laeufe/L20261204T053942Z.json"
+  },
+  "neu_fred_fx_cny_nok_brl_usdcny": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261204T053942Z",
+   "erst_zeit": "2026-12-04T08:18Z",
+   "beleg": "suche/laeufe/L20261204T053942Z.json"
+  },
+  "neu_fred_fx_cny_nok_brl_usdnok": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261204T053942Z",
+   "erst_zeit": "2026-12-04T08:18Z",
+   "beleg": "suche/laeufe/L20261204T053942Z.json"
+  },
   "neu_fred_fx_lang_audusd": {
    "erst_dokument": "S0009",
    "erst_lauf": null,
@@ -1200,6 +1254,12 @@
    "erst_lauf": "L20261114T115120Z",
    "erst_zeit": "2026-11-14T13:46Z",
    "beleg": "suche/laeufe/L20261114T115120Z.json"
+  },
+  "neu_house_ptr_meldungen_ptr_meldungen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261204T053942Z",
+   "erst_zeit": "2026-12-04T08:18Z",
+   "beleg": "suche/laeufe/L20261204T053942Z.json"
   },
   "neu_indien_rbi_repo_entscheide_erklaerung": {
    "erst_dokument": null,
@@ -2708,8 +2768,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261203T042657Z",
-  "zeit_utc": "2026-12-03T09:02Z",
-  "grundreihen_n": 450
+  "lauf_id": "L20261204T053942Z",
+  "zeit_utc": "2026-12-04T08:18Z",
+  "grundreihen_n": 460
  }
 }
