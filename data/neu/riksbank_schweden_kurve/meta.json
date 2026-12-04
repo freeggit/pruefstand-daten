@@ -1,0 +1,32 @@
+{
+  "kurz": {
+    "beschreibung": "Schweden, Rendite Staatsschatzwechsel 3 Monate (Riksbank SETB3MBENCH)",
+    "einheit": "Prozent",
+    "publikation": "taeglich: Die Riksbank veroeffentlicht die Marktzinsen (Staatsanleihen, Staatsschatzwechsel) bankwerktaeglich in der SWEA-Datenbank, in der Regel am Abend des Handelstags bzw. am folgenden Morgen (riksbank.se, Interest rates and exchange rates, 'published daily'); darum 1 Tag.",
+    "quelle_url": "https://api.riksbank.se/swea/v1/Observations/SETB3MBENCH/1980-01-01",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (Tageswert)",
+    "verfuegbar_nach_tagen": 1
+  },
+  "niveau": {
+    "beschreibung": "Schweden, Rendite der 10-jaehrigen Staatsanleihe (Riksbank SEGVB10YC)",
+    "einheit": "Prozent",
+    "publikation": "taeglich: Die Riksbank veroeffentlicht die Marktzinsen (Staatsanleihen, Staatsschatzwechsel) bankwerktaeglich in der SWEA-Datenbank, in der Regel am Abend des Handelstags bzw. am folgenden Morgen (riksbank.se, Interest rates and exchange rates, 'published daily'); darum 1 Tag.",
+    "quelle_url": "https://api.riksbank.se/swea/v1/Observations/SEGVB10YC/1980-01-01",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (Tageswert)",
+    "verfuegbar_nach_tagen": 1
+  },
+  "steilheit": {
+    "beschreibung": "Schweden, Staatsanleihe 10 Jahre minus 2 Jahre (Riksbank SEGVB10YC - SEGVB2YC)",
+    "einheit": "Prozentpunkte",
+    "publikation": "taeglich: Die Riksbank veroeffentlicht die Marktzinsen (Staatsanleihen, Staatsschatzwechsel) bankwerktaeglich in der SWEA-Datenbank, in der Regel am Abend des Handelstags bzw. am folgenden Morgen (riksbank.se, Interest rates and exchange rates, 'published daily'); darum 1 Tag.",
+    "quelle_url": "https://api.riksbank.se/swea/v1/Observations/SEGVB2YC/1980-01-01",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (Tageswert, Differenz gleicher Tag)",
+    "verfuegbar_nach_tagen": 1
+  }
+}

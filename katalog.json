@@ -9773,5 +9773,66 @@
     "reihen": [],
     "aufgenommen_utc": "2026-12-04T04:15Z",
     "geprueft_utc": "2026-12-04T04:30Z"
+  },
+  {
+    "id": "riksbank_schweden_kurve",
+    "name": "Sveriges Riksbank: Renditen schwedischer Staatspapiere (10 J., 2 J., Schatzwechsel 3 Mt.), verdichtet auf niveau/steilheit/kurz",
+    "url": "https://api.riksbank.se/swea/v1/Observations/SEGVB10YC/1980-01-01",
+    "domain": "api.riksbank.se",
+    "bereich": "Zinsen",
+    "status": "aktiv",
+    "prioritaet": "hoch",
+    "mechanismus": "Schwedische Zinsen reagieren als kleine offene, exportlastige Volkswirtschaft früh auf den europäischen Industriezyklus; Niveau und Steilheit der schwedischen Kurve gegenüber der US-Kurve (Paar-Vorschlag: riksbank_schweden_kurve:niveau minus FRED DGS10) können in 1-20 Tagen Industrie (XLI), Werkstoffe (XLB), Europa (EWG) und Anleihen (TLT) gegenüber dem Weltindex anzeigen.",
+    "grund": "Eigene Recherche Lauf 2026-12-04T08:05Z (Zusatz 6 Rückfall: offene Firmenereignis-Kandidaten nur EDGAR über die Action, alle fehler-Kandidaten <24 h geprüft; FCA-Enforcement www.fca.org.uk HTTP 403, CIRO HTTP 403, nicht umgangen). Zusatz 4: Historie vor 1990 (kurz ab 1983, niveau ab 1987) - Familie Langzeit. SWEA-API der Riksbank offen ohne Login/Schlüssel (anonymes Ratenlimit, Skript pausiert 2 s je Anfrage); Abruf 11 s. Zusatz 3: genau 3 Reihen: niveau = SEGVB10YC, steilheit = SEGVB10YC minus SEGVB2YC (gleicher Tag), kurz = SETB3MBENCH; keine weiteren Laufzeiten abgelegt. Prüfung: niveau 10005 Zeilen 1987-01-02..2026-12-03, Median-Abstand 1 Tag, gleiche Folgewerte 3.8 %, Min -0.514 Max 13.87; steilheit 10001 Zeilen ab 1987-01-07, 6.4 %, Min -2.98 Max 2.854; kurz 10972 Zeilen ab 1983-01-03, Median 1 Tag, gleiche Folgewerte 21.5 % (über 20 %, geprüft: alte Jahre mit gerundeten Notierungen, 1983 70 %, 2003-2012 und 2018 Satz klebt am Reposatz; seit 2020 2-9 %, tägliche Änderungen), Min -0.889 Max 35.0 (September 1992 EWS-Krise, Riksbank-Marginalzins bis 500 % - plausibel). K4 Marktrenditen, nicht revidiert. K5 letzter Wert 2026-12-03 (1 Tag). K6 neu (keine Schweden-Zinsen im Spiegel; riksbank_leitzins_entscheidtage betrifft nur Entscheidtage). K7 je unter 100 kB. Publikation täglich (verfuegbar_nach_tagen 1).",
+    "reihen": [
+      "niveau",
+      "steilheit",
+      "kurz"
+    ],
+    "aufgenommen_utc": "2026-12-04T08:40Z",
+    "geprueft_utc": "2026-12-04T08:40Z",
+    "pruefung": {
+      "niveau": {
+        "zeilen": 10005,
+        "erste": "1987-01-02",
+        "letzte": "2026-12-03",
+        "median_abstand_tage": 1,
+        "anteil_gleich": 0.038,
+        "min": -0.514,
+        "max": 13.87
+      },
+      "steilheit": {
+        "zeilen": 10001,
+        "erste": "1987-01-07",
+        "letzte": "2026-12-03",
+        "median_abstand_tage": 1,
+        "anteil_gleich": 0.064,
+        "min": -2.98,
+        "max": 2.854
+      },
+      "kurz": {
+        "zeilen": 10972,
+        "erste": "1983-01-03",
+        "letzte": "2026-12-03",
+        "median_abstand_tage": 1,
+        "anteil_gleich": 0.215,
+        "min": -0.889,
+        "max": 35.0
+      }
+    }
+  },
+  {
+    "id": "snb_eidgenossen_kurve",
+    "name": "SNB-Datenportal: Kassazinssätze Eidgenössischer Anleihen (Cube rendoblid, 1-30 J., ab 1988)",
+    "url": "https://data.snb.ch/api/cube/rendoblid/data/csv/en",
+    "domain": "data.snb.ch",
+    "bereich": "Zinsen",
+    "status": "abgelehnt",
+    "prioritaet": "hoch",
+    "mechanismus": "Schweizer Langfristzinsen und Kurvensteilheit (Franken als Fluchtwährung) könnten in 1-20 Tagen die Schweiz (EWL) und Anleihen gegenüber dem Weltindex anzeigen.",
+    "grund": "Eigene Recherche Lauf 2026-12-04T08:30Z: Tagesreihen ab 1988-01-04 frei abrufbar (HTTP 200, ohne Schlüssel), aber abgelehnt K5/Publikation: Cube wird nur monatlich publiziert (PublishingDate 2025-09-01, letzter Wert 2025-07-31; über ein Jahr alt, Tageswerte erst Wochen nach dem Stichtag öffentlich). Keine Daten abgelegt. Hinweis: falls die SNB die Publikation wieder aufnimmt, bliebe verfuegbar_nach_tagen über 30.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-04T08:40Z",
+    "geprueft_utc": "2026-12-04T08:40Z"
   }
 ]
