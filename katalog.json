@@ -9766,15 +9766,12 @@
     "url": "https://download.open.fda.gov/drug/drugsfda/drug-drugsfda-0001-of-0001.json.zip",
     "domain": "open.fda.gov",
     "bereich": "Firmenereignisse",
-    "status": "aktiv",
+    "status": "abgelehnt",
     "prioritaet": "hoch",
     "mechanismus": "Generika-Zulassungen beenden die Exklusivität von Markenpräparaten (Umsatzeinbruch nach Patentablauf, Literatur zu Generika-Eintritt, z.B. Grabowski und Vernon 1992), Indikationserweiterungen vergrössern den Markt bestehender Wirkstoffe; Häufungen solcher Entscheide können über 1 bis 20 Handelstage Gesundheit/Pharma (XLV) gegenüber dem Weltindex bewegen.",
-    "grund": "Eigene Recherche Lauf 2026-12-04T04:05Z (Zusatz 6 Punkt 1/5, offene Firmenereignis-Kandidaten alle EDGAR über die Action oder <24h gesperrt). Abgrenzung zu fda_zulassungen (nur NDA/BLA-Erstzulassungen): hier Generika und neue Indikationen. Massendatei openFDA drugsfda (9 MB Zip, 29502 Anträge, Nutzungsbedingungen open.fda.gov/terms: frei, ohne Schlüssel). K1 Tageszählung, 0 an Tagen ohne Entscheid, Median-Abstand 1. K2 erster Wert 1975-01-01 (davor nur Einzelfälle; Historie vor 1990, Zusatz 4), 18962 Zeilen. K3 frei. K4 Entscheiddatum fest; späte Aufschaltung einzelner Anträge möglich (openFDA meta: unvalidiert), darum Reihe endet am jüngsten Entscheidtag statt an last_updated, verfuegbar_nach_tagen 10. K5 letzter Wert 2026-11-30 (Abruf 4.12.). K6 neu. K7 Abruf 3 s, Dateien < 50 kB. Prüfung anda_erstzulassungen: 19133 Zulassungen an 7278 Tagen, Min 0, Max 28, Anteil gleicher Folgewerte 49% (Nullen an Wochenenden, erwartet für Zählreihe); indikationserweiterungen: 5591 an 3214 Tagen, Min 0, Max 21, 72% (dünne Zählreihe, erwartet). Datum = FDA-Entscheiddatum (Bekanntgabe in Drugs@FDA mit Verzögerung), publikation verzoegert/taeglich. Aktiv: beide Reihen (verschiedene Grössen). Paar-Vorschlag: keiner.",
-    "reihen": [
-      "anda_erstzulassungen",
-      "indikationserweiterungen"
-    ],
+    "grund": "K6 verletzt (Doppel), festgestellt 2026-12-04T04:30Z nach Erstabruf: anda_erstzulassungen entspricht fda_generika_zulassungen:generika (ANDA ORIG AP, aktiv seit 1946), indikationserweiterungen entspricht fda_neue_indikationen (SUPPL EFFICACY, aktiv). Skript und Daten dieses Laufs wieder entfernt, nicht ins Manifest übernommen. Prüfwerte zur Dokumentation: Massendatei openFDA drugsfda frei (9 MB, 29502 Anträge, Abruf 3 s); ANDA 19133 Zulassungen 1975-2026, Max 28/Tag; Efficacy 5591, Max 21/Tag; letzter Entscheid 2026-11-30. Hinweis für spätere Läufe: vor Aufnahme Katalog auch nach Inhalt (Volltext) auf Doppel durchsuchen, nicht nur nach id.",
+    "reihen": [],
     "aufgenommen_utc": "2026-12-04T04:15Z",
-    "geprueft_utc": "2026-12-04T04:15Z"
+    "geprueft_utc": "2026-12-04T04:30Z"
   }
 ]
