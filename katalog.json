@@ -9841,12 +9841,26 @@
     "url": "https://www.fasb.org/standards/accounting-standards-updates und https://www.fasb.org/standards/pre-codification-standards (Ausgabedatum je Standard; von hier HTTP 403, Abruf über GitHub Action nötig); unabhängig: https://www.ifrs.org/issued-standards/list-of-standards/ (HTTP 200 getestet 4.12.2026)",
     "domain": "fasb.org",
     "bereich": "Rechnungslegung und Standardsetzer",
-    "status": "kandidat",
+    "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Neue Bilanzierungsregeln für Banken und Versicherer (Fair Value, Kreditrückstellungen CECL, Leasing) verändern ausgewiesenes Kapital und Gewinne auf einen Schlag; an Ausgabetagen kann der Finanzsektor (XLF, ff_money) kurzfristig gegenüber dem Weltindex neu bewertet werden.",
-    "grund": "Lernrunde 2026-12-04: Pflichtvorschlag neuer Bereich (fehlt im Katalog). Literatur: Ereignisstudien zu FAS 157/FSP 157-4 (Lockerung Mark-to-Market 2.4.2009) und CECL zeigen Kursreaktionen von Banken an Ausgabetagen. Historie ab 1973 (Schwerpunkt vor 1990). Rund 10 bis 20 Ereignisse pro Jahr; N_MIN prüfen. Bekannte Ereignisse, eher schwacher Effekt nach Veröffentlichung (L3).",
+    "grund": "Lernrunde 2026-12-04: Pflichtvorschlag neuer Bereich (fehlt im Katalog). Literatur: Ereignisstudien zu FAS 157/FSP 157-4 (Lockerung Mark-to-Market 2.4.2009) und CECL zeigen Kursreaktionen von Banken an Ausgabetagen. Historie ab 1973 (Schwerpunkt vor 1990). Rund 10 bis 20 Ereignisse pro Jahr; N_MIN prüfen. Bekannte Ereignisse, eher schwacher Effekt nach Veröffentlichung (L3). | Test 2026-12-04T12:15Z: www.fasb.org/standards/accounting-standards-updates liefert HTTP 403 von dieser Umgebung (Sperre nicht umgangen, Befund); IFRS-Liste (list-of-standards) HTTP 200, aber ohne Ausgabedaten im HTML (Inhalt per JavaScript), daher keine unabhängige Tagesreihe. Nächster Lauf erneut; Abruf über GitHub Action auf main empfohlen.",
     "reihen": [],
     "aufgenommen_utc": "2026-12-04T10:30Z",
-    "geprueft_utc": null
+    "geprueft_utc": "2026-12-04T12:15Z"
+  },
+  {
+    "id": "fca_final_notices",
+    "name": "UK FCA: Final Notices (Sanktionsentscheide) je Tag der Veröffentlichung",
+    "url": "https://www.fca.org.uk/publications/search-results?p_category=final-notices",
+    "domain": "fca.org.uk",
+    "bereich": "Firmenereignisse",
+    "status": "fehler",
+    "prioritaet": "normal",
+    "mechanismus": "Veröffentlichte Bussen und Sanktionen der britischen Finanzaufsicht gegen Banken und Versicherer können den Finanzsektor (XLF, britische Titel) kurzfristig gegenüber dem Weltindex belasten (Armour, Mayer und Polo 2017, J. Financial and Quantitative Analysis: Reputationsverluste übersteigen Bussen).",
+    "grund": "Eigene Recherche Lauf 2026-12-04T12:15Z (Zusatz 6 Punkt 5; offene Firmenereignis-Kandidaten alle EDGAR über die Action oder gesperrt). Abgrenzung zu fca_leerverkauf_meldungen und fca_nsm_meldungen (abgelehnt), Gegenstück zu fed_enforcement_massnahmen und asic_medienmitteilungen. Test 2026-12-04T12:15Z: Such- und Publikationsseiten liefern HTTP 403 (Cloudflare-Prüfseite «Just a moment»); robots.txt HTTP 200. Sperre nicht umgangen (Befund); nächster Lauf erneut, sonst über die GitHub Action prüfen.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-04T12:15Z",
+    "geprueft_utc": "2026-12-04T12:15Z"
   }
 ]
