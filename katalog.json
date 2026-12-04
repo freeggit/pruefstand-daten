@@ -8833,7 +8833,7 @@
     "status": "aktiv",
     "prioritaet": "normal",
     "mechanismus": "Gehäufte Sicherheitsmitteilungen der Schweizer Arzneimittelbehörde (neue Risiken, Qualitätsmängel, Zulassungswiderrufe) zu Präparaten grosser Hersteller könnten Pharmawerte und damit den pharmalastigen Schweizer Markt (EWL, KNIN.SW nicht betroffen) sowie XLV kurzfristig gegenüber dem Weltindex belasten; unabhängige Replikation von mhra_arzneimittel_sicherheitswarnungen und fda_drug_safety_communications in einem dritten Land.",
-    "grund": "Eigene Recherche Lauf 2026-11-28T20:20Z (Ersatz für bfarm_rote_hand_briefe, dort K4). K1 Tageszählung, 0 an Tagen ohne Mitteilung. K2 ab 2008-01-01, 6906 Zeilen (557 Mitteilungen an 516 Tagen; erste 07.03.2008). K3 öffentliche Webseite ohne Login, Teaser-Seitenfragmente der Seite selbst (paging-<n>.html), robots.txt 404 (keine Einschränkung). K4 Publikationsdatum je Mitteilung, Aktualisierungen als eigene Einträge, Archiv nur verschoben; Gegenprobe Excel-Liste Swissmedic 2018-2023 (123 Einträge) gegen Webarchiv (112): Grössenordnung gleich, Excel enthält zusätzlich Mehrfachzeilen. K5 bis gestern, letzte Mitteilung 04.11.2026, Liste laufend gepflegt. K6 neu (swissmedic_neuzulassungen misst Zulassungen). K7 16 KB, Abruf 2:16 min (Verbindung zu swissmedic.ch wackelt, Wiederholungen eingebaut; knapp unter 3 min). Prüfung: Min 0, Max 4, Summe 557; Anteil gleicher Folgewerte 86.6% (erwartet bei seltener Zählreihe, kein Fehler). Jahre: 2008 20, 2011 50, 2014 21, 2020-2023 je 13-15, 2026 35. verfuegbar_nach_tagen 1, publikation täglich.",
+    "grund": "Eigene Recherche Lauf 2026-11-28T20:20Z (Ersatz für bfarm_rote_hand_briefe, dort K4). K1 Tageszählung, 0 an Tagen ohne Mitteilung. K2 ab 2008-01-01, 6906 Zeilen (557 Mitteilungen an 516 Tagen; erste 07.03.2008). K3 öffentliche Webseite ohne Login, Teaser-Seitenfragmente der Seite selbst (paging-<n>.html), robots.txt 404 (keine Einschränkung). K4 Publikationsdatum je Mitteilung, Aktualisierungen als eigene Einträge, Archiv nur verschoben; Gegenprobe Excel-Liste Swissmedic 2018-2023 (123 Einträge) gegen Webarchiv (112): Grössenordnung gleich, Excel enthält zusätzlich Mehrfachzeilen. K5 bis gestern, letzte Mitteilung 04.11.2026, Liste laufend gepflegt. K6 neu (swissmedic_neuzulassungen misst Zulassungen). K7 16 KB, Abruf 2:16 min (Verbindung zu swissmedic.ch wackelt, Wiederholungen eingebaut; knapp unter 3 min). Prüfung: Min 0, Max 4, Summe 557; Anteil gleicher Folgewerte 86.6% (erwartet bei seltener Zählreihe, kein Fehler). Jahre: 2008 20, 2011 50, 2014 21, 2020-2023 je 13-15, 2026 35. verfuegbar_nach_tagen 1, publikation täglich. | Lernrunde 2026-12-04: Swissmedic hat die Website neu aufgesetzt (Mitteilung «new-swissmedic-website»). Alle alten Pfade /swissmedic/de/home/... liefern HTTP 404, die Startseite leitet auf /de/ um. Neue Liste unter https://www.swissmedic.ch/de/product-safety/... wird per JavaScript geladen (keine Teaser im HTML). Neuer Abrufweg nötig; Historie aus der bestehenden Datei bewahren (Archiv 2003-2017 auf der neuen Seite nicht geprüft). Reihe seit 30.11.2026 eingefroren.",
     "reihen": [
       "mitteilungen"
     ],
@@ -8860,7 +8860,7 @@
     "status": "aktiv",
     "prioritaet": "normal",
     "mechanismus": "Chargenrückrufe wegen Qualitätsmängeln treffen Arzneimittelhersteller (Roche, Novartis machen rund ein Drittel von EWL aus; Generika- und Pharmafirmen in XLV); Häufungen können kurzfristig die Schweizer Pharma gegenüber dem Weltindex belasten.",
-    "grund": "Eigene Recherche Lauf 2026-11-29T00:10Z (Zusatz 6 Punkt 2 Rückrufe; offene Firmenereignis-Kandidaten alle EDGAR über die Action oder gesperrt; Prüfungen heute: ReliefWeb 403 appname, GDACS keine Verbindung, JFTC 403, LDA 503, BSE India 403, CNMV 403). Abgrenzung zu swissmedic_dhpc_sicherheitsmitteilungen (Sicherheitsinformationen, nicht Chargenrückrufe) und fda_rueckrufe_arzneimittel_enforcement (USA). K1 Tageszählung, 0 an Tagen ohne Rückruf, Median-Abstand 1. K2 erster Wert 2008-01-10, 6898 Zeilen (462 Rückrufe an 424 Tagen, je Jahr 13-34, keine Lücke). K3 öffentliche Webseite ohne Login, Teaser-Seitenfragmente der Seite selbst. K4 Publikationsdatum je Rückruf, alte Einträge werden nur ins Archiv verschoben (nicht revidiert). K5 Reihe bis gestern fortgeschrieben, letzter Rückruf 10.11.2026. K6 neu. K7 Abruf 47 s, wenige kB. Prüfung: Min 0, Max 4, Anteil gleicher Folgewerte 88.5% (dünne Ereignisreihe, erwartet). Aktiv: rueckrufe.",
+    "grund": "Eigene Recherche Lauf 2026-11-29T00:10Z (Zusatz 6 Punkt 2 Rückrufe; offene Firmenereignis-Kandidaten alle EDGAR über die Action oder gesperrt; Prüfungen heute: ReliefWeb 403 appname, GDACS keine Verbindung, JFTC 403, LDA 503, BSE India 403, CNMV 403). Abgrenzung zu swissmedic_dhpc_sicherheitsmitteilungen (Sicherheitsinformationen, nicht Chargenrückrufe) und fda_rueckrufe_arzneimittel_enforcement (USA). K1 Tageszählung, 0 an Tagen ohne Rückruf, Median-Abstand 1. K2 erster Wert 2008-01-10, 6898 Zeilen (462 Rückrufe an 424 Tagen, je Jahr 13-34, keine Lücke). K3 öffentliche Webseite ohne Login, Teaser-Seitenfragmente der Seite selbst. K4 Publikationsdatum je Rückruf, alte Einträge werden nur ins Archiv verschoben (nicht revidiert). K5 Reihe bis gestern fortgeschrieben, letzter Rückruf 10.11.2026. K6 neu. K7 Abruf 47 s, wenige kB. Prüfung: Min 0, Max 4, Anteil gleicher Folgewerte 88.5% (dünne Ereignisreihe, erwartet). Aktiv: rueckrufe. | Lernrunde 2026-12-04: Swissmedic hat die Website neu aufgesetzt (Mitteilung «new-swissmedic-website»). Alle alten Pfade /swissmedic/de/home/... liefern HTTP 404, die Startseite leitet auf /de/ um. Neue Liste unter https://www.swissmedic.ch/de/product-safety/... wird per JavaScript geladen (keine Teaser im HTML). Neuer Abrufweg nötig; Historie aus der bestehenden Datei bewahren (Archiv 2003-2017 auf der neuen Seite nicht geprüft). Reihe seit 30.11.2026 eingefroren.",
     "reihen": [
       "rueckrufe"
     ],
@@ -9834,5 +9834,19 @@
     "reihen": [],
     "aufgenommen_utc": "2026-12-04T08:40Z",
     "geprueft_utc": "2026-12-04T08:40Z"
+  },
+  {
+    "id": "fasb_iasb_standardausgaben",
+    "name": "FASB und IASB: Ausgabetage neuer Rechnungslegungsstandards (FAS ab 1973, ASU ab 2009, IFRS/IAS) je Tag",
+    "url": "https://www.fasb.org/standards/accounting-standards-updates und https://www.fasb.org/standards/pre-codification-standards (Ausgabedatum je Standard; von hier HTTP 403, Abruf über GitHub Action nötig); unabhängig: https://www.ifrs.org/issued-standards/list-of-standards/ (HTTP 200 getestet 4.12.2026)",
+    "domain": "fasb.org",
+    "bereich": "Rechnungslegung und Standardsetzer",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Neue Bilanzierungsregeln für Banken und Versicherer (Fair Value, Kreditrückstellungen CECL, Leasing) verändern ausgewiesenes Kapital und Gewinne auf einen Schlag; an Ausgabetagen kann der Finanzsektor (XLF, ff_money) kurzfristig gegenüber dem Weltindex neu bewertet werden.",
+    "grund": "Lernrunde 2026-12-04: Pflichtvorschlag neuer Bereich (fehlt im Katalog). Literatur: Ereignisstudien zu FAS 157/FSP 157-4 (Lockerung Mark-to-Market 2.4.2009) und CECL zeigen Kursreaktionen von Banken an Ausgabetagen. Historie ab 1973 (Schwerpunkt vor 1990). Rund 10 bis 20 Ereignisse pro Jahr; N_MIN prüfen. Bekannte Ereignisse, eher schwacher Effekt nach Veröffentlichung (L3).",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-04T10:30Z",
+    "geprueft_utc": null
   }
 ]
