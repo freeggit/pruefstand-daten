@@ -1,0 +1,21 @@
+{
+  "ptr_abgeordnete": {
+    "beschreibung": "Anzahl verschiedener Abgeordneter (Name und Wahlkreis) mit mindestens einem PTR je Einreichungstag ab 2014",
+    "einheit": "Anzahl Abgeordnete",
+    "publikation": "taeglich: Der Clerk schaltet eingereichte PTR laufend auf der Suchseite disclosures-clerk.house.gov/FinancialDisclosure auf und fuehrt den Jahresindex nach; beim Test am 4.12.2026 00:30 UTC enthielt der Index Einreichungen vom 2.12.2026. Darum 2 Tage nach Einreichungsdatum.",
+    "quelle_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/<JAHR>FD.zip",
+    "revidiert": "gering: Einreichungsdatum je Dokument fest; vereinzelt spaete Aufschaltung, dann waechst die Zaehlung eines juengeren Tages nachtraeglich. Keine Wirtschaftsstatistik.",
+    "status": "ruhend",
+    "verdichtung": "Summe je Einreichungstag (FilingDate), Doppel nach DocID entfernt, 0 an Tagen ohne Einreichung",
+    "verfuegbar_nach_tagen": 2
+  },
+  "ptr_meldungen": {
+    "beschreibung": "Anzahl Periodic Transaction Reports (Wertpapiergeschaefte von Mitgliedern des US-Repraesentantenhauses, STOCK Act) je Einreichungstag ab 2014",
+    "einheit": "Anzahl PTR",
+    "publikation": "taeglich: Der Clerk schaltet eingereichte PTR laufend auf der Suchseite disclosures-clerk.house.gov/FinancialDisclosure auf und fuehrt den Jahresindex nach; beim Test am 4.12.2026 00:30 UTC enthielt der Index Einreichungen vom 2.12.2026. Darum 2 Tage nach Einreichungsdatum.",
+    "quelle_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/<JAHR>FD.zip",
+    "revidiert": "gering: Einreichungsdatum je Dokument fest; vereinzelt spaete Aufschaltung, dann waechst die Zaehlung eines juengeren Tages nachtraeglich. Keine Wirtschaftsstatistik.",
+    "verdichtung": "Summe je Einreichungstag (FilingDate), Doppel nach DocID entfernt, 0 an Tagen ohne Einreichung",
+    "verfuegbar_nach_tagen": 2
+  }
+}

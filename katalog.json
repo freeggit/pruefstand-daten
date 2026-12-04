@@ -8788,10 +8788,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Häufungen von Angriffen auf Tanker und Frachter an Engpässen (Hormus, Golf von Aden, Rotes Meer) erhöhen Fracht- und Versicherungsprämien und die Risikoprämie im Öl; das kann Energie (XLE, USO) gegenüber dem Weltindex in den Folgetagen stützen.",
-    "grund": "Neuer Bereich «Seeschifffahrt-Sicherheit» (Lernrunde 2026-11-28, Schritt 5). Öffentliche API ohne Login, Historie ab 1978 (Schwerpunkt Historie vor 1990). Publikationsfrist zu prüfen: Meldungen erscheinen oft Tage nach dem Vorfall, daher Veröffentlichungs- statt Vorfalldatum oder konservative Frist. Test 2026-11-28 aus dieser Umgebung: HTTP 503, nächster Lauf erneut. | Test 2026-11-28T12:25Z: msi.nga.mil/api/publications/asam liefert HTTP 503 mit Sperrseite (apology_objects) von dieser Umgebung; Sperre nicht umgangen (Befund), naechster Lauf erneut, allenfalls Abruf ueber die Action. | Erneut 2026-11-29T16:10Z: msi.nga.mil weiterhin HTTP 503 mit Sperrseite (apology_objects); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T16:10Z: msi.nga.mil weiterhin HTTP 503 mit Sperrseite; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-01T20:10Z: HTTP 503 Sperrseite; nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-02T20:15Z: keine Verbindung (curl Code 000); nicht umgangen, naechster Lauf erneut.",
+    "grund": "Neuer Bereich «Seeschifffahrt-Sicherheit» (Lernrunde 2026-11-28, Schritt 5). Öffentliche API ohne Login, Historie ab 1978 (Schwerpunkt Historie vor 1990). Publikationsfrist zu prüfen: Meldungen erscheinen oft Tage nach dem Vorfall, daher Veröffentlichungs- statt Vorfalldatum oder konservative Frist. Test 2026-11-28 aus dieser Umgebung: HTTP 503, nächster Lauf erneut. | Test 2026-11-28T12:25Z: msi.nga.mil/api/publications/asam liefert HTTP 503 mit Sperrseite (apology_objects) von dieser Umgebung; Sperre nicht umgangen (Befund), naechster Lauf erneut, allenfalls Abruf ueber die Action. | Erneut 2026-11-29T16:10Z: msi.nga.mil weiterhin HTTP 503 mit Sperrseite (apology_objects); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T16:10Z: msi.nga.mil weiterhin HTTP 503 mit Sperrseite; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-01T20:10Z: HTTP 503 Sperrseite; nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-02T20:15Z: keine Verbindung (curl Code 000); nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-04T00:35Z: HTTP 503 Sperrseite; nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-28T10:00:00Z",
-    "geprueft_utc": "2026-12-02T20:15Z"
+    "geprueft_utc": "2026-12-04T00:35Z"
   },
   {
     "id": "marad_msci_warnungen",
@@ -8802,10 +8802,10 @@
     "status": "fehler",
     "prioritaet": "tief",
     "mechanismus": "Eine neue Warnung der US-Seefahrtsbehörde für ein Seegebiet ist ein amtliches Risikosignal mit Tagesdatum; es kann Öl (USO) und Energie (XLE) gegenüber dem Weltindex kurzfristig verteuern, weil Umwege und Prämien folgen.",
-    "grund": "Neuer Bereich «Seeschifffahrt-Sicherheit» (Lernrunde 2026-11-28, Schritt 5), unabhängig von NGA ASAM. Ausgabedatum ist am selben Tag öffentlich. Wenige Ereignisse und erst ab 2005, daher Priorität tief. Test 2026-11-28 aus dieser Umgebung: HTTP 403; Sperre nicht umgehen, Abruf allenfalls über die Action. | Test 2026-11-28T12:25Z: www.maritime.dot.gov/msci-advisories weiterhin HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), naechster Lauf erneut, allenfalls Abruf ueber die Action. | Erneut 2026-11-29T16:10Z: www.maritime.dot.gov weiterhin HTTP 403 (Access Denied); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T16:10Z: www.maritime.dot.gov weiterhin HTTP 403 (Access Denied); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-01T20:10Z: HTTP 403 Access Denied; nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-02T20:15Z: HTTP 403 Access Denied; nicht umgangen, naechster Lauf erneut.",
+    "grund": "Neuer Bereich «Seeschifffahrt-Sicherheit» (Lernrunde 2026-11-28, Schritt 5), unabhängig von NGA ASAM. Ausgabedatum ist am selben Tag öffentlich. Wenige Ereignisse und erst ab 2005, daher Priorität tief. Test 2026-11-28 aus dieser Umgebung: HTTP 403; Sperre nicht umgehen, Abruf allenfalls über die Action. | Test 2026-11-28T12:25Z: www.maritime.dot.gov/msci-advisories weiterhin HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), naechster Lauf erneut, allenfalls Abruf ueber die Action. | Erneut 2026-11-29T16:10Z: www.maritime.dot.gov weiterhin HTTP 403 (Access Denied); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T16:10Z: www.maritime.dot.gov weiterhin HTTP 403 (Access Denied); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-01T20:10Z: HTTP 403 Access Denied; nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-02T20:15Z: HTTP 403 Access Denied; nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-04T00:35Z: HTTP 403 Access Denied; nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-28T10:00:00Z",
-    "geprueft_utc": "2026-12-02T20:15Z"
+    "geprueft_utc": "2026-12-04T00:35Z"
   },
   {
     "id": "fi_blankning_schweden",
@@ -8991,10 +8991,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Häufung veröffentlichter Aufsichtsmassnahmen gegen Banken, Versicherer und Emittenten in Deutschland zeigt Aufsichtsdruck auf Finanzwerte (XLF, EWG) gegenüber dem Weltindex in den Folgetagen.",
-    "grund": "Eigene Recherche Lauf 2026-11-29T16:10Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action oder gesperrt). Test 2026-11-29T16:10Z: Suchformular liefert HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), nächster Lauf erneut. Historie und Veröffentlichungsdatum noch zu prüfen. | Erneut 2026-11-30T16:10Z: Suchformular weiterhin HTTP 403 (nginx); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-01T20:10Z: HTTP 404 (MassnahmenInfo); nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-02T20:15Z: keine Verbindung (curl Code 000); nicht umgangen, naechster Lauf erneut.",
+    "grund": "Eigene Recherche Lauf 2026-11-29T16:10Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action oder gesperrt). Test 2026-11-29T16:10Z: Suchformular liefert HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), nächster Lauf erneut. Historie und Veröffentlichungsdatum noch zu prüfen. | Erneut 2026-11-30T16:10Z: Suchformular weiterhin HTTP 403 (nginx); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-01T20:10Z: HTTP 404 (MassnahmenInfo); nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-02T20:15Z: keine Verbindung (curl Code 000); nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-04T00:35Z: HTTP 403 (nginx); nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-29T16:10Z",
-    "geprueft_utc": "2026-12-02T20:15Z"
+    "geprueft_utc": "2026-12-04T00:35Z"
   },
   {
     "id": "cisa_ics_advisories",
@@ -9016,13 +9016,13 @@
     "url": "https://mopsov.twse.com.tw/mops/web/t05st02",
     "domain": "mopsov.twse.com.tw",
     "bereich": "Firmenereignisse",
-    "status": "fehler",
+    "status": "abgelehnt",
     "prioritaet": "normal",
     "mechanismus": "Dichte der Ad-hoc-Meldungen taiwanischer Emittenten (stark Halbleiter) als Informationsfluss für Taiwan und Technologie (EWT, XLK) gegenüber dem Weltindex.",
-    "grund": "Eigene Recherche Lauf 2026-11-29T20:08Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action). mops.twse.com.tw und mopsov.twse.com.tw (auch robots.txt) liefern von dieser Umgebung nur die Sperrseite «FOR SECURITY REASONS, THIS PAGE cannot be displayed» (HTTP 200/307); Sperre nicht umgangen, nächster Lauf frühestens nach 24 h erneut. | Erneut 2026-11-30T20:10Z: mopsov.twse.com.tw und robots.txt weiterhin Sperrseite «FOR SECURITY REASONS» (HTTP 200); nicht umgangen, nächster Lauf frühestens nach 24 h. | Erneut 2026-12-01T20:10Z: robots.txt weiterhin JavaScript-Sperrseite; nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-02T20:15Z: robots.txt HTTP 307 JavaScript-Sperrseite; nicht umgangen, naechster Lauf erneut.",
+    "grund": "Eigene Recherche Lauf 2026-11-29T20:08Z (Zusatz 6 Punkt 5; offene Kandidaten alle EDGAR über die Action). mops.twse.com.tw und mopsov.twse.com.tw (auch robots.txt) liefern von dieser Umgebung nur die Sperrseite «FOR SECURITY REASONS, THIS PAGE cannot be displayed» (HTTP 200/307); Sperre nicht umgangen, nächster Lauf frühestens nach 24 h erneut. | Erneut 2026-11-30T20:10Z: mopsov.twse.com.tw und robots.txt weiterhin Sperrseite «FOR SECURITY REASONS» (HTTP 200); nicht umgangen, nächster Lauf frühestens nach 24 h. | Erneut 2026-12-01T20:10Z: robots.txt weiterhin JavaScript-Sperrseite; nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-02T20:15Z: robots.txt HTTP 307 JavaScript-Sperrseite; nicht umgangen, naechster Lauf erneut. | 2026-12-04T00:35Z: abgelehnt K3. robots.txt von mopsov.twse.com.tw ist jetzt lesbar (HTTP 200) und lautet 'User-Agent: * / Disallow: /' (nur bingbot für /mops/web erlaubt); automatischer Abruf damit nicht erlaubt.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-29T20:08Z",
-    "geprueft_utc": "2026-12-02T20:15Z"
+    "geprueft_utc": "2026-12-04T00:35Z"
   },
   {
     "id": "finra_otc_daily_list",
@@ -9728,5 +9728,36 @@
     ],
     "aufgenommen_utc": "2026-12-03T20:15Z",
     "geprueft_utc": "2026-12-03T20:15Z"
+  },
+  {
+    "id": "house_ptr_meldungen",
+    "name": "US-Repräsentantenhaus: Periodic Transaction Reports (Wertpapiergeschäfte von Abgeordneten) je Einreichungstag",
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/{JAHR}FD.zip",
+    "domain": "disclosures-clerk.house.gov",
+    "bereich": "Firmenereignisse",
+    "status": "aktiv",
+    "prioritaet": "hoch",
+    "mechanismus": "Offenlegungen von Aktiengeschäften der Abgeordneten (STOCK Act) gelten in der Literatur als teils informiert (Ziobrowski u.a. 2011; Eggers und Hainmueller 2013) und werden seit 2020 öffentlich nachgehandelt; eine Häufung von Meldungen am Einreichungstag zeigt politiknahe Umschichtungen (z.B. Februar 2020) und kann über 1 bis 20 Handelstage Sektoren mit Regulierungsnähe (XLV, XLE, XLF, XLK) gegenüber dem Weltindex bewegen.",
+    "grund": "Eigene Recherche Lauf 2026-12-04T00:35Z (Zusatz 6 Punkt 5; offene Firmenereignis-Kandidaten alle EDGAR über die Action oder gesperrt). Jahresindex <JAHR>FD.zip des Clerk (öffentlich, ohne Login, kein robots.txt (404), Nutzung amtlicher Offenlegungsdaten frei). K1 Tageszählung, 0 an Tagen ohne Einreichung, Median-Abstand 1. K2 erster Wert 2014-01-02 (Typ 'P' erst ab Index 2014; 2008-2013 ohne PTR), 4718 Zeilen, 3269 Tage mit Meldung. K3 frei. K4 Einreichungsdatum je Dokument fest; vereinzelt späte Aufschaltung möglich (revidiert: gering, im meta.json). K5 letzter Wert 2026-12-02 (Abruf 4.12. 00:30 UTC). K6 neu. K7 13 Zip-Dateien, Abruf 2 s, Dateien < 30 kB. Prüfung ptr_meldungen: Min 0, Max 17, Anteil gleicher Folgewerte 24,2% (Nullen an Wochenenden, erwartet für Zählreihe); ptr_abgeordnete Min 0, Max 11, 24,9%. Datum = Einreichungstag (FilingDate), verfuegbar_nach_tagen 2, publikation taeglich. Aktiv: ptr_meldungen; ruhend: ptr_abgeordnete (Redundanz, Zusatz 3, fast deckungsgleich). Paar-Vorschlag: keiner.",
+    "reihen": [
+      "ptr_meldungen",
+      "ptr_abgeordnete"
+    ],
+    "aufgenommen_utc": "2026-12-04T00:35Z",
+    "geprueft_utc": "2026-12-04T00:35Z"
+  },
+  {
+    "id": "nasdaq_ssr_rule201_dichte",
+    "name": "Nasdaq: Anzahl Titel mit ausgelöster Short-Sale-Schwelle (Reg SHO Rule 201) je Tag",
+    "url": "https://www.nasdaqtrader.com/dynamic/symdir/shorthalts/shorthaltsJJJJMMTT.txt",
+    "domain": "nasdaqtrader.com",
+    "bereich": "Marktstruktur und Abwicklung",
+    "status": "fehler",
+    "prioritaet": "mittel",
+    "mechanismus": "Die Zahl der Titel, die an einem Tag mehr als 10% fallen und Rule 201 auslösen, misst Kapitulation und Leerverkaufsdruck in der Breite; Häufungen je Sektor können über 1 bis 20 Handelstage Umkehr oder Fortsetzung gegenüber dem Weltindex anzeigen.",
+    "grund": "Eigene Recherche Lauf 2026-12-04T00:35Z: Tagesdateien (Kopf Symbol,Security Name,Market Category,Trigger Time) mit Stichproben 2014-03-03, 2024-03-01, 2026-12-03 vorhanden, aber die meisten Anfragen (auch derselben Datei nach Pause) liefern die Incapsula-Sperrseite ('Request unsuccessful. Incapsula incident ID'). Sperre nicht umgangen, nächster Lauf erneut. Offen: Beginn der Historie (Rule 201 seit 28.2.2011), Abgrenzung Übertrag vom Vortag (Trigger Time) und Nähe zu Kursdaten prüfen.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-04T00:35Z",
+    "geprueft_utc": "2026-12-04T00:35Z"
   }
 ]
