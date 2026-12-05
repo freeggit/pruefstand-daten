@@ -1,0 +1,11 @@
+{
+  "anzahl": {
+    "beschreibung": "Anzahl US-Titel (alle Handelsplaetze), bei denen am Datumstag die Leerverkaufsbeschraenkung nach SEC Rule 201 (Kursrueckgang >= 10%) neu ausgeloest wurde; Uebertraege vom Vortag nicht gezaehlt",
+    "einheit": "Anzahl Titel",
+    "publikation": "taeglich (laufende Tagesdatei bis ca. 16:30 ET nachgefuehrt, Uebertrag in der Datei des Folgetags vor Handelsbeginn; verfuegbar_nach_tagen 1)",
+    "quelle_url": "https://www.nasdaqtrader.com/dynamic/symdir/shorthalts/shorthalts<JJJJMMTT>.txt",
+    "revidiert": false,
+    "verdichtung": "Zaehlung verschiedener Symbole mit Trigger-Datum = Tag; Maximum aus Tagesdatei und Uebertrag in der Datei des Folgehandelstags (einige Archivdateien sind Morgen-Schnappschuesse); nur Handelstage",
+    "verfuegbar_nach_tagen": 1
+  }
+}

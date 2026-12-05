@@ -9752,13 +9752,15 @@
     "url": "https://www.nasdaqtrader.com/dynamic/symdir/shorthalts/shorthaltsJJJJMMTT.txt",
     "domain": "nasdaqtrader.com",
     "bereich": "Marktstruktur und Abwicklung",
-    "status": "fehler",
+    "status": "aktiv",
     "prioritaet": "mittel",
     "mechanismus": "Die Zahl der Titel, die an einem Tag mehr als 10% fallen und Rule 201 auslösen, misst Kapitulation und Leerverkaufsdruck in der Breite; Häufungen je Sektor können über 1 bis 20 Handelstage Umkehr oder Fortsetzung gegenüber dem Weltindex anzeigen.",
-    "grund": "Eigene Recherche Lauf 2026-12-04T00:35Z: Tagesdateien (Kopf Symbol,Security Name,Market Category,Trigger Time) mit Stichproben 2014-03-03, 2024-03-01, 2026-12-03 vorhanden, aber die meisten Anfragen (auch derselben Datei nach Pause) liefern die Incapsula-Sperrseite ('Request unsuccessful. Incapsula incident ID'). Sperre nicht umgangen, nächster Lauf erneut. Offen: Beginn der Historie (Rule 201 seit 28.2.2011), Abgrenzung Übertrag vom Vortag (Trigger Time) und Nähe zu Kursdaten prüfen.",
-    "reihen": [],
+    "grund": "Eigene Recherche Lauf 2026-12-04T00:35Z: Tagesdateien (Kopf Symbol,Security Name,Market Category,Trigger Time) mit Stichproben 2014-03-03, 2024-03-01, 2026-12-03 vorhanden, aber die meisten Anfragen (auch derselben Datei nach Pause) liefern die Incapsula-Sperrseite ('Request unsuccessful. Incapsula incident ID'). Sperre nicht umgangen, nächster Lauf erneut. Offen: Beginn der Historie (Rule 201 seit 28.2.2011), Abgrenzung Übertrag vom Vortag (Trigger Time) und Nähe zu Kursdaten prüfen. | Aufgenommen 2026-12-05T08:15Z: Dateien diesmal ohne Incapsula-Sperre (HTTP 200). K1 Median 1 Tag (Handelstage), K2 erster Wert 2011-02-28 (Rule 201 seit 28.2.2011), 3965 Werte, K3 offen ohne Login, K4 Marktdaten unrevidiert, K5 letzter Wert 2026-12-04, K6 neu, K7 15 KB. Pruefung: Min 10, Max 2672, Median 96, gleiche Folgewerte 1,5%, keine Doppel. Zaehlung: verschiedene Symbole mit Trigger-Datum = Tag; Maximum aus Tagesdatei und Uebertrag in der Datei des Folgehandelstags, weil einige Archivdateien nur den Morgen-Schnappschuss enthalten (sonst falsche Nullen z.B. 2013-01-08, 2014-10-17). 29./30.10.2012 (Hurrikan Sandy, Boerse zu) liefern «No data available» und fehlen. verfuegbar_nach_tagen 1. Hinweis fuer Reto: die Reihe ist aus Kursbewegungen abgeleitet (Anzahl Titel mit -10% am Tag), also marktnahe Breitenmessung, kein Fremdereignis.",
+    "reihen": [
+      "anzahl"
+    ],
     "aufgenommen_utc": "2026-12-04T00:35Z",
-    "geprueft_utc": "2026-12-04T00:35Z"
+    "geprueft_utc": "2026-12-05T08:15Z"
   },
   {
     "id": "openfda_generika_indikationen",
