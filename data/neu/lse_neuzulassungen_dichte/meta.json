@@ -1,0 +1,29 @@
+{
+  "anzahl_ipo": {
+    "beschreibung": "Anzahl LSE-IPOs (Erstzulassung mit Kapitalaufnahme) je Tag; Datum = Zulassungstag",
+    "einheit": "Anzahl Emittenten",
+    "publikation": "verzoegert: Zulassung selbst ist am Zulassungstag oeffentlich (LSE-Handelsbeginn, RNS-Mitteilung), die Sammelliste der LSE wird aber nur monatlich (Anfang Folgemonat, Stand Monatsende) aktualisiert; Beleg: Feld publishedDate in https://docs.londonstockexchange.com/reports/new-issues-ipos/latest.json",
+    "quelle_url": "https://docs.londonstockexchange.com/reports/new-issues-ipos/New%20issues%20and%20IPOs.xlsx",
+    "revidiert": false,
+    "verdichtung": "Summe der IPOs je Kalendertag (0 an Tagen ohne IPO)",
+    "verfuegbar_nach_tagen": 0
+  },
+  "anzahl_neuzulassungen": {
+    "beschreibung": "Anzahl Emittenten mit Erstzulassung an einem LSE-Markt (Main Market, AIM, SFM) je Tag, IPOs und Nicht-IPOs (Introductions, Reverse Takeovers, Marktwechsel); Datum = Zulassungstag",
+    "einheit": "Anzahl Emittenten",
+    "publikation": "verzoegert: Zulassung selbst ist am Zulassungstag oeffentlich (LSE-Handelsbeginn, RNS-Mitteilung), die Sammelliste der LSE wird aber nur monatlich (Anfang Folgemonat, Stand Monatsende) aktualisiert; Beleg: Feld publishedDate in https://docs.londonstockexchange.com/reports/new-issues-ipos/latest.json",
+    "quelle_url": "https://docs.londonstockexchange.com/reports/new-issues-ipos/New%20issues%20and%20IPOs.xlsx",
+    "revidiert": false,
+    "verdichtung": "Summe der Zulassungen je Kalendertag (0 an Tagen ohne Zulassung)",
+    "verfuegbar_nach_tagen": 0
+  },
+  "kapital_neu_mio_gbp": {
+    "beschreibung": "Bei Zulassung durch neue Aktien aufgenommenes Kapital (Money Raised New) je Tag",
+    "einheit": "Mio. GBP",
+    "publikation": "verzoegert: Zulassung selbst ist am Zulassungstag oeffentlich (LSE-Handelsbeginn, RNS-Mitteilung), die Sammelliste der LSE wird aber nur monatlich (Anfang Folgemonat, Stand Monatsende) aktualisiert; Beleg: Feld publishedDate in https://docs.londonstockexchange.com/reports/new-issues-ipos/latest.json",
+    "quelle_url": "https://docs.londonstockexchange.com/reports/new-issues-ipos/New%20issues%20and%20IPOs.xlsx",
+    "revidiert": false,
+    "verdichtung": "Summe je Kalendertag (0 an Tagen ohne Zulassung)",
+    "verfuegbar_nach_tagen": 0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "anzahl_kapitalaufnahmen": {
+    "beschreibung": "Anzahl Folgeemissionen mit Mittelzufluss (Platzierungen, Bezugsrechts- und Zeichnungsangebote, Options-/Warrantausuebung mit Geldzufluss) bereits notierter Firmen an LSE Main Market und AIM je Tag; Datum = Zulassungstag der neuen Aktien",
+    "einheit": "Anzahl Emissionen",
+    "publikation": "verzoegert: Zulassung der neuen Aktien ist am Zulassungstag oeffentlich (RNS, Handelsbeginn), die Sammelliste der LSE wird aber nur monatlich (Stand Monatsende, Anfang Folgemonat) aktualisiert; Beleg: Feld publishedDate in https://docs.londonstockexchange.com/reports/further-issues/latest.json",
+    "quelle_url": "https://docs.londonstockexchange.com/reports/further-issues/Further%20issues.xlsx",
+    "revidiert": false,
+    "verdichtung": "Summe der Emissionen mit Money Raised > 0 je Kalendertag (0 an Tagen ohne)",
+    "verfuegbar_nach_tagen": 0
+  },
+  "kapital_mio_gbp": {
+    "beschreibung": "Summe des durch Folgeemissionen aufgenommenen Kapitals (Money Raised) je Tag",
+    "einheit": "Mio. GBP",
+    "publikation": "verzoegert: Zulassung der neuen Aktien ist am Zulassungstag oeffentlich (RNS, Handelsbeginn), die Sammelliste der LSE wird aber nur monatlich (Stand Monatsende, Anfang Folgemonat) aktualisiert; Beleg: Feld publishedDate in https://docs.londonstockexchange.com/reports/further-issues/latest.json",
+    "quelle_url": "https://docs.londonstockexchange.com/reports/further-issues/Further%20issues.xlsx",
+    "revidiert": false,
+    "verdichtung": "Summe je Kalendertag (0 an Tagen ohne)",
+    "verfuegbar_nach_tagen": 0
+  }
+}

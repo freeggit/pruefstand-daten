@@ -9922,5 +9922,85 @@
     "aufgenommen_utc": "2026-12-05T04:20Z",
     "geprueft_utc": "2026-12-05T04:20Z",
     "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "lse_neuzulassungen_dichte",
+    "name": "London Stock Exchange: Neuzulassungen und IPOs je Tag (Main Market, AIM), ab 1995",
+    "url": "https://docs.londonstockexchange.com/reports/new-issues-ipos/latest.json",
+    "domain": "londonstockexchange.com",
+    "bereich": "Firmenereignisse",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "Wellen von Börsengängen zeigen Risikobereitschaft und zusätzliches Aktienangebot (Baker/Wurgler 2000, Ritter); gehäufte Neuzulassungen in London könnten kurzfristig britische Aktien (Land) und die betroffenen Branchen gegenüber dem Weltindex anzeigen.",
+    "grund": "Eigene Recherche Lauf 2026-12-05T20:18Z (Zusatz 6 Punkt 4/5, Börsengänge; nasdaq_ipo_kalender gesperrt). Offizielle LSE-Excel-Liste «New issues and IPOs» (öffentlicher Download auf londonstockexchange.com/en/reports/primary-markets, ohne Login; robots.txt der Hauptseite erlaubt /en/reports). Liste enthält alle Emittenten seit 19.6.1995 inkl. später delisteter Firmen (z.B. Old English Pub Co.) = keine Survivorship. Prüfung: 6300 von 6300 Zeilen gelesen (Soll aus Kopfzeile), Stand 30.11.2026; je Reihe 11488 Kalendertage 1995-06-19 bis 2026-11-30, Median-Abstand 1 Tag; anzahl_neuzulassungen Summe 6300, Max 14/Tag (19.6.1995 AIM-Start: Übertritte aus Rule 4.2); anzahl_ipo Summe 3783, Max 11; kapital_neu_mio_gbp Summe 274501, Max 6193 (plausibel, Grossemission). Anteil gleicher Folgewerte 57/68/61% – erwartbar bei Ereigniszählung mit vielen Nulltagen, keine Auffälligkeit. Datum = Zulassungstag (am selben Tag öffentlich, Handelsbeginn), verfuegbar_nach_tagen 0; publikation «verzoegert»: Sammelliste nur monatlich (Stand Monatsende, publishedDate Anfang Folgemonat), daher K5 je nach Monatszeitpunkt bis rund 35 Tage; Fortschreibung belegt (publishedDate 01-12-2026). Hinweis: Bezeichnungen Issue type ab Aug. 2026 geändert (LSE-Notiz), LSE-IPO-Kennzeichen unverändert. Redundanz Zusatz 3: 3 Reihen (Anzahl alle, Anzahl IPO, Kapital) – messen Verschiedenes (Zahl vs. Volumen). Vorschlag für später: Aufteilung je FTSE-Industrie auf SPDR-Sektoren.",
+    "reihen": [
+      {
+        "reihe": "anzahl_neuzulassungen",
+        "zeilen": 11488,
+        "erste": "1995-06-19",
+        "letzte": "2026-11-30",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.567,
+        "min": 0.0,
+        "max": 14.0
+      },
+      {
+        "reihe": "anzahl_ipo",
+        "zeilen": 11488,
+        "erste": "1995-06-19",
+        "letzte": "2026-11-30",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.684,
+        "min": 0.0,
+        "max": 11.0
+      },
+      {
+        "reihe": "kapital_neu_mio_gbp",
+        "zeilen": 11488,
+        "erste": "1995-06-19",
+        "letzte": "2026-11-30",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.607,
+        "min": 0.0,
+        "max": 6193.4845
+      }
+    ],
+    "aufgenommen_utc": "2026-12-05T20:18Z",
+    "geprueft_utc": "2026-12-05T20:18Z"
+  },
+  {
+    "id": "lse_kapitalerhoehungen_dichte",
+    "name": "London Stock Exchange: Folgeemissionen (Kapitalerhöhungen) notierter Firmen je Tag, Main Market und AIM, ab 1996",
+    "url": "https://docs.londonstockexchange.com/reports/further-issues/latest.json",
+    "domain": "londonstockexchange.com",
+    "bereich": "Firmenereignisse",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "Kapitalerhöhungen notierter Firmen werden im Mittel negativ aufgenommen und erhöhen das Aktienangebot (Loughran/Ritter 1995, Asquith/Mullins 1986); gehäufte Emissionen, etwa Notkapitalerhöhungen von Banken, könnten kurzfristig britische Aktien und Finanzwerte gegenüber dem Weltindex anzeigen.",
+    "grund": "Eigene Recherche Lauf 2026-12-05T20:20Z (Zusatz 6 Punkt 5, Firmenereignisse). Zweite offizielle LSE-Liste «Further issues» (öffentlicher Excel-Download, Seite londonstockexchange.com/en/reports/primary-markets, ohne Login). Ereignis anderer Art als lse_neuzulassungen_dichte (Folgeemission statt Erstzulassung), darum eigene Quelle. Prüfung: 73379 von 73379 Zeilen gelesen (Soll aus Kopfzeile), Stand 30.11.2026, davon 27725 mit Mittelzufluss (Money Raised > 0); gezählt wird nur dieses Kriterium, weil die Bezeichnung der Transaktionsart ab Aug. 2026 geändert wurde (LSE-Notiz). Je Reihe 11291 Kalendertage 1996-01-02 bis 2026-11-30, Median-Abstand 1 Tag; anzahl_kapitalaufnahmen Max 24 (2014-07-08), Anteil gleicher Folgewerte 27%; kapital_mio_gbp Summe 583531, Max 15009 am 2008-12-01 (plausibel: Notrekapitalisierung RBS/HBOS), gleiche Folgewerte 19%. Datum = Zulassungstag der neuen Aktien (spätestens dann öffentlich; Ankündigung oft 1-3 Tage früher), verfuegbar_nach_tagen 0; publikation «verzoegert»: Sammelliste monatlich (publishedDate 01-12-2026). Delistete Firmen enthalten (z.B. Crown Products Group 1996) = keine Survivorship. Zusatz 3: 2 Reihen (Anzahl, Volumen). Vorschlag Paar für Reto: lse_kapitalerhoehungen_dichte:kapital_mio_gbp gegen lse_neuzulassungen_dichte:kapital_neu_mio_gbp (Folge- vs. Erstemissionen, Hinweis auf Kapitalbedarf bestehender Firmen vs. Risikobereitschaft).",
+    "reihen": [
+      {
+        "reihe": "anzahl_kapitalaufnahmen",
+        "zeilen": 11291,
+        "erste": "1996-01-02",
+        "letzte": "2026-11-30",
+        "median_abstand_tage": 1.0,
+        "anteil_gleiche_folgewerte": 0.266,
+        "min": 0.0,
+        "max": 24.0
+      },
+      {
+        "reihe": "kapital_mio_gbp",
+        "zeilen": 11291,
+        "erste": "1996-01-02",
+        "letzte": "2026-11-30",
+        "median_abstand_tage": 1.0,
+        "anteil_gleiche_folgewerte": 0.188,
+        "min": 0.0,
+        "max": 15008.5157
+      }
+    ],
+    "aufgenommen_utc": "2026-12-05T20:20Z",
+    "geprueft_utc": "2026-12-05T20:20Z"
   }
 ]
