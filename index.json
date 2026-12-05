@@ -1,5 +1,5 @@
 {
- "kumuliert": 928965,
+ "kumuliert": 937060,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -1265,6 +1265,11 @@
   "neu_nasdaq_regsho_schwellenliste_dichte_anzahl_d5",
   "neu_nasdaq_regsho_schwellenliste_dichte_anzahl_stand",
   "neu_nasdaq_regsho_schwellenliste_dichte_anzahl_z252",
+  "neu_nasdaq_ssr_rule201_dichte_anzahl_d1",
+  "neu_nasdaq_ssr_rule201_dichte_anzahl_d20",
+  "neu_nasdaq_ssr_rule201_dichte_anzahl_d5",
+  "neu_nasdaq_ssr_rule201_dichte_anzahl_stand",
+  "neu_nasdaq_ssr_rule201_dichte_anzahl_z252",
   "neu_ncua_kreditgenossenschaften_liquidationen_schliessungen_d1",
   "neu_ncua_kreditgenossenschaften_liquidationen_schliessungen_d20",
   "neu_ncua_kreditgenossenschaften_liquidationen_schliessungen_d5",
@@ -1407,6 +1412,21 @@
   "neu_ramadan_beginn_ende_eid_stand",
   "neu_rbnz_ocr_entscheidtage_aenderungstage_stand",
   "neu_riksbank_leitzins_entscheidtage_aenderungstage_stand",
+  "neu_riksbank_schweden_kurve_kurz_d1",
+  "neu_riksbank_schweden_kurve_kurz_d20",
+  "neu_riksbank_schweden_kurve_kurz_d5",
+  "neu_riksbank_schweden_kurve_kurz_stand",
+  "neu_riksbank_schweden_kurve_kurz_z252",
+  "neu_riksbank_schweden_kurve_niveau_d1",
+  "neu_riksbank_schweden_kurve_niveau_d20",
+  "neu_riksbank_schweden_kurve_niveau_d5",
+  "neu_riksbank_schweden_kurve_niveau_stand",
+  "neu_riksbank_schweden_kurve_niveau_z252",
+  "neu_riksbank_schweden_kurve_steilheit_d1",
+  "neu_riksbank_schweden_kurve_steilheit_d20",
+  "neu_riksbank_schweden_kurve_steilheit_d5",
+  "neu_riksbank_schweden_kurve_steilheit_stand",
+  "neu_riksbank_schweden_kurve_steilheit_z252",
   "neu_rrc_texas_bohrgenehmigungen_genehmigungen_alle_d1",
   "neu_rrc_texas_bohrgenehmigungen_genehmigungen_alle_d20",
   "neu_rrc_texas_bohrgenehmigungen_genehmigungen_alle_d5",
@@ -2629,9 +2649,15 @@
    "datei": "suche/S0088.json",
    "kandidaten": 590372,
    "in_db": false
+  },
+  {
+   "nr": 89,
+   "datei": "suche/S0089.json",
+   "kandidaten": 598467,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-12-04T08:18Z",
+ "letzter_suchlauf_utc": "2026-12-05T16:35Z",
  "pruefung_lernrunde_utc": "2026-12-05T09:38:00Z",
  "letzter_code_hash": "f06902066d5b0e82",
  "methode": "M4",
@@ -3241,11 +3267,19 @@
    "ergebnis_hash": "5e8697ebc28ad56e",
    "gesamt": "vollständig",
    "importierbar": true
+  },
+  {
+   "datei": "suche/laeufe/L20261205T135508Z.json",
+   "lauf_id": "L20261205T135508Z",
+   "s_dokument": "suche/S0089.json",
+   "ergebnis_hash": "522e4098d9858a0c",
+   "gesamt": "vollständig",
+   "importierbar": true
   }
  ],
- "letzter_lauf_utc": "2026-12-04T08:18Z",
- "letztes_vollarchiv": "suche/S0088_alle.csv.gz",
- "letzter_ergebnis_hash": "5e8697ebc28ad56e",
+ "letzter_lauf_utc": "2026-12-05T16:35Z",
+ "letztes_vollarchiv": "suche/S0089_alle.csv.gz",
+ "letzter_ergebnis_hash": "522e4098d9858a0c",
  "konflikte": [
   {
    "wo": "index",
@@ -5480,10 +5514,10 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 460,
-  "neu_in_diesem_lauf": 10
+  "grundreihen_n": 464,
+  "neu_in_diesem_lauf": 4
  },
- "letztes_vollarchiv_ergebnis_hash": "5e8697ebc28ad56e",
+ "letztes_vollarchiv_ergebnis_hash": "522e4098d9858a0c",
  "pruefungen_bestanden": {
   "pruef_hash": "0958728d1c709cd1",
   "lauf_id": "L20261202T225607Z",
@@ -5501,7 +5535,7 @@
   },
   "ausnahmen_abgedeckt": []
  },
- "letzter_eingabe_hash": "7571d1560bd68b74",
- "letzter_gueltiger_lauf": "L20261204T053942Z",
- "letzter_entscheidung_hash": "06f273464f99920f"
+ "letzter_eingabe_hash": "0bacc0d49b68e921",
+ "letzter_gueltiger_lauf": "L20261205T135508Z",
+ "letzter_entscheidung_hash": "961fb4f177f5e0a6"
 }

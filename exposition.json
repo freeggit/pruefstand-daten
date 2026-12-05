@@ -1387,6 +1387,12 @@
    "erst_zeit": "2026-11-11T01:26Z",
    "beleg": "suche/laeufe/L20261110T225026Z.json"
   },
+  "neu_nasdaq_ssr_rule201_dichte_anzahl": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261205T135508Z",
+   "erst_zeit": "2026-12-05T16:35Z",
+   "beleg": "suche/laeufe/L20261205T135508Z.json"
+  },
   "neu_ncua_kreditgenossenschaften_liquidationen_schliessungen": {
    "erst_dokument": null,
    "erst_lauf": "L20261115T122117Z",
@@ -1590,6 +1596,24 @@
    "erst_lauf": "L20261025T092904Z",
    "erst_zeit": "2026-10-25T12:20Z",
    "beleg": "suche/laeufe/L20261025T092904Z.json"
+  },
+  "neu_riksbank_schweden_kurve_kurz": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261205T135508Z",
+   "erst_zeit": "2026-12-05T16:35Z",
+   "beleg": "suche/laeufe/L20261205T135508Z.json"
+  },
+  "neu_riksbank_schweden_kurve_niveau": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261205T135508Z",
+   "erst_zeit": "2026-12-05T16:35Z",
+   "beleg": "suche/laeufe/L20261205T135508Z.json"
+  },
+  "neu_riksbank_schweden_kurve_steilheit": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261205T135508Z",
+   "erst_zeit": "2026-12-05T16:35Z",
+   "beleg": "suche/laeufe/L20261205T135508Z.json"
   },
   "neu_rrc_texas_bohrgenehmigungen_genehmigungen_alle": {
    "erst_dokument": null,
@@ -2768,8 +2792,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261204T053942Z",
-  "zeit_utc": "2026-12-04T08:18Z",
-  "grundreihen_n": 460
+  "lauf_id": "L20261205T135508Z",
+  "zeit_utc": "2026-12-05T16:35Z",
+  "grundreihen_n": 464
  }
 }
