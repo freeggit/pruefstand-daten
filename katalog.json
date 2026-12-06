@@ -10013,7 +10013,7 @@
     "status": "aktiv",
     "prioritaet": "normal",
     "mechanismus": "Gehäufte Fusions- und Kapitalherabsetzungsbeschlüsse spanischer Gesellschaften zeigen Restrukturierungs- und Konsolidierungswellen (u.a. Bankenfusionen 2010-2012) und könnten kurzfristig spanische Aktien und europäische Finanzwerte gegenüber dem Weltindex anzeigen.",
-    "grund": "Eigene Recherche Lauf %s (Zusatz 6 Punkt 5, Firmenereignisse; alle offenen Kandidaten EDGAR über die Action oder gesperrt). BOE Datos abiertos, API Sumario BORME ohne Login/Schlüssel (Open-Data-Nutzungsbedingungen der BOE erlauben Wiederverwendung mit Quellenangabe; robots.txt sperrt nur xml.php/verifica.php, nicht /datosabiertos/api). Je Publikationstag ein Abruf; Sección Segunda ist nach Rubriken gegliedert, gezählt werden die Anzeigen je Rubrik. Historie ab 2.1.2009 (2008 und früher HTTP 404). Stichproben: 2009-01-02 Fusionen 1; 2010-01-04 Fusionen 5, Kapitalherabsetzungen 3; 2025-12-01 Fusionen 13, Spaltungen 9, Kapitalherabsetzungen 8. Rubrik «Declaraciones de insolvencia» endet 2014 (Verlagerung ins Registro Público Concursal) = K5 verletzt, darum nicht abgelegt. Zusatz 3: 3 Reihen (Fusionen, Spaltungen, Kapitalherabsetzungen; verschiedene Ereignisarten). Datum = BORME-Publikationstag, verfuegbar_nach_tagen 0, nicht revidiert (Amtsblatt). Aufbau in Etappen über cache.json (4 Threads, Abruffehler werden nie als 0 gespeichert); CSV erst bei lückenlosem Cache. IM AUFBAU: Cache 3378 von ~6548 Kalendertagen (20090101 bis 20261205, Stand 2026-12-06T08:30Z); run_all führt das Skript weiter aus (Budget 140 s je Lauf). Prüfzahlen K1/K2/Gleichwerte nach Abschluss nachtragen. Vorschlag Paar für Reto: keiner. Erste Etappe brach nach 21 Abruffehlern ab (u.a. HTTP 503 Service Unavailable der BOE an 2015-03-23/24, Connection reset); nicht umgangen, Skript bricht bei über 20 Fehlern je Lauf ab und setzt im nächsten Lauf fort. | Stand 2026-12-06T12:36Z: Cache 4328 von 6548 Tagen, 2220 fehlen, 0 Abruffehler in diesem Lauf; Aufbau läuft weiter über run_all.",
+    "grund": "Eigene Recherche Lauf %s (Zusatz 6 Punkt 5, Firmenereignisse; alle offenen Kandidaten EDGAR über die Action oder gesperrt). BOE Datos abiertos, API Sumario BORME ohne Login/Schlüssel (Open-Data-Nutzungsbedingungen der BOE erlauben Wiederverwendung mit Quellenangabe; robots.txt sperrt nur xml.php/verifica.php, nicht /datosabiertos/api). Je Publikationstag ein Abruf; Sección Segunda ist nach Rubriken gegliedert, gezählt werden die Anzeigen je Rubrik. Historie ab 2.1.2009 (2008 und früher HTTP 404). Stichproben: 2009-01-02 Fusionen 1; 2010-01-04 Fusionen 5, Kapitalherabsetzungen 3; 2025-12-01 Fusionen 13, Spaltungen 9, Kapitalherabsetzungen 8. Rubrik «Declaraciones de insolvencia» endet 2014 (Verlagerung ins Registro Público Concursal) = K5 verletzt, darum nicht abgelegt. Zusatz 3: 3 Reihen (Fusionen, Spaltungen, Kapitalherabsetzungen; verschiedene Ereignisarten). Datum = BORME-Publikationstag, verfuegbar_nach_tagen 0, nicht revidiert (Amtsblatt). Aufbau in Etappen über cache.json (4 Threads, Abruffehler werden nie als 0 gespeichert); CSV erst bei lückenlosem Cache. IM AUFBAU: Cache 3378 von ~6548 Kalendertagen (20090101 bis 20261205, Stand 2026-12-06T08:30Z); run_all führt das Skript weiter aus (Budget 140 s je Lauf). Prüfzahlen K1/K2/Gleichwerte nach Abschluss nachtragen. Vorschlag Paar für Reto: keiner. Erste Etappe brach nach 21 Abruffehlern ab (u.a. HTTP 503 Service Unavailable der BOE an 2015-03-23/24, Connection reset); nicht umgangen, Skript bricht bei über 20 Fehlern je Lauf ab und setzt im nächsten Lauf fort. | Stand 2026-12-06T12:36Z: Cache 4328 von 6548 Tagen, 2220 fehlen, 0 Abruffehler in diesem Lauf; Aufbau läuft weiter über run_all. | Stand 2026-12-06T20:45Z: Cache 6228 von 6548 Tagen, 320 fehlen, 0 Abruffehler in diesem Lauf; Aufbau läuft weiter über run_all.",
     "reihen": [],
     "geprueft_utc": "2026-12-06T08:30Z",
     "herkunft": "eigene Recherche"
@@ -10043,5 +10043,35 @@
     "reihen": [],
     "aufgenommen_utc": "2026-12-06T16:15Z",
     "geprueft_utc": "2026-12-06T16:15Z"
+  },
+  {
+    "id": "cade_atos_concentracao",
+    "name": "CADE Brasilien: Entscheide zu Fusionskontrollverfahren (atos de concentração) je Tag",
+    "url": "https://www.gov.br/cade/pt-br/acesso-a-informacao/dados-abertos",
+    "domain": "gov.br",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "prioritaet": "normal",
+    "mechanismus": "Gehäufte Fusionsfreigaben und -auflagen der brasilianischen Wettbewerbsbehörde zeigen Konsolidierungswellen und könnten kurzfristig brasilianische Aktien gegenüber dem Weltindex anzeigen.",
+    "grund": "Eigene Recherche Lauf 2026-12-06T20:20Z (Zusatz 6 Punkt 5). Datenportal CADE (HTTP 200) bietet nur den Datensatz «atos de concentração julgados 2016 e 2017» (K2 und K5 verletzt); dados.gov.br-API verlangt Anmeldung (HTTP 401, K3); Entscheide sonst nur über die SEI-Suchmaske ohne dokumentierten offenen Endpunkt. Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-06T20:20Z",
+    "geprueft_utc": "2026-12-06T20:20Z",
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "jftc_pressemitteilungen",
+    "name": "Japan Fair Trade Commission: Pressemitteilungen (Kartell-, Fusions- und Unterlassungsentscheide) je Tag",
+    "url": "https://www.jftc.go.jp/houdou/pressrelease/index.html",
+    "domain": "jftc.go.jp",
+    "bereich": "Firmenereignisse",
+    "status": "fehler",
+    "prioritaet": "tief",
+    "mechanismus": "Gehäufte Kartell- und Fusionsentscheide der japanischen Wettbewerbsbehörde könnten kurzfristig japanische Aktien (EWJ) gegenüber dem Weltindex anzeigen.",
+    "grund": "Eigene Recherche Lauf 2026-12-06T20:20Z (Zusatz 6 Punkt 5). www.jftc.go.jp liefert HTTP 403 (Akamai Access Denied) schon für robots.txt sowie Jahreslisten JP und EN; Sperre nicht umgangen (Befund). Nächster Lauf erneut.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-06T20:20Z",
+    "geprueft_utc": "2026-12-06T20:20Z",
+    "herkunft": "eigene Recherche"
   }
 ]
