@@ -1717,7 +1717,7 @@
   "url": "https://www.sec.gov/Archives/edgar/full-index/2026/QTR3/master.gz"
  },
  "edgar_2026q4": {
-  "abruf_utc": "2026-12-05T11:50:49Z",
+  "abruf_utc": "2026-12-06T11:48:20Z",
   "bytes": 19170964,
   "meldungen": 12766,
   "sha256": "25e7ba0a748d523746f67e2cc1dfdb80ec5d5b2815e452e426cedd0d8a1fcd55",
