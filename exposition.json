@@ -1309,6 +1309,36 @@
    "erst_zeit": "25.9.2026, 15:23 (Europe/Zurich)",
    "beleg": "suche/S0009_alle.csv.gz"
   },
+  "neu_lse_kapitalerhoehungen_dichte_anzahl_kapitalaufnahmen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261206T140329Z",
+   "erst_zeit": "2026-12-06T17:45Z",
+   "beleg": "suche/laeufe/L20261206T140329Z.json"
+  },
+  "neu_lse_kapitalerhoehungen_dichte_kapital_mio_gbp": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261206T140329Z",
+   "erst_zeit": "2026-12-06T17:45Z",
+   "beleg": "suche/laeufe/L20261206T140329Z.json"
+  },
+  "neu_lse_neuzulassungen_dichte_anzahl_ipo": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261206T140329Z",
+   "erst_zeit": "2026-12-06T17:45Z",
+   "beleg": "suche/laeufe/L20261206T140329Z.json"
+  },
+  "neu_lse_neuzulassungen_dichte_anzahl_neuzulassungen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261206T140329Z",
+   "erst_zeit": "2026-12-06T17:45Z",
+   "beleg": "suche/laeufe/L20261206T140329Z.json"
+  },
+  "neu_lse_neuzulassungen_dichte_kapital_neu_mio_gbp": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261206T140329Z",
+   "erst_zeit": "2026-12-06T17:45Z",
+   "beleg": "suche/laeufe/L20261206T140329Z.json"
+  },
   "neu_mhra_arzneimittel_sicherheitswarnungen_arzneimittel_rueckrufe": {
    "erst_dokument": null,
    "erst_lauf": "L20261118T133228Z",
@@ -2792,8 +2822,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261205T135508Z",
-  "zeit_utc": "2026-12-05T16:35Z",
-  "grundreihen_n": 464
+  "lauf_id": "L20261206T140329Z",
+  "zeit_utc": "2026-12-06T17:45Z",
+  "grundreihen_n": 469
  }
 }

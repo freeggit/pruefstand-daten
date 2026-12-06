@@ -1,5 +1,5 @@
 {
- "kumuliert": 937060,
+ "kumuliert": 945197,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -1212,6 +1212,31 @@
   "neu_kalender_ereignisse_ustax_stand",
   "neu_leitzins_aenderungstage_ezb_stand",
   "neu_leitzins_aenderungstage_fomc_stand",
+  "neu_lse_kapitalerhoehungen_dichte_anzahl_kapitalaufnahmen_d1",
+  "neu_lse_kapitalerhoehungen_dichte_anzahl_kapitalaufnahmen_d20",
+  "neu_lse_kapitalerhoehungen_dichte_anzahl_kapitalaufnahmen_d5",
+  "neu_lse_kapitalerhoehungen_dichte_anzahl_kapitalaufnahmen_stand",
+  "neu_lse_kapitalerhoehungen_dichte_anzahl_kapitalaufnahmen_z252",
+  "neu_lse_kapitalerhoehungen_dichte_kapital_mio_gbp_d1",
+  "neu_lse_kapitalerhoehungen_dichte_kapital_mio_gbp_d20",
+  "neu_lse_kapitalerhoehungen_dichte_kapital_mio_gbp_d5",
+  "neu_lse_kapitalerhoehungen_dichte_kapital_mio_gbp_stand",
+  "neu_lse_kapitalerhoehungen_dichte_kapital_mio_gbp_z252",
+  "neu_lse_neuzulassungen_dichte_anzahl_ipo_d1",
+  "neu_lse_neuzulassungen_dichte_anzahl_ipo_d20",
+  "neu_lse_neuzulassungen_dichte_anzahl_ipo_d5",
+  "neu_lse_neuzulassungen_dichte_anzahl_ipo_stand",
+  "neu_lse_neuzulassungen_dichte_anzahl_ipo_z252",
+  "neu_lse_neuzulassungen_dichte_anzahl_neuzulassungen_d1",
+  "neu_lse_neuzulassungen_dichte_anzahl_neuzulassungen_d20",
+  "neu_lse_neuzulassungen_dichte_anzahl_neuzulassungen_d5",
+  "neu_lse_neuzulassungen_dichte_anzahl_neuzulassungen_stand",
+  "neu_lse_neuzulassungen_dichte_anzahl_neuzulassungen_z252",
+  "neu_lse_neuzulassungen_dichte_kapital_neu_mio_gbp_d1",
+  "neu_lse_neuzulassungen_dichte_kapital_neu_mio_gbp_d20",
+  "neu_lse_neuzulassungen_dichte_kapital_neu_mio_gbp_d5",
+  "neu_lse_neuzulassungen_dichte_kapital_neu_mio_gbp_stand",
+  "neu_lse_neuzulassungen_dichte_kapital_neu_mio_gbp_z252",
   "neu_mhra_arzneimittel_sicherheitswarnungen_arzneimittel_rueckrufe_d1",
   "neu_mhra_arzneimittel_sicherheitswarnungen_arzneimittel_rueckrufe_d20",
   "neu_mhra_arzneimittel_sicherheitswarnungen_arzneimittel_rueckrufe_d5",
@@ -2659,9 +2684,15 @@
    "datei": "suche/S0089.json",
    "kandidaten": 598467,
    "in_db": false
+  },
+  {
+   "nr": 90,
+   "datei": "suche/S0090.json",
+   "kandidaten": 606604,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-12-05T16:35Z",
+ "letzter_suchlauf_utc": "2026-12-06T17:45Z",
  "pruefung_lernrunde_utc": "2026-12-06T09:40:10Z",
  "letzter_code_hash": "f06902066d5b0e82",
  "methode": "M4",
@@ -3279,11 +3310,19 @@
    "ergebnis_hash": "522e4098d9858a0c",
    "gesamt": "vollständig",
    "importierbar": true
+  },
+  {
+   "datei": "suche/laeufe/L20261206T140329Z.json",
+   "lauf_id": "L20261206T140329Z",
+   "s_dokument": "suche/S0090.json",
+   "ergebnis_hash": "85113141e4041fc1",
+   "gesamt": "vollständig",
+   "importierbar": true
   }
  ],
- "letzter_lauf_utc": "2026-12-05T16:35Z",
- "letztes_vollarchiv": "suche/S0089_alle.csv.gz",
- "letzter_ergebnis_hash": "522e4098d9858a0c",
+ "letzter_lauf_utc": "2026-12-06T17:45Z",
+ "letztes_vollarchiv": "suche/S0090_alle.csv.gz",
+ "letzter_ergebnis_hash": "85113141e4041fc1",
  "konflikte": [
   {
    "wo": "index",
@@ -5518,10 +5557,10 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 464,
-  "neu_in_diesem_lauf": 4
+  "grundreihen_n": 469,
+  "neu_in_diesem_lauf": 5
  },
- "letztes_vollarchiv_ergebnis_hash": "522e4098d9858a0c",
+ "letztes_vollarchiv_ergebnis_hash": "85113141e4041fc1",
  "pruefungen_bestanden": {
   "pruef_hash": "0958728d1c709cd1",
   "lauf_id": "L20261202T225607Z",
@@ -5539,7 +5578,7 @@
   },
   "ausnahmen_abgedeckt": []
  },
- "letzter_eingabe_hash": "0bacc0d49b68e921",
- "letzter_gueltiger_lauf": "L20261205T135508Z",
- "letzter_entscheidung_hash": "961fb4f177f5e0a6"
+ "letzter_eingabe_hash": "7c465db35507ef2b",
+ "letzter_gueltiger_lauf": "L20261206T140329Z",
+ "letzter_entscheidung_hash": "11865fa6713d6ac0"
 }
