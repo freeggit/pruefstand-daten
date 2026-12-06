@@ -10017,5 +10017,16 @@
     "reihen": [],
     "geprueft_utc": "2026-12-06T08:30Z",
     "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "medizin_fachkongresse_termine",
+    "name": "Medizinische Fachkongresse: Tage der Jahrestagungen und der Abstract-Freigabe (ASCO ab 1965, ASH ab 1958, AACR, ESMO) je Tag",
+    "url": "Termine aus Wikipedia (https://en.wikipedia.org/wiki/American_Society_of_Clinical_Oncology, HTTP 200 getestet 6.12.2026) und Tagungsarchiven der Gesellschaften; Abstract-Freigabe über PubMed E-Utilities (https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=J+Clin+Oncol[jour]+AND+suppl, Erscheinungsdatum der Kongress-Supplemente); asco.org und ascopubs.org von hier HTTP 403",
+    "domain": "wikipedia.org",
+    "bereich": "Wissenschaftliche Fachkongresse",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "An grossen Onkologie- und Hämatologie-Kongressen werden Studiendaten vieler Biotech- und Pharmafirmen gleichzeitig öffentlich; das bündelt Neubewertungen und kann IBB und XLV in den Tagen um Abstract-Freigabe und Tagung kurzfristig gegenüber dem Weltindex verschieben.",
+    "grund": "Lernrunde 2026-12-06: Pflichtvorschlag neuer Bereich (fehlt im Katalog). Literatur: Ereignisstudien zu Kursreaktionen von Biotech-Aktien um ASCO-Abstracts (z.B. Rothenstein et al. 2011, JNCI) zeigen Bewegungen vor und an der Tagung. Feste Termine, im Voraus bekannt; Historie vor 1990 möglich (ASCO ab 1965). Etwa 4 bis 8 Ereignisse pro Jahr: N_MIN prüfen, eher Familie L (ff_hlth). Bekannte Ereignisse, Effekt nach Veröffentlichung eher schwächer (L3)."
   }
 ]

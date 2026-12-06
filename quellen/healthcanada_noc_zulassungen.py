@@ -54,7 +54,7 @@ def main():
         except ValueError:
             continue
         typ, kl = x.get("noc_on_submission_type", ""), x.get("noc_submission_class", "")
-        if typ.startswith("New Drug Submission") and kl in ("New Active Substance", "Priority-NAS"):
+        if typ.startswith("New Drug Submission") and kl in ("New Active Substance", "New Active Substance (NAS)", "Priority-NAS"):
             reihe = "nas_zulassungen"
         elif typ.startswith("Abbreviated New Drug") and kl in ("Other", "Priority"):
             reihe = "generika_zulassungen"
