@@ -3276,9 +3276,9 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Ankuendigungen zu Emissionsvolumen und Laufzeiten veraendern das erwartete Angebot an Laufzeitpraemie und bewegen kurzfristig Anleihen-ETFs.",
-    "grund": "Test 2026-10-09T12:50Z: aktuelle Seite nennt nur die laufenden Termine; Archivseite ohne datierte Liste (nur Verweis auf Daten 1976-2010). Historie ab 2000 nicht strukturiert abrufbar; Jahrseiten im naechsten Lauf pruefen. | Vier Termine pro Jahr (Februar, Mai, August, November), Historie seit 2000, deterministischer Kalender ohne Wertreihe. Wenige Ereignisse, daher Prioritaet normal. | Test 2026-11-22T08:30Z: Seite HTTP 200; nicht bearbeitet (Firmenereignisse haben Vorrang, Zusatz 6). | Test 2026-11-24T04:08Z: Archivseite HTTP 200, enthält aber weiterhin keine datierte Liste der Ankündigungen (nur Verweise auf Zinsseiten); bleibt fehler. | Test 2026-11-25T16:20Z: Archivseite HTTP 200, weiter keine datierte Liste der Ankündigungen; bleibt fehler. | Erneut 2026-11-26T20:20Z: Seite quarterly-refunding-archives HTTP 200, enthält aber keine datierte Terminliste (nur Navigation); weiter keine strukturierte Historie, keine Termine erfunden. | Erneut 2026-11-28T00:10Z: Archivseite HTTP 200, weiter keine datierte Terminliste; keine Termine erfunden. | Test 2026-11-29T08:15Z: Seite HTTP 200, weiterhin keine datierte Historienliste; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-30T12:10Z: Seite HTTP 200, weiterhin keine datierte Historienliste; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-01T16:10Z: Seite HTTP 200, Archiv weiterhin ohne datierte Liste; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-02T16:20Z: HTTP 200, Seite unveraendert ohne datiertes Archiv (Vorbefund); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-03T20:15Z: HTTP 200, Archiv weiterhin ohne datierte Liste (Vorbefund); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-05T04:20Z: HTTP 200, Archiv weiterhin ohne datierte Liste (Vorbefund); keine Termine erfunden, naechster Lauf erneut.",
+    "grund": "Test 2026-10-09T12:50Z: aktuelle Seite nennt nur die laufenden Termine; Archivseite ohne datierte Liste (nur Verweis auf Daten 1976-2010). Historie ab 2000 nicht strukturiert abrufbar; Jahrseiten im naechsten Lauf pruefen. | Vier Termine pro Jahr (Februar, Mai, August, November), Historie seit 2000, deterministischer Kalender ohne Wertreihe. Wenige Ereignisse, daher Prioritaet normal. | Test 2026-11-22T08:30Z: Seite HTTP 200; nicht bearbeitet (Firmenereignisse haben Vorrang, Zusatz 6). | Test 2026-11-24T04:08Z: Archivseite HTTP 200, enthält aber weiterhin keine datierte Liste der Ankündigungen (nur Verweise auf Zinsseiten); bleibt fehler. | Test 2026-11-25T16:20Z: Archivseite HTTP 200, weiter keine datierte Liste der Ankündigungen; bleibt fehler. | Erneut 2026-11-26T20:20Z: Seite quarterly-refunding-archives HTTP 200, enthält aber keine datierte Terminliste (nur Navigation); weiter keine strukturierte Historie, keine Termine erfunden. | Erneut 2026-11-28T00:10Z: Archivseite HTTP 200, weiter keine datierte Terminliste; keine Termine erfunden. | Test 2026-11-29T08:15Z: Seite HTTP 200, weiterhin keine datierte Historienliste; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-30T12:10Z: Seite HTTP 200, weiterhin keine datierte Historienliste; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-01T16:10Z: Seite HTTP 200, Archiv weiterhin ohne datierte Liste; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-02T16:20Z: HTTP 200, Seite unveraendert ohne datiertes Archiv (Vorbefund); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-03T20:15Z: HTTP 200, Archiv weiterhin ohne datierte Liste (Vorbefund); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-05T04:20Z: HTTP 200, Archiv weiterhin ohne datierte Liste (Vorbefund); keine Termine erfunden, naechster Lauf erneut. | Test 2026-12-06T08:30Z: Archivseite HTTP 200, weiterhin ohne datierte Liste (Vorbefund); keine Termine erfunden; Sperre nicht umgangen, nächster Lauf erneut.",
     "ergaenzt_utc": "2026-10-07T10:00Z",
-    "geprueft_utc": "2026-12-05T04:20Z"
+    "geprueft_utc": "2026-12-06T08:30Z"
   },
   {
     "id": "sec_nt_verspaetungsmeldungen",
@@ -8907,10 +8907,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Neue oeffentliche Leerverkaufspositionen in spanischen Aktien (v.a. Banken, Versorger) als Signal informierter Haendler; Replikation von consob_leerverkaeufe in einem zweiten Land (EWP, XLF-Gegenstueck).",
-    "grund": "Eigene Recherche Lauf 2026-11-29T08:15Z. Abfrageseite PosicionesCortas.aspx HTTP 200, zeigt aber ohne Formularauswahl «No se han encontrado datos disponibles» (ASP.NET-Formular je Emittent); Historienseite PosicionesCortasHist.aspx liefert HTTP 403 von dieser Umgebung; Sperre nicht umgangen. Kein Datei-Export gefunden. Vor Aufnahme zudem Survivorship pruefen wie bei afm_leerverkaeufe (delistete Emittenten). Naechster Lauf erneut. | Test 2026-11-30T12:10Z: keine Verbindung (Code 000); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-01T16:10Z: Seite HTTP 200 (Weiterleitung), Datenabfrage weiter nur per Formular, nicht erneut ausgewertet; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-02T16:20Z: HTTP 301 (Umleitung, Vorbefund ohne Daten); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-03T20:15Z: HTTP 301 (Umleitung, Vorbefund ohne Daten); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-05T04:20Z: HTTP 301 (Umleitung, Vorbefund ohne Daten); Sperre nicht umgangen, naechster Lauf erneut.",
+    "grund": "Eigene Recherche Lauf 2026-11-29T08:15Z. Abfrageseite PosicionesCortas.aspx HTTP 200, zeigt aber ohne Formularauswahl «No se han encontrado datos disponibles» (ASP.NET-Formular je Emittent); Historienseite PosicionesCortasHist.aspx liefert HTTP 403 von dieser Umgebung; Sperre nicht umgangen. Kein Datei-Export gefunden. Vor Aufnahme zudem Survivorship pruefen wie bei afm_leerverkaeufe (delistete Emittenten). Naechster Lauf erneut. | Test 2026-11-30T12:10Z: keine Verbindung (Code 000); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-01T16:10Z: Seite HTTP 200 (Weiterleitung), Datenabfrage weiter nur per Formular, nicht erneut ausgewertet; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-02T16:20Z: HTTP 301 (Umleitung, Vorbefund ohne Daten); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-03T20:15Z: HTTP 301 (Umleitung, Vorbefund ohne Daten); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-05T04:20Z: HTTP 301 (Umleitung, Vorbefund ohne Daten); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-06T08:30Z: HTTP 301 (Umleitung, Vorbefund ohne Daten); Sperre nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-29T08:15Z",
-    "geprueft_utc": "2026-12-05T04:20Z",
+    "geprueft_utc": "2026-12-06T08:30Z",
     "herkunft": "eigene Recherche"
   },
   {
@@ -9902,10 +9902,10 @@
     "status": "fehler",
     "prioritaet": "tief",
     "mechanismus": "Dichte der Pflichtmitteilungen indischer Firmen misst den Informationsfluss am indischen Markt und koennte kurzfristig Indien-Aktien (INDA) gegenueber dem Weltindex anzeigen; Replikation von cninfo_ankuendigungen_dichte in einem zweiten Schwellenland.",
-    "grund": "Eigene Recherche Lauf 2026-12-05T04:20Z. Mitteilungs-Schnittstelle liefert HTTP 403 (Akamai Access Denied) von dieser Umgebung; Sperre nicht umgangen (Befund). Nutzungsbedingungen zudem ungeklaert (K3). Naechster Lauf erneut.",
+    "grund": "Eigene Recherche Lauf 2026-12-05T04:20Z. Mitteilungs-Schnittstelle liefert HTTP 403 (Akamai Access Denied) von dieser Umgebung; Sperre nicht umgangen (Befund). Nutzungsbedingungen zudem ungeklaert (K3). Naechster Lauf erneut. | Test 2026-12-06T08:30Z: robots.txt jetzt HTTP 200, Mitteilungs-Schnittstelle api.bseindia.com weiter HTTP 403 (Akamai Access Denied); Sperre nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-12-05T04:20Z",
-    "geprueft_utc": "2026-12-05T04:20Z",
+    "geprueft_utc": "2026-12-06T08:30Z",
     "herkunft": "eigene Recherche"
   },
   {
@@ -9917,10 +9917,10 @@
     "status": "fehler",
     "prioritaet": "tief",
     "mechanismus": "Dichte der Pflichtmeldungen koreanischer Firmen (Halbleiter, Autos) als Informationsfluss am koreanischen Markt; koennte kurzfristig Korea-Aktien (EWY) und XLK gegenueber dem Weltindex anzeigen.",
-    "grund": "Eigene Recherche Lauf 2026-12-05T04:20Z. kind.krx.co.kr liefert HTTP 403 (Akamai Access Denied) schon fuer robots.txt; Sperre nicht umgangen (Befund). DART (dart.fss.or.kr) braucht API-Schluessel, daher nicht als Ersatz. Naechster Lauf erneut.",
+    "grund": "Eigene Recherche Lauf 2026-12-05T04:20Z. kind.krx.co.kr liefert HTTP 403 (Akamai Access Denied) schon fuer robots.txt; Sperre nicht umgangen (Befund). DART (dart.fss.or.kr) braucht API-Schluessel, daher nicht als Ersatz. Naechster Lauf erneut. | Test 2026-12-06T08:30Z: kind.krx.co.kr weiter HTTP 403; Sperre nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-12-05T04:20Z",
-    "geprueft_utc": "2026-12-05T04:20Z",
+    "geprueft_utc": "2026-12-06T08:30Z",
     "herkunft": "eigene Recherche"
   },
   {
@@ -10002,5 +10002,20 @@
     ],
     "aufgenommen_utc": "2026-12-05T20:20Z",
     "geprueft_utc": "2026-12-05T20:20Z"
+  },
+  {
+    "id": "borme_gesellschaftsanzeigen",
+    "aufgenommen_utc": "2026-12-06T08:30Z",
+    "name": "BORME Spanien: Pflichtanzeigen zu Fusionen, Spaltungen und Kapitalherabsetzungen je Tag, ab 2009",
+    "url": "https://www.boe.es/datosabiertos/api/borme/sumario/{JJJJMMTT}",
+    "domain": "boe.es",
+    "bereich": "Firmenereignisse",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "Gehäufte Fusions- und Kapitalherabsetzungsbeschlüsse spanischer Gesellschaften zeigen Restrukturierungs- und Konsolidierungswellen (u.a. Bankenfusionen 2010-2012) und könnten kurzfristig spanische Aktien und europäische Finanzwerte gegenüber dem Weltindex anzeigen.",
+    "grund": "Eigene Recherche Lauf %s (Zusatz 6 Punkt 5, Firmenereignisse; alle offenen Kandidaten EDGAR über die Action oder gesperrt). BOE Datos abiertos, API Sumario BORME ohne Login/Schlüssel (Open-Data-Nutzungsbedingungen der BOE erlauben Wiederverwendung mit Quellenangabe; robots.txt sperrt nur xml.php/verifica.php, nicht /datosabiertos/api). Je Publikationstag ein Abruf; Sección Segunda ist nach Rubriken gegliedert, gezählt werden die Anzeigen je Rubrik. Historie ab 2.1.2009 (2008 und früher HTTP 404). Stichproben: 2009-01-02 Fusionen 1; 2010-01-04 Fusionen 5, Kapitalherabsetzungen 3; 2025-12-01 Fusionen 13, Spaltungen 9, Kapitalherabsetzungen 8. Rubrik «Declaraciones de insolvencia» endet 2014 (Verlagerung ins Registro Público Concursal) = K5 verletzt, darum nicht abgelegt. Zusatz 3: 3 Reihen (Fusionen, Spaltungen, Kapitalherabsetzungen; verschiedene Ereignisarten). Datum = BORME-Publikationstag, verfuegbar_nach_tagen 0, nicht revidiert (Amtsblatt). Aufbau in Etappen über cache.json (4 Threads, Abruffehler werden nie als 0 gespeichert); CSV erst bei lückenlosem Cache. IM AUFBAU: Cache 3378 von ~6548 Kalendertagen (20090101 bis 20261205, Stand 2026-12-06T08:30Z); run_all führt das Skript weiter aus (Budget 140 s je Lauf). Prüfzahlen K1/K2/Gleichwerte nach Abschluss nachtragen. Vorschlag Paar für Reto: keiner. Erste Etappe brach nach 21 Abruffehlern ab (u.a. HTTP 503 Service Unavailable der BOE an 2015-03-23/24, Connection reset); nicht umgangen, Skript bricht bei über 20 Fehlern je Lauf ab und setzt im nächsten Lauf fort.",
+    "reihen": [],
+    "geprueft_utc": "2026-12-06T08:30Z",
+    "herkunft": "eigene Recherche"
   }
 ]
