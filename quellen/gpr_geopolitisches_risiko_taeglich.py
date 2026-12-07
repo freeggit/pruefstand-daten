@@ -65,10 +65,30 @@ def gz(path, rows):
     os.replace(tmp, path)
 
 
+def _hole(req, timeout=30, versuche=3):
+    """Abruf mit bis zu 3 Versuchen (Verbindungsabbruch, Zeitueberschreitung, HTTP 429/5xx)."""
+    import time, urllib.error
+    for i in range(versuche):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or i == versuche - 1:
+                raise
+            try:
+                warte = min(60, int(e.headers.get("Retry-After") or 0))
+            except ValueError:
+                warte = 0
+            time.sleep(max(warte, 10 * (i + 1)))
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if i == versuche - 1:
+                raise
+            time.sleep(10 * (i + 1))
+
+
 def main():
     req = urllib.request.Request(URL, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        b = r.read()
+    b = _hole(req)
     zeilen = lese_dta(b)
     os.makedirs(OUT, exist_ok=True)
     # Tag des Datei-Zeitstempels und spaeter weglassen: dieser Tag ist beim Erstellen noch nicht abgeschlossen

@@ -28,10 +28,30 @@ MONTHS = {m: i + 1 for i, m in enumerate(
 HEAD = re.compile(r"^==\s*(%s)\s+(\d{1,2}),\s*(\d{4})\s*==\s*$" % "|".join(MONTHS), re.M)
 
 
+def _hole(req, timeout=30, versuche=3):
+    """Abruf mit bis zu 3 Versuchen (Verbindungsabbruch, Zeitueberschreitung, HTTP 429/5xx)."""
+    import time, urllib.error
+    for i in range(versuche):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or i == versuche - 1:
+                raise
+            try:
+                warte = min(60, int(e.headers.get("Retry-After") or 0))
+            except ValueError:
+                warte = 0
+            time.sleep(max(warte, 10 * (i + 1)))
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if i == versuche - 1:
+                raise
+            time.sleep(10 * (i + 1))
+
+
 def fetch():
     req = urllib.request.Request(EXPORT_URL, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        data = r.read().decode("utf-8")
+    data = _hole(req).decode("utf-8")
     m = re.search(r"<text[^>]*>(.*)</text>", data, re.S)
     if not m:
         raise RuntimeError("Wikitext nicht gefunden")
