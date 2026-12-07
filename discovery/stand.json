@@ -4403,6 +4403,15 @@
    "aufgenommen_utc": "2026-11-13T12:44:13Z",
    "lauf_id": "L20261113T124343Z"
   },
+  "n__neu__nasdaq_ssr_rule201_dichte__anzahl.csv.gz": {
+   "datei": "n__neu__nasdaq_ssr_rule201_dichte__anzahl.csv.gz@69bc449cc9f96779",
+   "sha": "69bc449cc9f96779dcae61525e63252eacf417cb6479416d392ccecd460c1bec",
+   "sha_inhalt": "e2dee754256ed637d98782eba5e6593d421471cd5bf141b8df8f8e26b2f16254",
+   "zeilen": 2477,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-07T16:42:53Z",
+   "lauf_id": "L20261207T164224Z"
+  },
   "n__neu__ncua_kreditgenossenschaften_liquidationen__schliessungen.csv.gz": {
    "datei": "n__neu__ncua_kreditgenossenschaften_liquidationen__schliessungen.csv.gz@8f591611e34b2aba",
    "sha": "8f591611e34b2aba92e5332bf9fbb840b621546114dd5b47ce9eb7c65a23ef6d",
@@ -4708,6 +4717,33 @@
    "datum": "iso:datum",
    "aufgenommen_utc": "2026-10-28T10:53:39Z",
    "lauf_id": "L20261028T105311Z"
+  },
+  "n__neu__riksbank_schweden_kurve__kurz.csv.gz": {
+   "datei": "n__neu__riksbank_schweden_kurve__kurz.csv.gz@72bbf2841c606a4c",
+   "sha": "72bbf2841c606a4ccbd1012bd959c1d3f0ed4bf14d55098ead4b7c580e9f2605",
+   "sha_inhalt": "3a0acd1ad5b9dc9ba2571cafebfcabc25d7b60e8fda0cf9396d31fabc86059ce",
+   "zeilen": 9487,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-07T16:42:55Z",
+   "lauf_id": "L20261207T164224Z"
+  },
+  "n__neu__riksbank_schweden_kurve__niveau.csv.gz": {
+   "datei": "n__neu__riksbank_schweden_kurve__niveau.csv.gz@6e97f6875ef7cdf2",
+   "sha": "6e97f6875ef7cdf23deefdd342194000c71ee807d2a54baa8901aa4989cbbc84",
+   "sha_inhalt": "c0a191511167424fa33a76fab3058c1fd57d35809336b1fb64d74f70276035de",
+   "zeilen": 8514,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-07T16:42:55Z",
+   "lauf_id": "L20261207T164224Z"
+  },
+  "n__neu__riksbank_schweden_kurve__steilheit.csv.gz": {
+   "datei": "n__neu__riksbank_schweden_kurve__steilheit.csv.gz@f1cefce138122343",
+   "sha": "f1cefce13812234381b04d738571d6632cba4cd2e27e00088cbd29e596e97eef",
+   "sha_inhalt": "ce81e5536cec1d7d0e013457e3b88cc211fb84d0f56cc84d4c4a3e8dc349a7fc",
+   "zeilen": 8510,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-07T16:42:55Z",
+   "lauf_id": "L20261207T164224Z"
   },
   "n__neu__rrc_texas_bohrgenehmigungen__genehmigungen_alle.csv.gz": {
    "datei": "n__neu__rrc_texas_bohrgenehmigungen__genehmigungen_alle.csv.gz@bb520aecaf5a740a",
@@ -5954,21 +5990,56 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-12-06T14:04:18Z",
- "dateien_n": 658,
+ "stand_utc": "2026-12-07T16:43:01Z",
+ "dateien_n": 662,
  "vorgemerkt": {
+  "n__neu__borme_gesellschaftsanzeigen__fusionen.csv.gz": {
+   "erstmals_utc": "2026-12-07T16:42:45Z",
+   "beste_werte": 2866,
+   "frueheste_erste": "2009-01-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-07T16:42:45Z",
+     "lauf_id": "L20261207T164224Z",
+     "werte": 2866,
+     "erste": "2009-01-01",
+     "sha_inhalt": "45ec2d3d123a7df10f467a6412aea9f2b5c15d36cef9f6342f94ec8e1854752c"
+    }
+   ]
+  },
+  "n__neu__borme_gesellschaftsanzeigen__kapitalherabsetzungen.csv.gz": {
+   "erstmals_utc": "2026-12-07T16:42:45Z",
+   "beste_werte": 2668,
+   "frueheste_erste": "2009-01-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-07T16:42:45Z",
+     "lauf_id": "L20261207T164224Z",
+     "werte": 2668,
+     "erste": "2009-01-01",
+     "sha_inhalt": "dd2a4f0b3dd8c4e7aa64e0e329e0dcd068e99dc998d543c7449669acfde2587a"
+    }
+   ]
+  },
+  "n__neu__borme_gesellschaftsanzeigen__spaltungen.csv.gz": {
+   "erstmals_utc": "2026-12-07T16:42:45Z",
+   "beste_werte": 2435,
+   "frueheste_erste": "2009-01-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-07T16:42:45Z",
+     "lauf_id": "L20261207T164224Z",
+     "werte": 2435,
+     "erste": "2009-01-01",
+     "sha_inhalt": "1dc2589d7a961f97d49dc4577602d3cca2b2f1f31d60e712d2b41560ac1e3c3b"
+    }
+   ]
+  },
   "n__neu__house_ptr_meldungen__ptr_meldungen.csv.gz": {
    "erstmals_utc": "2026-12-04T05:40:09Z",
    "beste_werte": 1827,
    "frueheste_erste": "2014-01-02",
    "sichtungen": [
-    {
-     "utc": "2026-12-04T05:40:09Z",
-     "lauf_id": "L20261204T053942Z",
-     "werte": 1827,
-     "erste": "2014-01-02",
-     "sha_inhalt": "a2037742c439d52fb6b8c9a868139c491398a2932c697643166350526f649337"
-    },
     {
      "utc": "2026-12-05T13:55:36Z",
      "lauf_id": "L20261205T135508Z",
@@ -5979,6 +6050,13 @@
     {
      "utc": "2026-12-06T14:04:06Z",
      "lauf_id": "L20261206T140329Z",
+     "werte": 1593,
+     "erste": "2015-01-03",
+     "sha_inhalt": "01f118b41be7c2d069fe0ce58a8c42a76147c3728696d1379b83e5cf71cf16a2"
+    },
+    {
+     "utc": "2026-12-07T16:42:52Z",
+     "lauf_id": "L20261207T164224Z",
      "werte": 1593,
      "erste": "2015-01-03",
      "sha_inhalt": "01f118b41be7c2d069fe0ce58a8c42a76147c3728696d1379b83e5cf71cf16a2"
@@ -5996,6 +6074,13 @@
      "werte": 5920,
      "erste": "1996-01-02",
      "sha_inhalt": "a8435ecd20eb1cee59387a30afcfbe0a7ad7b9b54d84d530c257bc96000b0110"
+    },
+    {
+     "utc": "2026-12-07T16:42:52Z",
+     "lauf_id": "L20261207T164224Z",
+     "werte": 5920,
+     "erste": "1996-01-02",
+     "sha_inhalt": "a8435ecd20eb1cee59387a30afcfbe0a7ad7b9b54d84d530c257bc96000b0110"
     }
    ]
   },
@@ -6007,6 +6092,13 @@
     {
      "utc": "2026-12-06T14:04:06Z",
      "lauf_id": "L20261206T140329Z",
+     "werte": 5919,
+     "erste": "1996-01-02",
+     "sha_inhalt": "79e5cd84045530fc8fc631c832000f4bf460854c60ab13781421f558cf14752c"
+    },
+    {
+     "utc": "2026-12-07T16:42:52Z",
+     "lauf_id": "L20261207T164224Z",
      "werte": 5919,
      "erste": "1996-01-02",
      "sha_inhalt": "79e5cd84045530fc8fc631c832000f4bf460854c60ab13781421f558cf14752c"
@@ -6024,6 +6116,13 @@
      "werte": 2274,
      "erste": "1995-06-19",
      "sha_inhalt": "d3b4af78413277ec20a4879556671981b1865e25ab45dbd9ada7ea9bed01fa35"
+    },
+    {
+     "utc": "2026-12-07T16:42:52Z",
+     "lauf_id": "L20261207T164224Z",
+     "werte": 2274,
+     "erste": "1995-06-19",
+     "sha_inhalt": "d3b4af78413277ec20a4879556671981b1865e25ab45dbd9ada7ea9bed01fa35"
     }
    ]
   },
@@ -6035,6 +6134,13 @@
     {
      "utc": "2026-12-06T14:04:06Z",
      "lauf_id": "L20261206T140329Z",
+     "werte": 3291,
+     "erste": "1995-06-19",
+     "sha_inhalt": "571be50210f786584a84e4dd48417dcb1ff479f20d8e6fe7596ee1670c395791"
+    },
+    {
+     "utc": "2026-12-07T16:42:52Z",
+     "lauf_id": "L20261207T164224Z",
      "werte": 3291,
      "erste": "1995-06-19",
      "sha_inhalt": "571be50210f786584a84e4dd48417dcb1ff479f20d8e6fe7596ee1670c395791"
@@ -6052,90 +6158,13 @@
      "werte": 2554,
      "erste": "1995-06-19",
      "sha_inhalt": "e169326db1b63c233f84cf8268e8a46e1e21ff2e90d156844b849228bd1abe9c"
-    }
-   ]
-  },
-  "n__neu__nasdaq_ssr_rule201_dichte__anzahl.csv.gz": {
-   "erstmals_utc": "2026-12-05T13:55:37Z",
-   "beste_werte": 2477,
-   "frueheste_erste": "2011-02-28",
-   "sichtungen": [
-    {
-     "utc": "2026-12-05T13:55:37Z",
-     "lauf_id": "L20261205T135508Z",
-     "werte": 2477,
-     "erste": "2011-02-28",
-     "sha_inhalt": "e2dee754256ed637d98782eba5e6593d421471cd5bf141b8df8f8e26b2f16254"
     },
     {
-     "utc": "2026-12-06T14:04:07Z",
-     "lauf_id": "L20261206T140329Z",
-     "werte": 2477,
-     "erste": "2011-02-28",
-     "sha_inhalt": "e2dee754256ed637d98782eba5e6593d421471cd5bf141b8df8f8e26b2f16254"
-    }
-   ]
-  },
-  "n__neu__riksbank_schweden_kurve__kurz.csv.gz": {
-   "erstmals_utc": "2026-12-05T13:55:39Z",
-   "beste_werte": 9487,
-   "frueheste_erste": "1983-01-03",
-   "sichtungen": [
-    {
-     "utc": "2026-12-05T13:55:39Z",
-     "lauf_id": "L20261205T135508Z",
-     "werte": 9487,
-     "erste": "1983-01-03",
-     "sha_inhalt": "3a0acd1ad5b9dc9ba2571cafebfcabc25d7b60e8fda0cf9396d31fabc86059ce"
-    },
-    {
-     "utc": "2026-12-06T14:04:10Z",
-     "lauf_id": "L20261206T140329Z",
-     "werte": 9487,
-     "erste": "1983-01-03",
-     "sha_inhalt": "3a0acd1ad5b9dc9ba2571cafebfcabc25d7b60e8fda0cf9396d31fabc86059ce"
-    }
-   ]
-  },
-  "n__neu__riksbank_schweden_kurve__niveau.csv.gz": {
-   "erstmals_utc": "2026-12-05T13:55:39Z",
-   "beste_werte": 8514,
-   "frueheste_erste": "1987-01-02",
-   "sichtungen": [
-    {
-     "utc": "2026-12-05T13:55:39Z",
-     "lauf_id": "L20261205T135508Z",
-     "werte": 8514,
-     "erste": "1987-01-02",
-     "sha_inhalt": "c0a191511167424fa33a76fab3058c1fd57d35809336b1fb64d74f70276035de"
-    },
-    {
-     "utc": "2026-12-06T14:04:10Z",
-     "lauf_id": "L20261206T140329Z",
-     "werte": 8514,
-     "erste": "1987-01-02",
-     "sha_inhalt": "c0a191511167424fa33a76fab3058c1fd57d35809336b1fb64d74f70276035de"
-    }
-   ]
-  },
-  "n__neu__riksbank_schweden_kurve__steilheit.csv.gz": {
-   "erstmals_utc": "2026-12-05T13:55:39Z",
-   "beste_werte": 8502,
-   "frueheste_erste": "1987-01-07",
-   "sichtungen": [
-    {
-     "utc": "2026-12-05T13:55:39Z",
-     "lauf_id": "L20261205T135508Z",
-     "werte": 8502,
-     "erste": "1987-01-07",
-     "sha_inhalt": "ce81e5536cec1d7d0e013457e3b88cc211fb84d0f56cc84d4c4a3e8dc349a7fc"
-    },
-    {
-     "utc": "2026-12-06T14:04:10Z",
-     "lauf_id": "L20261206T140329Z",
-     "werte": 8502,
-     "erste": "1987-01-07",
-     "sha_inhalt": "ce81e5536cec1d7d0e013457e3b88cc211fb84d0f56cc84d4c4a3e8dc349a7fc"
+     "utc": "2026-12-07T16:42:52Z",
+     "lauf_id": "L20261207T164224Z",
+     "werte": 2554,
+     "erste": "1995-06-19",
+     "sha_inhalt": "e169326db1b63c233f84cf8268e8a46e1e21ff2e90d156844b849228bd1abe9c"
     }
    ]
   }
