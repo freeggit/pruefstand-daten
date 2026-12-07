@@ -2531,9 +2531,9 @@
     "bereich": "Firmenereignisse",
     "prioritaet": "hoch",
     "mechanismus": "Haeufungen von SEC-Handelsaussetzungen zeigen Betrugs- und Manipulationswellen bei Kleinwerten und erhoehen die Risikoscheu, was defensive Sektoren (XLP, XLU) kurzfristig gegenueber dem Weltindex stuetzen kann.",
-    "grund": "Test 2026-09-30T12:28Z: sec.gov liefert HTTP 403 ('Request Rate Threshold Exceeded') von dieser Umgebung; Zusatz 6: EDGAR/SEC-Quellen nicht selbst versuchen, SEC-Beschaffung nur ueber GitHub Action auf main. Nicht umgangen. | Erneut 2026-11-30T04:30Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Test 2026-12-01T16:10Z: keine Verbindung (Code 000); EDGAR/SEC ohnehin über die Action; Sperre nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-04T20:20Z: keine Verbindung (curl 000); nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-06T00:05Z: HTTP 403; nicht umgangen, nächster Lauf erneut.",
+    "grund": "Test 2026-09-30T12:28Z: sec.gov liefert HTTP 403 ('Request Rate Threshold Exceeded') von dieser Umgebung; Zusatz 6: EDGAR/SEC-Quellen nicht selbst versuchen, SEC-Beschaffung nur ueber GitHub Action auf main. Nicht umgangen. | Erneut 2026-11-30T04:30Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Test 2026-12-01T16:10Z: keine Verbindung (Code 000); EDGAR/SEC ohnehin über die Action; Sperre nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-04T20:20Z: keine Verbindung (curl 000); nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-06T00:05Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-07T20:15Z: HTTP 403; nicht umgangen, nächster Lauf erneut.",
     "status": "fehler",
-    "geprueft_utc": "2026-12-06T00:05Z"
+    "geprueft_utc": "2026-12-07T20:15Z"
   },
   {
     "id": "fema_katastrophenerklaerungen",
@@ -6560,10 +6560,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Bekanntgaben von FINMA-Verfahren gegen Schweizer Banken und Versicherer koennten den Schweizer Markt (EWL) kurzfristig gegenueber dem Weltindex bewegen, weil Finanzwerte dort ein grosses Gewicht haben.",
-    "grund": "Lernrunde 2026-11-17 (Vorrat auf 15). Neuer Bereich: Schweizer Aufsicht. News-Liste mit Tagesdatum; HTTP 200 geprueft. | Test 2026-11-17T12:30Z: www.finma.ch/de/durchsetzung/ und /de/news/ HTTP 200, robots.txt erlaubt. Die News-Liste wird per Skript aus der internen Such-Schnittstelle /de/api/search/getresult nachgeladen; deren Abruf wurde in dieser Umgebung nicht zugelassen (Befund, nicht umgangen). Oeffentliche RSS-Feeds /de/rss/news/ und /de/rss/sanktionen/ reichen nur rund 5 Monate zurueck (erste pubDate 17.06.2026), damit K2 auf dem zulaessigen Weg nicht erfuellt. Keine Ablage. Naechster Lauf: pruefen, ob ein Archiv mit Tagesdatum als statische Seite besteht (z.B. Enforcementberichte je Jahr nennen Verfahren, aber ohne Bekanntgabetag). | Erneut 2026-11-20T00:25Z: /de/api/search/getresult antwortet auf GET mit HTTP 405 (nur Skript-Abfrage); kein statisches Archiv mit Tagesdatum gefunden, nicht umgangen. | Erneut 2026-11-22T04:25Z: /de/durchsetzung/ nun 301 auf /alles-zur-durchsetzung/; Liste weiter nur ueber Skript-Suche, kein statisches Archiv; nicht umgangen. | Erneut 2026-11-25T12:30Z: /de/alles-zur-durchsetzung/ HTTP 404; Liste weiter nur über Skript-Suche; nicht umgangen. | Test 2026-11-26T16:20Z: /de/durchsetzung/ HTTP 200, aber keine datierte Liste im HTML (nur Skript-Suche); nicht umgangen. | Erneut 2026-11-27T20:35Z: /de/durchsetzung/ 301, Ziel HTTP 403/400; /de/news/ HTTP 200 ohne datierte Liste im HTML (Skript-Suche); nicht umgangen. | Erneut 2026-11-29T04:20Z: /de/durchsetzung/ HTTP 301, keine datierte Liste; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T08:10Z: /de/durchsetzung/ HTTP 301 auf /alles-zur-durchsetzung/, keine datierte Liste; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-01T08:35Z: HTTP 301, keine datierte Liste; nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-02T12:15Z: HTTP 301 auf /alles-zur-durchsetzung/ (200), weiter keine datierte Liste im HTML; nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-03T12:15Z: HTTP 301 auf /alles-zur-durchsetzung/, weiter keine datierte Liste ohne Skript-Suche; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-04T16:15Z: HTTP 301 auf /alles-zur-durchsetzung/, weiter keine datierte Liste ohne Skript-Suche; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-05T16:10Z: HTTP 301 auf /alles-zur-durchsetzung/, weiter keine datierte Liste ohne Skript-Suche; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-06T16:15Z: HTTP 200, weiter keine datierte Liste ohne Skript-Suche; nicht umgangen, nächster Lauf erneut.",
+    "grund": "Lernrunde 2026-11-17 (Vorrat auf 15). Neuer Bereich: Schweizer Aufsicht. News-Liste mit Tagesdatum; HTTP 200 geprueft. | Test 2026-11-17T12:30Z: www.finma.ch/de/durchsetzung/ und /de/news/ HTTP 200, robots.txt erlaubt. Die News-Liste wird per Skript aus der internen Such-Schnittstelle /de/api/search/getresult nachgeladen; deren Abruf wurde in dieser Umgebung nicht zugelassen (Befund, nicht umgangen). Oeffentliche RSS-Feeds /de/rss/news/ und /de/rss/sanktionen/ reichen nur rund 5 Monate zurueck (erste pubDate 17.06.2026), damit K2 auf dem zulaessigen Weg nicht erfuellt. Keine Ablage. Naechster Lauf: pruefen, ob ein Archiv mit Tagesdatum als statische Seite besteht (z.B. Enforcementberichte je Jahr nennen Verfahren, aber ohne Bekanntgabetag). | Erneut 2026-11-20T00:25Z: /de/api/search/getresult antwortet auf GET mit HTTP 405 (nur Skript-Abfrage); kein statisches Archiv mit Tagesdatum gefunden, nicht umgangen. | Erneut 2026-11-22T04:25Z: /de/durchsetzung/ nun 301 auf /alles-zur-durchsetzung/; Liste weiter nur ueber Skript-Suche, kein statisches Archiv; nicht umgangen. | Erneut 2026-11-25T12:30Z: /de/alles-zur-durchsetzung/ HTTP 404; Liste weiter nur über Skript-Suche; nicht umgangen. | Test 2026-11-26T16:20Z: /de/durchsetzung/ HTTP 200, aber keine datierte Liste im HTML (nur Skript-Suche); nicht umgangen. | Erneut 2026-11-27T20:35Z: /de/durchsetzung/ 301, Ziel HTTP 403/400; /de/news/ HTTP 200 ohne datierte Liste im HTML (Skript-Suche); nicht umgangen. | Erneut 2026-11-29T04:20Z: /de/durchsetzung/ HTTP 301, keine datierte Liste; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T08:10Z: /de/durchsetzung/ HTTP 301 auf /alles-zur-durchsetzung/, keine datierte Liste; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-01T08:35Z: HTTP 301, keine datierte Liste; nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-02T12:15Z: HTTP 301 auf /alles-zur-durchsetzung/ (200), weiter keine datierte Liste im HTML; nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-03T12:15Z: HTTP 301 auf /alles-zur-durchsetzung/, weiter keine datierte Liste ohne Skript-Suche; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-04T16:15Z: HTTP 301 auf /alles-zur-durchsetzung/, weiter keine datierte Liste ohne Skript-Suche; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-05T16:10Z: HTTP 301 auf /alles-zur-durchsetzung/, weiter keine datierte Liste ohne Skript-Suche; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-06T16:15Z: HTTP 200, weiter keine datierte Liste ohne Skript-Suche; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-07T20:15Z: HTTP 301, weiter keine datierte Liste ohne Skript-Suche; nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-17T10:00Z",
-    "geprueft_utc": "2026-12-06T16:15Z"
+    "geprueft_utc": "2026-12-07T20:15Z"
   },
   {
     "id": "eba_stresstest_termine",
@@ -10031,8 +10031,8 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "An grossen Onkologie- und Hämatologie-Kongressen werden Studiendaten vieler Biotech- und Pharmafirmen gleichzeitig öffentlich; das bündelt Neubewertungen und kann IBB und XLV in den Tagen um Abstract-Freigabe und Tagung kurzfristig gegenüber dem Weltindex verschieben.",
-    "grund": "Lernrunde 2026-12-06: Pflichtvorschlag neuer Bereich (fehlt im Katalog). Literatur: Ereignisstudien zu Kursreaktionen von Biotech-Aktien um ASCO-Abstracts (z.B. Rothenstein et al. 2011, JNCI) zeigen Bewegungen vor und an der Tagung. Feste Termine, im Voraus bekannt; Historie vor 1990 möglich (ASCO ab 1965). Etwa 4 bis 8 Ereignisse pro Jahr: N_MIN prüfen, eher Familie L (ff_hlth). Bekannte Ereignisse, Effekt nach Veröffentlichung eher schwächer (L3). | Prüfung Lauf 2026-12-06T12:20Z: asco.org/annual-meeting HTTP 403 (Sperre, nicht umgangen); meetings.asco.org nur JavaScript-Hülle ohne Termine; Wikipedia-Artikel ASCO/ASH/ESMO/AACR ohne datierte Tagungsliste; aacr.org Archivseiten HTTP 404; esmo.org/past-meetings ohne Datumsangaben im HTML. Einzig belegt: ASH-Archiv hematology.org/meetings/annual-meeting/past-meetings mit Tagungsdaten 2014-2025 (z.B. 56th 6.-9.12.2014 bis 67th 6.-9.12.2025) und Seite 2026 (12.-15.12.2026, Abstracts online 4.11.2026, Late-Breaking 9.12.2026); Abstract-Freigabetage früherer Jahre dort nicht belegt. Nur ASH ab 2014 = 13 Tagungen, zu wenige Ereignisse und ohne den Kern ASCO; nichts abgelegt, keine Termine erfunden. Nächster Lauf erneut (ASCO-Sperre); sonst Vorschlag an Reto: Abruf der ASCO-Termine über die GitHub Action auf main.",
-    "geprueft_utc": "2026-12-06T12:20Z"
+    "grund": "Lernrunde 2026-12-06: Pflichtvorschlag neuer Bereich (fehlt im Katalog). Literatur: Ereignisstudien zu Kursreaktionen von Biotech-Aktien um ASCO-Abstracts (z.B. Rothenstein et al. 2011, JNCI) zeigen Bewegungen vor und an der Tagung. Feste Termine, im Voraus bekannt; Historie vor 1990 möglich (ASCO ab 1965). Etwa 4 bis 8 Ereignisse pro Jahr: N_MIN prüfen, eher Familie L (ff_hlth). Bekannte Ereignisse, Effekt nach Veröffentlichung eher schwächer (L3). | Prüfung Lauf 2026-12-06T12:20Z: asco.org/annual-meeting HTTP 403 (Sperre, nicht umgangen); meetings.asco.org nur JavaScript-Hülle ohne Termine; Wikipedia-Artikel ASCO/ASH/ESMO/AACR ohne datierte Tagungsliste; aacr.org Archivseiten HTTP 404; esmo.org/past-meetings ohne Datumsangaben im HTML. Einzig belegt: ASH-Archiv hematology.org/meetings/annual-meeting/past-meetings mit Tagungsdaten 2014-2025 (z.B. 56th 6.-9.12.2014 bis 67th 6.-9.12.2025) und Seite 2026 (12.-15.12.2026, Abstracts online 4.11.2026, Late-Breaking 9.12.2026); Abstract-Freigabetage früherer Jahre dort nicht belegt. Nur ASH ab 2014 = 13 Tagungen, zu wenige Ereignisse und ohne den Kern ASCO; nichts abgelegt, keine Termine erfunden. Nächster Lauf erneut (ASCO-Sperre); sonst Vorschlag an Reto: Abruf der ASCO-Termine über die GitHub Action auf main. | Erneut 2026-12-07T20:15Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut.",
+    "geprueft_utc": "2026-12-07T20:15Z"
   },
   {
     "id": "ted_eu_vergabebekanntmachungen",
@@ -10162,5 +10162,33 @@
     "reihen": [],
     "aufgenommen_utc": "2026-12-07T16:08Z",
     "geprueft_utc": "2026-12-07T16:08Z"
+  },
+  {
+    "bereich": "Firmenereignisse",
+    "status": "fehler",
+    "prioritaet": "tief",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-07T20:15Z",
+    "geprueft_utc": "2026-12-07T20:15Z",
+    "id": "kap_tuerkei_bildirim_dichte",
+    "name": "KAP (Borsa Istanbul) Anzahl Pflichtmitteilungen je Tag",
+    "url": "https://www.kap.org.tr/tr/bildirim-sorgu",
+    "domain": "kap.org.tr",
+    "mechanismus": "Dichte der Pflichtmitteilungen türkischer Emittenten misst den Informationsfluss am türkischen Markt und könnte kurzfristig Türkei-Aktien (Land) gegenüber dem Weltindex anzeigen.",
+    "grund": "Eigene Recherche Lauf 2026-12-07T20:15Z: Webseite, robots.txt und interne Abfrage-Schnittstelle liefern HTTP 666 (Zugriffssperre der Firewall, Fehlerseite «erisim problemi»); offizieller Datendienst «Veri Yayın Servisi» (REST) ist ein Abonnement der MKK (K3 fraglich). Nicht umgangen, nichts abgelegt; nächster Lauf erneut, sonst ablehnen."
+  },
+  {
+    "bereich": "Firmenereignisse",
+    "status": "fehler",
+    "prioritaet": "tief",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-07T20:15Z",
+    "geprueft_utc": "2026-12-07T20:15Z",
+    "id": "pap_espi_ebi_polen_dichte",
+    "name": "PAP ESPI/EBI (Warschauer Börse) Anzahl laufender und periodischer Meldungen je Tag",
+    "url": "https://espiebi.pap.pl/wyszukiwarka",
+    "domain": "espiebi.pap.pl",
+    "mechanismus": "Häufung von Ad-hoc-Meldungen (ESPI) polnischer Emittenten misst den Informationsfluss am polnischen Markt und könnte kurzfristig Polen-Aktien (Land) gegenüber dem Weltindex anzeigen.",
+    "grund": "Eigene Recherche Lauf 2026-12-07T20:15Z: robots.txt und Suchseite hinter Incapsula-Bot-Schutz (JavaScript-Prüfseite, keine Daten, «Request unsuccessful»). Nicht umgangen, nichts abgelegt; nächster Lauf erneut, sonst ablehnen."
   }
 ]
