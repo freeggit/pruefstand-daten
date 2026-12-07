@@ -10127,12 +10127,12 @@
     "url": "https://www.jpml.uscourts.gov/ (Transfer Orders je Anhörungssitzung, Liste 'Pending MDLs by Actions'; Alternative: courtlistener.com RECAP, Gericht 'jpml')",
     "domain": "jpml.uscourts.gov",
     "bereich": "Massenklagen (MDL)",
-    "status": "kandidat",
+    "status": "abgelehnt",
     "prioritaet": "normal",
     "mechanismus": "Ein Bündelungsentscheid des Judicial Panel on Multidistrict Litigation macht Produkthaftungs-Massenklagen (meist Pharma und Medizintechnik) teuer und sichtbar und könnte Gesundheitswerte (XLV, IBB) gegenüber dem Weltindex in den Tagen danach belasten.",
-    "grund": "Lernrunde 2026-12-07: neuer Bereich, fehlte im Katalog (L3: Literatur zu Klagerisiko und Aktienkursen, z.B. Bhagat/Bizjak/Coles 1998). Historie ab 1968 möglich (zweite Priorität Historie vor 1990). Ereignisdatum = Datum der Transfer Order. Erreichbarkeit aus der Lernumgebung offen (HTTP 404 auf Startseite, vermutlich Sperre); Scout prüft Abrufweg und robots.txt. Nur öffentliche Seiten ohne Login.",
+    "grund": "Lernrunde 2026-12-07: neuer Bereich, fehlte im Katalog (L3: Literatur zu Klagerisiko und Aktienkursen, z.B. Bhagat/Bizjak/Coles 1998). Historie ab 1968 möglich (zweite Priorität Historie vor 1990). Ereignisdatum = Datum der Transfer Order. Erreichbarkeit aus der Lernumgebung offen (HTTP 404 auf Startseite, vermutlich Sperre); Scout prüft Abrufweg und robots.txt. Nur öffentliche Seiten ohne Login. | Abgelehnt 2026-12-07T12:07Z (K2/K4, Datum nicht punktgenau): jpml.uscourts.gov erreichbar (HTTP 200, robots.txt erlaubt Seiten, Crawl-delay 10), aber /panel-orders zeigt nur die Entscheide der letzten Anhörungssitzung (z.B. 13 PDFs vom 26.9.); ältere Transfer Orders nur als PDF ohne maschinenlesbares Datum. GovInfo (USCOURTS-jpml, Sitemaps 2010-2026, MODS ohne Schlüssel) liefert als dateIssued das Einstelldatum, nicht das Entscheiddatum: MDL-10-Order von 1968 trägt dateIssued 2015-04-27 (Rückerfassung). Entscheiddatum stünde nur im PDF-Text (nicht mit Standardbibliothek lesbar); courtlistener.com HTTP 403/401 (Schlüssel). Keine Daten abgelegt.",
     "reihen": [],
     "aufgenommen_utc": "2026-12-07T10:00Z",
-    "geprueft_utc": "2026-12-07T10:00Z"
+    "geprueft_utc": "2026-12-07T12:07Z"
   }
 ]
