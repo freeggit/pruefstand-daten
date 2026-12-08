@@ -10278,5 +10278,20 @@
     "aufgenommen_utc": "2026-12-08T08:30Z",
     "geprueft_utc": "2026-12-08T08:30Z",
     "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "fda_orange_book_patentablauf",
+    "name": "FDA Orange Book: Ablauf von Arzneimittelpatenten und Marktexklusivitäten je Tag (Anzahl, gewichtet nach Wirkstoff)",
+    "url": "https://www.fda.gov/media/76860/download",
+    "domain": "www.fda.gov",
+    "bereich": "Patentabläufe Arzneimittel",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Patent- und Exklusivitätsabläufe sind im Voraus bekannte Termine, an denen Generika eintreten dürfen; Häufungen («patent cliff») belasten Umsatzerwartungen der Originalhersteller und könnten Pharma und Biotech (XLV, IBB) kurzfristig gegenüber dem Weltindex drücken.",
+    "grund": "Lernrunde 2026-12-08: neuer Bereich (Schritt 5, mindestens ein neuer Bereich je Runde); erste Priorität Firmenereignisse (Zusatz 8); L3 (Fachliteratur zu Generika-Eintritt und Patentklippen, z.B. Grabowski und Kyle 2007). Kein Doppel: orange book bisher nur im Text, fda_generika_zulassungen misst Zulassungen, nicht Ablauftermine. Test 2026-12-08: ZIP ohne Login abrufbar (HTTP 200, 1.1 MB; patent.txt 22599 Zeilen, exclusivity.txt). OFFEN K2: die aktuelle Ausgabe enthält nur noch nicht abgelaufene Patente (früheste Ablauf 13.7.2025), also keine Historie vor 2021 aus einer Datei. Historie nur aus archivierten Ausgaben (web.archive.org-Schnappschüsse der ZIP ab etwa 2005, oder Jahresausgaben als PDF ab 1980); Ablaufdaten sind fix und vorab bekannt, daher kein Vorgriff, aber Verlängerungen (PTE, pädiatrische Exklusivität) nur aus der jeweiligen Ausgabe. Scout prüft K2 und K4.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-08T10:00Z",
+    "geprueft_utc": "2026-12-08T10:00Z",
+    "herkunft": "Lernrunde"
   }
 ]
