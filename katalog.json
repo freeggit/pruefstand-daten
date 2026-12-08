@@ -10204,5 +10204,64 @@
     "reihen": [],
     "aufgenommen_utc": "2026-12-08T00:07Z",
     "geprueft_utc": "2026-12-08T00:07Z"
+  },
+  {
+    "id": "cboe_korrelation_dispersion",
+    "name": "Cboe Implied Correlation (COR1M, COR3M) und S&P 500 Dispersion Index (DSPX)",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/COR3M_History.csv",
+    "domain": "cdn.cboe.com",
+    "bereich": "Stimmung",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "Hohe implizite Korrelation heisst, der Optionsmarkt erwartet Gleichlauf aller Titel (Makro-/Risikoschub), hohe Dispersion erwartet Streuung zwischen Einzeltiteln und Branchen; beides könnte kurzfristig (1-20 Tage) anzeigen, ob Sektoren gegenüber dem Weltindex auseinanderlaufen oder defensive Sektoren (XLU, XLP) gegenüber zyklischen gewinnen.",
+    "grund": "Eigene Recherche Lauf 2026-12-08T04:08Z (Firmenereignis-Kandidaten alle gesperrt, auf Entscheid Reto wartend oder über die EDGAR-Action). K1 täglich (Median 1 Tag); K2 COR1M/COR3M ab 03.01.2006, DSPX ab 19.06.2014, je >3000 Werte; K3 öffentliche Cboe-CSV ohne Login, gleicher Abrufweg wie die aktiven cboe_skew/vvix/vix9d/vix3m (cdn.cboe.com leitet jetzt per 307 auf cdn-api.cboe.com); K4 Marktindizes, nicht revidiert – Hinweis: COR-Indizes 2021 und DSPX 2023 eingeführt, Werte davor von Cboe aus damaligen Optionspreisen rückgerechnet (kein Vorgriff, aber damals nicht veröffentlicht); K5 letzter Wert 07.12.2026; K6 nicht im Spiegel; K7 3 Dateien <100 KB, Abruf ~1 s. Prüfung: gleiche Folgewerte <0.5 %; COR1M-Tiefstwerte um 3 im Juli 2024 sind real (Rekordtief der Korrelation). DSPX 08.02.2018 mit Platzhalter 0.0 weggelassen (nicht ersetzt). Zusatz 3: 3 Reihen, COR1M/COR3M sind Laufzeitvarianten, DSPX misst Verschiedenes. Paarvorschlag für Reto (nicht abgelegt): cor3m minus cor1m (Steilheit der Korrelationskurve).",
+    "reihen": [
+      {
+        "reihe": "cor1m",
+        "zeilen": 5265,
+        "erste": "2006-01-03",
+        "letzte": "2026-12-07",
+        "median_abstand_tage": 1.0,
+        "anteil_gleiche_folgewerte": 0.0017,
+        "min": 2.93,
+        "max": 96.59
+      },
+      {
+        "reihe": "cor3m",
+        "zeilen": 5250,
+        "erste": "2006-01-03",
+        "letzte": "2026-12-07",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.0019,
+        "min": 7.19,
+        "max": 90.79
+      },
+      {
+        "reihe": "dspx",
+        "zeilen": 3135,
+        "erste": "2014-06-19",
+        "letzte": "2026-12-07",
+        "median_abstand_tage": 1.0,
+        "anteil_gleiche_folgewerte": 0.0048,
+        "min": 7.54,
+        "max": 58.87
+      }
+    ],
+    "aufgenommen_utc": "2026-12-08T04:08Z",
+    "geprueft_utc": "2026-12-08T04:08Z"
+  },
+  {
+    "id": "bundesbank_gold_frankfurt",
+    "name": "Bundesbank: Goldpreis Frankfurter Fixing (BBEX3.D.XAU.DEM.EA.AC.C01)",
+    "url": "https://api.statistiken.bundesbank.de/rest/data/BBEX3/D.XAU...",
+    "domain": "api.statistiken.bundesbank.de",
+    "bereich": "Rohstoffe",
+    "status": "abgelehnt",
+    "prioritaet": "hoch",
+    "mechanismus": "Goldpreisbewegungen als Mass für Krisenabsicherung und Inflationserwartung könnten kurzfristig Rohstoff- und Grundstoffwerte (GLD, XLB) gegenüber dem Weltindex anzeigen; lange Historie für die Familie Langzeit (Zusatz 4).",
+    "grund": "Lauf 2026-12-08T04:08Z, Zusatz 4 Punkt 2 (Gold, falls freie Tagesreihe). Die Bundesbank-API führt in BBEX3 nur eine Goldreihe: Frankfurter Börsenfixing in DM je kg, ab 18.06.1968, endet Ende 1998 (K5 verletzt). Eine London-Fixing-Reihe in USD (BBEX3 D.XAU.USD..., BBK01 WT5511) liefert HTTP 404. Abgelehnt, nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-08T04:08Z",
+    "geprueft_utc": "2026-12-08T04:08Z"
   }
 ]

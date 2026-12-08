@@ -1,0 +1,29 @@
+{
+  "cor1m": {
+    "beschreibung": "Cboe 1-Month Implied Correlation Index (S&P 500, 50 groesste Titel), Tagesschluss; eingefuehrt 2021, Werte davor von Cboe aus historischen Optionspreisen rueckgerechnet",
+    "einheit": "Indexpunkte",
+    "publikation": "taeglich (Cboe veroeffentlicht Indexschlusswerte am selben Handelstagabend auf cboe.com; Werte vor Einfuehrung des Index sind von Cboe rueckgerechnet, nie revidiert)",
+    "quelle_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/COR1M_History.csv",
+    "revidiert": false,
+    "verdichtung": "keine (bereits taeglich)",
+    "verfuegbar_nach_tagen": 0
+  },
+  "cor3m": {
+    "beschreibung": "Cboe 3-Month Implied Correlation Index (S&P 500, 50 groesste Titel), Tagesschluss; eingefuehrt 2021, Werte davor von Cboe aus historischen Optionspreisen rueckgerechnet",
+    "einheit": "Indexpunkte",
+    "publikation": "taeglich (Cboe veroeffentlicht Indexschlusswerte am selben Handelstagabend auf cboe.com; Werte vor Einfuehrung des Index sind von Cboe rueckgerechnet, nie revidiert)",
+    "quelle_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/COR3M_History.csv",
+    "revidiert": false,
+    "verdichtung": "keine (bereits taeglich)",
+    "verfuegbar_nach_tagen": 0
+  },
+  "dspx": {
+    "beschreibung": "Cboe S&P 500 Dispersion Index (erwartete Streuung der Einzeltitel, 30 Tage), Tagesschluss; eingefuehrt 2023, Werte davor von Cboe rueckgerechnet",
+    "einheit": "Indexpunkte",
+    "publikation": "taeglich (Cboe veroeffentlicht Indexschlusswerte am selben Handelstagabend auf cboe.com; Werte vor Einfuehrung des Index sind von Cboe rueckgerechnet, nie revidiert)",
+    "quelle_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/DSPX_History.csv",
+    "revidiert": false,
+    "verdichtung": "keine (bereits taeglich)",
+    "verfuegbar_nach_tagen": 0
+  }
+}
