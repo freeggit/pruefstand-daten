@@ -1,6 +1,6 @@
 {
  "titel": "Explorative Grundreihen (Verfassung V3.11/V3.12, E30)",
- "stand": "2026-12-02",
+ "stand": "2026-12-05",
  "grundsatz": "Bestätigungsfähig ist eine Reihe nur mit Beleg, dass der Wert damals öffentlich war. Die hier genannten Grundreihen bleiben im Suchraum, sind gekennzeichnet und können kein Finalist werden. Das gilt auch für Paare und Indizes, die aus ihnen gebildet sind.",
  "freigabe": "Reto, 6.10.2026: «gerne weiter gem deinen empfehlungen» (Empfehlung im Zwischenbericht vom 5.10.2026: Liste freigeben)",
  "schluessel": {
@@ -11,7 +11,8 @@
   "neu:msha_": "MSHA: Meldefrist bis 14 Kalendertage; Tag der Veröffentlichung je Wert nicht belegt",
   "neu:ntsb_": "NTSB: Datenbank wird nachgeführt; Tag der Veröffentlichung je Wert nicht belegt",
   "neu:nhtsa_": "NHTSA-Rückrufe: Tag der Veröffentlichung je Wert nicht belegt",
-  "neu:usfs_fpa_fod_waldbraende:": "USFS/NIFC Waldbrand-Einsätze (IRWIN/WFIGS): Wert am Einstiegstag nicht als öffentlich belegt, Daten später bereinigt (Gegenprüfung gp_2026-12-01_2)"
+  "neu:usfs_fpa_fod_waldbraende:": "USFS/NIFC Waldbrand-Einsätze (IRWIN/WFIGS): Wert am Einstiegstag nicht als öffentlich belegt, Daten später bereinigt (Gegenprüfung gp_2026-12-01_2)",
+  "neu:wikidata_flugunfaelle:anzahl_alle": "Wikidata-Flugunfälle, alle Unfälle: kleinere Unfälle werden teils Jahre später nachgetragen; Wert am Einstiegstag nicht als öffentlich belegt (Gegenprüfung gp_2026-12-04_1)"
  },
  "muster": {
   "^sec:[^:]+:(?!markt_)": "SEC-Sektorreihen: Zuordnung der Firma zum Sektor zum Meldezeitpunkt steht noch aus (Paket 3)"
@@ -22,6 +23,12 @@
    "eintrag": "praefixe: neu:usfs_fpa_fod_waldbraende:",
    "grund": "Gegenprüfung 1.12.2026, Befund gp_2026-12-01_2 (Klasse B)",
    "freigabe": "Reto, 2.12.2026: «ja, waldbrand gerne explorativ»"
+  },
+  {
+   "datum": "2026-12-05",
+   "eintrag": "praefixe: neu:wikidata_flugunfaelle:anzahl_alle",
+   "grund": "Gegenprüfung 4.12.2026, Befund gp_2026-12-04_1 (Klasse B); anzahl_ab_50_tote bleibt bestätigungsfähig (Abstürze mit 50+ Toten sind am Unfalltag weltweit Nachricht)",
+   "freigabe": "Reto, 5.12.2026: «gerne mit flugunfälle»"
   }
  ]
 }
