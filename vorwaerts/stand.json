@@ -11,7 +11,7 @@
    "beginn": "2026-10-07",
    "code_commit": "be6ccf57bece0fda36fd5312c51d736cee257c3e",
    "erstmals_gesehen_utc": "2026-10-07T22:38:48Z",
-   "grund": "registriert und geprüft",
+   "grund": "Übung beendet (Übungsstränge werden nie ausgewertet)",
    "regeln": [
     "DGS10_d1|hoch|xlu|5",
     "neu_bitcoin_onchain_hashrate_d5|tief|smh|5",
@@ -20,9 +20,9 @@
     "neu_us_boersenfeiertage_geschlossen_stand|hoch|xlp|5"
    ],
    "schlusstag": "2026-12-07",
-   "seit_utc": "2026-10-07T22:38:48Z",
+   "seit_utc": "2026-12-08T00:29:30Z",
    "sha256": "bda5a884988314ca2992cfd2531300ead461d1ddd17b1a3935a5697319566305",
-   "status": "aktiv",
+   "status": "beendet_ohne_urteil",
    "umgebung": {
     "numpy": "2.5.3",
     "pandas": "3.0.6",
