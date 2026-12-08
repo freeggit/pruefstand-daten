@@ -10293,5 +10293,47 @@
     "aufgenommen_utc": "2026-12-08T10:00Z",
     "geprueft_utc": "2026-12-08T12:15Z",
     "herkunft": "Lernrunde"
+  },
+  {
+    "id": "fsa_japan_verwaltungsmassnahmen",
+    "name": "Japan FSA: Pressemitteilungen über Verwaltungsmassnahmen (行政処分) gegen Finanzinstitute je Tag",
+    "url": "https://www.fsa.go.jp/news/index.html",
+    "domain": "www.fsa.go.jp",
+    "bereich": "Firmenereignisse",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "Häufungen von Aufsichtsmassnahmen (Geschäftsverbote, Verbesserungsanordnungen) gegen japanische Banken, Wertpapierhäuser und Versicherer signalisieren Regulierungsdruck und Problemfälle im japanischen Finanzsektor und könnten kurzfristig Japan (EWJ) bzw. Finanzwerte (XLF-Gegenstück) gegenüber dem Weltindex anzeigen.",
+    "grund": "Eigene Recherche Lauf 2026-12-08T16:05Z (Zusatz 6 Punkt 5; offene Firmenereignis-Kandidaten gesperrt, EDGAR über die Action oder Entscheid Reto ausstehend). Abgrenzung: jftc_pressemitteilungen (Kartellbehörde, HTTP 403), edinet_offenlegungen_japan (Firmenmeldungen). K1 täglich (Zählung je Kalendertag, 0 ohne Meldung); K2 ab 2000-07-01 (Gründung FSA), 9657 Zeilen, 1017 Meldungen an 742 Tagen, Max 7 je Tag; Jahressummen 2005 117 (Höhepunkt), seit 2013 meist 15–48; K3 offen ohne Login, Nutzungsbedingungen fsa.go.jp/rules: Public Data License 1.0 (Quellenangabe, Bearbeitung kenntlich), robots.txt fehlt (404); K4 statisches Archiv, Datum = news-date der Pressemitteilung (Veröffentlichungstag JST), verfuegbar_nach_tagen 1; K5 Liste am 08.12.2026 aktuell (Einträge vom selben Tag), letzte Massnahme 2026-11-30; K6 neu; K7 29 Jahreslisten, Abruf 12 s, Datei klein. Anteil gleicher Folgewerte 86% (erwartet bei seltener Ereigniszählung, keine Fortschreibung). Nur Titel mit «行政処分»; Massnahmen der regionalen Finanzbüros nicht enthalten (Hinweis im meta.json).",
+    "reihen": [
+      "anzahl_massnahmen"
+    ],
+    "aufgenommen_utc": "2026-12-08T16:10Z",
+    "geprueft_utc": "2026-12-08T16:10Z",
+    "herkunft": "eigene Recherche",
+    "pruefung": {
+      "zeilen": 9657,
+      "erste": "2000-07-01",
+      "letzte": "2026-12-08",
+      "median_abstand_tage": 1,
+      "anteil_gleiche_folgewerte": 0.859,
+      "min": 0,
+      "max": 7,
+      "summe_ereignisse": 1017
+    }
+  },
+  {
+    "id": "nydfs_enforcement_actions",
+    "name": "New York DFS: Enforcement Actions (Consent Orders) je Tag",
+    "url": "https://www.dfs.ny.gov/industry_guidance/enforcement_actions",
+    "domain": "www.dfs.ny.gov",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "prioritaet": "tief",
+    "mechanismus": "Bussen und Auflagen der New Yorker Finanzaufsicht gegen Banken, Versicherer und Zahlungsdienstleister könnten kurzfristig Finanzwerte (XLF) gegenüber dem Weltindex belasten.",
+    "grund": "Eigene Recherche Lauf 2026-12-08T16:05Z. Drei Listen offen ohne Login (HTTP 200, robots.txt erlaubt): Banking 122 Einträge ab 2012-05-14, Mortgage 198 ab 2011-10-17, Insurance 161 ab 2012-06-08, je mit Action Date. Abgelehnt: zu wenige Ereignisse (Banking 3–17 je Jahr, Mortgage seit 2021 fast leer, 2022/2024/2025 0), Listen offensichtlich kuratiert bzw. unvollständig (z.B. Banking 2021 und 2022 je nur 3 Einträge, Insurance 2015/2016 je 1), damit Strukturbrüche und K4 fraglich (Einträge können nachträglich entfernt/ergänzt werden); grosse Fälle (BNP 2014, Deutsche Bank 2017) fallen mit Bundesmassnahmen zusammen, die schon über fed_enforcement_massnahmen und occ_enforcement_massnahmen abgedeckt sind. Kein eigenständiger Mechanismus mit tragbarer Datenqualität. Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-08T16:10Z",
+    "geprueft_utc": "2026-12-08T16:10Z",
+    "herkunft": "eigene Recherche"
   }
 ]

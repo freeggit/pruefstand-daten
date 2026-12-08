@@ -1,0 +1,12 @@
+{
+  "anzahl_massnahmen": {
+    "beschreibung": "Taegliche Anzahl FSA-Pressemitteilungen (Japan) ueber Verwaltungsmassnahmen (Titel enthaelt 行政処分) gegen Finanzinstitute, nach Veroeffentlichungstag; 0 an Tagen ohne Meldung; ab 2000-07-01 (Gruendung FSA). Nur FSA-Zentrale, ohne Massnahmen der regionalen Finanzbueros. Quelle: 金融庁ウェブサイト (PDL1.0), verarbeitet.",
+    "einheit": "Anzahl Pressemitteilungen",
+    "publikation": "taeglich: die FSA veroeffentlicht jede Verwaltungsmassnahme als datierte Pressemitteilung am Tag der Massnahme (Pressemitteilungsliste fsa.go.jp/news, Datum im Listeneintrag und in der URL); japanische Ortszeit liegt vor dem US-Handel, wegen Zeitzone konservativ 1 Tag",
+    "quelle_url": "https://www.fsa.go.jp/news/index.html",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "Zaehlung der Pressemitteilungen je Kalendertag (news-date, japanische Ortszeit)",
+    "verfuegbar_nach_tagen": 1
+  }
+}
