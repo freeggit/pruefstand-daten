@@ -6,6 +6,12 @@ name: Prüfstand Suche
 # discovery/ auf claude/lernen). §6: Tests und Siegeltest laufen bei Code-Änderung und zusätzlich montags.
 # Fassung 2 (28.10.2026, Astra-Gutachten 23): Tests gehören zum Prüfstand (push: paths). Fehlt ein gültiger Nachweis
 # für den aktuellen Prüfstand, laufen Tests und Siegeltest zuerst, bei jedem Start (Soll); scheitern sie, entfällt die Rechnung.
+# Vorschlag 26 (Analyse-Routine, vorbereitet 4.12.2026): Die Analyse läuft als eigener Job «analyse» nach der Suche, mit eigenem
+# Zeitbudget. Grund: An Tagen mit langsamen Rechnern braucht die Suche 242 bis 275 statt 133 bis 175 Minuten und die Analyse rund
+# 60 statt 32 bis 43; die Grenze von 60 Minuten brach sie am 30.11., 2.12. und 3.12.2026 ab, und der ganze Job lag mit 336 von
+# 360 Minuten nahe an der Obergrenze von GitHub. Der Suchjob sichert die Daten der Suche (Cache wie bisher in /tmp/lauf) als
+# Artefakt und trägt die Analyse als «ausstehend» ein; der Analysejob rechnet mit genau diesen Daten und denselben Zweigständen,
+# trägt das Ergebnis nach (lauf_status.py --analyse) und checkt ein. Bis dahin ist der Lauf «teilweise» und nicht importierbar.
 on:
   schedule:
     - cron: "0 5 * * *"          # täglich 07:00 Sommerzeit, nach Datenspiegel (03:15 UTC) und Strom (02:30 UTC); ab V3.17 nur Prüfung, Rechnung bei Änderung
@@ -22,6 +28,10 @@ jobs:
   suche:
     runs-on: ubuntu-24.04
     timeout-minutes: 360   # 7.10.2026: Die Rechner von GitHub sind zeitweise halb so schnell (Suche 85 oder 169 Minuten); 360 ist die Obergrenze von GitHub
+    outputs:   # Vorschlag 26: Auftrag und Zweigstände für den Analysejob
+      analyse: ${{ steps.suche.outcome == 'success' && steps.suche.outputs.gerechnet != 'false' && 'ja' || 'nein' }}
+      energie: ${{ steps.zweige.outputs.energie }}
+      neu: ${{ steps.zweige.outputs.neu }}
     env:
       NPY_DISABLE_CPU_FEATURES: "X86_V4 AVX512_ICL AVX512_SPR"   # V3.17 E9: gleicher Rechenweg auf allen Rechnern, ohne AVX-512 (23.10.2026)
       PS_PAR6: "1"   # V3.18 §6 angenommen: Nachweis an die tatsächliche Umgebung gebunden (lauf_status.py); ohne §6 fehlt diese Zeile
@@ -32,6 +42,7 @@ jobs:
       - name: Pakete
         run: pip install -q numpy==2.5.4 pandas==3.0.6   # V3.17 E9: Umgebung vom 13. bis 22.10.2026; nur bewusst ändern
       - name: Zweige holen
+        id: zweige
         run: |
           for z in daten-energie daten-neu lernen; do
             if git ls-remote --exit-code --heads origin claude/$z >/dev/null 2>&1; then
@@ -42,6 +53,9 @@ jobs:
             else
               echo "Zweig claude/$z fehlt"
             fi
+          done
+          for z in daten-energie daten-neu; do   # Vorschlag 26: derselbe Stand für den Analysejob
+            if [ -d _$z ]; then echo "${z#daten-}=$(git -C _$z rev-parse HEAD)" >> "$GITHUB_OUTPUT"; fi
           done
           if [ ! -d _lernen ]; then
             git worktree add -q --detach _lernen HEAD
@@ -70,14 +84,20 @@ jobs:
           PS_PLACEBO: "200"
           PS_E9: ${{ github.event_name == 'schedule' && '1' || '0' }}
         timeout-minutes: 300
-      - name: Analyse (Stufe 1 und 4, 50 Profile, 50 Placebo-Simulationen; V3.10)
-        id: analyse
+      - name: Daten der Suche für die Analyse sichern (Vorschlag 26; Analyse als eigener Job)
+        id: sichern
         if: steps.suche.outputs.gerechnet != 'false'
-        run: python analyse.py
-        env:
-          PS_CACHE: /tmp/lauf/cache
-          PS_LAUF: /tmp/lauf
-        timeout-minutes: 60
+        uses: actions/upload-artifact@v7
+        with:
+          name: lauf
+          path: |
+            /tmp/lauf/cache
+            /tmp/lauf/suchlauf_echt.csv.gz
+          if-no-files-found: error
+          include-hidden-files: true
+          retention-days: 1
+          overwrite: true
+        timeout-minutes: 20
         continue-on-error: true
       - name: Vorregistrierte Hypothesen (Familie V, E23; nur wartende Chargen; ab V3.11 Kandidaten der Stufe D)
         id: familie_v
@@ -94,9 +114,71 @@ jobs:
           STUFE_TESTS: ${{ steps.tests.outcome }}
           STUFE_SIEGELTEST: ${{ steps.siegeltest.outcome }}
           STUFE_SUCHE: ${{ steps.suche.outcome }}
-          STUFE_ANALYSE: ${{ steps.analyse.outcome }}
+          STUFE_ANALYSE: ${{ steps.suche.outcome == 'success' && steps.suche.outputs.gerechnet != 'false' && 'ausstehend' || 'skipped' }}   # Vorschlag 26: Analysejob trägt nach
           STUFE_FAMILIE_V: ${{ steps.familie_v.outcome }}
       - name: Einchecken auf claude/lernen
         if: always()
         # einchecken.py: holt claude/lernen mit explizitem Ziel und mischt index.json dreiweg (30.9.2026, Lauf #18)
         run: python einchecken.py "Suchlauf"
+
+  analyse:   # Vorschlag 26: Analyse als eigener Job nach der Suche, mit eigenem Zeitbudget und genau den Daten der Suche
+    needs: suche
+    if: needs.suche.outputs.analyse == 'ja'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150   # Analyse 32 bis 43 Minuten, an langsamen Tagen rund 60; Grenze des Schritts 120
+    env:
+      NPY_DISABLE_CPU_FEATURES: "X86_V4 AVX512_ICL AVX512_SPR"   # wie im Suchjob
+      PS_PAR6: "1"   # wie im Suchjob
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12.15" }   # wie im Suchjob
+      - name: Pakete
+        run: pip install -q numpy==2.5.4 pandas==3.0.6   # wie im Suchjob
+      - name: Zweige holen (claude/lernen aktuell, Datenzweige im Stand der Suche)
+        env:
+          ENERGIE: ${{ needs.suche.outputs.energie }}
+          NEU: ${{ needs.suche.outputs.neu }}
+        run: |
+          git fetch -q origin claude/lernen:refs/remotes/origin/claude/lernen
+          git worktree add -q --detach _lernen origin/claude/lernen
+          echo "claude/lernen: $(git -C _lernen log -1 --format='%h %ci')"
+          for paar in "daten-energie:$ENERGIE" "daten-neu:$NEU"; do
+            z="${paar%%:*}"; c="${paar#*:}"
+            if [ -n "$c" ]; then
+              git fetch -q --depth 1 origin "$c"
+              git worktree add -q --detach "_$z" "$c"
+              echo "claude/$z: $(git -C _$z log -1 --format='%h %ci') (Stand der Suche)"
+            else
+              echo "claude/$z: kein Stand der Suche"
+            fi
+          done
+      - name: Daten der Suche holen
+        id: holen
+        uses: actions/download-artifact@v8
+        with:
+          name: lauf
+          path: /tmp/lauf
+        timeout-minutes: 20
+        continue-on-error: true
+      - name: Prüfen, ob die Analyse zu diesem Lauf gehört
+        id: bereit
+        if: steps.holen.outcome == 'success'
+        run: python lauf_status.py --analyse-bereit
+      - name: Analyse (Stufe 1 und 4, 50 Profile, 50 Placebo-Simulationen; V3.10)
+        id: analyse
+        if: steps.bereit.outputs.bereit == 'true'
+        run: python analyse.py
+        env:
+          PS_CACHE: /tmp/lauf/cache
+          PS_LAUF: /tmp/lauf
+        timeout-minutes: 120
+        continue-on-error: true
+      - name: Status der Analyse nachtragen (V3.11, E29; auch nach einem Fehler)
+        if: always()
+        run: python lauf_status.py --analyse
+        env:
+          STUFE_ANALYSE: ${{ steps.analyse.outcome }}
+      - name: Einchecken auf claude/lernen
+        if: always()
+        run: python einchecken.py "Analyse"
