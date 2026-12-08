@@ -24,6 +24,16 @@ gebundene Rechenumgebung (Python, numpy, pandas, python-dateutil, tzdata, NPY_DI
 nicht eingefrorene Datei liest (Ausnahmepfad), gilt nur, wenn der Siegeltest des Nachweises genau diese Datei über den
 Stand geprüft hat (siegel_abdeckung.json). Aufruf mit --nachweis: meldet dem Workflow, ob für den aktuellen Prüfstand ein
 gültiger Nachweis vorliegt (sonst laufen Tests und Siegeltest zuerst; Soll aus Gutachten 23).
+
+Vorschlag 26 (Analyse-Routine; vorbereitet 4.12.2026): Die Analyse läuft als eigener Job «analyse» nach der Suche
+(needs: suche), mit eigenem Zeitbudget. Der Suchjob trägt die Analyse als «ausstehend» ein; der Lauf ist bis dahin
+«teilweise» und nicht importierbar. Der Analysejob ruft auf:
+  --analyse-bereit  meldet bereit=true/false (GITHUB_OUTPUT): Laufeintrag desselben GitHub-Laufs, Analyse «ausstehend»,
+                    jüngstes S-Dokument in index.json = S-Dokument dieses Laufs. Scheitert nie.
+  --analyse         trägt das Ergebnis der Analyse (STUFE_ANALYSE) in diesen Laufeintrag nach und entscheidet E38 neu, mit den
+                    Prüfungen und dem Archivbefund, die der Suchjob festgehalten hat (nichts wird neu geprüft). Geändert wird
+                    nur ein Laufeintrag mit Analyse «ausstehend». Eine Analyse, die nicht gestartet ist, gilt als
+                    «fehlgeschlagen (nicht gestartet)», nie als «übersprungen».
 """
 import hashlib, json, os, sys
 from datetime import datetime, timedelta, timezone
@@ -138,6 +148,146 @@ def nachweis_cli():
     return 0
 
 
+def e38_entscheid(st, archiv_ok, pruef, eg_tats, nachweis_eingabe):
+    """V3.17 (E38) mit Retos Entscheid vom 15.10.2026: Freigabe des Ergebnisses aus den Stufen, dem Archivbefund und den
+    Prüfungen. Gemeinsam für den Suchjob (main) und den Nachtrag der Analyse (Vorschlag 26). Gibt (e38, gesamt) zurück."""
+    alle_ok = all(st.get(k) in ("vollständig", "übersprungen") for k in ("suche", "analyse", "familie_v")) and st.get("suche") == "vollständig"
+    pruef_ok = str(pruef.get("status") or "").startswith("bestanden")
+    importierbar = bool(alle_ok and archiv_ok and pruef_ok)
+    gruende = [g for g, ok_ in (("Suche oder Folgestufe nicht vollständig", alle_ok),
+                                 ("Vollarchiv passt nicht per Ergebnis-Prüfsumme", archiv_ok),
+                                 ("Tests/Siegeltest ohne Nachweis für diesen Prüfstand", pruef_ok)) if not ok_]
+    # Retos Entscheid vom 15.10.2026 (V3.18 §6, Gutachten 23): Ein Finalist braucht bestandene Prüfungen im selben Lauf
+    # oder einen Nachweis mit identischer tatsächlicher Eingabe-Prüfsumme; der Vergleichsstand nach §4 zählt nicht.
+    fin = bool(importierbar and (pruef.get("status") == "bestanden in diesem Lauf" or
+                                 (pruef.get("status") == "bestanden für identischen Prüfstand" and eg_tats
+                                  and nachweis_eingabe == eg_tats)))
+    # Ohne §6 bleibt es bei Retos Entscheid vom 15.10.2026: Ein Nachweis aus einem Lauf mit anderer Eingabe erfüllt E38 nicht;
+    # der Lauf wird mit Vorbehalt importiert (ohne Wirkung, solange es keinen Finalisten gibt). Mit §6 ist das die
+    # ausdrückliche Ausnahme zu E38 für reguläre Explorationsläufe.
+    geliehen = (importierbar and pruef.get("status") == "bestanden für identischen Prüfstand"
+                and nachweis_eingabe != eg_tats)
+    e38 = {"importierbar": importierbar, "archiv_passend": archiv_ok, "pruefungen": pruef, "gruende": gruende,
+           "nachweis_bei_geaenderter_eingabe": (None if not geliehen else
+                                                "Ausnahme nach V3.18 §6 (regulärer Explorationslauf)" if PAR6 else
+                                                "Vorbehalt: E38 nicht erfüllt, Nachweis aus Lauf mit anderer Eingabe (Reto 15.10.2026)"),
+           "finalist_zulaessig": fin,
+           "finalist_regel": ("Finalist nur mit Prüfungen im selben Lauf oder mit einem Nachweis auf identischer tatsächlicher "
+                              "Eingabe-Prüfsumme (eingabe_hash_lauf); Reto 15.10.2026"),
+           "nachweis_eingabe_hash": nachweis_eingabe}   # Vorschlag 26: damit der Nachtrag der Analyse gleich entscheidet
+    gesamt = ("vollständig" if importierbar else
+              "fehlgeschlagen" if st.get("suche") != "vollständig" else "teilweise")
+    return e38, gesamt
+
+
+def eintrag_des_laufs(run):
+    """Vorschlag 26: der jüngste Laufeintrag mit dieser github_run_id (ohne Lauf-ID kein Eintrag)."""
+    d = os.path.join(LERNEN, "suche", "laeufe")
+    if not run or not os.path.isdir(d):
+        return None, None
+    for name in sorted(os.listdir(d), reverse=True):
+        if not name.endswith(".json"):
+            continue
+        p = os.path.join(d, name)
+        try:
+            e = json.load(open(p, encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if isinstance(e, dict) and e.get("github_run_id") == run:
+            return e, p
+    return None, None
+
+
+def analyse_bereit_cli():
+    """Vorschlag 26 (Schritt im Analysejob): gehört die Analyse zu diesem GitHub-Lauf? bereit=true/false nach GITHUB_OUTPUT.
+    Scheitert nie; im Zweifel nicht bereit (dann gilt die Analyse als nicht gestartet)."""
+    bereit, grund = False, ""
+    try:
+        e, _ = eintrag_des_laufs(os.environ.get("GITHUB_RUN_ID"))
+        if e is None:
+            grund = "kein Laufeintrag dieses GitHub-Laufs auf claude/lernen"
+        elif (e.get("stufen") or {}).get("analyse") != "ausstehend":
+            grund = f"Analyse im Laufeintrag {e.get('lauf_id')} ist «{(e.get('stufen') or {}).get('analyse')}», nicht «ausstehend»"
+        else:
+            sdok = (e.get("ausgaben") or {}).get("s_dokument")
+            idx = json.load(open(os.path.join(LERNEN, "index.json"), encoding="utf-8"))
+            letzte = [s for s in (idx.get("suchlaeufe") or []) if isinstance(s, dict) and s.get("datei")]
+            jung = letzte[-1].get("datei") if letzte else None
+            if not sdok or jung != sdok:
+                grund = f"jüngstes S-Dokument in index.json ({jung}) ist nicht das S-Dokument dieses Laufs ({sdok})"
+            else:
+                bereit, grund = True, f"Lauf {e.get('lauf_id')}, {sdok}"
+    except Exception as ex:   # im Zweifel nicht bereit
+        bereit, grund = False, f"nicht bestimmbar ({ex})"
+    print(("Analyse bereit: " if bereit else "Analyse nicht bereit: ") + grund)
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+            f.write(f"bereit={'true' if bereit else 'false'}\n")
+    return 0
+
+
+def analyse_nachtragen():
+    """Vorschlag 26 (letzter Schritt im Analysejob vor dem Einchecken, auch nach einem Fehler): Ergebnis der Analyse in den
+    Laufeintrag desselben GitHub-Laufs eintragen und E38 neu entscheiden. Prüfungen, Archivbefund und Nachweise bleiben, wie
+    der Suchjob sie festgehalten hat; index.json erhält nur die Referenz (bei importierbar) und den Status in «laeufe»."""
+    jetzt = datetime.now(timezone.utc)
+    eintrag, ep = eintrag_des_laufs(os.environ.get("GITHUB_RUN_ID"))
+    if eintrag is None:
+        print("Analyse nachtragen: kein Laufeintrag dieses GitHub-Laufs; nichts geändert")
+        return 0
+    lauf_id = eintrag.get("lauf_id")
+    st = dict(eintrag.get("stufen") or {})
+    if st.get("analyse") != "ausstehend":
+        print(f"Analyse nachtragen: Laufeintrag {lauf_id} hat Analyse «{st.get('analyse')}»; nichts geändert")
+        return 0
+    v = os.environ.get("STUFE_ANALYSE", "")
+    w = WORT.get(v, v)
+    if w in ("übersprungen", "unbekannt", "", "ausstehend"):
+        w = "fehlgeschlagen (nicht gestartet)"   # eine nicht gestartete Analyse gilt nie als übersprungen
+    st["analyse"] = w
+    alt = eintrag.get("e38") or {}
+    e9_ = eintrag.get("e9") or {}
+    eg_tats = e9_.get("eingabe_hash_lauf") or e9_.get("eingabe_hash")
+    e38, gesamt = e38_entscheid(st, bool(alt.get("archiv_passend")), dict(alt.get("pruefungen") or {}), eg_tats,
+                                alt.get("nachweis_eingabe_hash"))
+    ip = os.path.join(LERNEN, "index.json")
+    try:
+        idx = json.load(open(ip, encoding="utf-8"))
+    except (OSError, ValueError):
+        idx = None
+    idx = idx if isinstance(idx, dict) else None
+    if e38["importierbar"] and idx is not None:
+        eg = e9_.get("eingabe_hash_nach_eintragung") or e9_.get("eingabe_hash_lauf")
+        if eg:
+            idx["letzter_eingabe_hash"] = eg
+        idx["letzter_gueltiger_lauf"] = lauf_id
+    zeit = jetzt.strftime("%Y-%m-%dT%H:%M:%SZ")
+    eintrag.update({"stufen": st, "ende_suchjob_utc": eintrag.get("ende_suchjob_utc") or eintrag.get("ende_utc"),
+                    "ende_utc": zeit, "analyse_nachgetragen_utc": zeit, "gesamt": gesamt, "e38": e38})
+    json.dump(eintrag, open(ep, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    lp = os.path.join(LERNEN, "suche", "letzter_lauf.json")
+    try:
+        letzter = json.load(open(lp, encoding="utf-8"))
+    except (OSError, ValueError):
+        letzter = None
+    if isinstance(letzter, dict):
+        if letzter.get("lauf_id") == lauf_id:
+            letzter.update({"stufen": st, "gesamt": gesamt})
+        elif (letzter.get("letzter_versuch") or {}).get("lauf_id") == lauf_id:
+            letzter["letzter_versuch"].update({"stufen": st, "gesamt": gesamt})
+        json.dump(letzter, open(lp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if idx is not None:
+        rel = f"suche/laeufe/{lauf_id}.json"
+        e = next((x for x in idx.setdefault("laeufe", []) if isinstance(x, dict) and x.get("datei") == rel), None)
+        if e is None:
+            e = {"datei": rel, "lauf_id": lauf_id}; idx["laeufe"].append(e)
+        e["gesamt"] = gesamt
+        e["importierbar"] = e38["importierbar"]
+        json.dump(idx, open(ip, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"Lauf {lauf_id}: Analyse {w}; gesamt {gesamt}, importierbar {e38['importierbar']}")
+    return 0
+
+
 def main():
     jetzt = datetime.now(timezone.utc)
     gh = {st: WORT.get(os.environ.get("STUFE_" + st.upper(), ""), os.environ.get("STUFE_" + st.upper(), "")) for st in STUFEN}
@@ -182,7 +332,6 @@ def main():
             if st.get(k) in (None, "ausstehend", "unbekannt"):
                 st[k] = "übersprungen"
     st["einchecken"] = "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)"
-    alle_ok = all(st.get(k) in ("vollständig", "übersprungen") for k in ("suche", "analyse", "familie_v")) and st.get("suche") == "vollständig"
     ip = os.path.join(LERNEN, "index.json")
     try:
         idx = json.load(open(ip, encoding="utf-8"))
@@ -231,34 +380,12 @@ def main():
             idx.pop("ausnahmen_ohne_siegel", None)
     aus = eintrag.get("ausgaben") or {}
     archiv_ok = bool(eintrag.get("ergebnis_hash")) and aus.get("vollarchiv_ergebnis_hash") == eintrag.get("ergebnis_hash")
-    pruef_ok = pruef["status"].startswith("bestanden")
     if keine_neuberechnung:
         gesamt = "keine Neuberechnung"
         e38 = {"importierbar": False, "grund": "keine Neuberechnung: kein neues Ergebnis (V3.17 §4)"}
     else:
-        importierbar = bool(alle_ok and archiv_ok and pruef_ok)
-        gruende = [g for g, ok_ in (("Suche oder Folgestufe nicht vollständig", alle_ok),
-                                     ("Vollarchiv passt nicht per Ergebnis-Prüfsumme", archiv_ok),
-                                     ("Tests/Siegeltest ohne Nachweis für diesen Prüfstand", pruef_ok)) if not ok_]
-        # Retos Entscheid vom 15.10.2026 (V3.18 §6, Gutachten 23): Ein Finalist braucht bestandene Prüfungen im selben Lauf
-        # oder einen Nachweis mit identischer tatsächlicher Eingabe-Prüfsumme; der Vergleichsstand nach §4 zählt nicht.
-        fin = bool(importierbar and (pruef["status"] == "bestanden in diesem Lauf" or
-                                     (pruef["status"] == "bestanden für identischen Prüfstand" and eg_tats
-                                      and (b_ or {}).get("eingabe_hash") == eg_tats)))
-        # Ohne §6 bleibt es bei Retos Entscheid vom 15.10.2026: Ein Nachweis aus einem Lauf mit anderer Eingabe erfüllt E38 nicht;
-        # der Lauf wird mit Vorbehalt importiert (ohne Wirkung, solange es keinen Finalisten gibt). Mit §6 ist das die
-        # ausdrückliche Ausnahme zu E38 für reguläre Explorationsläufe.
-        geliehen = (importierbar and pruef["status"] == "bestanden für identischen Prüfstand"
-                    and (b_ or {}).get("eingabe_hash") != eg_tats)
-        e38 = {"importierbar": importierbar, "archiv_passend": archiv_ok, "pruefungen": pruef, "gruende": gruende,
-               "nachweis_bei_geaenderter_eingabe": (None if not geliehen else
-                                                    "Ausnahme nach V3.18 §6 (regulärer Explorationslauf)" if PAR6 else
-                                                    "Vorbehalt: E38 nicht erfüllt, Nachweis aus Lauf mit anderer Eingabe (Reto 15.10.2026)"),
-               "finalist_zulaessig": fin,
-               "finalist_regel": ("Finalist nur mit Prüfungen im selben Lauf oder mit einem Nachweis auf identischer tatsächlicher "
-                                  "Eingabe-Prüfsumme (eingabe_hash_lauf); Reto 15.10.2026")}
-        gesamt = ("vollständig" if importierbar else
-                  "fehlgeschlagen" if st.get("suche") != "vollständig" else "teilweise")
+        e38, gesamt = e38_entscheid(st, archiv_ok, pruef, eg_tats, (b_ or {}).get("eingabe_hash"))
+        importierbar = e38["importierbar"]
         if importierbar and idx is not None:
             # V3.18 E9 (Entwurf): Referenz ist der Stand nach der eigenen Registereintragung, sonst wie bisher die Eingabe des Laufs
             eg = e9_.get("eingabe_hash_nach_eintragung") or e9_.get("eingabe_hash_lauf")
@@ -286,4 +413,6 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(nachweis_cli() if "--nachweis" in sys.argv[1:] else main())
+    a_ = sys.argv[1:]
+    sys.exit(nachweis_cli() if "--nachweis" in a_ else analyse_bereit_cli() if "--analyse-bereit" in a_
+             else analyse_nachtragen() if "--analyse" in a_ else main())
