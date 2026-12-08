@@ -10335,5 +10335,33 @@
     "aufgenommen_utc": "2026-12-08T16:10Z",
     "geprueft_utc": "2026-12-08T16:10Z",
     "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "pjm_notfallmeldungen",
+    "name": "PJM Emergency Procedures – Postings Report (Netz-Notfallmeldungen je Tag)",
+    "url": "https://emergencyprocedures.pjm.com/ep/pages/public/postingsreport.jsf",
+    "domain": "emergencyprocedures.pjm.com",
+    "bereich": "Firmenereignisse / Versorger",
+    "status": "abgelehnt",
+    "prioritaet": "normal",
+    "mechanismus": "Häufung von Notfall- und Lastabwurf-Warnungen im grössten US-Stromnetz zeigt Netzstress an und könnte über Strom- und Gaspreise kurzfristig Versorger (XLU) und Erdgas (UNG) gegenüber dem Weltindex bewegen.",
+    "grund": "Eigene Recherche Lauf 2026-12-08T20:10Z (offene Kandidaten alle blockiert: SEC über Action, übrige warten auf Entscheid Reto oder ohne Verbindung). Öffentliche Postings-Berichtsseite ohne Login, Abfrage per JSF-Formular liefert Tageszählung je Meldungstyp (Test Nov 2026: Werte vorhanden). K2 verfehlt: Monatsabfragen 2015-07, 2015-10, 2015-12, 2016-01, 2016-04 'No records found', erste Daten Juli 2016 (Abfrage 2016-07 liefert Tage ab Jul 01). Erster Wert nach 31.12.2015, darum abgelehnt; nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-08T20:30Z",
+    "geprueft_utc": "2026-12-08T20:30Z"
+  },
+  {
+    "id": "ema_sicherheitsverfahren",
+    "name": "EMA Referrals (Sicherheitsverfahren Art. 20/31/107i) und DHPC je Tag",
+    "url": "https://www.ema.europa.eu/en/documents/report/referrals-output-referrals-report_en.xlsx",
+    "domain": "www.ema.europa.eu",
+    "bereich": "Firmenereignisse / Gesundheit",
+    "status": "fehler",
+    "prioritaet": "normal",
+    "mechanismus": "Eröffnung eines EU-weiten Sicherheitsverfahrens oder eine DHPC zu einem Arzneimittel ist ein negatives Firmenereignis für Pharmahersteller und könnte Gesundheit (XLV) über 1 bis 20 Tage gegenüber dem Weltindex belasten (Ergänzung zu fda_drug_safety_communications, mhra und swissmedic_dhpc auf EU-Ebene).",
+    "grund": "Eigene Recherche Lauf 2026-12-08T20:20Z. Abgrenzung: ema_zulassungsentscheide nutzt nur den Medicines-Bericht; Referrals- und DHPC-Bericht sind eigene xlsx-Dateien. Test 2026-12-08T20:21Z: referrals-output-referrals-report_en.xlsx HTTP 429 (Sperre nicht umgangen, nächster Lauf erneut); geratene Adresse dhpc-output-dhpc-report_en.xlsx HTTP 404 (richtige Adresse auf der Seite download-medicine-data nachsehen). Zu prüfen: Datum = Verfahrensbeginn bzw. erste Veröffentlichung (nicht Abschluss), Historie ab etwa 2005, K4 (Erstveröffentlichungsdatum fest).",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-08T20:22Z",
+    "geprueft_utc": "2026-12-08T20:22Z"
   }
 ]
