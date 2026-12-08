@@ -10158,10 +10158,10 @@
     "status": "kandidat",
     "prioritaet": "tief",
     "mechanismus": "Rückrufwellen am grössten Automarkt treffen Hersteller und Zulieferer und könnten zyklischen Konsum (XLY) und China-Aktien gegenüber dem Weltindex kurzfristig belasten.",
-    "grund": "Eigene Recherche Lauf 2026-12-07T16:08Z: www.samr.gov.cn/zljds/ HTTP 200, aber Inhalt per JavaScript (CMS) geladen, keine Listen-URL im HTML; Pfad /zljds/qczh/ HTTP 404. Nächster Lauf: Listen-Schnittstelle (dpac.samr.gov.cn) und Nutzungsbedingungen suchen, Historie ab 2004 prüfen. Abgrenzung: japan_mlit, kba, nhtsa, transportcanada, uk_dvsa (andere Märkte). Nachtrag: Fahrzeug- und Produktrückrufe führt das Defect Product Administrative Center (dpac.samr.gov.cn, www.dpac.org.cn); beide von hier ohne Verbindung (curl 000). Abteilungsseiten /zljds/* listen nur Abteilungsnachrichten. Nicht umgangen; nächster Lauf erneut.",
+    "grund": "Eigene Recherche Lauf 2026-12-07T16:08Z: www.samr.gov.cn/zljds/ HTTP 200, aber Inhalt per JavaScript (CMS) geladen, keine Listen-URL im HTML; Pfad /zljds/qczh/ HTTP 404. Nächster Lauf: Listen-Schnittstelle (dpac.samr.gov.cn) und Nutzungsbedingungen suchen, Historie ab 2004 prüfen. Abgrenzung: japan_mlit, kba, nhtsa, transportcanada, uk_dvsa (andere Märkte). Nachtrag: Fahrzeug- und Produktrückrufe führt das Defect Product Administrative Center (dpac.samr.gov.cn, www.dpac.org.cn); beide von hier ohne Verbindung (curl 000). Abteilungsseiten /zljds/* listen nur Abteilungsnachrichten. Nicht umgangen; nächster Lauf erneut. | Test 2026-12-08T00:06Z: dpac.samr.gov.cn und www.dpac.org.cn weiterhin ohne Verbindung (curl 000); nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-12-07T16:08Z",
-    "geprueft_utc": "2026-12-07T16:08Z"
+    "geprueft_utc": "2026-12-08T00:06Z"
   },
   {
     "bereich": "Firmenereignisse",
@@ -10190,5 +10190,19 @@
     "domain": "espiebi.pap.pl",
     "mechanismus": "Häufung von Ad-hoc-Meldungen (ESPI) polnischer Emittenten misst den Informationsfluss am polnischen Markt und könnte kurzfristig Polen-Aktien (Land) gegenüber dem Weltindex anzeigen.",
     "grund": "Eigene Recherche Lauf 2026-12-07T20:15Z: robots.txt und Suchseite hinter Incapsula-Bot-Schutz (JavaScript-Prüfseite, keine Daten, «Request unsuccessful»). Nicht umgangen, nichts abgelegt; nächster Lauf erneut, sonst ablehnen."
+  },
+  {
+    "id": "cnmv_hechos_relevantes_dichte",
+    "name": "CNMV Spanien: Anzahl Hechos relevantes / Información privilegiada je Tag",
+    "url": "https://www.cnmv.es/portal/HR/ResultadoBusquedaHR?division=3&fechaDesde=TT/MM/JJJJ&fechaHasta=TT/MM/JJJJ",
+    "domain": "cnmv.es",
+    "bereich": "Firmenereignisse",
+    "status": "kandidat",
+    "prioritaet": "tief",
+    "mechanismus": "Häufungen von Pflicht-Ad-hoc-Meldungen spanischer Emittenten (Ergebnisse, Kapitalmassnahmen, Übernahmen) messen den Informationsfluss am spanischen Markt und könnten kurzfristig europäische Aktien bzw. Banken (EWG, XLF-Gegenstück) gegenüber dem Weltindex anzeigen.",
+    "grund": "Eigene Recherche Lauf 2026-12-08T00:07Z (Zusatz 6 Punkt 5; übrige Firmenereignis-Kandidaten warten auf Entscheid Reto oder EDGAR/Action). Abfrage ohne Login per GET funktioniert: ResultadoBusquedaHR?division=3&fechaDesde=15/03/2010&fechaHasta=15/03/2010 liefert HTTP 200 mit Liste (Datum, Emittent, Betreff); Datum = Tag der Veröffentlichung bei der CNMV (verfuegbar_nach_tagen 0). robots.txt erlaubt (nur *.shtml gesperrt). OFFEN: (1) Register endet 08.02.2020; danach getrennt «Información privilegiada» (Consulta-IP) und «Otra información relevante» (Consulta-OIR) = Strukturbruch, beide Teile nötig für K5; (2) Liste enthält Verbriefungsfonds (Santander de Titulización u.a.) – über Filter Tipo de entidad nur Emittenten zählen; (3) Paginierung und Gesamtzahl je Abfrage prüfen (eine Anfrage je Monat statt je Tag, sonst ~9000 Anfragen, Etappen); (4) K3: Seite «Nota legal» liefert HTTP 403 von hier, Nutzungsbedingungen nicht gelesen. Nichts abgelegt; nächster Lauf weiter. | Nachtrag 00:09Z: Ergebnisliste 10 Einträge je Seite, keine Gesamtzahl, nur «Página 1 de N» (März 2010: 102 Seiten, also ~1000 Meldungen inkl. Verbriefungsfonds). Tageszählung braucht je Tag erste und letzte Seite (~2 Anfragen je Tag, ~14 000 Anfragen 2001–2020 plus IP/OIR ab 2020). K7 (ganze Historie unter 3 Minuten) nur mit Zwischenstand je Jahr erfüllbar; vor Aufbau Entscheid Reto, ob Zwischenstand-Etappen für diese Quelle zulässig sind, und K3 klären.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-08T00:07Z",
+    "geprueft_utc": "2026-12-08T00:07Z"
   }
 ]
