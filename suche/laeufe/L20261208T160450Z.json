@@ -1,0 +1,208 @@
+{
+ "lauf_id": "L20261208T160450Z",
+ "verfassung": "V3.18",
+ "beginn_utc": "2026-12-08T16:04:50Z",
+ "ende_suche_utc": "2026-12-08T16:05:32Z",
+ "anlass": "schedule",
+ "github_run_id": "48101049764",
+ "datenstand": {
+  "commit_main": "bb328a433185d738bfac21cb367b5e649132051d",
+  "commit_energie": "ba1cc0c1c0bbe5e778c5e336d176fad9b9d0b26c",
+  "commit_neu": "e2e407b4828d6d25f9526adc634c3fb72e140e39",
+  "sha_manifest_main": "624a9b2a865f68e2",
+  "sha_manifest_hr": "b640341e1bdd68f7",
+  "sha_manifest_sec": "fdc866c20821a04b",
+  "sha_manifest_neu": "1360e655963150ad",
+  "sha_manifest_energie": "c8934e488d52db8f"
+ },
+ "stufen": {
+  "suche": "keine Neuberechnung",
+  "analyse": "übersprungen",
+  "familie_v": "übersprungen",
+  "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
+  "tests": "übersprungen",
+  "siegeltest": "übersprungen"
+ },
+ "e9": {
+  "modus": "bei Änderung (V3.17, E9; V3.18 mit eingefrorenem Stand, Entwurf)",
+  "eingabe_hash": "2d3935ffffc659ea",
+  "referenz_eingabe_hash": "2d3935ffffc659ea",
+  "referenz_lauf": "L20261208T082819Z",
+  "anlaesse": [],
+  "eingabe": {
+   "daten": "cdd05388f9721247",
+   "register": "9b3fd253b717a7cc",
+   "code": "d7a12acfb36267b1",
+   "vorregistrierung": "ccdd56c94beefacc",
+   "placebo": "200",
+   "teile": {
+    "kurse": "96faad0ff5c5e526",
+    "ind": "82dd5c86ca6311d4",
+    "EREIGNIS": "11b24f91350839fb",
+    "KAL": "cb2a5be8409f7805",
+    "VERDACHT_POS": "feda7b588336f928",
+    "ZIELE": "4e0f8540f1ee39f0",
+    "QUELLE": "fcf4ac548f8fe435",
+    "HERKUNFT": "999fb023fe14ce28",
+    "LUECKEN": "f6973affb1e0246d",
+    "EXPLORATIV": "56d631d6215c3ece",
+    "EXPLORATIV_NAMEN": "0f53ee4a265b6cd9",
+    "KORREKTUREN": "2756cd8bfc0d24e3",
+    "VERFUEGBAR": "44136fa355b3678a",
+    "VERFUEGBAR_KAL": "1632dc0a15929035",
+    "AUSSCHLUSS": "13ac3f72165e2ba7",
+    "KUM_VORHER": "8d3069cbf7a6f9b7",
+    "N_PLACEBO": "27badc983df1780b",
+    "KALIBRIERUNG": "3cbc87c7681f34db",
+    "LANGZEIT": "3cbc87c7681f34db",
+    "DATENMANGEL": "5ca424bbef379a40",
+    "AUSGESCHLOSSEN": "a269a7f4b6d9ef94",
+    "FAM": "d68171b88acbaaf9",
+    "umgebung": "a21668d34071bb23"
+   }
+  },
+  "stand": {
+   "aktiv": true,
+   "ordner": "discovery/ (claude/lernen)",
+   "dateien_n": 667,
+   "fassung": "5dee08a0bb7f7311",
+   "fassung_regel": "Prüfsumme von stand.json nach der Vorprüfung; die Rechnung liest nur die daraus bereitgestellten Dateien (Gutachten 23, M1)",
+   "bereitgestellt": {
+    "dateien_n": 679,
+    "pruefsumme": "fb30898149202be1"
+   },
+   "neu_eingefroren_n": 5,
+   "neu_eingefroren": [
+    "n__neu__lse_kapitalerhoehungen_dichte__anzahl_kapitalaufnahmen.csv.gz",
+    "n__neu__lse_kapitalerhoehungen_dichte__kapital_mio_gbp.csv.gz",
+    "n__neu__lse_neuzulassungen_dichte__anzahl_ipo.csv.gz",
+    "n__neu__lse_neuzulassungen_dichte__anzahl_neuzulassungen.csv.gz",
+    "n__neu__lse_neuzulassungen_dichte__kapital_neu_mio_gbp.csv.gz"
+   ],
+   "nachgefuehrt": [],
+   "nachfuehrung_angewandt": [],
+   "nachfuehrung_fehler": [],
+   "nicht_eingefroren": [],
+   "revisionen_n": 46,
+   "revisionen_je_gruppe": {
+    "fred": 2,
+    "kurse": 32,
+    "n__neu": 12
+   },
+   "revisionen_summe": {
+    "geaendert": 30057,
+    "hinzugekommen": 0,
+    "entfallen": 29,
+    "werte_fehlen_im_spiegel": 0,
+    "werte_neu_im_spiegel": 0,
+    "relativ_nicht_definiert": 27
+   },
+   "aufnahme": {
+    "bestaetigungen": 2,
+    "abstand_stunden": 20,
+    "grenze_werte": 0.99,
+    "max_tage_spaeter": 5
+   },
+   "vorgemerkt_n": 7,
+   "vorgemerkt_neu": [],
+   "bestaetigung": [
+    {
+     "datei": "n__neu__borme_gesellschaftsanzeigen__fusionen.csv.gz",
+     "sichtung": 2,
+     "von": 3,
+     "werte": 2866,
+     "beste_werte": 2866,
+     "eingefroren": false
+    },
+    {
+     "datei": "n__neu__borme_gesellschaftsanzeigen__kapitalherabsetzungen.csv.gz",
+     "sichtung": 2,
+     "von": 3,
+     "werte": 2668,
+     "beste_werte": 2668,
+     "eingefroren": false
+    },
+    {
+     "datei": "n__neu__borme_gesellschaftsanzeigen__spaltungen.csv.gz",
+     "sichtung": 2,
+     "von": 3,
+     "werte": 2435,
+     "beste_werte": 2435,
+     "eingefroren": false
+    },
+    {
+     "datei": "n__neu__lse_kapitalerhoehungen_dichte__anzahl_kapitalaufnahmen.csv.gz",
+     "sichtung": 3,
+     "von": 3,
+     "werte": 5920,
+     "beste_werte": 5920,
+     "eingefroren": true
+    },
+    {
+     "datei": "n__neu__lse_kapitalerhoehungen_dichte__kapital_mio_gbp.csv.gz",
+     "sichtung": 3,
+     "von": 3,
+     "werte": 5919,
+     "beste_werte": 5919,
+     "eingefroren": true
+    },
+    {
+     "datei": "n__neu__lse_neuzulassungen_dichte__anzahl_ipo.csv.gz",
+     "sichtung": 3,
+     "von": 3,
+     "werte": 2274,
+     "beste_werte": 2274,
+     "eingefroren": true
+    },
+    {
+     "datei": "n__neu__lse_neuzulassungen_dichte__anzahl_neuzulassungen.csv.gz",
+     "sichtung": 3,
+     "von": 3,
+     "werte": 3291,
+     "beste_werte": 3291,
+     "eingefroren": true
+    },
+    {
+     "datei": "n__neu__lse_neuzulassungen_dichte__kapital_neu_mio_gbp.csv.gz",
+     "sichtung": 3,
+     "von": 3,
+     "werte": 2554,
+     "beste_werte": 2554,
+     "eingefroren": true
+    }
+   ],
+   "zurueckgehalten": [
+    {
+     "datei": "n__neu__house_ptr_meldungen__ptr_meldungen.csv.gz",
+     "werte": 1593,
+     "beste_werte": 1827,
+     "utc": "2026-12-07T16:42:52Z",
+     "grund": "weniger als 99% der höchsten Zahl Werte ungleich 0"
+    }
+   ],
+   "vorgemerkt_ueber_7_tage": [],
+   "warnungen_stand_unvollstaendig": [],
+   "warnungen_spiegel_unvollstaendig": [],
+   "revisionen_bericht": "discovery/revisionen.json (nur Bericht, löst nichts aus)",
+   "einfrierpruefung": {
+    "bestanden": true,
+    "verstoesse": [],
+    "befunde_nicht_gelesen": [],
+    "geprueft": "alle gelesenen eingefrorenen Fassungen streng",
+    "nicht_eingefroren": "nicht im Stand; Stichtagskürzung der Suchmaschine wie bisher",
+    "ohne_eintrag_n": 0
+   }
+  }
+ },
+ "ausgaben": {
+  "s_dokument": "suche/S0092.json",
+  "vollarchiv": "suche/S0092_alle.csv.gz",
+  "art": "keine Neuberechnung: Eingaben unverändert gegenüber dem letzten gültigen Lauf; kein neues Ergebnis, kein neuer Befund"
+ },
+ "ende_utc": "2026-12-08T16:05:33Z",
+ "gesamt": "keine Neuberechnung",
+ "e38": {
+  "importierbar": false,
+  "grund": "keine Neuberechnung: kein neues Ergebnis (V3.17 §4)"
+ }
+}

@@ -4286,6 +4286,51 @@
    "aufgenommen_utc": "2026-10-28T10:53:37Z",
    "lauf_id": "L20261028T105311Z"
   },
+  "n__neu__lse_kapitalerhoehungen_dichte__anzahl_kapitalaufnahmen.csv.gz": {
+   "datei": "n__neu__lse_kapitalerhoehungen_dichte__anzahl_kapitalaufnahmen.csv.gz@1f69b74bc48239e0",
+   "sha": "1f69b74bc48239e044987b4244d78ece29b90ecb9edc77e4ebfcec6305ecc491",
+   "sha_inhalt": "a8435ecd20eb1cee59387a30afcfbe0a7ad7b9b54d84d530c257bc96000b0110",
+   "zeilen": 9131,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-08T16:05:19Z",
+   "lauf_id": "L20261208T160450Z"
+  },
+  "n__neu__lse_kapitalerhoehungen_dichte__kapital_mio_gbp.csv.gz": {
+   "datei": "n__neu__lse_kapitalerhoehungen_dichte__kapital_mio_gbp.csv.gz@b3dca653caab20f4",
+   "sha": "b3dca653caab20f40705fe6d98be82964edc5af8572b961a31c322bd6dcd3d22",
+   "sha_inhalt": "79e5cd84045530fc8fc631c832000f4bf460854c60ab13781421f558cf14752c",
+   "zeilen": 9131,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-08T16:05:19Z",
+   "lauf_id": "L20261208T160450Z"
+  },
+  "n__neu__lse_neuzulassungen_dichte__anzahl_ipo.csv.gz": {
+   "datei": "n__neu__lse_neuzulassungen_dichte__anzahl_ipo.csv.gz@5fce645bbd1f67e0",
+   "sha": "5fce645bbd1f67e099448363ba1153c51d54f1fc2813067fd35787ed96b1a223",
+   "sha_inhalt": "d3b4af78413277ec20a4879556671981b1865e25ab45dbd9ada7ea9bed01fa35",
+   "zeilen": 9328,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-08T16:05:19Z",
+   "lauf_id": "L20261208T160450Z"
+  },
+  "n__neu__lse_neuzulassungen_dichte__anzahl_neuzulassungen.csv.gz": {
+   "datei": "n__neu__lse_neuzulassungen_dichte__anzahl_neuzulassungen.csv.gz@555f22d02d09d929",
+   "sha": "555f22d02d09d92931caf1a0abb727de747b0f0ff18630ff650add4b8b04f09a",
+   "sha_inhalt": "571be50210f786584a84e4dd48417dcb1ff479f20d8e6fe7596ee1670c395791",
+   "zeilen": 9328,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-08T16:05:19Z",
+   "lauf_id": "L20261208T160450Z"
+  },
+  "n__neu__lse_neuzulassungen_dichte__kapital_neu_mio_gbp.csv.gz": {
+   "datei": "n__neu__lse_neuzulassungen_dichte__kapital_neu_mio_gbp.csv.gz@154ad0435982ccab",
+   "sha": "154ad0435982ccabe3dcb20192d982959612cf50a6267e99c9ad9ccffdc3f9f9",
+   "sha_inhalt": "e169326db1b63c233f84cf8268e8a46e1e21ff2e90d156844b849228bd1abe9c",
+   "zeilen": 9328,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-08T16:05:19Z",
+   "lauf_id": "L20261208T160450Z"
+  },
   "n__neu__mhra_arzneimittel_sicherheitswarnungen__arzneimittel_rueckrufe.csv.gz": {
    "datei": "n__neu__mhra_arzneimittel_sicherheitswarnungen__arzneimittel_rueckrufe.csv.gz@1b483bfc0b8611dc",
    "sha": "1b483bfc0b8611dcd7f7998e295c4bc00a16d4df88763319c84ffca93f3ad70f",
@@ -5990,8 +6035,8 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-12-08T08:28:57Z",
- "dateien_n": 662,
+ "stand_utc": "2026-12-08T16:05:28Z",
+ "dateien_n": 667,
  "vorgemerkt": {
   "n__neu__borme_gesellschaftsanzeigen__fusionen.csv.gz": {
    "erstmals_utc": "2026-12-07T16:42:45Z",
@@ -6001,6 +6046,13 @@
     {
      "utc": "2026-12-07T16:42:45Z",
      "lauf_id": "L20261207T164224Z",
+     "werte": 2866,
+     "erste": "2009-01-01",
+     "sha_inhalt": "45ec2d3d123a7df10f467a6412aea9f2b5c15d36cef9f6342f94ec8e1854752c"
+    },
+    {
+     "utc": "2026-12-08T16:05:11Z",
+     "lauf_id": "L20261208T160450Z",
      "werte": 2866,
      "erste": "2009-01-01",
      "sha_inhalt": "45ec2d3d123a7df10f467a6412aea9f2b5c15d36cef9f6342f94ec8e1854752c"
@@ -6018,6 +6070,13 @@
      "werte": 2668,
      "erste": "2009-01-01",
      "sha_inhalt": "dd2a4f0b3dd8c4e7aa64e0e329e0dcd068e99dc998d543c7449669acfde2587a"
+    },
+    {
+     "utc": "2026-12-08T16:05:11Z",
+     "lauf_id": "L20261208T160450Z",
+     "werte": 2668,
+     "erste": "2009-01-01",
+     "sha_inhalt": "dd2a4f0b3dd8c4e7aa64e0e329e0dcd068e99dc998d543c7449669acfde2587a"
     }
    ]
   },
@@ -6029,6 +6088,13 @@
     {
      "utc": "2026-12-07T16:42:45Z",
      "lauf_id": "L20261207T164224Z",
+     "werte": 2435,
+     "erste": "2009-01-01",
+     "sha_inhalt": "1dc2589d7a961f97d49dc4577602d3cca2b2f1f31d60e712d2b41560ac1e3c3b"
+    },
+    {
+     "utc": "2026-12-08T16:05:11Z",
+     "lauf_id": "L20261208T160450Z",
      "werte": 2435,
      "erste": "2009-01-01",
      "sha_inhalt": "1dc2589d7a961f97d49dc4577602d3cca2b2f1f31d60e712d2b41560ac1e3c3b"
@@ -6083,130 +6149,25 @@
    "frueheste_erste": "2014-01-02",
    "sichtungen": [
     {
-     "utc": "2026-12-05T13:55:36Z",
-     "lauf_id": "L20261205T135508Z",
+     "utc": "2026-12-06T14:04:06Z",
+     "lauf_id": "L20261206T140329Z",
+     "werte": 1593,
+     "erste": "2015-01-03",
+     "sha_inhalt": "01f118b41be7c2d069fe0ce58a8c42a76147c3728696d1379b83e5cf71cf16a2"
+    },
+    {
+     "utc": "2026-12-07T16:42:52Z",
+     "lauf_id": "L20261207T164224Z",
+     "werte": 1593,
+     "erste": "2015-01-03",
+     "sha_inhalt": "01f118b41be7c2d069fe0ce58a8c42a76147c3728696d1379b83e5cf71cf16a2"
+    },
+    {
+     "utc": "2026-12-08T16:05:18Z",
+     "lauf_id": "L20261208T160450Z",
      "werte": 1827,
      "erste": "2014-01-02",
      "sha_inhalt": "a2037742c439d52fb6b8c9a868139c491398a2932c697643166350526f649337"
-    },
-    {
-     "utc": "2026-12-06T14:04:06Z",
-     "lauf_id": "L20261206T140329Z",
-     "werte": 1593,
-     "erste": "2015-01-03",
-     "sha_inhalt": "01f118b41be7c2d069fe0ce58a8c42a76147c3728696d1379b83e5cf71cf16a2"
-    },
-    {
-     "utc": "2026-12-07T16:42:52Z",
-     "lauf_id": "L20261207T164224Z",
-     "werte": 1593,
-     "erste": "2015-01-03",
-     "sha_inhalt": "01f118b41be7c2d069fe0ce58a8c42a76147c3728696d1379b83e5cf71cf16a2"
-    }
-   ]
-  },
-  "n__neu__lse_kapitalerhoehungen_dichte__anzahl_kapitalaufnahmen.csv.gz": {
-   "erstmals_utc": "2026-12-06T14:04:06Z",
-   "beste_werte": 5920,
-   "frueheste_erste": "1996-01-02",
-   "sichtungen": [
-    {
-     "utc": "2026-12-06T14:04:06Z",
-     "lauf_id": "L20261206T140329Z",
-     "werte": 5920,
-     "erste": "1996-01-02",
-     "sha_inhalt": "a8435ecd20eb1cee59387a30afcfbe0a7ad7b9b54d84d530c257bc96000b0110"
-    },
-    {
-     "utc": "2026-12-07T16:42:52Z",
-     "lauf_id": "L20261207T164224Z",
-     "werte": 5920,
-     "erste": "1996-01-02",
-     "sha_inhalt": "a8435ecd20eb1cee59387a30afcfbe0a7ad7b9b54d84d530c257bc96000b0110"
-    }
-   ]
-  },
-  "n__neu__lse_kapitalerhoehungen_dichte__kapital_mio_gbp.csv.gz": {
-   "erstmals_utc": "2026-12-06T14:04:06Z",
-   "beste_werte": 5919,
-   "frueheste_erste": "1996-01-02",
-   "sichtungen": [
-    {
-     "utc": "2026-12-06T14:04:06Z",
-     "lauf_id": "L20261206T140329Z",
-     "werte": 5919,
-     "erste": "1996-01-02",
-     "sha_inhalt": "79e5cd84045530fc8fc631c832000f4bf460854c60ab13781421f558cf14752c"
-    },
-    {
-     "utc": "2026-12-07T16:42:52Z",
-     "lauf_id": "L20261207T164224Z",
-     "werte": 5919,
-     "erste": "1996-01-02",
-     "sha_inhalt": "79e5cd84045530fc8fc631c832000f4bf460854c60ab13781421f558cf14752c"
-    }
-   ]
-  },
-  "n__neu__lse_neuzulassungen_dichte__anzahl_ipo.csv.gz": {
-   "erstmals_utc": "2026-12-06T14:04:06Z",
-   "beste_werte": 2274,
-   "frueheste_erste": "1995-06-19",
-   "sichtungen": [
-    {
-     "utc": "2026-12-06T14:04:06Z",
-     "lauf_id": "L20261206T140329Z",
-     "werte": 2274,
-     "erste": "1995-06-19",
-     "sha_inhalt": "d3b4af78413277ec20a4879556671981b1865e25ab45dbd9ada7ea9bed01fa35"
-    },
-    {
-     "utc": "2026-12-07T16:42:52Z",
-     "lauf_id": "L20261207T164224Z",
-     "werte": 2274,
-     "erste": "1995-06-19",
-     "sha_inhalt": "d3b4af78413277ec20a4879556671981b1865e25ab45dbd9ada7ea9bed01fa35"
-    }
-   ]
-  },
-  "n__neu__lse_neuzulassungen_dichte__anzahl_neuzulassungen.csv.gz": {
-   "erstmals_utc": "2026-12-06T14:04:06Z",
-   "beste_werte": 3291,
-   "frueheste_erste": "1995-06-19",
-   "sichtungen": [
-    {
-     "utc": "2026-12-06T14:04:06Z",
-     "lauf_id": "L20261206T140329Z",
-     "werte": 3291,
-     "erste": "1995-06-19",
-     "sha_inhalt": "571be50210f786584a84e4dd48417dcb1ff479f20d8e6fe7596ee1670c395791"
-    },
-    {
-     "utc": "2026-12-07T16:42:52Z",
-     "lauf_id": "L20261207T164224Z",
-     "werte": 3291,
-     "erste": "1995-06-19",
-     "sha_inhalt": "571be50210f786584a84e4dd48417dcb1ff479f20d8e6fe7596ee1670c395791"
-    }
-   ]
-  },
-  "n__neu__lse_neuzulassungen_dichte__kapital_neu_mio_gbp.csv.gz": {
-   "erstmals_utc": "2026-12-06T14:04:06Z",
-   "beste_werte": 2554,
-   "frueheste_erste": "1995-06-19",
-   "sichtungen": [
-    {
-     "utc": "2026-12-06T14:04:06Z",
-     "lauf_id": "L20261206T140329Z",
-     "werte": 2554,
-     "erste": "1995-06-19",
-     "sha_inhalt": "e169326db1b63c233f84cf8268e8a46e1e21ff2e90d156844b849228bd1abe9c"
-    },
-    {
-     "utc": "2026-12-07T16:42:52Z",
-     "lauf_id": "L20261207T164224Z",
-     "werte": 2554,
-     "erste": "1995-06-19",
-     "sha_inhalt": "e169326db1b63c233f84cf8268e8a46e1e21ff2e90d156844b849228bd1abe9c"
     }
    ]
   }

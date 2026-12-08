@@ -3384,6 +3384,12 @@
    "ergebnis_hash": "91df1e8dfc08e90a",
    "gesamt": "vollständig",
    "importierbar": true
+  },
+  {
+   "datei": "suche/laeufe/L20261208T160450Z.json",
+   "lauf_id": "L20261208T160450Z",
+   "gesamt": "keine Neuberechnung",
+   "importierbar": false
   }
  ],
  "letzter_lauf_utc": "2026-12-08T11:15Z",
