@@ -252,6 +252,119 @@ with tempfile.TemporaryDirectory() as tmp:   # 18 Entzug: Zeitpunkt entscheidet,
     e = json.load(open(os.path.join(tmp, "suche", "laeufe", "L20261103T050000Z.json")))
     ok(e["gesamt"] == "teilweise", "Entzug: jüngeres Scheitern nach Zeitpunkt gilt, auch mit älterer Lauf-ID")
 
+# ---------------------------------------------------------------- Vorschlag 26: Analyse als eigener Job (needs: suche)
+def lauf_arg(tmp, env, arg, ausgabe=None):
+    e = dict(os.environ, PS_LERNEN_DIR=tmp, **env)
+    for k in ("GITHUB_RUN_ID", "GITHUB_EVENT_NAME", "GITHUB_OUTPUT"):
+        if k not in env:
+            e.pop(k, None)
+    if ausgabe:
+        open(ausgabe, "w").close(); e["GITHUB_OUTPUT"] = ausgabe
+    r = subprocess.run([sys.executable, os.path.join(HIER, "lauf_status.py"), arg], env=e, capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+    return r.stdout, (open(ausgabe).read().strip() if ausgabe else None)
+
+def lies(tmp, lauf_id):
+    return (json.load(open(os.path.join(tmp, "suche", "laeufe", lauf_id + ".json"))), json.load(open(os.path.join(tmp, "suche", "letzter_lauf.json"))),
+            json.load(open(os.path.join(tmp, "index.json"))))
+
+SUCHJOB = dict(ALLES, STUFE_ANALYSE="ausstehend")
+V26 = {"lauf_id": "L26", "github_run_id": "126", "stufen": {"suche": "vollständig", "analyse": "ausstehend", "familie_v": "ausstehend"},
+       "ergebnis_hash": "r26", "ausgaben": {"s_dokument": "suche/S0026.json", "vollarchiv_ergebnis_hash": "r26"},
+       "e9": {"eingabe_hash_lauf": "g26", "eingabe_hash_nach_eintragung": "g26n"}}
+IDX26 = {"laeufe": [{"datei": "suche/laeufe/L26.json", "lauf_id": "L26", "s_dokument": "suche/S0026.json"}],
+         "suchlaeufe": [{"nr": 25, "datei": "suche/S0025.json"}, {"nr": 26, "datei": "suche/S0026.json"}],
+         "letzter_gueltiger_lauf": "L25", "letzter_eingabe_hash": "g25"}
+
+with tempfile.TemporaryDirectory() as tmp:   # 19 Suchjob trägt «ausstehend» ein; Analysejob trägt nach -> vollständig und Referenz
+    fall(tmp, dict(V26), dict(IDX26), {})
+    lauf(tmp, dict(SUCHJOB, GITHUB_RUN_ID="126", STUFE_TESTS="success", STUFE_SIEGELTEST="success"))
+    e, l, i = lies(tmp, "L26")
+    ok(e["stufen"]["analyse"] == "ausstehend" and e["gesamt"] == "teilweise" and not e["e38"]["importierbar"]
+       and i["letzter_gueltiger_lauf"] == "L25" and i["letzter_eingabe_hash"] == "g25",
+       "V26 Suchjob: Analyse ausstehend -> teilweise, nicht importierbar, Referenz bleibt")
+    nachweis_vorher = i["pruefungen_bestanden"]
+    ok(nachweis_vorher["lauf_id"] == "L26" and e["e38"]["pruefungen"]["status"] == "bestanden in diesem Lauf",
+       "V26 Suchjob: Prüfungen im selben Lauf werden wie bisher Nachweis")
+    _, out = lauf_arg(tmp, {"GITHUB_RUN_ID": "126"}, "--analyse-bereit", os.path.join(tmp, "out"))
+    ok(out == "bereit=true", "V26 --analyse-bereit: eigener Laufeintrag, ausstehend, jüngstes S-Dokument -> bereit")
+    ende_suchjob = e["ende_utc"]
+    lauf_arg(tmp, {"GITHUB_RUN_ID": "126", "STUFE_ANALYSE": "success"}, "--analyse")
+    e, l, i = lies(tmp, "L26")
+    ok(e["stufen"]["analyse"] == "vollständig" and e["gesamt"] == "vollständig" and e["e38"]["importierbar"] is True
+       and e["e38"]["gruende"] == [] and e["e38"]["finalist_zulaessig"] is True,
+       "V26 --analyse: Analyse vollständig -> gesamt vollständig, importierbar, Finalistenregel wie im Suchjob")
+    ok(i["letzter_gueltiger_lauf"] == "L26" and i["letzter_eingabe_hash"] == "g26n", "V26 --analyse: erst jetzt wird der Lauf Referenz (E9)")
+    ok(i["laeufe"][0]["gesamt"] == "vollständig" and i["laeufe"][0]["importierbar"] is True and i["laeufe"][0]["s_dokument"] == "suche/S0026.json"
+       and len(i["laeufe"]) == 1, "V26 --analyse: index-Eintrag nachgeführt, kein Doppel, Felder bleiben")
+    ok(l["gesamt"] == "vollständig" and l["stufen"]["analyse"] == "vollständig", "V26 --analyse: letzter_lauf.json nachgeführt")
+    ok(i["pruefungen_bestanden"] == nachweis_vorher, "V26 --analyse: Nachweis unverändert (nichts wird neu geprüft)")
+    ok(e["ende_suchjob_utc"] == ende_suchjob and e["analyse_nachgetragen_utc"] == e["ende_utc"], "V26 --analyse: Ende des Suchjobs bleibt erhalten")
+    vorher = open(os.path.join(tmp, "suche", "laeufe", "L26.json")).read()
+    lauf_arg(tmp, {"GITHUB_RUN_ID": "126", "STUFE_ANALYSE": "failure"}, "--analyse")
+    ok(open(os.path.join(tmp, "suche", "laeufe", "L26.json")).read() == vorher, "V26 --analyse: entschiedener Eintrag wird nicht mehr geändert")
+    _, out = lauf_arg(tmp, {"GITHUB_RUN_ID": "126"}, "--analyse-bereit", os.path.join(tmp, "out"))
+    ok(out == "bereit=false", "V26 --analyse-bereit: nicht mehr ausstehend -> nicht bereit")
+
+with tempfile.TemporaryDirectory() as tmp:   # 20 Analyse scheitert oder startet nicht -> teilweise, keine Referenz
+    for ergebnis, wort in (("failure", "fehlgeschlagen"), ("cancelled", "abgebrochen"), ("skipped", "fehlgeschlagen (nicht gestartet)"),
+                           ("", "fehlgeschlagen (nicht gestartet)")):
+        for f in os.listdir(tmp):
+            import shutil as _sh
+            _sh.rmtree(os.path.join(tmp, f)) if os.path.isdir(os.path.join(tmp, f)) else os.remove(os.path.join(tmp, f))
+        fall(tmp, dict(V26), dict(IDX26, pruefungen_bestanden={"pruef_hash": PH, "lauf_id": "L25", "eingabe_hash": "g26"}), {})
+        lauf(tmp, dict(SUCHJOB, GITHUB_RUN_ID="126"))
+        lauf_arg(tmp, {"GITHUB_RUN_ID": "126", "STUFE_ANALYSE": ergebnis}, "--analyse")
+        e, l, i = lies(tmp, "L26")
+        ok(e["stufen"]["analyse"] == wort and e["gesamt"] == "teilweise" and not e["e38"]["importierbar"]
+           and e["e38"]["gruende"] == ["Suche oder Folgestufe nicht vollständig"] and i["letzter_gueltiger_lauf"] == "L25"
+           and i["laeufe"][0]["importierbar"] is False, f"V26 --analyse: Ergebnis «{ergebnis or 'leer'}» -> {wort}, teilweise, keine Referenz")
+
+with tempfile.TemporaryDirectory() as tmp:   # 21 Nachweis aus früherem Lauf: Finalistenregel nach dem Nachtrag gleich wie im Suchjob
+    fall(tmp, dict(V26), dict(IDX26, pruefungen_bestanden={"pruef_hash": PH, "lauf_id": "L25", "eingabe_hash": "g26"}), {})
+    lauf(tmp, dict(SUCHJOB, GITHUB_RUN_ID="126"))
+    e, _, _ = lies(tmp, "L26")
+    ok(e["e38"]["nachweis_eingabe_hash"] == "g26" and e["e38"]["pruefungen"]["status"] == "bestanden für identischen Prüfstand",
+       "V26 Suchjob: Eingabe des Nachweises wird für den Nachtrag festgehalten")
+    lauf_arg(tmp, {"GITHUB_RUN_ID": "126", "STUFE_ANALYSE": "success"}, "--analyse")
+    e, _, _ = lies(tmp, "L26")
+    ok(e["e38"]["importierbar"] and e["e38"]["finalist_zulaessig"] is True and e["e38"]["nachweis_bei_geaenderter_eingabe"] is None,
+       "V26 --analyse: Nachweis mit identischer Eingabe -> Finalist zulässig")
+with tempfile.TemporaryDirectory() as tmp:
+    fall(tmp, dict(V26), dict(IDX26, pruefungen_bestanden={"pruef_hash": PH, "lauf_id": "L25", "eingabe_hash": "anders"}), {})
+    lauf(tmp, dict(SUCHJOB, GITHUB_RUN_ID="126"))
+    lauf_arg(tmp, {"GITHUB_RUN_ID": "126", "STUFE_ANALYSE": "success"}, "--analyse")
+    e, _, _ = lies(tmp, "L26")
+    ok(e["e38"]["importierbar"] and e["e38"]["finalist_zulaessig"] is False
+       and e["e38"]["nachweis_bei_geaenderter_eingabe"].startswith("Ausnahme nach V3.18 §6" if os.environ.get("PS_PAR6") == "1" else "Vorbehalt"),
+       "V26 --analyse: Nachweis mit anderer Eingabe -> importierbar, kein Finalist, Vorbehalt bzw. Ausnahme ausgewiesen")
+
+with tempfile.TemporaryDirectory() as tmp:   # 22 kein eigener Laufeintrag oder anderes S-Dokument -> nichts geschieht
+    fall(tmp, dict(V26), dict(IDX26), {})
+    vorher = {f: open(os.path.join(tmp, f)).read() for f in ("index.json", "suche/letzter_lauf.json", "suche/laeufe/L26.json")}
+    _, out = lauf_arg(tmp, {"GITHUB_RUN_ID": "999"}, "--analyse-bereit", os.path.join(tmp, "out"))
+    ok(out == "bereit=false", "V26 --analyse-bereit: kein Laufeintrag dieses GitHub-Laufs -> nicht bereit")
+    lauf_arg(tmp, {"GITHUB_RUN_ID": "999", "STUFE_ANALYSE": "success"}, "--analyse")
+    lauf_arg(tmp, {"STUFE_ANALYSE": "success"}, "--analyse")
+    ok(all(open(os.path.join(tmp, f)).read() == v for f, v in vorher.items()) and os.listdir(os.path.join(tmp, "suche", "laeufe")) == ["L26.json"],
+       "V26 --analyse: ohne eigenen Laufeintrag (oder ohne Lauf-ID) wird nichts geändert und nichts angelegt")
+    i = json.load(open(os.path.join(tmp, "index.json"))); i["suchlaeufe"].append({"nr": 27, "datei": "suche/S0027.json"})
+    json.dump(i, open(os.path.join(tmp, "index.json"), "w"))
+    _, out = lauf_arg(tmp, {"GITHUB_RUN_ID": "126"}, "--analyse-bereit", os.path.join(tmp, "out"))
+    ok(out == "bereit=false", "V26 --analyse-bereit: jüngstes S-Dokument gehört nicht zu diesem Lauf -> nicht bereit")
+    os.remove(os.path.join(tmp, "index.json"))
+    _, out = lauf_arg(tmp, {"GITHUB_RUN_ID": "126"}, "--analyse-bereit", os.path.join(tmp, "out"))
+    ok(out == "bereit=false", "V26 --analyse-bereit: ohne index.json nicht bereit, kein Abbruch")
+
+with tempfile.TemporaryDirectory() as tmp:   # 23 keine Neuberechnung: Suchjob meldet «skipped», Analyse übersprungen wie bisher
+    fall(tmp, {"lauf_id": "L23", "github_run_id": "123", "stufen": {"suche": "keine Neuberechnung", "analyse": "ausstehend", "familie_v": "ausstehend"}},
+         {"laeufe": [], "letzter_eingabe_hash": "g", "letzter_gueltiger_lauf": "L22"}, {})
+    lauf(tmp, {"GITHUB_RUN_ID": "123", "STUFE_TESTS": "skipped", "STUFE_SIEGELTEST": "skipped", "STUFE_SUCHE": "success", "STUFE_ANALYSE": "skipped", "STUFE_FAMILIE_V": "skipped"})
+    _, out = lauf_arg(tmp, {"GITHUB_RUN_ID": "123"}, "--analyse-bereit", os.path.join(tmp, "out"))
+    e = json.load(open(os.path.join(tmp, "suche", "laeufe", "L23.json")))
+    ok(e["stufen"]["analyse"] == "übersprungen" and e["gesamt"] == "keine Neuberechnung" and out == "bereit=false",
+       "V26: keine Neuberechnung -> Analyse übersprungen, Analysejob nicht bereit")
+
 # Gutachten 23, M2: Entscheidungs-Prüfsumme (Positivliste in eingabe.py)
 from eingabe import entscheidung_pruefsumme  # noqa: E402
 Z = {"kandidaten": 5, "huerde_t": 4.4, "placebo_bestes_t_je_lauf_roh": [3.9, 4.1], "bausteine": [{"indikator": "x", "t": 4.8}],
