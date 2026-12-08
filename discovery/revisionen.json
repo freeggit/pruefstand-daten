@@ -1,6 +1,6 @@
 {
- "lauf_id": "L20261207T164224Z",
- "zeit_utc": "2026-12-07T16:42:24Z",
+ "lauf_id": "L20261208T082819Z",
+ "zeit_utc": "2026-12-08T08:28:19Z",
  "regel": "V3.18 E9 mit Ergänzung vom 31.10.2026: Discovery-Daten bis 31.12.2020, eingefroren nach zwei Bestätigungen (je mindestens 20 h Abstand, mindestens 99% der Werte ungleich 0); Revisionen nur über nachfuehrung.json mit Grund und Freigabe; Warnung bei möglicherweise unvollständigem Stand oder Spiegel",
  "revisionen_n": 46,
  "revisionen_je_gruppe": {

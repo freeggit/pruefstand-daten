@@ -5990,7 +5990,7 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-12-07T16:43:01Z",
+ "stand_utc": "2026-12-08T08:28:57Z",
  "dateien_n": 662,
  "vorgemerkt": {
   "n__neu__borme_gesellschaftsanzeigen__fusionen.csv.gz": {
@@ -6032,6 +6032,48 @@
      "werte": 2435,
      "erste": "2009-01-01",
      "sha_inhalt": "1dc2589d7a961f97d49dc4577602d3cca2b2f1f31d60e712d2b41560ac1e3c3b"
+    }
+   ]
+  },
+  "n__neu__cboe_korrelation_dispersion__cor1m.csv.gz": {
+   "erstmals_utc": "2026-12-08T08:28:40Z",
+   "beste_werte": 3776,
+   "frueheste_erste": "2006-01-03",
+   "sichtungen": [
+    {
+     "utc": "2026-12-08T08:28:40Z",
+     "lauf_id": "L20261208T082819Z",
+     "werte": 3776,
+     "erste": "2006-01-03",
+     "sha_inhalt": "19f6431b14e62a9ea4fa8148f6b3659874de1b73e95ec66e714aac75427da327"
+    }
+   ]
+  },
+  "n__neu__cboe_korrelation_dispersion__cor3m.csv.gz": {
+   "erstmals_utc": "2026-12-08T08:28:40Z",
+   "beste_werte": 3761,
+   "frueheste_erste": "2006-01-03",
+   "sichtungen": [
+    {
+     "utc": "2026-12-08T08:28:40Z",
+     "lauf_id": "L20261208T082819Z",
+     "werte": 3761,
+     "erste": "2006-01-03",
+     "sha_inhalt": "30597ec0e73db5540e3f53cc21da4c4c1c5e8d61aaad7067c0160ba9634ecb1f"
+    }
+   ]
+  },
+  "n__neu__cboe_korrelation_dispersion__dspx.csv.gz": {
+   "erstmals_utc": "2026-12-08T08:28:40Z",
+   "beste_werte": 1646,
+   "frueheste_erste": "2014-06-19",
+   "sichtungen": [
+    {
+     "utc": "2026-12-08T08:28:40Z",
+     "lauf_id": "L20261208T082819Z",
+     "werte": 1646,
+     "erste": "2014-06-19",
+     "sha_inhalt": "75c7441f207ff7c7abe2eaee2ee319ad3d1456cc4cdcebb5896fe6869fb286cf"
     }
    ]
   },

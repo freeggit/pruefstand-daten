@@ -331,6 +331,24 @@
    "erst_zeit": "2026-11-14T13:46Z",
    "beleg": "suche/laeufe/L20261114T115120Z.json"
   },
+  "neu_cboe_korrelation_dispersion_cor1m": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261208T082819Z",
+   "erst_zeit": "2026-12-08T11:15Z",
+   "beleg": "suche/laeufe/L20261208T082819Z.json"
+  },
+  "neu_cboe_korrelation_dispersion_cor3m": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261208T082819Z",
+   "erst_zeit": "2026-12-08T11:15Z",
+   "beleg": "suche/laeufe/L20261208T082819Z.json"
+  },
+  "neu_cboe_korrelation_dispersion_dspx": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261208T082819Z",
+   "erst_zeit": "2026-12-08T11:15Z",
+   "beleg": "suche/laeufe/L20261208T082819Z.json"
+  },
   "neu_cboe_skew_skew": {
    "erst_dokument": "S0009",
    "erst_lauf": null,
@@ -2840,8 +2858,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261207T164224Z",
-  "zeit_utc": "2026-12-07T19:27Z",
-  "grundreihen_n": 472
+  "lauf_id": "L20261208T082819Z",
+  "zeit_utc": "2026-12-08T11:15Z",
+  "grundreihen_n": 475
  }
 }
