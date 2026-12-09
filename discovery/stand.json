@@ -2783,6 +2783,33 @@
    "aufgenommen_utc": "2026-10-28T10:53:33Z",
    "lauf_id": "L20261028T105311Z"
   },
+  "n__neu__borme_gesellschaftsanzeigen__fusionen.csv.gz": {
+   "datei": "n__neu__borme_gesellschaftsanzeigen__fusionen.csv.gz@d95ce78f6b6140ae",
+   "sha": "d95ce78f6b6140ae62351dbb1b3de734b34e8a739a0cb3ba1f0754e4cc85fa5b",
+   "sha_inhalt": "45ec2d3d123a7df10f467a6412aea9f2b5c15d36cef9f6342f94ec8e1854752c",
+   "zeilen": 4383,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-09T18:47:40Z",
+   "lauf_id": "L20261209T184718Z"
+  },
+  "n__neu__borme_gesellschaftsanzeigen__kapitalherabsetzungen.csv.gz": {
+   "datei": "n__neu__borme_gesellschaftsanzeigen__kapitalherabsetzungen.csv.gz@f2c14a5fc7dfe5fa",
+   "sha": "f2c14a5fc7dfe5fa5f1684b7790f6ced8037470f1a3862e3ef1c30045d2b15d4",
+   "sha_inhalt": "dd2a4f0b3dd8c4e7aa64e0e329e0dcd068e99dc998d543c7449669acfde2587a",
+   "zeilen": 4383,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-09T18:47:40Z",
+   "lauf_id": "L20261209T184718Z"
+  },
+  "n__neu__borme_gesellschaftsanzeigen__spaltungen.csv.gz": {
+   "datei": "n__neu__borme_gesellschaftsanzeigen__spaltungen.csv.gz@356841c080f503e3",
+   "sha": "356841c080f503e32ed271cd1d87b15e7052ab72a2f1bdbd7228e2f2d1f416db",
+   "sha_inhalt": "1dc2589d7a961f97d49dc4577602d3cca2b2f1f31d60e712d2b41560ac1e3c3b",
+   "zeilen": 4383,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-09T18:47:40Z",
+   "lauf_id": "L20261209T184718Z"
+  },
   "n__neu__brasilien_selic_entscheide__aenderungstage.csv.gz": {
    "datei": "n__neu__brasilien_selic_entscheide__aenderungstage.csv.gz@7f3944b6d057eecd",
    "sha": "7f3944b6d057eecd29cd1d71440a7bdc000db9f030fc06dc7978204a9cb5f6cc",
@@ -6035,72 +6062,9 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-12-08T16:05:28Z",
- "dateien_n": 667,
+ "stand_utc": "2026-12-09T18:47:56Z",
+ "dateien_n": 670,
  "vorgemerkt": {
-  "n__neu__borme_gesellschaftsanzeigen__fusionen.csv.gz": {
-   "erstmals_utc": "2026-12-07T16:42:45Z",
-   "beste_werte": 2866,
-   "frueheste_erste": "2009-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-07T16:42:45Z",
-     "lauf_id": "L20261207T164224Z",
-     "werte": 2866,
-     "erste": "2009-01-01",
-     "sha_inhalt": "45ec2d3d123a7df10f467a6412aea9f2b5c15d36cef9f6342f94ec8e1854752c"
-    },
-    {
-     "utc": "2026-12-08T16:05:11Z",
-     "lauf_id": "L20261208T160450Z",
-     "werte": 2866,
-     "erste": "2009-01-01",
-     "sha_inhalt": "45ec2d3d123a7df10f467a6412aea9f2b5c15d36cef9f6342f94ec8e1854752c"
-    }
-   ]
-  },
-  "n__neu__borme_gesellschaftsanzeigen__kapitalherabsetzungen.csv.gz": {
-   "erstmals_utc": "2026-12-07T16:42:45Z",
-   "beste_werte": 2668,
-   "frueheste_erste": "2009-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-07T16:42:45Z",
-     "lauf_id": "L20261207T164224Z",
-     "werte": 2668,
-     "erste": "2009-01-01",
-     "sha_inhalt": "dd2a4f0b3dd8c4e7aa64e0e329e0dcd068e99dc998d543c7449669acfde2587a"
-    },
-    {
-     "utc": "2026-12-08T16:05:11Z",
-     "lauf_id": "L20261208T160450Z",
-     "werte": 2668,
-     "erste": "2009-01-01",
-     "sha_inhalt": "dd2a4f0b3dd8c4e7aa64e0e329e0dcd068e99dc998d543c7449669acfde2587a"
-    }
-   ]
-  },
-  "n__neu__borme_gesellschaftsanzeigen__spaltungen.csv.gz": {
-   "erstmals_utc": "2026-12-07T16:42:45Z",
-   "beste_werte": 2435,
-   "frueheste_erste": "2009-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-07T16:42:45Z",
-     "lauf_id": "L20261207T164224Z",
-     "werte": 2435,
-     "erste": "2009-01-01",
-     "sha_inhalt": "1dc2589d7a961f97d49dc4577602d3cca2b2f1f31d60e712d2b41560ac1e3c3b"
-    },
-    {
-     "utc": "2026-12-08T16:05:11Z",
-     "lauf_id": "L20261208T160450Z",
-     "werte": 2435,
-     "erste": "2009-01-01",
-     "sha_inhalt": "1dc2589d7a961f97d49dc4577602d3cca2b2f1f31d60e712d2b41560ac1e3c3b"
-    }
-   ]
-  },
   "n__neu__cboe_korrelation_dispersion__cor1m.csv.gz": {
    "erstmals_utc": "2026-12-08T08:28:40Z",
    "beste_werte": 3776,
@@ -6109,6 +6073,13 @@
     {
      "utc": "2026-12-08T08:28:40Z",
      "lauf_id": "L20261208T082819Z",
+     "werte": 3776,
+     "erste": "2006-01-03",
+     "sha_inhalt": "19f6431b14e62a9ea4fa8148f6b3659874de1b73e95ec66e714aac75427da327"
+    },
+    {
+     "utc": "2026-12-09T18:47:40Z",
+     "lauf_id": "L20261209T184718Z",
      "werte": 3776,
      "erste": "2006-01-03",
      "sha_inhalt": "19f6431b14e62a9ea4fa8148f6b3659874de1b73e95ec66e714aac75427da327"
@@ -6126,6 +6097,13 @@
      "werte": 3761,
      "erste": "2006-01-03",
      "sha_inhalt": "30597ec0e73db5540e3f53cc21da4c4c1c5e8d61aaad7067c0160ba9634ecb1f"
+    },
+    {
+     "utc": "2026-12-09T18:47:40Z",
+     "lauf_id": "L20261209T184718Z",
+     "werte": 3761,
+     "erste": "2006-01-03",
+     "sha_inhalt": "30597ec0e73db5540e3f53cc21da4c4c1c5e8d61aaad7067c0160ba9634ecb1f"
     }
    ]
   },
@@ -6140,6 +6118,55 @@
      "werte": 1646,
      "erste": "2014-06-19",
      "sha_inhalt": "75c7441f207ff7c7abe2eaee2ee319ad3d1456cc4cdcebb5896fe6869fb286cf"
+    },
+    {
+     "utc": "2026-12-09T18:47:40Z",
+     "lauf_id": "L20261209T184718Z",
+     "werte": 1646,
+     "erste": "2014-06-19",
+     "sha_inhalt": "75c7441f207ff7c7abe2eaee2ee319ad3d1456cc4cdcebb5896fe6869fb286cf"
+    }
+   ]
+  },
+  "n__neu__fred_benzin_nyh_taeglich__benzin.csv.gz": {
+   "erstmals_utc": "2026-12-09T18:47:44Z",
+   "beste_werte": 7713,
+   "frueheste_erste": "1986-06-02",
+   "sichtungen": [
+    {
+     "utc": "2026-12-09T18:47:44Z",
+     "lauf_id": "L20261209T184718Z",
+     "werte": 7713,
+     "erste": "1986-06-02",
+     "sha_inhalt": "9def8c6e88dfa525c1c2430b14dfed67a13d9d9f25eaf5ebefdfb6e415e1a2d4"
+    }
+   ]
+  },
+  "n__neu__fred_fx_malaysia__usdmyr.csv.gz": {
+   "erstmals_utc": "2026-12-09T18:47:45Z",
+   "beste_werte": 12520,
+   "frueheste_erste": "1971-01-04",
+   "sichtungen": [
+    {
+     "utc": "2026-12-09T18:47:45Z",
+     "lauf_id": "L20261209T184718Z",
+     "werte": 12520,
+     "erste": "1971-01-04",
+     "sha_inhalt": "2a242c53adb90776ea3a52451e476540283831b165452402733031db6137297b"
+    }
+   ]
+  },
+  "n__neu__fsa_japan_verwaltungsmassnahmen__anzahl_massnahmen.csv.gz": {
+   "erstmals_utc": "2026-12-09T18:47:46Z",
+   "beste_werte": 642,
+   "frueheste_erste": "2000-07-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-09T18:47:46Z",
+     "lauf_id": "L20261209T184718Z",
+     "werte": 642,
+     "erste": "2000-07-01",
+     "sha_inhalt": "94f7b935e0ff01cf7fefa552970c420421b8620f1f8b1169c4a3bfdf48f8b849"
     }
    ]
   },
@@ -6148,13 +6175,6 @@
    "beste_werte": 1827,
    "frueheste_erste": "2014-01-02",
    "sichtungen": [
-    {
-     "utc": "2026-12-06T14:04:06Z",
-     "lauf_id": "L20261206T140329Z",
-     "werte": 1593,
-     "erste": "2015-01-03",
-     "sha_inhalt": "01f118b41be7c2d069fe0ce58a8c42a76147c3728696d1379b83e5cf71cf16a2"
-    },
     {
      "utc": "2026-12-07T16:42:52Z",
      "lauf_id": "L20261207T164224Z",
@@ -6165,6 +6185,13 @@
     {
      "utc": "2026-12-08T16:05:18Z",
      "lauf_id": "L20261208T160450Z",
+     "werte": 1827,
+     "erste": "2014-01-02",
+     "sha_inhalt": "a2037742c439d52fb6b8c9a868139c491398a2932c697643166350526f649337"
+    },
+    {
+     "utc": "2026-12-09T18:47:47Z",
+     "lauf_id": "L20261209T184718Z",
      "werte": 1827,
      "erste": "2014-01-02",
      "sha_inhalt": "a2037742c439d52fb6b8c9a868139c491398a2932c697643166350526f649337"

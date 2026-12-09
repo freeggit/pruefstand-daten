@@ -1,5 +1,5 @@
 {
- "kumuliert": 952199,
+ "kumuliert": 958063,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -1028,6 +1028,11 @@
   "neu_fred_aktienvol_vxn_rvx_vxd_vxn_d5",
   "neu_fred_aktienvol_vxn_rvx_vxd_vxn_stand",
   "neu_fred_aktienvol_vxn_rvx_vxd_vxn_z252",
+  "neu_fred_benzin_nyh_taeglich_benzin_d1",
+  "neu_fred_benzin_nyh_taeglich_benzin_d20",
+  "neu_fred_benzin_nyh_taeglich_benzin_d5",
+  "neu_fred_benzin_nyh_taeglich_benzin_stand",
+  "neu_fred_benzin_nyh_taeglich_benzin_z252",
   "neu_fred_brent_brent_d1",
   "neu_fred_brent_brent_d20",
   "neu_fred_brent_brent_d5",
@@ -1103,6 +1108,11 @@
   "neu_fred_fx_lang_usdcad_d5",
   "neu_fred_fx_lang_usdcad_stand",
   "neu_fred_fx_lang_usdcad_z252",
+  "neu_fred_fx_malaysia_usdmyr_d1",
+  "neu_fred_fx_malaysia_usdmyr_d20",
+  "neu_fred_fx_malaysia_usdmyr_d5",
+  "neu_fred_fx_malaysia_usdmyr_stand",
+  "neu_fred_fx_malaysia_usdmyr_z252",
   "neu_fred_fx_schwellenlaender_usdinr_d1",
   "neu_fred_fx_schwellenlaender_usdinr_d20",
   "neu_fred_fx_schwellenlaender_usdinr_d5",
@@ -1194,6 +1204,11 @@
   "neu_fred_usdjpy_usdjpy_d5",
   "neu_fred_usdjpy_usdjpy_stand",
   "neu_fred_usdjpy_usdjpy_z252",
+  "neu_fsa_japan_verwaltungsmassnahmen_anzahl_massnahmen_d1",
+  "neu_fsa_japan_verwaltungsmassnahmen_anzahl_massnahmen_d20",
+  "neu_fsa_japan_verwaltungsmassnahmen_anzahl_massnahmen_d5",
+  "neu_fsa_japan_verwaltungsmassnahmen_anzahl_massnahmen_stand",
+  "neu_fsa_japan_verwaltungsmassnahmen_anzahl_massnahmen_z252",
   "neu_fussball_niederlagen_nationalteams_niederlage_che_stand",
   "neu_fussball_niederlagen_nationalteams_niederlage_deu_stand",
   "neu_fussball_niederlagen_nationalteams_niederlage_jpn_stand",
@@ -2744,11 +2759,17 @@
    "datei": "suche/S0092.json",
    "kandidaten": 613606,
    "in_db": false
+  },
+  {
+   "nr": 93,
+   "datei": "suche/S0093.json",
+   "kandidaten": 619470,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-12-08T11:15Z",
+ "letzter_suchlauf_utc": "2026-12-09T21:36Z",
  "pruefung_lernrunde_utc": "2026-12-09T09:50:00Z",
- "letzter_code_hash": "d7a12acfb36267b1",
+ "letzter_code_hash": "b33de23423e857f5",
  "methode": "M4",
  "vorreg": [
   {
@@ -3394,11 +3415,19 @@
    "lauf_id": "L20261208T160450Z",
    "gesamt": "keine Neuberechnung",
    "importierbar": false
+  },
+  {
+   "datei": "suche/laeufe/L20261209T184718Z.json",
+   "lauf_id": "L20261209T184718Z",
+   "s_dokument": "suche/S0093.json",
+   "ergebnis_hash": "5ed4533529ec4382",
+   "gesamt": "teilweise",
+   "importierbar": false
   }
  ],
- "letzter_lauf_utc": "2026-12-08T11:15Z",
- "letztes_vollarchiv": "suche/S0092_alle.csv.gz",
- "letzter_ergebnis_hash": "91df1e8dfc08e90a",
+ "letzter_lauf_utc": "2026-12-09T21:36Z",
+ "letztes_vollarchiv": "suche/S0093_alle.csv.gz",
+ "letzter_ergebnis_hash": "5ed4533529ec4382",
  "konflikte": [
   {
    "wo": "index",
@@ -5633,15 +5662,15 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 475,
+  "grundreihen_n": 478,
   "neu_in_diesem_lauf": 3
  },
- "letztes_vollarchiv_ergebnis_hash": "91df1e8dfc08e90a",
+ "letztes_vollarchiv_ergebnis_hash": "5ed4533529ec4382",
  "pruefungen_bestanden": {
-  "pruef_hash": "e928eed3bd3c2c50",
-  "lauf_id": "L20261208T082819Z",
-  "zeit_utc": "2026-12-08T11:15:53Z",
-  "eingabe_hash": "e831bd683e9cf3c2",
+  "pruef_hash": "bd652f055952dbdd",
+  "lauf_id": "L20261209T184718Z",
+  "zeit_utc": "2026-12-09T21:36:30Z",
+  "eingabe_hash": "b73fdcd5e73fbc53",
   "umgebung": {
    "python": "3.12.15",
    "NPY_DISABLE_CPU_FEATURES": "X86_V4 AVX512_ICL AVX512_SPR",
@@ -5656,5 +5685,5 @@
  },
  "letzter_eingabe_hash": "2d3935ffffc659ea",
  "letzter_gueltiger_lauf": "L20261208T082819Z",
- "letzter_entscheidung_hash": "6247dc8699f9c4f0"
+ "letzter_entscheidung_hash": "2748292b461c2513"
 }

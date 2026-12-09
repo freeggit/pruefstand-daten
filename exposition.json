@@ -1021,6 +1021,12 @@
    "erst_zeit": "2026-11-09T15:40Z",
    "beleg": "suche/laeufe/L20261109T133737Z.json"
   },
+  "neu_fred_benzin_nyh_taeglich_benzin": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261209T184718Z",
+   "erst_zeit": "2026-12-09T21:36Z",
+   "beleg": "suche/laeufe/L20261209T184718Z.json"
+  },
   "neu_fred_brent_brent": {
    "erst_dokument": "S0009",
    "erst_lauf": null,
@@ -1110,6 +1116,12 @@
    "erst_lauf": null,
    "erst_zeit": "25.9.2026, 15:23 (Europe/Zurich)",
    "beleg": "suche/S0009_alle.csv.gz"
+  },
+  "neu_fred_fx_malaysia_usdmyr": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261209T184718Z",
+   "erst_zeit": "2026-12-09T21:36Z",
+   "beleg": "suche/laeufe/L20261209T184718Z.json"
   },
   "neu_fred_fx_schwellenlaender_usdinr": {
    "erst_dokument": null,
@@ -1224,6 +1236,12 @@
    "erst_lauf": null,
    "erst_zeit": "25.9.2026, 15:23 (Europe/Zurich)",
    "beleg": "suche/S0009_alle.csv.gz"
+  },
+  "neu_fsa_japan_verwaltungsmassnahmen_anzahl_massnahmen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261209T184718Z",
+   "erst_zeit": "2026-12-09T21:36Z",
+   "beleg": "suche/laeufe/L20261209T184718Z.json"
   },
   "neu_fussball_niederlagen_nationalteams_niederlage_che": {
    "erst_dokument": null,
@@ -2858,8 +2876,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261208T082819Z",
-  "zeit_utc": "2026-12-08T11:15Z",
-  "grundreihen_n": 475
+  "lauf_id": "L20261209T184718Z",
+  "zeit_utc": "2026-12-09T21:36Z",
+  "grundreihen_n": 478
  }
 }
