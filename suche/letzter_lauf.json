@@ -30,7 +30,7 @@
  "bausteine": 0,
  "stufen": {
   "suche": "vollständig",
-  "analyse": "ausstehend",
+  "analyse": "vollständig",
   "familie_v": "vollständig",
   "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
   "tests": "vollständig",
@@ -55,5 +55,5 @@
   "neu_fsa_japan_verwaltungsmassnahmen_anzahl_massnahmen_stand",
   "neu_fsa_japan_verwaltungsmassnahmen_anzahl_massnahmen_z252"
  ],
- "gesamt": "teilweise"
+ "gesamt": "vollständig"
 }
