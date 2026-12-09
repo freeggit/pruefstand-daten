@@ -10377,5 +10377,33 @@
     "reihen": [],
     "aufgenommen_utc": "2026-12-09T00:30Z",
     "geprueft_utc": "2026-12-09T00:30Z"
+  },
+  {
+    "id": "dsca_ruestungsexporte_meldungen",
+    "name": "DSCA Major Arms Sales (Notifikationen an den Kongress)",
+    "url": "https://www.dsca.mil/press-media/major-arms-sales",
+    "domain": "dsca.mil",
+    "bereich": "Firmenereignisse",
+    "status": "fehler",
+    "prioritaet": "normal",
+    "mechanismus": "Häufungen genehmigter Rüstungsexporte (36(b)-Notifikationen, oft mit Hauptauftragnehmer genannt) kündigen Aufträge für Rüstungs- und Luftfahrtfirmen an und könnten Industrie (XLI) über 1 bis 20 Tage gegenüber dem Weltindex bewegen.",
+    "grund": "Eigene Recherche Lauf 2026-12-09T08:06Z (Zusatz 6 Punkt 5; offene Kandidaten warten auf Entscheid Reto oder EDGAR/Action). Seite und robots.txt liefern HTTP 403 (Akamai «Access Denied») = Befund, nicht umgangen; nächster Lauf erneut. Hinweis: Federal-Register-Abdruck derselben Notifikationen erscheint Wochen später und steckt vermutlich in fedregister_dod_verteidigung, darum kein Ersatz.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-09T08:06Z",
+    "geprueft_utc": "2026-12-09T08:06Z"
+  },
+  {
+    "id": "eqs_adhoc_deutschland",
+    "name": "EQS/DGAP Ad-hoc-Mitteilungen (Art. 17 MAR) Deutschland",
+    "url": "https://www.eqs-news.com/de/?pageID=news&type=adhoc",
+    "domain": "eqs-news.com",
+    "bereich": "Firmenereignisse",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Häufungen von Ad-hoc-Pflichtmitteilungen deutscher Emittenten (Gewinnwarnungen, Kapitalmassnahmen) messen den Informationsfluss am deutschen Markt und könnten EWG gegenüber dem Weltindex kurzfristig anzeigen.",
+    "grund": "Eigene Recherche Lauf 2026-12-09T08:06Z. Seite ohne Login HTTP 200 (Nachrichtenliste Typ adhoc). robots.txt sperrt namentlich aufgezählte KI-/Scraping-Bots, für «User-agent: *» nur /wp-admin/ u.ä.; unsere Kennung steht nicht auf der Liste, die Absicht des Betreibers gegen automatisierten Abruf ist aber deutlich. OFFEN: (1) K3 Nutzungsbedingungen von EQS (kommerzieller Verbreiter) nicht gelesen – Entscheid Reto nötig; (2) K2 Tiefe des Archivs mit Datumsfilter (Ad-hoc seit 1995 über DGAP) nicht geprüft. Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-09T08:06Z",
+    "geprueft_utc": "2026-12-09T08:06Z"
   }
 ]
