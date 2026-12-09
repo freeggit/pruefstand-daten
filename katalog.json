@@ -10465,5 +10465,22 @@
     ],
     "aufgenommen_utc": "2026-12-09T16:30Z",
     "geprueft_utc": "2026-12-09T16:30Z"
+  },
+  {
+    "id": "nhc_atlantik_stuerme_aktiv",
+    "name": "Aktive Atlantik-Wirbelstürme je Tag aus NHC-Echtzeitmeldungen (ATCF tcvitals)",
+    "url": "https://ftp.nhc.noaa.gov/atcf/archive/",
+    "domain": "ftp.nhc.noaa.gov",
+    "bereich": "Natur",
+    "mechanismus": "Stürme im Golf von Mexiko unterbrechen Öl- und Gasförderung sowie Raffinerien an der US-Golfküste und treffen Versicherer; das kann Energie (XLE, USO, UNG) und Finanzwerte (XLF) über 1 bis 20 Tage gegenüber dem Weltindex bewegen.",
+    "prioritaet": "normal",
+    "status": "aktiv",
+    "grund": "Eigene Recherche Lauf 2026-12-09T20:30Z (alle offenen Firmenereignis-Kandidaten warten auf Entscheid Reto, laufen über die Action (EDGAR) oder sind gesperrt; darum Zusatz 6 erlaubt Natur/Wetter). Abgrenzung: noaa_hurrikan_landfall_hurdat2 abgelehnt (Best Track revidiert, endet 2023); hier Echtzeitmeldungen tcvitals (alle 6 h je beratenem System), nicht nachträglich korrigiert (K4). Nur Atlantik-Nr. 01-49, ohne Invests 90-99 und Test-Nr. 50-89. Archiv tcvitals ab 2011 (davor nur Meldungs-ZIPs ab 1991, Ausbau auf Historie ab 1991 möglich, Zusatz 4). Lücken im tcvitals-Archiv (2016 Nr. 01 und 05, 2025 Nr. 01-05) aus archivierten Echtzeit-Vorhersagemeldungen (fstadv, «CENTER LOCATED NEAR ... AT TT/HHMMZ») ergänzt; 2023 Nr. 01 erst nachträglich eingestuft, damals nicht beraten, darum nicht gezählt. Prüfung: aktive_systeme 5822 Zeilen, 2011-01-01 bis 2026-12-09, Median-Abstand 1 Tg, Min 0, Max 6, 1696 Systemtage (2020: 200, 2014: 49); golf_systeme Min 0, Max 2, 298 Systemtage (2020: 56, 2025: 3). Gleiche Folgewerte 91.4% bzw. 97.3% (über Warnschwelle): erklärbar, saisonale Zählreihe mit Nullen ausserhalb der Saison (wie fdic_bankausfaelle), keine Anomalie. K1-K7 erfüllt (Abruf ~30 s, ~270 kleine Dateien, Dateien je unter 20 kB). Publikation taeglich (Echtzeit, verfuegbar_nach_tagen 1 konservativ). Aktiv: aktive_systeme, golf_systeme. Paar-Vorschlag für Reto (nur Hinweis): keiner.",
+    "reihen": [
+      "aktive_systeme",
+      "golf_systeme"
+    ],
+    "aufgenommen_utc": "2026-12-09T20:30Z",
+    "geprueft_utc": "2026-12-09T20:30Z"
   }
 ]

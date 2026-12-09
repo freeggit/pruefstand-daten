@@ -1,0 +1,22 @@
+{
+ "aktive_systeme": {
+  "einheit": "Anzahl",
+  "quelle_url": "https://ftp.nhc.noaa.gov/atcf/archive/<JJJJ>/tcvitals/ und https://ftp.nhc.noaa.gov/atcf/com/",
+  "verfuegbar_nach_tagen": 1,
+  "revidiert": false,
+  "status": "aktiv",
+  "publikation": "taeglich: NHC verbreitet die tcvitals in Echtzeit alle 6 Stunden (00/06/12/18 UTC, ATCF, ftp.nhc.noaa.gov/atcf/com); die letzte Zeile eines UTC-Tages (18 UTC) liegt am selben Abend vor, konservativ 1 Tag.",
+  "beschreibung": "Anzahl von NHC beratener Atlantik-Systeme (Nr. 01-49, ohne Invests) mit mindestens einer tcvitals-Meldung am UTC-Tag; 0 an Tagen ohne Meldung",
+  "verdichtung": "Anzahl verschiedener Systeme je UTC-Tag aus 6-stuendlichen Echtzeitmeldungen"
+ },
+ "golf_systeme": {
+  "einheit": "Anzahl",
+  "quelle_url": "https://ftp.nhc.noaa.gov/atcf/archive/<JJJJ>/tcvitals/ und https://ftp.nhc.noaa.gov/atcf/com/",
+  "verfuegbar_nach_tagen": 1,
+  "revidiert": false,
+  "status": "aktiv",
+  "publikation": "taeglich: NHC verbreitet die tcvitals in Echtzeit alle 6 Stunden (00/06/12/18 UTC, ATCF, ftp.nhc.noaa.gov/atcf/com); die letzte Zeile eines UTC-Tages (18 UTC) liegt am selben Abend vor, konservativ 1 Tag.",
+  "beschreibung": "Davon Systeme mit Zentrum im Kasten Golf von Mexiko (18-31 Grad Nord, 80-98 Grad West) mindestens einmal am UTC-Tag; 0 sonst",
+  "verdichtung": "Anzahl verschiedener Systeme je UTC-Tag aus 6-stuendlichen Echtzeitmeldungen"
+ }
+}
