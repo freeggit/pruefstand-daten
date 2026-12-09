@@ -10412,12 +10412,12 @@
     "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/49_Industry_Portfolios_daily_CSV.zip",
     "domain": "mba.tuck.dartmouth.edu",
     "bereich": "Stimmung",
-    "status": "kandidat",
+    "status": "abgelehnt",
     "prioritaet": "normal",
     "mechanismus": "Steigt die Gleichlaufkorrelation der Branchen stark (Diversifikation bricht ein), werden defensive und idiosynkratische Sektoren wie Gesundheit und Biotech danach oft relativ zum Weltindex neu bewertet; die realisierte Korrelation misst denselben Mechanismus wie die implizite Korrelation von Cboe, aber aus Kassakursen statt aus Optionen.",
-    "grund": "Lernrunde 2026-12-09, Regel L1: Replikation von neu_cboe_korrelation_dispersion_cor3m_d20 hoch -> IBB 20 Tage (S0092, t 3.52, Hürde 4.57). Unabhängige Quelle (Kassakurse statt Optionspreise, anderer Herausgeber), Historie ab 1926 (auch Schwerpunkt vor 1990). Kennzahl: gleitende 21-Tage-Durchschnittskorrelation und Querschnittsstreuung der 49 Branchenrenditen. Hinweis: aus Renditen abgeleitet, Ziele ff_* dürfen nicht dieselben Branchen am selben Tag enthalten (Überlappung prüfen). Keine Variante auf den Cboe-Daten.",
+    "grund": "Lernrunde 2026-12-09, Regel L1: Replikation von neu_cboe_korrelation_dispersion_cor3m_d20 hoch -> IBB 20 Tage (S0092, t 3.52, Hürde 4.57). Unabhängige Quelle (Kassakurse statt Optionspreise, anderer Herausgeber), Historie ab 1926 (auch Schwerpunkt vor 1990). Kennzahl: gleitende 21-Tage-Durchschnittskorrelation und Querschnittsstreuung der 49 Branchenrenditen. Hinweis: aus Renditen abgeleitet, Ziele ff_* dürfen nicht dieselben Branchen am selben Tag enthalten (Überlappung prüfen). Keine Variante auf den Cboe-Daten. | Prüfung 2026-12-09T12:40Z: Datei 49_Industry_Portfolios_daily_CSV.zip HTTP 200, 52720 Tageszeilen 1926-07-01 bis 2026-10-30 («created using the 202610 CRSP database»). Abgelehnt: K5 (letzter Wert 40 Tage alt; Ken French aktualisiert monatlich mit rund einem Monat Verzug, verfuegbar_nach_tagen wäre 30 bis 60) und K4 (jede neue CRSP-Version kann die ganze Historie revidieren). Zudem wäre die Kennzahl eine aus Renditen abgeleitete Rechengrösse (gleitende Korrelation), keine Rohreihe. Nichts abgelegt. Vorschlag an Reto: falls die Replikation gewünscht ist, rechnet die Suchmaschine die Kennzahl selbst aus den vorhandenen Ken-French-Daten im Spiegel main.",
     "aufgenommen_utc": "2026-12-09T09:50:00Z",
-    "geprueft_utc": null,
+    "geprueft_utc": "2026-12-09T12:40Z",
     "reihen": []
   },
   {
@@ -10426,12 +10426,12 @@
     "url": "https://www.ici.org/research/stats/flows (wöchentliche Schätzung, xls) und https://www.ici.org/research/stats/mmf (Geldmarktfonds, wöchentlich)",
     "domain": "ici.org",
     "bereich": "Fondsflüsse",
-    "status": "kandidat",
+    "status": "abgelehnt",
     "prioritaet": "hoch",
     "mechanismus": "Umschichtungen der Anleger von Anleihe- in Aktienfonds (und umgekehrt) erzeugen kurzfristigen Preisdruck mit späterer Umkehr; das trifft Aktien gegenüber Anleihen (SPY, TLT, IEF) und Geldmarktbestände signalisieren Risikoscheu.",
-    "grund": "Lernrunde 2026-12-09: neuer Bereich «Fondsflüsse», im Katalog bisher ohne Eintrag (keine ICI-Quelle). Literatur: Ben-Rephael, Kandel und Wohl (2012, Journal of Financial Economics) «Measuring investor sentiment with mutual fund flows»: Netto-Wechsel in Aktienfonds hängen mit gleichzeitigen Renditen zusammen und kehren innert Monaten um. Publiziert mittwochs für die Vorwoche; Ereignisdatum = Veröffentlichungstag (nicht Flusswoche). Prüfen: K2 Historie (wöchentliche Langfristflüsse ab ca. 2007, Geldmarkt länger), Archiv der Erstveröffentlichung (Revisionen!). Nach L3: veröffentlichte Anomalie, Wirkung seither eher schwächer.",
+    "grund": "Lernrunde 2026-12-09: neuer Bereich «Fondsflüsse», im Katalog bisher ohne Eintrag (keine ICI-Quelle). Literatur: Ben-Rephael, Kandel und Wohl (2012, Journal of Financial Economics) «Measuring investor sentiment with mutual fund flows»: Netto-Wechsel in Aktienfonds hängen mit gleichzeitigen Renditen zusammen und kehren innert Monaten um. Publiziert mittwochs für die Vorwoche; Ereignisdatum = Veröffentlichungstag (nicht Flusswoche). Prüfen: K2 Historie (wöchentliche Langfristflüsse ab ca. 2007, Geldmarkt länger), Archiv der Erstveröffentlichung (Revisionen!). Nach L3: veröffentlichte Anomalie, Wirkung seither eher schwächer. | Prüfung 2026-12-09T12:40Z: Abgelehnt: K1 (Mittelflüsse und Geldmarktfonds-Vermögen erscheinen nur wöchentlich, Median-Abstand 7 Tage; gleiche Regel wie CFTC) und K4 (wöchentliche Flussschätzungen werden nachträglich revidiert, kein Archiv der Erstveröffentlichung). Zudem liefert www.ici.org/research/stats/flows HTTP 403 von dieser Umgebung (nicht umgangen). Nichts abgelegt.",
     "aufgenommen_utc": "2026-12-09T09:50:00Z",
-    "geprueft_utc": null,
+    "geprueft_utc": "2026-12-09T12:40Z",
     "reihen": []
   }
 ]
