@@ -1,0 +1,11 @@
+{
+  "usdmyr": {
+    "beschreibung": "Ringgit je US-Dollar (DEXMAUS), Mittagskurs New York, Fed H.10, taeglich ab 1971",
+    "einheit": "MYR je USD",
+    "publikation": "woechentlich (Fed H.10 wird seit 2009 woechentlich am Montag publiziert, wie fred_fx_asien_pazifik (Zusatz 5))",
+    "quelle_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXMAUS",
+    "revidiert": false,
+    "verdichtung": "keine (bereits taeglich, US-Handelstage)",
+    "verfuegbar_nach_tagen": 8
+  }
+}

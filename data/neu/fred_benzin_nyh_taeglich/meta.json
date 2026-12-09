@@ -1,0 +1,11 @@
+{
+  "benzin": {
+    "beschreibung": "Konventionelles Benzin New York Harbor Spotpreis (DGASNYH), taeglich, USD je Gallone, ab 1986; Benzin-Referenzpreis, andere Ware als WTI/Brent/Heizoel",
+    "einheit": "USD je Gallone",
+    "publikation": "woechentlich (EIA-Spotpreis ueber FRED, wie fred_heizoel_nyh_taeglich; EIA publiziert die Spotpreise woechentlich (Zusatz 5))",
+    "quelle_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGASNYH",
+    "revidiert": false,
+    "verdichtung": "keine (bereits taeglich, US-Handelstage)",
+    "verfuegbar_nach_tagen": 8
+  }
+}
