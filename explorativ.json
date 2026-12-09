@@ -1,6 +1,6 @@
 {
  "titel": "Explorative Grundreihen (Verfassung V3.11/V3.12, E30)",
- "stand": "2026-12-05",
+ "stand": "2026-12-09",
  "grundsatz": "Bestätigungsfähig ist eine Reihe nur mit Beleg, dass der Wert damals öffentlich war. Die hier genannten Grundreihen bleiben im Suchraum, sind gekennzeichnet und können kein Finalist werden. Das gilt auch für Paare und Indizes, die aus ihnen gebildet sind.",
  "freigabe": "Reto, 6.10.2026: «gerne weiter gem deinen empfehlungen» (Empfehlung im Zwischenbericht vom 5.10.2026: Liste freigeben)",
  "schluessel": {
@@ -12,7 +12,8 @@
   "neu:ntsb_": "NTSB: Datenbank wird nachgeführt; Tag der Veröffentlichung je Wert nicht belegt",
   "neu:nhtsa_": "NHTSA-Rückrufe: Tag der Veröffentlichung je Wert nicht belegt",
   "neu:usfs_fpa_fod_waldbraende:": "USFS/NIFC Waldbrand-Einsätze (IRWIN/WFIGS): Wert am Einstiegstag nicht als öffentlich belegt, Daten später bereinigt (Gegenprüfung gp_2026-12-01_2)",
-  "neu:wikidata_flugunfaelle:anzahl_alle": "Wikidata-Flugunfälle, alle Unfälle: kleinere Unfälle werden teils Jahre später nachgetragen; Wert am Einstiegstag nicht als öffentlich belegt (Gegenprüfung gp_2026-12-04_1)"
+  "neu:wikidata_flugunfaelle:anzahl_alle": "Wikidata-Flugunfälle, alle Unfälle: kleinere Unfälle werden teils Jahre später nachgetragen; Wert am Einstiegstag nicht als öffentlich belegt (Gegenprüfung gp_2026-12-04_1)",
+  "neu:cboe_korrelation_dispersion:": "Cboe-Korrelations- und Dispersionsindizes (COR1M, COR3M, DSPX): erst 2021 bzw. 2023 eingeführt, Werte davor von Cboe rückgerechnet; kein Wert der Discovery war am Einstiegstag öffentlich (Gegenprüfung gp_2026-12-08_1)"
  },
  "muster": {
   "^sec:[^:]+:(?!markt_)": "SEC-Sektorreihen: Zuordnung der Firma zum Sektor zum Meldezeitpunkt steht noch aus (Paket 3)"
@@ -29,6 +30,12 @@
    "eintrag": "praefixe: neu:wikidata_flugunfaelle:anzahl_alle",
    "grund": "Gegenprüfung 4.12.2026, Befund gp_2026-12-04_1 (Klasse B); anzahl_ab_50_tote bleibt bestätigungsfähig (Abstürze mit 50+ Toten sind am Unfalltag weltweit Nachricht)",
    "freigabe": "Reto, 5.12.2026: «gerne mit flugunfälle»"
+  },
+  {
+   "datum": "2026-12-09",
+   "eintrag": "praefixe: neu:cboe_korrelation_dispersion:",
+   "grund": "Gegenprüfung 8.12.2026, Befund gp_2026-12-08_1 (Klasse B), Teil 1; Scout-Regel und Einführungstage von VVIX, SKEW, OVX, GVZ, VXEEM (Teil 2 und 3) sind nicht Teil dieser Änderung",
+   "freigabe": "Reto, 9.12.2026: «gerne freigeben»"
   }
  ]
 }
