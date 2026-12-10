@@ -5,7 +5,8 @@
  "freigabe": "Reto, 6.10.2026: «gerne weiter gem deinen empfehlungen» (Empfehlung im Zwischenbericht vom 5.10.2026: Liste freigeben)",
  "schluessel": {
   "fred:USEPUINDXD": "EPU: tägliche Neuberechnung der letzten 30 Tage; Erstwerte revidiert (Datenaudit 1.10.2026)",
-  "neu:fred_equity_uncertainty:index": "Equity Uncertainty: wie EPU"
+  "neu:fred_equity_uncertainty:index": "Equity Uncertainty: wie EPU",
+  "fred:DTWEXBGS": "Fed-Dollarindex breit (Waren und Dienste): neue Methode seit 4.2.2019, Historie ab 2.1.2006 zurückgerechnet (FEDS Notes 15.1.2019); nach einem Schnitt am Einführungstag blieben bis 31.12.2020 unter 500 Werte (Vorschlag 32, Gegenprüfung gp_2026-12-08_1)"
  },
  "praefixe": {
   "neu:msha_": "MSHA: Meldefrist bis 14 Kalendertage; Tag der Veröffentlichung je Wert nicht belegt",
@@ -36,6 +37,12 @@
    "eintrag": "praefixe: neu:cboe_korrelation_dispersion:",
    "grund": "Gegenprüfung 8.12.2026, Befund gp_2026-12-08_1 (Klasse B), Teil 1; Scout-Regel und Einführungstage von VVIX, SKEW, OVX, GVZ, VXEEM (Teil 2 und 3) sind nicht Teil dieser Änderung",
    "freigabe": "Reto, 9.12.2026: «gerne freigeben»"
+  },
+  {
+   "datum": "2026-12-09",
+   "eintrag": "schluessel: fred:DTWEXBGS",
+   "grund": "Gegenprüfung 8.12.2026, Befund gp_2026-12-08_1 (Klasse B), Vorschlag 32: «We will also provide a historical series for the new dollar indexes going back to January 2, 2006.» https://www.federalreserve.gov/econres/notes/feds-notes/revisions-to-the-federal-reserve-dollar-indexes-20190115.html",
+   "freigabe": "Reto, 10.12.2026: «und vorschlag 32 b freigegeben» (Vorschlag 32, Option B; Vorbereitung 9.12.2026: «gerne weiter gem. deiner empfehlung»)"
   }
  ]
 }
