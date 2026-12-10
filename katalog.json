@@ -10594,5 +10594,33 @@
     "reihen": [],
     "aufgenommen_utc": "2026-12-10T10:00Z",
     "geprueft_utc": "2026-12-10T12:15Z"
+  },
+  {
+    "id": "gao_bid_protests",
+    "name": "GAO-Entscheide zu Vergabebeschwerden (Bid Protests) je Tag",
+    "url": "https://www.gao.gov/legal/bid-protests/search",
+    "domain": "gao.gov",
+    "bereich": "Firmenereignisse",
+    "status": "fehler",
+    "prioritaet": "normal",
+    "mechanismus": "Häufungen von GAO-Entscheiden über angefochtene Bundesaufträge (Aufhebung oder Bestätigung grosser Rüstungs- und IT-Vergaben) könnten kurzfristig Rüstungs- und Industriewerte (XLI) gegenüber dem Weltindex bewegen.",
+    "grund": "Eigene Recherche Lauf 2026-12-10T16:25Z (Zusatz 6 Punkt 5; offene Firmenereignis-Kandidaten warten auf Entscheid Reto, EDGAR/Action oder sind gesperrt). www.gao.gov liefert HTTP 403 schon für robots.txt und die Suchseite; Sperre nicht umgangen (Befund), nächster Lauf erneut. Vor Aufbau zu klären: Entscheiddatum = Veröffentlichungsdatum? (GAO veröffentlicht geschützte Entscheide teils erst Wochen später als redigierte Fassung; dann Datum der öffentlichen Fassung verwenden.) Historie ab etwa 1990 laut GAO-Webseite.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-10T16:25Z",
+    "geprueft_utc": "2026-12-10T16:25Z"
+  },
+  {
+    "id": "entsog_gas_umm",
+    "name": "ENTSOG Transparency Platform: Dringende Marktmeldungen (REMIT-UMM) und Unterbrechungen der Gasinfrastruktur je Tag",
+    "url": "https://transparency.entsog.eu/api/v1/urgentMarketMessages",
+    "domain": "transparency.entsog.eu",
+    "bereich": "Firmenereignisse",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Häufungen ungeplanter Ausfälle von Gasleitungen, Speichern und LNG-Terminals (Pflichtmeldungen der Netzbetreiber) treiben kurzfristig die europäischen Gaspreise und können Chemie, Versorger und deutsche Aktien (BAS.DE, XLU, EWG, UNG) gegenüber dem Weltindex bewegen.",
+    "grund": "Eigene Recherche Lauf 2026-12-10T16:25Z. Gegenstück Gas zu nordpool_umm_ausfaelle (Strom). Öffentliche API ohne Schlüssel, robots.txt erlaubt alles (Disallow leer). Felder publicationDateTime (Sekunde, CET), versionNumber, unavailabilityType (Planned/Unplanned), unavailableCapacity, Betreiber. Befund K2: die API liefert nur die letzten 5 Jahre («Data on the TP is archived on a rolling basis ... check the TP Archives in the Help Section»); Abfragen 2012-2018 ohne Ergebnis. Nächster Lauf: Archivdateien (Help-Bereich) finden und prüfen, ob UMM bzw. Unterbrechungen mit Veröffentlichungszeit bis 2015 zurückreichen (REMIT-Veröffentlichungspflicht für Insiderinformationen gilt seit 2011/2015), sowie Nutzungsbedingungen der Plattform lesen (K3). Tageszählung nur version 1 und unavailabilityType Unplanned, Datum = publicationDateTime in UTC. Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-10T16:25Z",
+    "geprueft_utc": "2026-12-10T16:25Z"
   }
 ]
