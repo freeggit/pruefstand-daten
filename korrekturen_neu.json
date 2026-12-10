@@ -290,5 +290,44 @@
   "neu:fda_ruckrufe:lebensmittel": "wie arzneimittel. Gesperrt. Reto, 1.10.2026: «ok, gerne a korrektur freigeben» (Datenaudit Klasse A)",
   "neu:fda_ruckrufe:medizinprodukte": "wie arzneimittel. Gesperrt. Reto, 1.10.2026: «ok, gerne a korrektur freigeben» (Datenaudit Klasse A)"
  },
- "hinweis_verfuegbarkeit": "verfuegbarkeit: {schluessel: {tage, einheit, beleg}}. einheit «kalendertage» (Standard): der Wert gilt am Ende des Tages Datum + tage Kalendertage als bekannt, Einstieg am ersten Handelstag danach. einheit «handelstage»: ersetzt verfuegbar_nach_tagen (Scout) bzw. die FRED-Frist. ausschluss: {schluessel: grund} nimmt die Reihe aus dem Suchraum. Beides nur auf Entscheid von Reto."
+ "hinweis_verfuegbarkeit": "verfuegbarkeit: {schluessel: {tage, einheit, beleg}}. einheit «kalendertage» (Standard): der Wert gilt am Ende des Tages Datum + tage Kalendertage als bekannt, Einstieg am ersten Handelstag danach. einheit «handelstage»: ersetzt verfuegbar_nach_tagen (Scout) bzw. die FRED-Frist. ausschluss: {schluessel: grund} nimmt die Reihe aus dem Suchraum. Beides nur auf Entscheid von Reto.",
+ "erst_ab": {
+  "fred:VIXCLS": {
+   "datum": "2003-09-22",
+   "grund": "heutige VIX-Methode (S&P-500-Optionen) seit 22.9.2003; Werte ab 1990 von Cboe zurückgerechnet",
+   "beleg": "Cboe-Whitepaper 2003, FAQ 12: «CBOE began calculation and dissemination of the New VIX, and the New VXN, on Monday, September 22.» https://www.kellogg.northwestern.edu/faculty/mcdonald/ftp/d67/vix_cboe_wp.pdf ; Cboe-Whitepaper 2019: «Cboe has created a similar historical record for the new VIX Index dating back to 1990.» https://www.asx.com.au/content/dam/asx/investors/investment-options/vix/cboe-vix-white-paper.pdf",
+   "freigabe": "Reto, 10.12.2026: «und vorschlag 32 b freigegeben» (Vorschlag 32, Option B; Vorbereitung 9.12.2026: «gerne weiter gem. deiner empfehlung»)"
+  },
+  "neu:cboe_vvix:vvix": {
+   "datum": "2012-03-14",
+   "grund": "VVIX seit 14.3.2012 veröffentlicht; Werte ab 6.3.2006 zurückgerechnet",
+   "beleg": "Cboe 14.3.2012: «began publishing values for the CBOE \"VIX of VIX\" Index (ticker: VVIX(SM)) this morning» https://mondovisione.com/news/cboe-introduces-vix-of-vix-benchmark-index-provides-a-gauge-for-measuring-vol-2012314",
+   "freigabe": "Reto, 10.12.2026: «und vorschlag 32 b freigegeben» (Vorschlag 32, Option B; Vorbereitung 9.12.2026: «gerne weiter gem. deiner empfehlung»)"
+  },
+  "neu:cboe_skew:skew": {
+   "datum": "2011-02-23",
+   "grund": "SKEW seit 23.2.2011 veröffentlicht (angekündigt 7.2.2011); Werte ab 1990 zurückgerechnet",
+   "beleg": "Cboe 7.2.2011: «on Wednesday, February 23, the Exchange will begin publishing values for the CBOE S&P 500 Skew Index» https://prnewswire.com/news-releases/cboe-to-begin-publishing-values-for-cboe-sp-500-skew-index-115513249.html",
+   "freigabe": "Reto, 10.12.2026: «und vorschlag 32 b freigegeben» (Vorschlag 32, Option B; Vorbereitung 9.12.2026: «gerne weiter gem. deiner empfehlung»)"
+  },
+  "neu:fred_implied_vol:oel": {
+   "datum": "2008-07-15",
+   "grund": "OVX seit 15.7.2008 veröffentlicht; Werte ab 10.5.2007 zurückgerechnet",
+   "beleg": "Cboe 14.7.2008: «beginning on Tuesday, July 15, 2008, the Exchange will be publishing the CBOE Crude Oil Volatility Index» und «historical prices dating back to May 10, 2007» https://mondovisione.com/news/cboe-introduces-new-crude-oil-volatility-index-ovx-new-benchmark-applies-vix-met-2011124 ; VIX and More 15.7.2008: «Today the CBOE launched an \"Oil VIX\" ( OVX )» https://vixandmore.blogspot.com/2008/07/cboe-launches-oil-vix-ovx.html",
+   "freigabe": "Reto, 10.12.2026: «und vorschlag 32 b freigegeben» (Vorschlag 32, Option B; Vorbereitung 9.12.2026: «gerne weiter gem. deiner empfehlung»)"
+  },
+  "neu:fred_implied_vol:gold": {
+   "datum": "2008-08-01",
+   "grund": "GVZ seit 1.8.2008 veröffentlicht (angekündigt 31.7.2008); Werte ab 3.6.2008 zurückgerechnet",
+   "beleg": "Cboe 31.7.2008: «on Friday, August 1, 2008, the Exchange will begin publishing two new Volatility benchmarks» https://mondovisione.com/news/cboe-creates-two-new-volatility-indexes-tied-to-gold-and-euro-currency-new-bench-2011124",
+   "freigabe": "Reto, 10.12.2026: «und vorschlag 32 b freigegeben» (Vorschlag 32, Option B; Vorbereitung 9.12.2026: «gerne weiter gem. deiner empfehlung»)"
+  },
+  "neu:cboe_vix9d:vix9d": {
+   "datum": "2013-10-01",
+   "grund": "VIX9D (bis zur Umbenennung VXST, Short-Term Volatility Index) seit 1.10.2013 veröffentlicht; Werte ab 4.1.2011 zurückgerechnet",
+   "beleg": "Cboe 1.10.2013: «CBOE began disseminating values for the new Short-Term Volatility Index today» https://ir.cboe.com/news/news-details/2013/CBOE-Introduces-Short-Term-Volatility-Index-10-01-2013/default.aspx ; Cboe-Whitepaper 2019 nennt VIX9D «Cboe Short-Term Volatility Index»",
+   "freigabe": "Reto, 10.12.2026: «und vorschlag 32 b freigegeben» (Vorschlag 32, Option B; Vorbereitung 9.12.2026: «gerne weiter gem. deiner empfehlung»)"
+  }
+ },
+ "hinweis_erst_ab": "erst_ab: {schluessel: {datum, grund, beleg, freigabe}}. Werte vor datum (Tag, ab dem die Quelle die Reihe laufend veröffentlicht) werden beim Laden weggelassen (Ergänzung zu E30, Vorschlag 32, Gegenprüfung gp_2026-12-08_1). Bleiben danach bis zum Stichtag unter 500 Werte, entfällt die Reihe; solche Reihen gehören stattdessen ganz in explorativ.json."
 }
