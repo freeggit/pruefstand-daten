@@ -10580,5 +10580,19 @@
     "reihen": [],
     "aufgenommen_utc": "2026-12-10T08:05Z",
     "geprueft_utc": "2026-12-10T08:05Z"
+  },
+  {
+    "id": "indexanbieter_laenderklassifizierung",
+    "name": "Länderklassifizierung der Indexanbieter: Auf- und Abstufungen von Märkten (MSCI Annual Market Classification Review, FTSE Russell Country Classification), je Ankündigungstag",
+    "url": "https://www.msci.com/indexes/index-resources/market-classification",
+    "domain": "msci.com",
+    "bereich": "Länderklassifizierung der Indexanbieter",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Die Ankündigung einer Auf- oder Abstufung eines Landes (z.B. Frontier zu Emerging, Emerging zu Developed) löst absehbare erzwungene Umschichtungen passiver Fonds aus; Länder- und Schwellenländer-ETFs (EEM, EWZ, FXI) können 1 bis 20 Tage gegenüber dem Weltindex abweichen.",
+    "grund": "Neuer Bereich (Lernrunde 2026-12-10, Schritt 5); unabhängig von msci_index_review_termine (dort Einzeltitel-Stichtage, abgelehnt). Ankündigungstage stehen in öffentlichen Pressemitteilungen von MSCI (seit etwa 2008) und FTSE Russell (zweiter Weg: https://www.lseg.com/en/ftse-russell/equity-country-classification). Wenige Ereignisse, daher nur Indikator mit Tagesdatum; Termine nur aus belegten Dokumenten, nie aus Wissen. Literatur zu Indexaufnahmen (Preisdruck um Ankündigung und Vollzug) ist veröffentlicht, Wirkung nach L3 eher schwächer.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-10T10:00Z",
+    "geprueft_utc": null
   }
 ]
