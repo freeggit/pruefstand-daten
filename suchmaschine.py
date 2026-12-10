@@ -389,6 +389,10 @@ def varianten(n, x, regeln, quelle=None, grund=()):
 # Belegte Korrekturen fehlerhafter Scout-Kalenderreihen (Freigabe Reto 1.10.2026); Rohdaten bleiben unverändert.
 KORREKTUREN, N_KORR = {}, 0
 VERFUEGBAR, VERFUEGBAR_KAL, AUSSCHLUSS = {}, {}, set()   # Datenaudit: Publikationsfrist je Reihe (Tage) und gesperrte Reihen, nur auf Entscheid von Reto
+# Ergänzung zu E30 (Vorschlag 32, Gegenprüfung gp_2026-12-08_1): Einführungstag je Grundreihe. Werte vor dem belegten Tag,
+# ab dem die Quelle die Reihe laufend veröffentlicht, waren damals nicht öffentlich (rückgerechnet) und werden beim Laden
+# weggelassen; die Reihe bleibt mit den späteren Werten bestätigungsfähig. Rohdaten bleiben unverändert. Nur auf Entscheid von Reto.
+ERST_AB, ERST_AB_WIRKUNG = {}, {}
 _kp = os.path.join(os.path.dirname(os.path.abspath(__file__)), "korrekturen_neu.json")
 if os.path.exists(_kp):
     _kj = json.load(open(_kp, encoding="utf-8"))
@@ -397,6 +401,17 @@ if os.path.exists(_kp):
     VERFUEGBAR = {k: int(v["tage"]) for k, v in _kj.get("verfuegbarkeit", {}).items() if v.get("einheit") == "handelstage"}
     VERFUEGBAR_KAL = {k: int(v["tage"]) for k, v in _kj.get("verfuegbarkeit", {}).items() if v.get("einheit") != "handelstage"}
     AUSSCHLUSS = set(_kj.get("ausschluss", {}))
+    ERST_AB = {k: str(pd.Timestamp(v["datum"]).date()) for k, v in _kj.get("erst_ab", {}).items()}
+
+def erst_ab(schluessel, x):
+    """Ergänzung zu E30 (Vorschlag 32): Werte vor dem Einführungstag nach korrekturen_neu.json («erst_ab») weglassen."""
+    d = ERST_AB.get(schluessel)
+    if d is None:
+        return x
+    y = x[x.index >= pd.Timestamp(d)]
+    ERST_AB_WIRKUNG[schluessel] = {"ab": d, "werte_weggelassen": int(len(x) - len(y)),
+                                   "erster_wert_vorher": str(x.index[0].date()) if len(x) else None}
+    return y
 
 def korrigieren(schluessel, x):
     global N_KORR
@@ -428,6 +443,7 @@ for s, v in man["reihen"].items():
                 raise                                       # unerwarteter Lesefehler: Lauf bricht ab wie bisher
             log(f"{s}: {e}"); aus(s, "Feld fehler im Manifest, keine lesbare Datei")
             continue
+        x = erst_ab(s, x)   # Ergänzung zu E30 (Vorschlag 32): Werte vor dem Einführungstag weglassen
         if len(x) < 500 or (x.index.to_series().diff().dt.days.median() > 3):
             aus(s, "weniger als 500 Werte bis zum Stichtag" if len(x) < 500 else "nicht täglich (Abstand über 3 Tage)")
             continue
@@ -524,6 +540,7 @@ def lade_vertrag(basis, manifest_rel, praefix_, kurz):
             d = pd.read_csv(lade(v["datei"].replace("data/", "", 1), basis))
             x = pd.Series(pd.to_numeric(d.wert, errors="coerce").values, index=pd.to_datetime(d.datum)).dropna().sort_index()
             x = korrigieren(f"{kurz}:{k}", bis(x[~x.index.duplicated(keep="last")]))
+            x = erst_ab(f"{kurz}:{k}", x)   # Ergänzung zu E30 (Vorschlag 32): Werte vor dem Einführungstag weglassen
             if len(x) < 500 or x.index[0] > pd.Timestamp("2015-12-31") or x.index.to_series().diff().dt.days.median() > 3:
                 aus(f"{kurz}:{k}", "weniger als 500 Werte bis zum Stichtag" if len(x) < 500 else
                     "Beginn nach 2015" if x.index[0] > pd.Timestamp("2015-12-31") else "nicht täglich (Abstand über 3 Tage)")
@@ -539,6 +556,10 @@ def lade_vertrag(basis, manifest_rel, praefix_, kurz):
 N_NEU = lade_vertrag(BASIS_N, "neu/manifest_neu.json", "neu_", "neu") if BASIS_N else 0
 N_SEC = lade_vertrag(BASIS, "sec/manifest_sec.json", "sec_", "sec")
 log(f"Korrekturen Scout-Kalender: {N_KORR} Werte geändert; Fristen angepasst: {len(VERFUEGBAR) + len(VERFUEGBAR_KAL)}; gesperrt: {len(AUSSCHLUSS)} (korrekturen_neu.json)")
+_ea_ohne = sorted(set(ERST_AB) - set(ERST_AB_WIRKUNG))
+log(f"Einführungstage (E30, Vorschlag 32): {len(ERST_AB_WIRKUNG)} Reihen ab Einführungstag, "
+    f"{sum(w['werte_weggelassen'] for w in ERST_AB_WIRKUNG.values())} frühere Werte weggelassen"
+    + (f"; ohne geladene Reihe: {', '.join(_ea_ohne)}" if _ea_ohne else ""))
 
 N_PAARE = 0
 if os.path.exists(PAARE):
@@ -907,7 +928,7 @@ def eingaben_schreiben():
     teile = {"kurse": pruefsumme(ROH_KURSE)}
     for name in ("ind", "EREIGNIS", "KAL", "VERDACHT_POS", "ZIELE", "QUELLE", "HERKUNFT", "LUECKEN",
                  "EXPLORATIV", "EXPLORATIV_NAMEN", "KORREKTUREN", "VERFUEGBAR",
-                 "VERFUEGBAR_KAL", "AUSSCHLUSS", "KUM_VORHER", "N_PLACEBO", "KALIBRIERUNG", "LANGZEIT"):
+                 "VERFUEGBAR_KAL", "AUSSCHLUSS", "ERST_AB", "KUM_VORHER", "N_PLACEBO", "KALIBRIERUNG", "LANGZEIT"):
         if name in _g:
             teile[name] = pruefsumme(_g[name])
     # Datenmangel und Ausschlüsse wirken nur über die Zugehörigkeit (welche Reihe); ihre Kennzahlen wachsen täglich mit.
@@ -1075,6 +1096,8 @@ if __name__ == "__main__":
         "datenmangel": DATENMANGEL, "datenmangel_reihen": MANGEL_NAMEN,
         "explorativ_regel": "E30: Grundreihen nach explorativ.json samt daraus gebildeten Paaren und Indizes; im Suchraum, gekennzeichnet, kein Finalist",
         "explorativ": EXPLORATIV, "explorativ_reihen": EXPLORATIV_NAMEN,
+        "erst_ab_regel": "Ergänzung zu E30 (Vorschlag 32): Werte vor dem belegten Einführungstag nach korrekturen_neu.json (erst_ab) weggelassen; die Reihe bleibt mit den späteren Werten bestätigungsfähig",
+        "erst_ab": ERST_AB_WIRKUNG,
         "luecken_regel": "Änderungen über k Beobachtungen nur bei höchstens k + Toleranz Solltagen (Werktagsreihen: Toleranz 1/2/3 für k 1/5/20 wegen Feiertagen; Kalendertagsreihen: 0); Fenster höchstens 10% + 3 Solltage länger als ihre Beobachtungszahl",
         "luecken_reihen_n": len(LUECKEN), "luecken_gesperrte_werte": dict(sorted(LUECKEN.items()))}
     zus["umgebung"] = {"numpy": np.__version__, "pandas": pd.__version__, "python": sys.version.split()[0], "btc_sha": BTC_SHA}
