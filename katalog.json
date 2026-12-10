@@ -10482,5 +10482,61 @@
     ],
     "aufgenommen_utc": "2026-12-09T20:30Z",
     "geprueft_utc": "2026-12-09T20:30Z"
+  },
+  {
+    "id": "wikidata_industrieunfaelle",
+    "name": "Wikidata: Industrieunfälle, Explosionen, Bergbau- und Chemieunfälle",
+    "url": "https://query.wikidata.org/sparql",
+    "domain": "query.wikidata.org",
+    "bereich": "Firmenereignisse",
+    "mechanismus": "Grosse Industrieunfälle (Explosionen in Raffinerien und Chemiewerken, Grubenunglücke) könnten Energie und Grundstoffe (XLE, XLB) kurzfristig gegenüber dem Weltindex bewegen.",
+    "grund": "Eigene Recherche Lauf 2026-12-10T00:08Z (Zusatz 6 Punkt 5, Industrieunfälle). SPARQL ohne Login erreichbar. Zählung mit tagesgenauem Datum (P585, Präzision Tag): industrial disaster 63 Ereignisse gesamt, davon 20 seit 2015; chemical accident 15 (6 seit 2015); mining accident 193 (26); oil spill 27 (7); dam failure 20 (6); nuclear accident 32 (6, letzter 2019); explosion 302 (116, mischt Anschläge und Unfälle, ein Datum 2920 fehlerhaft). Abgelehnt: zu dünn (wenige Ereignistage je Jahr nach 2015, keine Sektortrennung möglich), Liste wird nachträglich ergänzt (K4 revidiert), Klasse explosion nicht sauber auf Industrie eingrenzbar. Nichts abgelegt. Ergänzung zu wikidata_flugunfaelle nicht lohnend.",
+    "status": "abgelehnt",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-10T00:08Z",
+    "geprueft_utc": "2026-12-10T00:08Z",
+    "prioritaet": "normal"
+  },
+  {
+    "id": "tase_maya_meldungen_dichte",
+    "name": "Tel Aviv Stock Exchange MAYA: Pflichtmitteilungen je Tag",
+    "url": "https://maya.tase.co.il",
+    "domain": "maya.tase.co.il",
+    "bereich": "Firmenereignisse",
+    "mechanismus": "Dichte der Pflichtmitteilungen israelischer Emittenten misst den Informationsfluss am israelischen Markt und könnte Israel-Aktien (Land) gegenüber dem Weltindex kurzfristig anzeigen.",
+    "grund": "Eigene Recherche Lauf 2026-12-10T00:08Z. robots.txt (HTTP 200) sperrt /api/ und hält fest: «Systematic scraping, bulk extraction, or model training require explicit authorization»; Schnittstelle mayaapi.tase.co.il/api/report/filter liefert zudem HTTP 403. Abgelehnt K3 (Massenabruf nur mit ausdrücklicher Erlaubnis). Nichts abgelegt.",
+    "status": "abgelehnt",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-10T00:08Z",
+    "geprueft_utc": "2026-12-10T00:08Z",
+    "prioritaet": "normal"
+  },
+  {
+    "id": "euronext_company_news_dichte",
+    "name": "Euronext: Unternehmensmitteilungen je Tag",
+    "url": "https://live.euronext.com/en/products/equities/company-news",
+    "domain": "live.euronext.com",
+    "bereich": "Firmenereignisse",
+    "mechanismus": "Dichte der Unternehmensmitteilungen an den Euronext-Börsen (Paris, Amsterdam, Brüssel, Mailand, Oslo, Lissabon, Dublin) misst den Informationsfluss in Europa und könnte europäische Aktien gegenüber dem Weltindex anzeigen.",
+    "grund": "Eigene Recherche Lauf 2026-12-10T00:08Z. robots.txt sperrt /products/equities/company-news/ ausdrücklich für ClaudeBot, Claude-Web und weitere KI-Agenten. Abgelehnt K3 (Betreiber verbietet den Abruf durch KI-Agenten). Nichts abgelegt.",
+    "status": "abgelehnt",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-10T00:08Z",
+    "geprueft_utc": "2026-12-10T00:08Z",
+    "prioritaet": "normal"
+  },
+  {
+    "id": "ercot_marktmitteilungen",
+    "name": "ERCOT: Markt- und Betriebsmitteilungen Texas",
+    "url": "https://www.ercot.com/services/comm/mkt_notices/archives",
+    "domain": "www.ercot.com",
+    "bereich": "Energie",
+    "mechanismus": "Häufungen von Netznotfall-Meldungen (Watch, Advisory, EEA) im texanischen Stromnetz könnten Versorger und Erdgas (XLU, UNG) kurzfristig bewegen.",
+    "grund": "Eigene Recherche Lauf 2026-12-10T00:08Z (Gegenstück zu pjm_notfallmeldungen, dort K2 verfehlt). Archivseite HTTP 200, enthält aber nur administrative Marktmitteilungen (Kennungen M-/R-/W-, Regeländerungen, Systemwechsel) ohne Bezug zu Netzlage: kein Mechanismus. Betriebsmeldungen (OCN, Advisory, Watch, EEA) liegen im MIS (/misapp), das robots.txt sperrt. Abgelehnt: kein Mechanismus für die frei abrufbare Liste; K3 für die Betriebsmeldungen. Nichts abgelegt.",
+    "status": "abgelehnt",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-10T00:08Z",
+    "geprueft_utc": "2026-12-10T00:08Z",
+    "prioritaet": "normal"
   }
 ]
