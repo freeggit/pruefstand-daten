@@ -1,5 +1,5 @@
 {
- "kumuliert": 958063,
+ "kumuliert": 961336,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -1370,6 +1370,16 @@
   "neu_ncua_kreditgenossenschaften_liquidationen_zwangsverwaltungen_d5",
   "neu_ncua_kreditgenossenschaften_liquidationen_zwangsverwaltungen_stand",
   "neu_ncua_kreditgenossenschaften_liquidationen_zwangsverwaltungen_z252",
+  "neu_nhc_atlantik_stuerme_aktiv_aktive_systeme_d1",
+  "neu_nhc_atlantik_stuerme_aktiv_aktive_systeme_d20",
+  "neu_nhc_atlantik_stuerme_aktiv_aktive_systeme_d5",
+  "neu_nhc_atlantik_stuerme_aktiv_aktive_systeme_stand",
+  "neu_nhc_atlantik_stuerme_aktiv_aktive_systeme_z252",
+  "neu_nhc_atlantik_stuerme_aktiv_golf_systeme_d1",
+  "neu_nhc_atlantik_stuerme_aktiv_golf_systeme_d20",
+  "neu_nhc_atlantik_stuerme_aktiv_golf_systeme_d5",
+  "neu_nhc_atlantik_stuerme_aktiv_golf_systeme_stand",
+  "neu_nhc_atlantik_stuerme_aktiv_golf_systeme_z252",
   "neu_nhtsa_beschwerden_taeglich_anzahl_gesamt_d1",
   "neu_nhtsa_beschwerden_taeglich_anzahl_gesamt_d20",
   "neu_nhtsa_beschwerden_taeglich_anzahl_gesamt_d5",
@@ -2769,11 +2779,17 @@
    "datei": "suche/S0093.json",
    "kandidaten": 619470,
    "in_db": false
+  },
+  {
+   "nr": 94,
+   "datei": "suche/S0094.json",
+   "kandidaten": 620002,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-12-09T21:36Z",
+ "letzter_suchlauf_utc": "2026-12-10T23:26Z",
  "pruefung_lernrunde_utc": "2026-12-10T10:00:00Z",
- "letzter_code_hash": "b33de23423e857f5",
+ "letzter_code_hash": "a14d2d18fae43b92",
  "methode": "M4",
  "vorreg": [
   {
@@ -3427,11 +3443,19 @@
    "ergebnis_hash": "5ed4533529ec4382",
    "gesamt": "vollständig",
    "importierbar": true
+  },
+  {
+   "datei": "suche/laeufe/L20261210T203814Z.json",
+   "lauf_id": "L20261210T203814Z",
+   "s_dokument": "suche/S0094.json",
+   "ergebnis_hash": "063afe697dcfa1fc",
+   "gesamt": "teilweise",
+   "importierbar": false
   }
  ],
- "letzter_lauf_utc": "2026-12-09T21:36Z",
- "letztes_vollarchiv": "suche/S0093_alle.csv.gz",
- "letzter_ergebnis_hash": "5ed4533529ec4382",
+ "letzter_lauf_utc": "2026-12-10T23:26Z",
+ "letztes_vollarchiv": "suche/S0094_alle.csv.gz",
+ "letzter_ergebnis_hash": "063afe697dcfa1fc",
  "konflikte": [
   {
    "wo": "index",
@@ -5666,15 +5690,15 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 478,
-  "neu_in_diesem_lauf": 3
+  "grundreihen_n": 480,
+  "neu_in_diesem_lauf": 2
  },
- "letztes_vollarchiv_ergebnis_hash": "5ed4533529ec4382",
+ "letztes_vollarchiv_ergebnis_hash": "063afe697dcfa1fc",
  "pruefungen_bestanden": {
-  "pruef_hash": "bd652f055952dbdd",
-  "lauf_id": "L20261209T184718Z",
-  "zeit_utc": "2026-12-09T21:36:30Z",
-  "eingabe_hash": "b73fdcd5e73fbc53",
+  "pruef_hash": "19663543d26d4331",
+  "lauf_id": "L20261210T203814Z",
+  "zeit_utc": "2026-12-10T23:26:59Z",
+  "eingabe_hash": "a05f5f5ecb585209",
   "umgebung": {
    "python": "3.12.15",
    "NPY_DISABLE_CPU_FEATURES": "X86_V4 AVX512_ICL AVX512_SPR",
@@ -5689,5 +5713,5 @@
  },
  "letzter_eingabe_hash": "2fcd7fd31cc83349",
  "letzter_gueltiger_lauf": "L20261209T184718Z",
- "letzter_entscheidung_hash": "2748292b461c2513"
+ "letzter_entscheidung_hash": "cada0a4651899a65"
 }

@@ -2846,6 +2846,33 @@
    "aufgenommen_utc": "2026-11-16T13:27:11Z",
    "lauf_id": "L20261116T132647Z"
   },
+  "n__neu__cboe_korrelation_dispersion__cor1m.csv.gz": {
+   "datei": "n__neu__cboe_korrelation_dispersion__cor1m.csv.gz@ef12aba3abd03bd8",
+   "sha": "ef12aba3abd03bd89bdfeff3f8ddecbeaf13a34f861961405344bf1ceece49a3",
+   "sha_inhalt": "19f6431b14e62a9ea4fa8148f6b3659874de1b73e95ec66e714aac75427da327",
+   "zeilen": 3776,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-10T20:38:36Z",
+   "lauf_id": "L20261210T203814Z"
+  },
+  "n__neu__cboe_korrelation_dispersion__cor3m.csv.gz": {
+   "datei": "n__neu__cboe_korrelation_dispersion__cor3m.csv.gz@03a92c3b580d11c1",
+   "sha": "03a92c3b580d11c1f6b8451b2c9a896e944a698b7ae7a7a93fc7d6eabdc6c50c",
+   "sha_inhalt": "30597ec0e73db5540e3f53cc21da4c4c1c5e8d61aaad7067c0160ba9634ecb1f",
+   "zeilen": 3761,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-10T20:38:36Z",
+   "lauf_id": "L20261210T203814Z"
+  },
+  "n__neu__cboe_korrelation_dispersion__dspx.csv.gz": {
+   "datei": "n__neu__cboe_korrelation_dispersion__dspx.csv.gz@bbfae62a09d16303",
+   "sha": "bbfae62a09d1630385ecdd49f67716dde9b955af85c636d93df417b6f220a01a",
+   "sha_inhalt": "75c7441f207ff7c7abe2eaee2ee319ad3d1456cc4cdcebb5896fe6869fb286cf",
+   "zeilen": 1646,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-10T20:38:36Z",
+   "lauf_id": "L20261210T203814Z"
+  },
   "n__neu__cboe_skew__skew.csv.gz": {
    "datei": "n__neu__cboe_skew__skew.csv.gz@82e3d6b707bc7b4c",
    "sha": "82e3d6b707bc7b4c9ef500f816fd652388ecbb876ea282d28c0e6c374cbb343a",
@@ -4240,6 +4267,15 @@
    "datum": "iso:datum",
    "aufgenommen_utc": "2026-11-16T13:27:17Z",
    "lauf_id": "L20261116T132647Z"
+  },
+  "n__neu__house_ptr_meldungen__ptr_meldungen.csv.gz": {
+   "datei": "n__neu__house_ptr_meldungen__ptr_meldungen.csv.gz@f5ca1a29c54f750b",
+   "sha": "f5ca1a29c54f750bbe5ea2b5139982640dc40782e0f0ff50a44aae6909d10b9b",
+   "sha_inhalt": "a2037742c439d52fb6b8c9a868139c491398a2932c697643166350526f649337",
+   "zeilen": 2556,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-10T20:38:43Z",
+   "lauf_id": "L20261210T203814Z"
   },
   "n__neu__indien_rbi_repo_entscheide__erklaerung.csv.gz": {
    "datei": "n__neu__indien_rbi_repo_entscheide__erklaerung.csv.gz@d9d5a28e3a859b07",
@@ -6062,72 +6098,9 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-12-09T18:47:56Z",
- "dateien_n": 670,
+ "stand_utc": "2026-12-10T20:38:52Z",
+ "dateien_n": 674,
  "vorgemerkt": {
-  "n__neu__cboe_korrelation_dispersion__cor1m.csv.gz": {
-   "erstmals_utc": "2026-12-08T08:28:40Z",
-   "beste_werte": 3776,
-   "frueheste_erste": "2006-01-03",
-   "sichtungen": [
-    {
-     "utc": "2026-12-08T08:28:40Z",
-     "lauf_id": "L20261208T082819Z",
-     "werte": 3776,
-     "erste": "2006-01-03",
-     "sha_inhalt": "19f6431b14e62a9ea4fa8148f6b3659874de1b73e95ec66e714aac75427da327"
-    },
-    {
-     "utc": "2026-12-09T18:47:40Z",
-     "lauf_id": "L20261209T184718Z",
-     "werte": 3776,
-     "erste": "2006-01-03",
-     "sha_inhalt": "19f6431b14e62a9ea4fa8148f6b3659874de1b73e95ec66e714aac75427da327"
-    }
-   ]
-  },
-  "n__neu__cboe_korrelation_dispersion__cor3m.csv.gz": {
-   "erstmals_utc": "2026-12-08T08:28:40Z",
-   "beste_werte": 3761,
-   "frueheste_erste": "2006-01-03",
-   "sichtungen": [
-    {
-     "utc": "2026-12-08T08:28:40Z",
-     "lauf_id": "L20261208T082819Z",
-     "werte": 3761,
-     "erste": "2006-01-03",
-     "sha_inhalt": "30597ec0e73db5540e3f53cc21da4c4c1c5e8d61aaad7067c0160ba9634ecb1f"
-    },
-    {
-     "utc": "2026-12-09T18:47:40Z",
-     "lauf_id": "L20261209T184718Z",
-     "werte": 3761,
-     "erste": "2006-01-03",
-     "sha_inhalt": "30597ec0e73db5540e3f53cc21da4c4c1c5e8d61aaad7067c0160ba9634ecb1f"
-    }
-   ]
-  },
-  "n__neu__cboe_korrelation_dispersion__dspx.csv.gz": {
-   "erstmals_utc": "2026-12-08T08:28:40Z",
-   "beste_werte": 1646,
-   "frueheste_erste": "2014-06-19",
-   "sichtungen": [
-    {
-     "utc": "2026-12-08T08:28:40Z",
-     "lauf_id": "L20261208T082819Z",
-     "werte": 1646,
-     "erste": "2014-06-19",
-     "sha_inhalt": "75c7441f207ff7c7abe2eaee2ee319ad3d1456cc4cdcebb5896fe6869fb286cf"
-    },
-    {
-     "utc": "2026-12-09T18:47:40Z",
-     "lauf_id": "L20261209T184718Z",
-     "werte": 1646,
-     "erste": "2014-06-19",
-     "sha_inhalt": "75c7441f207ff7c7abe2eaee2ee319ad3d1456cc4cdcebb5896fe6869fb286cf"
-    }
-   ]
-  },
   "n__neu__fred_benzin_nyh_taeglich__benzin.csv.gz": {
    "erstmals_utc": "2026-12-09T18:47:44Z",
    "beste_werte": 7713,
@@ -6136,6 +6109,13 @@
     {
      "utc": "2026-12-09T18:47:44Z",
      "lauf_id": "L20261209T184718Z",
+     "werte": 7713,
+     "erste": "1986-06-02",
+     "sha_inhalt": "9def8c6e88dfa525c1c2430b14dfed67a13d9d9f25eaf5ebefdfb6e415e1a2d4"
+    },
+    {
+     "utc": "2026-12-10T20:38:40Z",
+     "lauf_id": "L20261210T203814Z",
      "werte": 7713,
      "erste": "1986-06-02",
      "sha_inhalt": "9def8c6e88dfa525c1c2430b14dfed67a13d9d9f25eaf5ebefdfb6e415e1a2d4"
@@ -6153,6 +6133,13 @@
      "werte": 12520,
      "erste": "1971-01-04",
      "sha_inhalt": "2a242c53adb90776ea3a52451e476540283831b165452402733031db6137297b"
+    },
+    {
+     "utc": "2026-12-10T20:38:41Z",
+     "lauf_id": "L20261210T203814Z",
+     "werte": 12520,
+     "erste": "1971-01-04",
+     "sha_inhalt": "2a242c53adb90776ea3a52451e476540283831b165452402733031db6137297b"
     }
    ]
   },
@@ -6167,34 +6154,41 @@
      "werte": 642,
      "erste": "2000-07-01",
      "sha_inhalt": "94f7b935e0ff01cf7fefa552970c420421b8620f1f8b1169c4a3bfdf48f8b849"
+    },
+    {
+     "utc": "2026-12-10T20:38:42Z",
+     "lauf_id": "L20261210T203814Z",
+     "werte": 642,
+     "erste": "2000-07-01",
+     "sha_inhalt": "94f7b935e0ff01cf7fefa552970c420421b8620f1f8b1169c4a3bfdf48f8b849"
     }
    ]
   },
-  "n__neu__house_ptr_meldungen__ptr_meldungen.csv.gz": {
-   "erstmals_utc": "2026-12-04T05:40:09Z",
-   "beste_werte": 1827,
-   "frueheste_erste": "2014-01-02",
+  "n__neu__nhc_atlantik_stuerme_aktiv__aktive_systeme.csv.gz": {
+   "erstmals_utc": "2026-12-10T20:38:44Z",
+   "beste_werte": 803,
+   "frueheste_erste": "2011-01-01",
    "sichtungen": [
     {
-     "utc": "2026-12-07T16:42:52Z",
-     "lauf_id": "L20261207T164224Z",
-     "werte": 1593,
-     "erste": "2015-01-03",
-     "sha_inhalt": "01f118b41be7c2d069fe0ce58a8c42a76147c3728696d1379b83e5cf71cf16a2"
-    },
+     "utc": "2026-12-10T20:38:44Z",
+     "lauf_id": "L20261210T203814Z",
+     "werte": 803,
+     "erste": "2011-01-01",
+     "sha_inhalt": "2fd1bc68cb02ed8e2fec056681600a4a2e094599437d2043e1cb085dcce5f79f"
+    }
+   ]
+  },
+  "n__neu__nhc_atlantik_stuerme_aktiv__golf_systeme.csv.gz": {
+   "erstmals_utc": "2026-12-10T20:38:44Z",
+   "beste_werte": 195,
+   "frueheste_erste": "2011-01-01",
+   "sichtungen": [
     {
-     "utc": "2026-12-08T16:05:18Z",
-     "lauf_id": "L20261208T160450Z",
-     "werte": 1827,
-     "erste": "2014-01-02",
-     "sha_inhalt": "a2037742c439d52fb6b8c9a868139c491398a2932c697643166350526f649337"
-    },
-    {
-     "utc": "2026-12-09T18:47:47Z",
-     "lauf_id": "L20261209T184718Z",
-     "werte": 1827,
-     "erste": "2014-01-02",
-     "sha_inhalt": "a2037742c439d52fb6b8c9a868139c491398a2932c697643166350526f649337"
+     "utc": "2026-12-10T20:38:44Z",
+     "lauf_id": "L20261210T203814Z",
+     "werte": 195,
+     "erste": "2011-01-01",
+     "sha_inhalt": "03001d17c80eb498da025f9cfcb0f64949ebb524e56d191ae85b8c3687467903"
     }
    ]
   }

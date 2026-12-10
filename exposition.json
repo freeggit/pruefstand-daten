@@ -1489,6 +1489,18 @@
    "erst_zeit": "2026-11-15T14:03Z",
    "beleg": "suche/laeufe/L20261115T122117Z.json"
   },
+  "neu_nhc_atlantik_stuerme_aktiv_aktive_systeme": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261210T203814Z",
+   "erst_zeit": "2026-12-10T23:26Z",
+   "beleg": "suche/laeufe/L20261210T203814Z.json"
+  },
+  "neu_nhc_atlantik_stuerme_aktiv_golf_systeme": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261210T203814Z",
+   "erst_zeit": "2026-12-10T23:26Z",
+   "beleg": "suche/laeufe/L20261210T203814Z.json"
+  },
   "neu_nhtsa_beschwerden_taeglich_anzahl_gesamt": {
    "erst_dokument": null,
    "erst_lauf": "L20261112T132422Z",
@@ -2876,8 +2888,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261209T184718Z",
-  "zeit_utc": "2026-12-09T21:36Z",
-  "grundreihen_n": 478
+  "lauf_id": "L20261210T203814Z",
+  "zeit_utc": "2026-12-10T23:26Z",
+  "grundreihen_n": 480
  }
 }
