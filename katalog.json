@@ -10640,13 +10640,19 @@
   {
     "id": "wikidata_terroranschlaege",
     "name": "Wikidata: Terroranschläge mit Datum und Todesopfern, Tagesanzahl und Opfersumme weltweit und je Land",
-    "url": "https://query.wikidata.org/sparql?query=SELECT ?a ?datum ?tote ?land WHERE { ?a wdt:P31/wdt:P279* wd:Q2223653; wdt:P585 ?datum. OPTIONAL{?a wdt:P1120 ?tote} OPTIONAL{?a wdt:P17 ?land} }&format=json",
+    "url": "https://query.wikidata.org/sparql",
     "domain": "query.wikidata.org",
     "bereich": "Terror und politische Gewalt",
-    "status": "kandidat",
+    "status": "aktiv",
     "prioritaet": "normal",
     "mechanismus": "Grosse Anschläge lösen Flucht in sichere Anlagen aus und treffen Länder-ETF, Versicherer, Reise und Luftfahrt; ein Opfer-Sprung könnte über 1 bis 20 Handelstage TLT, GLD und das betroffene Land (EWU, EWG, EWJ) gegenüber dem Weltindex bewegen.",
-    "grund": "Lernrunde 2026-12-11: neuer Bereich (fehlte im Katalog). Fachliteratur: Chesney/Reshetar/Karaman 2011 (Journal of Banking and Finance), Karolyi/Martell 2010; Effekte meist kurz und bei grossen Ereignissen. Öffentlich ohne Login, Historie ab 1970 mit Tagesdatum. Abgrenzung: wikidata_industrieunfaelle und wikidata_flugunfaelle messen Unfälle, nicht Gewalt. Veröffentlichter Effekt, evtl. abgeschwächt (L3).",
-    "aufgenommen_utc": "2026-12-11T10:00:00Z"
+    "grund": "Lernrunde 2026-12-11: neuer Bereich (fehlte im Katalog). Fachliteratur: Chesney/Reshetar/Karaman 2011 (Journal of Banking and Finance), Karolyi/Martell 2010; Effekte meist kurz und bei grossen Ereignissen. Öffentlich ohne Login, Historie ab 1970 mit Tagesdatum. Abgrenzung: wikidata_industrieunfaelle und wikidata_flugunfaelle messen Unfälle, nicht Gewalt. Veröffentlichter Effekt, evtl. abgeschwächt (L3). | Lauf 2026-12-11T12:05Z: aufgenommen. SPARQL ohne Login/Schlüssel (CC0), ein Abruf ~3 s, 2934 Treffer, 2421 Anschläge mit tagesgenauem Datum. K1 Tageszählung (0 an Tagen ohne Eintrag), K2 ab 1970-01-01 (Langzeit-Familie, vor 1990), 20798 Zeilen je Reihe bis 2026-12-10; K3 offen; K4 Liste wird nachträglich ergänzt (revidiert=true, wie wikidata_flugunfaelle), darum zusätzlich die sofort weltweit gemeldeten Teilmengen ab 10 Tote und Industrieländer; K5 laufend (45 Einträge 2026, letzter 2026-11-11); K6 neu; K7 je ~47 kB. Prüfung: Median-Abstand 1 Tag; gleiche Folgewerte 83% / 94% / 95% (erwartet bei seltenen Ereignissen); Min 0, Max 18 / 13 / 4 (Maxima 2023-10-07 bzw. 2001-09-11, plausibel). Tage mit Ereignis ab 2015: 737 / 257 / 199. Erfassungsdichte steigt ab 2001 stark (Berichtsbias, vor 2001 rund 20-40 je Jahr) – im Langzeitvergleich beachten. Industrieländer = G7, Westeuropa, AU, NZ (Liste im Skript, Israel und Türkei bewusst nicht enthalten). verfuegbar_nach_tagen 2 (alle) bzw. 1 (Teilmengen). Drei Reihen, Zusatz 3 eingehalten. Paar-Vorschlag für Reto: keiner.",
+    "aufgenommen_utc": "2026-12-11T10:00:00Z",
+    "reihen": [
+      "anzahl_alle",
+      "anzahl_ab_10_tote",
+      "anzahl_industrielaender"
+    ],
+    "geprueft_utc": "2026-12-11T12:05Z"
   }
 ]

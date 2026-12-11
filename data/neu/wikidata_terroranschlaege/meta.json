@@ -1,0 +1,32 @@
+{
+  "anzahl_alle": {
+    "einheit": "Anzahl Anschlaege",
+    "quelle_url": "https://query.wikidata.org/sparql",
+    "verdichtung": "Summe je Kalendertag (Anschlagsdatum P585)",
+    "revidiert": true,
+    "status": "aktiv",
+    "beschreibung": "Terroranschlaege weltweit je Tag (Wikidata Q2223653 inkl. Unterklassen, Datum P585 tagesgenau), 0 an Tagen ohne Eintrag",
+    "verfuegbar_nach_tagen": 2,
+    "publikation": "verzoegert: Wikidata wird von Freiwilligen gepflegt; Anschlaege sind am Tattag in den Nachrichten, der Wikidata-Eintrag folgt meist binnen Tagen, kleinere Anschlaege werden teils Jahre spaeter nachgetragen (Bearbeitungshistorie Wikidata); Erfassungsdichte steigt ab etwa 2001 stark."
+  },
+  "anzahl_ab_10_tote": {
+    "einheit": "Anzahl Anschlaege",
+    "quelle_url": "https://query.wikidata.org/sparql",
+    "verdichtung": "Summe je Kalendertag (Anschlagsdatum P585)",
+    "revidiert": true,
+    "status": "aktiv",
+    "beschreibung": "Terroranschlaege mit mindestens 10 Todesopfern (P1120) je Tag weltweit, 0 an Tagen ohne Eintrag",
+    "verfuegbar_nach_tagen": 1,
+    "publikation": "taeglich: Anschlaege mit 10+ Toten bzw. in Industrielaendern sind am Tattag weltweit Nachricht (Chesney/Reshetar/Karaman 2011 nutzen den Anschlagstag als Ereignistag); Wikidata-Eintrag meist binnen 1-2 Tagen."
+  },
+  "anzahl_industrielaender": {
+    "einheit": "Anzahl Anschlaege",
+    "quelle_url": "https://query.wikidata.org/sparql",
+    "verdichtung": "Summe je Kalendertag (Anschlagsdatum P585)",
+    "revidiert": true,
+    "status": "aktiv",
+    "beschreibung": "Terroranschlaege in G7, Westeuropa, Australien, Neuseeland (Land P17: Australien, BRD bis 1990, Belgien, Daenemark, Deutschland, Finnland, Frankreich, Irland, Italien, Japan, Kanada, Luxemburg, Neuseeland, Niederlande, Norwegen, Oesterreich, Portugal, Schweden, Schweiz, Spanien, USA, Vereinigtes Koenigreich) je Tag, 0 an Tagen ohne Eintrag",
+    "verfuegbar_nach_tagen": 1,
+    "publikation": "taeglich: Anschlaege mit 10+ Toten bzw. in Industrielaendern sind am Tattag weltweit Nachricht (Chesney/Reshetar/Karaman 2011 nutzen den Anschlagstag als Ereignistag); Wikidata-Eintrag meist binnen 1-2 Tagen."
+  }
+}
