@@ -10636,5 +10636,17 @@
     "reihen": [],
     "aufgenommen_utc": "2026-12-11T00:07Z",
     "geprueft_utc": "2026-12-11T00:07Z"
+  },
+  {
+    "id": "wikidata_terroranschlaege",
+    "name": "Wikidata: Terroranschläge mit Datum und Todesopfern, Tagesanzahl und Opfersumme weltweit und je Land",
+    "url": "https://query.wikidata.org/sparql?query=SELECT ?a ?datum ?tote ?land WHERE { ?a wdt:P31/wdt:P279* wd:Q2223653; wdt:P585 ?datum. OPTIONAL{?a wdt:P1120 ?tote} OPTIONAL{?a wdt:P17 ?land} }&format=json",
+    "domain": "query.wikidata.org",
+    "bereich": "Terror und politische Gewalt",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Grosse Anschläge lösen Flucht in sichere Anlagen aus und treffen Länder-ETF, Versicherer, Reise und Luftfahrt; ein Opfer-Sprung könnte über 1 bis 20 Handelstage TLT, GLD und das betroffene Land (EWU, EWG, EWJ) gegenüber dem Weltindex bewegen.",
+    "grund": "Lernrunde 2026-12-11: neuer Bereich (fehlte im Katalog). Fachliteratur: Chesney/Reshetar/Karaman 2011 (Journal of Banking and Finance), Karolyi/Martell 2010; Effekte meist kurz und bei grossen Ereignissen. Öffentlich ohne Login, Historie ab 1970 mit Tagesdatum. Abgrenzung: wikidata_industrieunfaelle und wikidata_flugunfaelle messen Unfälle, nicht Gewalt. Veröffentlichter Effekt, evtl. abgeschwächt (L3).",
+    "aufgenommen_utc": "2026-12-11T10:00:00Z"
   }
 ]
