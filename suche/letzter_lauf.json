@@ -30,7 +30,7 @@
  "bausteine": 0,
  "stufen": {
   "suche": "vollständig",
-  "analyse": "ausstehend",
+  "analyse": "vollständig",
   "familie_v": "vollständig",
   "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
   "tests": "vollständig",
@@ -50,5 +50,5 @@
   "neu_nhc_atlantik_stuerme_aktiv_golf_systeme_stand",
   "neu_nhc_atlantik_stuerme_aktiv_golf_systeme_z252"
  ],
- "gesamt": "teilweise"
+ "gesamt": "vollständig"
 }
