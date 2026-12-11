@@ -39,7 +39,8 @@
       "2025-09-18": "2025-09-17",
       "2025-10-30": "2025-10-29",
       "2025-12-11": "2025-12-10",
-      "2026-09-17": "2026-09-16"
+      "2026-09-17": "2026-09-16",
+      "2026-12-10": "2026-12-09"
     },
     "beschreibung": "1 am Tag, an dem sich das von der Fed gesetzte Leitzins-Zielband gegenueber dem Vortag aendert (abgeleitet aus den taeglichen FRED-Reihen DFEDTAR bis 2008-12-15, danach DFEDTARU), sonst 0. Erfasst nur tatsaechliche Zielsatzaenderungen, nicht jede FOMC-Sitzung mit Halte-Entscheid. Beginnt erst am 1994-02-04 (Zusatz 5): davor wurden Zielsatzaenderungen nicht am Entscheidtag bekanntgegeben.",
     "einheit": "Indikator (0/1)",
