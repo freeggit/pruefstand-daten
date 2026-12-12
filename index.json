@@ -284,6 +284,10 @@
   {
    "datum": "2026-12-11",
    "datei": "lernberichte/2026-12-11.md"
+  },
+  {
+   "datum": "2026-12-12",
+   "datei": "lernberichte/2026-12-12.md"
   }
  ],
  "reihen_letzter_suchlauf": [
@@ -2813,7 +2817,7 @@
   }
  ],
  "letzter_suchlauf_utc": "2026-12-12T00:21Z",
- "pruefung_lernrunde_utc": "2026-12-11T09:39:02Z",
+ "pruefung_lernrunde_utc": "2026-12-12T09:34:10Z",
  "letzter_code_hash": "a14d2d18fae43b92",
  "methode": "M4",
  "vorreg": [
