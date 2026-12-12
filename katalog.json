@@ -10682,5 +10682,19 @@
     "reihen": [],
     "aufgenommen_utc": "2026-12-12T10:00Z",
     "geprueft_utc": "2026-12-12T12:15Z"
+  },
+  {
+    "id": "tsxv_issuer_bulletins_dichte",
+    "name": "TSX Venture Exchange: Issuer Bulletins je Tag (Kapitalmassnahmen, Handelsstopps, Neukotierungen kanadischer Nebenwerte)",
+    "url": "https://www.tsx.com/en/listings/tsx-and-tsxv-issuer-resources/tsx-venture-exchange-issuer-resources/tsx-venture-exchange-market-information",
+    "domain": "www.tsx.com",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "prioritaet": "normal",
+    "mechanismus": "Die Tageszahl der TSXV-Bulletins (Privatplatzierungen, Neukotierungen, Handelsstopps vor allem von Rohstoff-Explorern) misst die Kapitalbeschaffungsaktivität im Bergbau- und Energiesektor und könnte über 1 bis 20 Handelstage etwas über XLB, XLE und EWC gegenüber dem Weltindex sagen.",
+    "grund": "Eigene Recherche Lauf 2026-12-12T16:10Z (Zusatz 6 Punkt 5; offene Firmenereignis-Kandidaten warten auf Entscheid Reto, EDGAR/Action oder sind gesperrt). K3 nicht erfüllt: Die Tagesdatei «Daily Issuer Bulletins» (mit Historie) gibt es nur im Abonnement über TMX Datalinx (Seite verweist auf MarketData@tmx.com; die früheren freien FTP-Pfade ftp.cdnx.com/Notices sind nicht mehr verfügbar). Die freie Suchseite (www.tmx.com/TSXVenture/...LcdbSearch) ist je Emittent aufgebaut; robots.txt von www.tmx.com sperrt Abfragen mit &year= und &month= und verlangt Crawl-delay 15 s, damit ist eine Tageszählung über die Historie weder erlaubt noch unter K7 machbar. Tagesweise Nachdrucke auf newswire.ca sind ein Spiegel Dritter (verboten). Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-12T16:10Z",
+    "geprueft_utc": "2026-12-12T16:10Z"
   }
 ]
