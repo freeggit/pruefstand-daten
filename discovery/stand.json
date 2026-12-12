@@ -4565,6 +4565,24 @@
    "aufgenommen_utc": "2026-11-17T13:57:16Z",
    "lauf_id": "L20261117T135650Z"
   },
+  "n__neu__nhc_atlantik_stuerme_aktiv__aktive_systeme.csv.gz": {
+   "datei": "n__neu__nhc_atlantik_stuerme_aktiv__aktive_systeme.csv.gz@1f6c9b9b160ff275",
+   "sha": "1f6c9b9b160ff27508f35ad2a745020b42f75a590f6fced1dca0bee93ba8b6d4",
+   "sha_inhalt": "2fd1bc68cb02ed8e2fec056681600a4a2e094599437d2043e1cb085dcce5f79f",
+   "zeilen": 3653,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-12T20:16:19Z",
+   "lauf_id": "L20261212T201543Z"
+  },
+  "n__neu__nhc_atlantik_stuerme_aktiv__golf_systeme.csv.gz": {
+   "datei": "n__neu__nhc_atlantik_stuerme_aktiv__golf_systeme.csv.gz@47392a371d9e2fcf",
+   "sha": "47392a371d9e2fcff2ee12bdc59569d58d618b6bb0249d22b44bfd076eabe69d",
+   "sha_inhalt": "03001d17c80eb498da025f9cfcb0f64949ebb524e56d191ae85b8c3687467903",
+   "zeilen": 3653,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-12T20:16:19Z",
+   "lauf_id": "L20261212T201543Z"
+  },
   "n__neu__nhtsa_beschwerden_taeglich__anzahl_gesamt.csv.gz": {
    "datei": "n__neu__nhtsa_beschwerden_taeglich__anzahl_gesamt.csv.gz@8cfe0bafcf733916",
    "sha": "8cfe0bafcf733916af7a0747ca2e86e70e33c5243f7b5b72836ef36225de2d72",
@@ -6125,51 +6143,9 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-12-11T21:34:32Z",
- "dateien_n": 677,
+ "stand_utc": "2026-12-12T20:16:30Z",
+ "dateien_n": 679,
  "vorgemerkt": {
-  "n__neu__nhc_atlantik_stuerme_aktiv__aktive_systeme.csv.gz": {
-   "erstmals_utc": "2026-12-10T20:38:44Z",
-   "beste_werte": 803,
-   "frueheste_erste": "2011-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-10T20:38:44Z",
-     "lauf_id": "L20261210T203814Z",
-     "werte": 803,
-     "erste": "2011-01-01",
-     "sha_inhalt": "2fd1bc68cb02ed8e2fec056681600a4a2e094599437d2043e1cb085dcce5f79f"
-    },
-    {
-     "utc": "2026-12-11T21:34:22Z",
-     "lauf_id": "L20261211T213353Z",
-     "werte": 803,
-     "erste": "2011-01-01",
-     "sha_inhalt": "2fd1bc68cb02ed8e2fec056681600a4a2e094599437d2043e1cb085dcce5f79f"
-    }
-   ]
-  },
-  "n__neu__nhc_atlantik_stuerme_aktiv__golf_systeme.csv.gz": {
-   "erstmals_utc": "2026-12-10T20:38:44Z",
-   "beste_werte": 195,
-   "frueheste_erste": "2011-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-10T20:38:44Z",
-     "lauf_id": "L20261210T203814Z",
-     "werte": 195,
-     "erste": "2011-01-01",
-     "sha_inhalt": "03001d17c80eb498da025f9cfcb0f64949ebb524e56d191ae85b8c3687467903"
-    },
-    {
-     "utc": "2026-12-11T21:34:22Z",
-     "lauf_id": "L20261211T213353Z",
-     "werte": 195,
-     "erste": "2011-01-01",
-     "sha_inhalt": "03001d17c80eb498da025f9cfcb0f64949ebb524e56d191ae85b8c3687467903"
-    }
-   ]
-  },
   "n__neu__wikidata_terroranschlaege__anzahl_ab_10_tote.csv.gz": {
    "erstmals_utc": "2026-12-11T21:34:27Z",
    "beste_werte": 620,
@@ -6178,6 +6154,13 @@
     {
      "utc": "2026-12-11T21:34:27Z",
      "lauf_id": "L20261211T213353Z",
+     "werte": 620,
+     "erste": "1970-01-01",
+     "sha_inhalt": "90ddd077c3a359df9b0719d3aeb3a278716bdc9d4b2dd4c4babe726bc8a46394"
+    },
+    {
+     "utc": "2026-12-12T20:16:25Z",
+     "lauf_id": "L20261212T201543Z",
      "werte": 620,
      "erste": "1970-01-01",
      "sha_inhalt": "90ddd077c3a359df9b0719d3aeb3a278716bdc9d4b2dd4c4babe726bc8a46394"
@@ -6195,6 +6178,13 @@
      "werte": 1721,
      "erste": "1970-01-01",
      "sha_inhalt": "a7eb71d2cb980a851a8d1cabc1c909a91c8b8cd9678a01c283bf8252abcd5b23"
+    },
+    {
+     "utc": "2026-12-12T20:16:25Z",
+     "lauf_id": "L20261212T201543Z",
+     "werte": 1721,
+     "erste": "1970-01-01",
+     "sha_inhalt": "a7eb71d2cb980a851a8d1cabc1c909a91c8b8cd9678a01c283bf8252abcd5b23"
     }
    ]
   },
@@ -6206,6 +6196,13 @@
     {
      "utc": "2026-12-11T21:34:27Z",
      "lauf_id": "L20261211T213353Z",
+     "werte": 524,
+     "erste": "1970-01-01",
+     "sha_inhalt": "c9d7a0d9f693a5a73503d0faa4337bfed34965b4a008ec5973e736a56da2a6ae"
+    },
+    {
+     "utc": "2026-12-12T20:16:25Z",
+     "lauf_id": "L20261212T201543Z",
      "werte": 524,
      "erste": "1970-01-01",
      "sha_inhalt": "c9d7a0d9f693a5a73503d0faa4337bfed34965b4a008ec5973e736a56da2a6ae"

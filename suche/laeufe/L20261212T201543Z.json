@@ -1,0 +1,175 @@
+{
+ "lauf_id": "L20261212T201543Z",
+ "verfassung": "V3.18",
+ "beginn_utc": "2026-12-12T20:15:43Z",
+ "ende_suche_utc": "2026-12-12T20:16:36Z",
+ "anlass": "schedule",
+ "github_run_id": "49021053889",
+ "datenstand": {
+  "commit_main": "c841962b67a31209f2e26e7a0c8bce83d9195581",
+  "commit_energie": "d7a4bf8e5f4e89de65584164caeddc0897a8044d",
+  "commit_neu": "ad0b995aa0492e8ec296da9aba956e124aec5c66",
+  "sha_manifest_main": "b4feb9b18dea8c75",
+  "sha_manifest_hr": "649b6617daa97433",
+  "sha_manifest_sec": "9cc07ae17955cc72",
+  "sha_manifest_neu": "e299564adcbcd9df",
+  "sha_manifest_energie": "d76af00578afdf02"
+ },
+ "stufen": {
+  "suche": "keine Neuberechnung",
+  "analyse": "übersprungen",
+  "familie_v": "übersprungen",
+  "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
+  "tests": "übersprungen",
+  "siegeltest": "übersprungen"
+ },
+ "e9": {
+  "modus": "bei Änderung (V3.17, E9; V3.18 mit eingefrorenem Stand, Entwurf)",
+  "eingabe_hash": "460dd6173d594bb5",
+  "referenz_eingabe_hash": "460dd6173d594bb5",
+  "referenz_lauf": "L20261211T213353Z",
+  "anlaesse": [],
+  "eingabe": {
+   "daten": "b403dbe748467cb8",
+   "register": "589b949fb50a8196",
+   "code": "a14d2d18fae43b92",
+   "vorregistrierung": "ccdd56c94beefacc",
+   "placebo": "200",
+   "teile": {
+    "kurse": "96faad0ff5c5e526",
+    "ind": "fdf6983ceec13376",
+    "EREIGNIS": "11b24f91350839fb",
+    "KAL": "cb2a5be8409f7805",
+    "VERDACHT_POS": "feda7b588336f928",
+    "ZIELE": "4e0f8540f1ee39f0",
+    "QUELLE": "25e8065ebdf956b2",
+    "HERKUNFT": "d47dca213dcdfb17",
+    "LUECKEN": "f2b0a10b12cb6159",
+    "EXPLORATIV": "8b762663151ba494",
+    "EXPLORATIV_NAMEN": "aeea97c7ec7a6077",
+    "KORREKTUREN": "2756cd8bfc0d24e3",
+    "VERFUEGBAR": "44136fa355b3678a",
+    "VERFUEGBAR_KAL": "1632dc0a15929035",
+    "AUSSCHLUSS": "13ac3f72165e2ba7",
+    "ERST_AB": "ea61df82fbb45840",
+    "KUM_VORHER": "f935614e5bafcb9d",
+    "N_PLACEBO": "27badc983df1780b",
+    "KALIBRIERUNG": "3cbc87c7681f34db",
+    "LANGZEIT": "3cbc87c7681f34db",
+    "DATENMANGEL": "7f4002ffd710abd6",
+    "AUSGESCHLOSSEN": "a269a7f4b6d9ef94",
+    "FAM": "d68171b88acbaaf9",
+    "umgebung": "a21668d34071bb23"
+   }
+  },
+  "stand": {
+   "aktiv": true,
+   "ordner": "discovery/ (claude/lernen)",
+   "dateien_n": 679,
+   "fassung": "561a6c7964c9ed5e",
+   "fassung_regel": "Prüfsumme von stand.json nach der Vorprüfung; die Rechnung liest nur die daraus bereitgestellten Dateien (Gutachten 23, M1)",
+   "bereitgestellt": {
+    "dateien_n": 687,
+    "pruefsumme": "2b136858b46b42f0"
+   },
+   "neu_eingefroren_n": 2,
+   "neu_eingefroren": [
+    "n__neu__nhc_atlantik_stuerme_aktiv__aktive_systeme.csv.gz",
+    "n__neu__nhc_atlantik_stuerme_aktiv__golf_systeme.csv.gz"
+   ],
+   "nachgefuehrt": [],
+   "nachfuehrung_angewandt": [],
+   "nachfuehrung_fehler": [],
+   "nicht_eingefroren": [],
+   "revisionen_n": 48,
+   "revisionen_je_gruppe": {
+    "fred": 2,
+    "french": 2,
+    "kurse": 32,
+    "n__neu": 12
+   },
+   "revisionen_summe": {
+    "geaendert": 42296,
+    "hinzugekommen": 0,
+    "entfallen": 31,
+    "werte_fehlen_im_spiegel": 0,
+    "werte_neu_im_spiegel": 0,
+    "relativ_nicht_definiert": 414
+   },
+   "aufnahme": {
+    "bestaetigungen": 2,
+    "abstand_stunden": 20,
+    "grenze_werte": 0.99,
+    "max_tage_spaeter": 5
+   },
+   "vorgemerkt_n": 3,
+   "vorgemerkt_neu": [],
+   "bestaetigung": [
+    {
+     "datei": "n__neu__nhc_atlantik_stuerme_aktiv__aktive_systeme.csv.gz",
+     "sichtung": 3,
+     "von": 3,
+     "werte": 803,
+     "beste_werte": 803,
+     "eingefroren": true
+    },
+    {
+     "datei": "n__neu__nhc_atlantik_stuerme_aktiv__golf_systeme.csv.gz",
+     "sichtung": 3,
+     "von": 3,
+     "werte": 195,
+     "beste_werte": 195,
+     "eingefroren": true
+    },
+    {
+     "datei": "n__neu__wikidata_terroranschlaege__anzahl_ab_10_tote.csv.gz",
+     "sichtung": 2,
+     "von": 3,
+     "werte": 620,
+     "beste_werte": 620,
+     "eingefroren": false
+    },
+    {
+     "datei": "n__neu__wikidata_terroranschlaege__anzahl_alle.csv.gz",
+     "sichtung": 2,
+     "von": 3,
+     "werte": 1721,
+     "beste_werte": 1721,
+     "eingefroren": false
+    },
+    {
+     "datei": "n__neu__wikidata_terroranschlaege__anzahl_industrielaender.csv.gz",
+     "sichtung": 2,
+     "von": 3,
+     "werte": 524,
+     "beste_werte": 524,
+     "eingefroren": false
+    }
+   ],
+   "zurueckgehalten": [],
+   "vorgemerkt_ueber_7_tage": [],
+   "warnungen_stand_unvollstaendig": [],
+   "warnungen_spiegel_unvollstaendig": [],
+   "revisionen_bericht": "discovery/revisionen.json (nur Bericht, löst nichts aus)",
+   "einfrierpruefung": {
+    "bestanden": true,
+    "verstoesse": [],
+    "befunde_nicht_gelesen": [],
+    "geprueft": "alle gelesenen eingefrorenen Fassungen streng",
+    "nicht_eingefroren": "nicht im Stand; Stichtagskürzung der Suchmaschine wie bisher",
+    "ohne_eintrag_n": 0
+   }
+  }
+ },
+ "ausgaben": {
+  "s_dokument": "suche/S0095.json",
+  "vollarchiv": "suche/S0095_alle.csv.gz",
+  "art": "keine Neuberechnung: Eingaben unverändert gegenüber dem letzten gültigen Lauf; kein neues Ergebnis, kein neuer Befund"
+ },
+ "ende_utc": "2026-12-12T20:16:36Z",
+ "gesamt": "keine Neuberechnung",
+ "e38": {
+  "importierbar": false,
+  "grund": "keine Neuberechnung: kein neues Ergebnis (V3.17 §4)"
+ }
+}
