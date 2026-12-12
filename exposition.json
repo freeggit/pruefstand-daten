@@ -1993,6 +1993,24 @@
    "erst_zeit": "2026-12-02T01:45Z",
    "beleg": "suche/laeufe/L20261201T231854Z.json"
   },
+  "neu_wikidata_terroranschlaege_anzahl_ab_10_tote": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261211T213353Z",
+   "erst_zeit": "2026-12-12T00:21Z",
+   "beleg": "suche/laeufe/L20261211T213353Z.json"
+  },
+  "neu_wikidata_terroranschlaege_anzahl_alle": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261211T213353Z",
+   "erst_zeit": "2026-12-12T00:21Z",
+   "beleg": "suche/laeufe/L20261211T213353Z.json"
+  },
+  "neu_wikidata_terroranschlaege_anzahl_industrielaender": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261211T213353Z",
+   "erst_zeit": "2026-12-12T00:21Z",
+   "beleg": "suche/laeufe/L20261211T213353Z.json"
+  },
   "neu_wikipedia_weitere_duerre": {
    "erst_dokument": "S0009",
    "erst_lauf": null,
@@ -2888,8 +2906,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261210T203814Z",
-  "zeit_utc": "2026-12-10T23:26Z",
-  "grundreihen_n": 480
+  "lauf_id": "L20261211T213353Z",
+  "zeit_utc": "2026-12-12T00:21Z",
+  "grundreihen_n": 483
  }
 }

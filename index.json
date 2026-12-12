@@ -1,5 +1,5 @@
 {
- "kumuliert": 961336,
+ "kumuliert": 968249,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -1690,6 +1690,21 @@
   "neu_wikidata_flugunfaelle_anzahl_alle_d5",
   "neu_wikidata_flugunfaelle_anzahl_alle_stand",
   "neu_wikidata_flugunfaelle_anzahl_alle_z252",
+  "neu_wikidata_terroranschlaege_anzahl_ab_10_tote_d1",
+  "neu_wikidata_terroranschlaege_anzahl_ab_10_tote_d20",
+  "neu_wikidata_terroranschlaege_anzahl_ab_10_tote_d5",
+  "neu_wikidata_terroranschlaege_anzahl_ab_10_tote_stand",
+  "neu_wikidata_terroranschlaege_anzahl_ab_10_tote_z252",
+  "neu_wikidata_terroranschlaege_anzahl_alle_d1",
+  "neu_wikidata_terroranschlaege_anzahl_alle_d20",
+  "neu_wikidata_terroranschlaege_anzahl_alle_d5",
+  "neu_wikidata_terroranschlaege_anzahl_alle_stand",
+  "neu_wikidata_terroranschlaege_anzahl_alle_z252",
+  "neu_wikidata_terroranschlaege_anzahl_industrielaender_d1",
+  "neu_wikidata_terroranschlaege_anzahl_industrielaender_d20",
+  "neu_wikidata_terroranschlaege_anzahl_industrielaender_d5",
+  "neu_wikidata_terroranschlaege_anzahl_industrielaender_stand",
+  "neu_wikidata_terroranschlaege_anzahl_industrielaender_z252",
   "neu_wikipedia_weitere_duerre_d1",
   "neu_wikipedia_weitere_duerre_d20",
   "neu_wikipedia_weitere_duerre_d5",
@@ -2789,9 +2804,15 @@
    "datei": "suche/S0094.json",
    "kandidaten": 620002,
    "in_db": false
+  },
+  {
+   "nr": 95,
+   "datei": "suche/S0095.json",
+   "kandidaten": 626915,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-12-10T23:26Z",
+ "letzter_suchlauf_utc": "2026-12-12T00:21Z",
  "pruefung_lernrunde_utc": "2026-12-11T09:39:02Z",
  "letzter_code_hash": "a14d2d18fae43b92",
  "methode": "M4",
@@ -3455,11 +3476,19 @@
    "ergebnis_hash": "063afe697dcfa1fc",
    "gesamt": "vollständig",
    "importierbar": true
+  },
+  {
+   "datei": "suche/laeufe/L20261211T213353Z.json",
+   "lauf_id": "L20261211T213353Z",
+   "s_dokument": "suche/S0095.json",
+   "ergebnis_hash": "a44c04f915e4823e",
+   "gesamt": "teilweise",
+   "importierbar": false
   }
  ],
- "letzter_lauf_utc": "2026-12-10T23:26Z",
- "letztes_vollarchiv": "suche/S0094_alle.csv.gz",
- "letzter_ergebnis_hash": "063afe697dcfa1fc",
+ "letzter_lauf_utc": "2026-12-12T00:21Z",
+ "letztes_vollarchiv": "suche/S0095_alle.csv.gz",
+ "letzter_ergebnis_hash": "a44c04f915e4823e",
  "konflikte": [
   {
    "wo": "index",
@@ -5694,10 +5723,10 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 480,
-  "neu_in_diesem_lauf": 2
+  "grundreihen_n": 483,
+  "neu_in_diesem_lauf": 3
  },
- "letztes_vollarchiv_ergebnis_hash": "063afe697dcfa1fc",
+ "letztes_vollarchiv_ergebnis_hash": "a44c04f915e4823e",
  "pruefungen_bestanden": {
   "pruef_hash": "19663543d26d4331",
   "lauf_id": "L20261210T203814Z",
@@ -5717,5 +5746,5 @@
  },
  "letzter_eingabe_hash": "9c7ba1aa8596f57e",
  "letzter_gueltiger_lauf": "L20261210T203814Z",
- "letzter_entscheidung_hash": "cada0a4651899a65"
+ "letzter_entscheidung_hash": "d78f8bf235bee0f6"
 }

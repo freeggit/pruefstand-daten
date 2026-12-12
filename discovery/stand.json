@@ -3863,6 +3863,15 @@
    "aufgenommen_utc": "2026-11-11T12:16:54Z",
    "lauf_id": "L20261111T121632Z"
   },
+  "n__neu__fred_benzin_nyh_taeglich__benzin.csv.gz": {
+   "datei": "n__neu__fred_benzin_nyh_taeglich__benzin.csv.gz@adce5ef64cdc1c83",
+   "sha": "adce5ef64cdc1c83f959149c63927a0a31e0b52666368922cae510f465489efd",
+   "sha_inhalt": "9def8c6e88dfa525c1c2430b14dfed67a13d9d9f25eaf5ebefdfb6e415e1a2d4",
+   "zeilen": 7713,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-11T21:34:19Z",
+   "lauf_id": "L20261211T213353Z"
+  },
   "n__neu__fred_brent__brent.csv.gz": {
    "datei": "n__neu__fred_brent__brent.csv.gz@da42070669a994b3",
    "sha": "da42070669a994b3c750035de63dc1dfeb27b01c3cf69dce260b27a54b9e721a",
@@ -3997,6 +4006,15 @@
    "datum": "iso:datum",
    "aufgenommen_utc": "2026-10-28T10:53:37Z",
    "lauf_id": "L20261028T105311Z"
+  },
+  "n__neu__fred_fx_malaysia__usdmyr.csv.gz": {
+   "datei": "n__neu__fred_fx_malaysia__usdmyr.csv.gz@d6c1bf36a0202a31",
+   "sha": "d6c1bf36a0202a318f05d29fa459953db619eab6155594188b2a7e8454603cd2",
+   "sha_inhalt": "2a242c53adb90776ea3a52451e476540283831b165452402733031db6137297b",
+   "zeilen": 12520,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-11T21:34:20Z",
+   "lauf_id": "L20261211T213353Z"
   },
   "n__neu__fred_fx_schwellenlaender__usdinr.csv.gz": {
    "datei": "n__neu__fred_fx_schwellenlaender__usdinr.csv.gz@c9252079608c53f4",
@@ -4168,6 +4186,15 @@
    "datum": "iso:datum",
    "aufgenommen_utc": "2026-10-28T10:53:37Z",
    "lauf_id": "L20261028T105311Z"
+  },
+  "n__neu__fsa_japan_verwaltungsmassnahmen__anzahl_massnahmen.csv.gz": {
+   "datei": "n__neu__fsa_japan_verwaltungsmassnahmen__anzahl_massnahmen.csv.gz@f1fc76783a8815e9",
+   "sha": "f1fc76783a8815e9b61b88e03e931e5ab502ea2948c4e31aaac6d3d7239cef7e",
+   "sha_inhalt": "94f7b935e0ff01cf7fefa552970c420421b8620f1f8b1169c4a3bfdf48f8b849",
+   "zeilen": 7489,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-11T21:34:21Z",
+   "lauf_id": "L20261211T213353Z"
   },
   "n__neu__fussball_niederlagen_nationalteams__niederlage_che.csv.gz": {
    "datei": "n__neu__fussball_niederlagen_nationalteams__niederlage_che.csv.gz@43332deeeb119217",
@@ -6098,72 +6125,9 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-12-10T20:38:52Z",
- "dateien_n": 674,
+ "stand_utc": "2026-12-11T21:34:32Z",
+ "dateien_n": 677,
  "vorgemerkt": {
-  "n__neu__fred_benzin_nyh_taeglich__benzin.csv.gz": {
-   "erstmals_utc": "2026-12-09T18:47:44Z",
-   "beste_werte": 7713,
-   "frueheste_erste": "1986-06-02",
-   "sichtungen": [
-    {
-     "utc": "2026-12-09T18:47:44Z",
-     "lauf_id": "L20261209T184718Z",
-     "werte": 7713,
-     "erste": "1986-06-02",
-     "sha_inhalt": "9def8c6e88dfa525c1c2430b14dfed67a13d9d9f25eaf5ebefdfb6e415e1a2d4"
-    },
-    {
-     "utc": "2026-12-10T20:38:40Z",
-     "lauf_id": "L20261210T203814Z",
-     "werte": 7713,
-     "erste": "1986-06-02",
-     "sha_inhalt": "9def8c6e88dfa525c1c2430b14dfed67a13d9d9f25eaf5ebefdfb6e415e1a2d4"
-    }
-   ]
-  },
-  "n__neu__fred_fx_malaysia__usdmyr.csv.gz": {
-   "erstmals_utc": "2026-12-09T18:47:45Z",
-   "beste_werte": 12520,
-   "frueheste_erste": "1971-01-04",
-   "sichtungen": [
-    {
-     "utc": "2026-12-09T18:47:45Z",
-     "lauf_id": "L20261209T184718Z",
-     "werte": 12520,
-     "erste": "1971-01-04",
-     "sha_inhalt": "2a242c53adb90776ea3a52451e476540283831b165452402733031db6137297b"
-    },
-    {
-     "utc": "2026-12-10T20:38:41Z",
-     "lauf_id": "L20261210T203814Z",
-     "werte": 12520,
-     "erste": "1971-01-04",
-     "sha_inhalt": "2a242c53adb90776ea3a52451e476540283831b165452402733031db6137297b"
-    }
-   ]
-  },
-  "n__neu__fsa_japan_verwaltungsmassnahmen__anzahl_massnahmen.csv.gz": {
-   "erstmals_utc": "2026-12-09T18:47:46Z",
-   "beste_werte": 642,
-   "frueheste_erste": "2000-07-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-09T18:47:46Z",
-     "lauf_id": "L20261209T184718Z",
-     "werte": 642,
-     "erste": "2000-07-01",
-     "sha_inhalt": "94f7b935e0ff01cf7fefa552970c420421b8620f1f8b1169c4a3bfdf48f8b849"
-    },
-    {
-     "utc": "2026-12-10T20:38:42Z",
-     "lauf_id": "L20261210T203814Z",
-     "werte": 642,
-     "erste": "2000-07-01",
-     "sha_inhalt": "94f7b935e0ff01cf7fefa552970c420421b8620f1f8b1169c4a3bfdf48f8b849"
-    }
-   ]
-  },
   "n__neu__nhc_atlantik_stuerme_aktiv__aktive_systeme.csv.gz": {
    "erstmals_utc": "2026-12-10T20:38:44Z",
    "beste_werte": 803,
@@ -6172,6 +6136,13 @@
     {
      "utc": "2026-12-10T20:38:44Z",
      "lauf_id": "L20261210T203814Z",
+     "werte": 803,
+     "erste": "2011-01-01",
+     "sha_inhalt": "2fd1bc68cb02ed8e2fec056681600a4a2e094599437d2043e1cb085dcce5f79f"
+    },
+    {
+     "utc": "2026-12-11T21:34:22Z",
+     "lauf_id": "L20261211T213353Z",
      "werte": 803,
      "erste": "2011-01-01",
      "sha_inhalt": "2fd1bc68cb02ed8e2fec056681600a4a2e094599437d2043e1cb085dcce5f79f"
@@ -6189,6 +6160,55 @@
      "werte": 195,
      "erste": "2011-01-01",
      "sha_inhalt": "03001d17c80eb498da025f9cfcb0f64949ebb524e56d191ae85b8c3687467903"
+    },
+    {
+     "utc": "2026-12-11T21:34:22Z",
+     "lauf_id": "L20261211T213353Z",
+     "werte": 195,
+     "erste": "2011-01-01",
+     "sha_inhalt": "03001d17c80eb498da025f9cfcb0f64949ebb524e56d191ae85b8c3687467903"
+    }
+   ]
+  },
+  "n__neu__wikidata_terroranschlaege__anzahl_ab_10_tote.csv.gz": {
+   "erstmals_utc": "2026-12-11T21:34:27Z",
+   "beste_werte": 620,
+   "frueheste_erste": "1970-01-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-11T21:34:27Z",
+     "lauf_id": "L20261211T213353Z",
+     "werte": 620,
+     "erste": "1970-01-01",
+     "sha_inhalt": "90ddd077c3a359df9b0719d3aeb3a278716bdc9d4b2dd4c4babe726bc8a46394"
+    }
+   ]
+  },
+  "n__neu__wikidata_terroranschlaege__anzahl_alle.csv.gz": {
+   "erstmals_utc": "2026-12-11T21:34:27Z",
+   "beste_werte": 1721,
+   "frueheste_erste": "1970-01-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-11T21:34:27Z",
+     "lauf_id": "L20261211T213353Z",
+     "werte": 1721,
+     "erste": "1970-01-01",
+     "sha_inhalt": "a7eb71d2cb980a851a8d1cabc1c909a91c8b8cd9678a01c283bf8252abcd5b23"
+    }
+   ]
+  },
+  "n__neu__wikidata_terroranschlaege__anzahl_industrielaender.csv.gz": {
+   "erstmals_utc": "2026-12-11T21:34:27Z",
+   "beste_werte": 524,
+   "frueheste_erste": "1970-01-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-11T21:34:27Z",
+     "lauf_id": "L20261211T213353Z",
+     "werte": 524,
+     "erste": "1970-01-01",
+     "sha_inhalt": "c9d7a0d9f693a5a73503d0faa4337bfed34965b4a008ec5973e736a56da2a6ae"
     }
    ]
   }
