@@ -10767,5 +10767,33 @@
     "reihen": [],
     "aufgenommen_utc": "2026-12-13T16:25Z",
     "geprueft_utc": "2026-12-13T16:25Z"
+  },
+  {
+    "id": "nzx_meldungen_dichte",
+    "name": "NZX: Anzahl Unternehmensmeldungen je Tag (Neuseeland)",
+    "url": "https://www.nzx.com/markets/NZSX/announcements",
+    "domain": "www.nzx.com",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "prioritaet": "tief",
+    "mechanismus": "Die Meldedichte an der NZX misst die Informationsdichte im neuseeländischen Markt; Häufungen könnten über 1 bis 10 Handelstage ENZL gegenüber dem Weltindex bewegen.",
+    "grund": "Eigene Recherche Lauf 2026-12-13T20:15Z (Zusatz 6 Punkt 5; alle offenen Firmenereignis-Kandidaten warten auf Entscheid Reto, EDGAR/Action oder sind gesperrt). robots.txt HTTP 200, sperrt /api/ und /search. Listenseite /markets/NZSX/announcements (HTTP 200) zeigt nur die letzten rund 5 Tage (2026-12-09 bis 2026-12-14, ~200 Meldungen); Parameter page bzw. dateFrom/dateTo ohne Wirkung; Einzelmeldungen /announcements/<id> mit alter Nummer (100000) HTTP 404; datumsweise Abfrage nur über /api/ (robots verboten). Abgelehnt: K2/K7 (keine abrufbare Historie ohne gesperrte Schnittstelle). Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-13T20:15Z",
+    "geprueft_utc": "2026-12-13T20:15Z"
+  },
+  {
+    "id": "bursa_malaysia_meldungen_dichte",
+    "name": "Bursa Malaysia: Anzahl Unternehmensmeldungen je Tag",
+    "url": "https://www.bursamalaysia.com/market_information/announcements/company_announcement",
+    "domain": "www.bursamalaysia.com",
+    "bereich": "Firmenereignisse",
+    "status": "fehler",
+    "prioritaet": "tief",
+    "mechanismus": "Die Meldedichte an der Bursa Malaysia misst die Informationsdichte im malaysischen Markt (Rohstoffe, Palmöl, Banken); Häufungen könnten über 1 bis 10 Handelstage EWM gegenüber dem Weltindex bewegen.",
+    "grund": "Eigene Recherche Lauf 2026-12-13T20:15Z. robots.txt und Meldungssuche (mit Datumsfilter dt_ht/dt_lt) liefern HTTP 403 (Cloudflare-Prüfseite «Just a moment») von dieser Umgebung; Sperre nicht umgangen (Befund), nichts abgelegt. Nächster Lauf erneut; vor Aufbau zusätzlich Historientiefe (K2) und Nutzungsbedingungen (K3) prüfen.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-13T20:15Z",
+    "geprueft_utc": "2026-12-13T20:15Z"
   }
 ]
