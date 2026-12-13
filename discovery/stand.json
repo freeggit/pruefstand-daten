@@ -5327,6 +5327,33 @@
    "aufgenommen_utc": "2026-12-04T05:40:15Z",
    "lauf_id": "L20261204T053942Z"
   },
+  "n__neu__wikidata_terroranschlaege__anzahl_ab_10_tote.csv.gz": {
+   "datei": "n__neu__wikidata_terroranschlaege__anzahl_ab_10_tote.csv.gz@c33536f0b9f2a1f2",
+   "sha": "c33536f0b9f2a1f2d371042ab6275a5936f500b24c829abf8e74b89495f5954b",
+   "sha_inhalt": "90ddd077c3a359df9b0719d3aeb3a278716bdc9d4b2dd4c4babe726bc8a46394",
+   "zeilen": 18628,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-13T19:37:06Z",
+   "lauf_id": "L20261213T193625Z"
+  },
+  "n__neu__wikidata_terroranschlaege__anzahl_alle.csv.gz": {
+   "datei": "n__neu__wikidata_terroranschlaege__anzahl_alle.csv.gz@5795bd1891f89535",
+   "sha": "5795bd1891f895356554ac15d537907c127d85cbf1bda6723bf149e805ef2286",
+   "sha_inhalt": "a7eb71d2cb980a851a8d1cabc1c909a91c8b8cd9678a01c283bf8252abcd5b23",
+   "zeilen": 18628,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-13T19:37:06Z",
+   "lauf_id": "L20261213T193625Z"
+  },
+  "n__neu__wikidata_terroranschlaege__anzahl_industrielaender.csv.gz": {
+   "datei": "n__neu__wikidata_terroranschlaege__anzahl_industrielaender.csv.gz@30512d0775a6ceb9",
+   "sha": "30512d0775a6ceb9212df9a581ae852f4ba6601d870e0c6bc1b9291f8365368d",
+   "sha_inhalt": "c9d7a0d9f693a5a73503d0faa4337bfed34965b4a008ec5973e736a56da2a6ae",
+   "zeilen": 18628,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-13T19:37:06Z",
+   "lauf_id": "L20261213T193625Z"
+  },
   "n__neu__wikipedia_weitere__duerre.csv.gz": {
    "datei": "n__neu__wikipedia_weitere__duerre.csv.gz@96994e8cb24d8678",
    "sha": "96994e8cb24d867847324ed6754a241192332caa3e981e3ff52abb0bf1a4578c",
@@ -6143,71 +6170,7 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-12-12T20:16:30Z",
- "dateien_n": 679,
- "vorgemerkt": {
-  "n__neu__wikidata_terroranschlaege__anzahl_ab_10_tote.csv.gz": {
-   "erstmals_utc": "2026-12-11T21:34:27Z",
-   "beste_werte": 620,
-   "frueheste_erste": "1970-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-11T21:34:27Z",
-     "lauf_id": "L20261211T213353Z",
-     "werte": 620,
-     "erste": "1970-01-01",
-     "sha_inhalt": "90ddd077c3a359df9b0719d3aeb3a278716bdc9d4b2dd4c4babe726bc8a46394"
-    },
-    {
-     "utc": "2026-12-12T20:16:25Z",
-     "lauf_id": "L20261212T201543Z",
-     "werte": 620,
-     "erste": "1970-01-01",
-     "sha_inhalt": "90ddd077c3a359df9b0719d3aeb3a278716bdc9d4b2dd4c4babe726bc8a46394"
-    }
-   ]
-  },
-  "n__neu__wikidata_terroranschlaege__anzahl_alle.csv.gz": {
-   "erstmals_utc": "2026-12-11T21:34:27Z",
-   "beste_werte": 1721,
-   "frueheste_erste": "1970-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-11T21:34:27Z",
-     "lauf_id": "L20261211T213353Z",
-     "werte": 1721,
-     "erste": "1970-01-01",
-     "sha_inhalt": "a7eb71d2cb980a851a8d1cabc1c909a91c8b8cd9678a01c283bf8252abcd5b23"
-    },
-    {
-     "utc": "2026-12-12T20:16:25Z",
-     "lauf_id": "L20261212T201543Z",
-     "werte": 1721,
-     "erste": "1970-01-01",
-     "sha_inhalt": "a7eb71d2cb980a851a8d1cabc1c909a91c8b8cd9678a01c283bf8252abcd5b23"
-    }
-   ]
-  },
-  "n__neu__wikidata_terroranschlaege__anzahl_industrielaender.csv.gz": {
-   "erstmals_utc": "2026-12-11T21:34:27Z",
-   "beste_werte": 524,
-   "frueheste_erste": "1970-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-11T21:34:27Z",
-     "lauf_id": "L20261211T213353Z",
-     "werte": 524,
-     "erste": "1970-01-01",
-     "sha_inhalt": "c9d7a0d9f693a5a73503d0faa4337bfed34965b4a008ec5973e736a56da2a6ae"
-    },
-    {
-     "utc": "2026-12-12T20:16:25Z",
-     "lauf_id": "L20261212T201543Z",
-     "werte": 524,
-     "erste": "1970-01-01",
-     "sha_inhalt": "c9d7a0d9f693a5a73503d0faa4337bfed34965b4a008ec5973e736a56da2a6ae"
-    }
-   ]
-  }
- }
+ "stand_utc": "2026-12-13T19:37:12Z",
+ "dateien_n": 682,
+ "vorgemerkt": {}
 }

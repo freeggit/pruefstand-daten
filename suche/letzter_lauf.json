@@ -57,7 +57,7 @@
  ],
  "gesamt": "vollständig",
  "letzter_versuch": {
-  "lauf_id": "L20261212T201543Z",
+  "lauf_id": "L20261213T193625Z",
   "gesamt": "keine Neuberechnung",
   "stufen": {
    "suche": "keine Neuberechnung",
@@ -67,6 +67,6 @@
    "tests": "übersprungen",
    "siegeltest": "übersprungen"
   },
-  "zeit_utc": "2026-12-12T20:16Z"
+  "zeit_utc": "2026-12-13T19:37Z"
  }
 }

@@ -1,0 +1,160 @@
+{
+ "lauf_id": "L20261213T193625Z",
+ "verfassung": "V3.18",
+ "beginn_utc": "2026-12-13T19:36:25Z",
+ "ende_suche_utc": "2026-12-13T19:37:18Z",
+ "anlass": "schedule",
+ "github_run_id": "49154178581",
+ "datenstand": {
+  "commit_main": "ed097e7907b2b6ffb282c5aa29076c5529b41f73",
+  "commit_energie": "6d68def5bf711e54092a9a877ddc7fe36a459f9d",
+  "commit_neu": "9c801980040f88491433e129616d4b4620935b78",
+  "sha_manifest_main": "b21d2d73dea6423b",
+  "sha_manifest_hr": "c22402803bd64e40",
+  "sha_manifest_sec": "5786ccc746087a56",
+  "sha_manifest_neu": "52abae5a6fcc1ffd",
+  "sha_manifest_energie": "1dab63bba935851d"
+ },
+ "stufen": {
+  "suche": "keine Neuberechnung",
+  "analyse": "übersprungen",
+  "familie_v": "übersprungen",
+  "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
+  "tests": "übersprungen",
+  "siegeltest": "übersprungen"
+ },
+ "e9": {
+  "modus": "bei Änderung (V3.17, E9; V3.18 mit eingefrorenem Stand, Entwurf)",
+  "eingabe_hash": "460dd6173d594bb5",
+  "referenz_eingabe_hash": "460dd6173d594bb5",
+  "referenz_lauf": "L20261211T213353Z",
+  "anlaesse": [],
+  "eingabe": {
+   "daten": "b403dbe748467cb8",
+   "register": "589b949fb50a8196",
+   "code": "a14d2d18fae43b92",
+   "vorregistrierung": "ccdd56c94beefacc",
+   "placebo": "200",
+   "teile": {
+    "kurse": "96faad0ff5c5e526",
+    "ind": "fdf6983ceec13376",
+    "EREIGNIS": "11b24f91350839fb",
+    "KAL": "cb2a5be8409f7805",
+    "VERDACHT_POS": "feda7b588336f928",
+    "ZIELE": "4e0f8540f1ee39f0",
+    "QUELLE": "25e8065ebdf956b2",
+    "HERKUNFT": "d47dca213dcdfb17",
+    "LUECKEN": "f2b0a10b12cb6159",
+    "EXPLORATIV": "8b762663151ba494",
+    "EXPLORATIV_NAMEN": "aeea97c7ec7a6077",
+    "KORREKTUREN": "2756cd8bfc0d24e3",
+    "VERFUEGBAR": "44136fa355b3678a",
+    "VERFUEGBAR_KAL": "1632dc0a15929035",
+    "AUSSCHLUSS": "13ac3f72165e2ba7",
+    "ERST_AB": "ea61df82fbb45840",
+    "KUM_VORHER": "f935614e5bafcb9d",
+    "N_PLACEBO": "27badc983df1780b",
+    "KALIBRIERUNG": "3cbc87c7681f34db",
+    "LANGZEIT": "3cbc87c7681f34db",
+    "DATENMANGEL": "7f4002ffd710abd6",
+    "AUSGESCHLOSSEN": "a269a7f4b6d9ef94",
+    "FAM": "d68171b88acbaaf9",
+    "umgebung": "a21668d34071bb23"
+   }
+  },
+  "stand": {
+   "aktiv": true,
+   "ordner": "discovery/ (claude/lernen)",
+   "dateien_n": 682,
+   "fassung": "acfbf68ff7059843",
+   "fassung_regel": "Prüfsumme von stand.json nach der Vorprüfung; die Rechnung liest nur die daraus bereitgestellten Dateien (Gutachten 23, M1)",
+   "bereitgestellt": {
+    "dateien_n": 687,
+    "pruefsumme": "e3a7b57257331b1f"
+   },
+   "neu_eingefroren_n": 3,
+   "neu_eingefroren": [
+    "n__neu__wikidata_terroranschlaege__anzahl_ab_10_tote.csv.gz",
+    "n__neu__wikidata_terroranschlaege__anzahl_alle.csv.gz",
+    "n__neu__wikidata_terroranschlaege__anzahl_industrielaender.csv.gz"
+   ],
+   "nachgefuehrt": [],
+   "nachfuehrung_angewandt": [],
+   "nachfuehrung_fehler": [],
+   "nicht_eingefroren": [],
+   "revisionen_n": 49,
+   "revisionen_je_gruppe": {
+    "fred": 2,
+    "french": 2,
+    "kurse": 32,
+    "n__neu": 13
+   },
+   "revisionen_summe": {
+    "geaendert": 42332,
+    "hinzugekommen": 0,
+    "entfallen": 397,
+    "werte_fehlen_im_spiegel": 0,
+    "werte_neu_im_spiegel": 0,
+    "relativ_nicht_definiert": 415
+   },
+   "aufnahme": {
+    "bestaetigungen": 2,
+    "abstand_stunden": 20,
+    "grenze_werte": 0.99,
+    "max_tage_spaeter": 5
+   },
+   "vorgemerkt_n": 0,
+   "vorgemerkt_neu": [],
+   "bestaetigung": [
+    {
+     "datei": "n__neu__wikidata_terroranschlaege__anzahl_ab_10_tote.csv.gz",
+     "sichtung": 3,
+     "von": 3,
+     "werte": 620,
+     "beste_werte": 620,
+     "eingefroren": true
+    },
+    {
+     "datei": "n__neu__wikidata_terroranschlaege__anzahl_alle.csv.gz",
+     "sichtung": 3,
+     "von": 3,
+     "werte": 1721,
+     "beste_werte": 1721,
+     "eingefroren": true
+    },
+    {
+     "datei": "n__neu__wikidata_terroranschlaege__anzahl_industrielaender.csv.gz",
+     "sichtung": 3,
+     "von": 3,
+     "werte": 524,
+     "beste_werte": 524,
+     "eingefroren": true
+    }
+   ],
+   "zurueckgehalten": [],
+   "vorgemerkt_ueber_7_tage": [],
+   "warnungen_stand_unvollstaendig": [],
+   "warnungen_spiegel_unvollstaendig": [],
+   "revisionen_bericht": "discovery/revisionen.json (nur Bericht, löst nichts aus)",
+   "einfrierpruefung": {
+    "bestanden": true,
+    "verstoesse": [],
+    "befunde_nicht_gelesen": [],
+    "geprueft": "alle gelesenen eingefrorenen Fassungen streng",
+    "nicht_eingefroren": "nicht im Stand; Stichtagskürzung der Suchmaschine wie bisher",
+    "ohne_eintrag_n": 0
+   }
+  }
+ },
+ "ausgaben": {
+  "s_dokument": "suche/S0095.json",
+  "vollarchiv": "suche/S0095_alle.csv.gz",
+  "art": "keine Neuberechnung: Eingaben unverändert gegenüber dem letzten gültigen Lauf; kein neues Ergebnis, kein neuer Befund"
+ },
+ "ende_utc": "2026-12-13T19:37:18Z",
+ "gesamt": "keine Neuberechnung",
+ "e38": {
+  "importierbar": false,
+  "grund": "keine Neuberechnung: kein neues Ergebnis (V3.17 §4)"
+ }
+}
