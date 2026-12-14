@@ -10851,5 +10851,33 @@
     "aufgenommen_utc": "2026-12-14T08:30Z",
     "geprueft_utc": "2026-12-14T08:30Z",
     "prioritaet": "tief"
+  },
+  {
+    "id": "elexon_remit_ausfaelle",
+    "name": "Elexon BMRS REMIT-Meldungen (Kraftwerks- und Netzausfälle Grossbritannien)",
+    "url": "https://data.elexon.co.uk/bmrs/api/v1/remit/list/by-publish",
+    "domain": "data.elexon.co.uk",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "prioritaet": "normal",
+    "mechanismus": "Ungeplante Kraftwerksausfälle verknappen Strom und Gas in Europa kurzfristig und könnten Erdgas (UNG) und Versorger gegenüber dem Weltindex bewegen.",
+    "grund": "Eigene Recherche Lauf 2026-12-14T12:06Z (Zusatz 6 Punkt 5). Schnittstelle offen ohne Schlüssel (HTTP 200, höchstens 7 Tage je Anfrage, publishTime UTC). K2 verfehlt: Stichproben je 4. Januar ergeben 0 Meldungen 2016 und 2017, erste Meldungen 2018 (63 am 2018-01-04); erster Wert nach 31.12.2015. Nichts abgelegt. Abgrenzung: entsog_gas_umm, pjm_notfallmeldungen aktiv; nordpool_umm_ausfaelle wartet auf Entscheid Reto (K3).",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-14T12:06Z",
+    "geprueft_utc": "2026-12-14T12:06Z"
+  },
+  {
+    "id": "accc_fusionsregister_australien",
+    "name": "ACCC Mergers Register (informelle Fusionsprüfungen, ab 2026 Acquisitions Register)",
+    "url": "https://www.accc.gov.au/public-registers/mergers-registers",
+    "domain": "www.accc.gov.au",
+    "bereich": "Firmenereignisse",
+    "status": "fehler",
+    "prioritaet": "tief",
+    "mechanismus": "Beginn und Entscheid australischer Fusionsprüfungen bündeln M&A-Nachrichten und könnten Australien (EWA) gegenüber dem Weltindex kurzfristig bewegen.",
+    "grund": "Eigene Recherche Lauf 2026-12-14T12:06Z. Register-Seiten und robots.txt liefern HTTP 403 (Akamai «Access Denied»), wie accc_produktrueckrufe_australien. Nicht umgangen; nächster Lauf erneut. Offen ausserdem: Strukturbruch durch Pflichtregime ab 1.1.2026, K2-Tiefe des Registers.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-14T12:06Z",
+    "geprueft_utc": "2026-12-14T12:06Z"
   }
 ]
