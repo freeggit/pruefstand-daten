@@ -1,0 +1,384 @@
+{
+  "g7_gipfel": {
+    "einheit": "Indikator (0/1)",
+    "beschreibung": "1 an jedem Tag eines planmaessigen G7/G8-Gipfels der Staats- und Regierungschefs (ab Rambouillet 1975), sonst 0, je Kalendertag ab 1975-01-01 bis heute. Ohne virtuelle und ausserordentliche Treffen.",
+    "quelle_url": "https://www.g7.utoronto.ca/summit/index.htm",
+    "verdichtung": "keine (Ereignistage)",
+    "verfuegbar_nach_tagen": 0,
+    "revidiert": false,
+    "publikation": "taeglich (Gipfeltermine werden Monate im Voraus von der jeweiligen Praesidentschaft angekuendigt; Liste der G7/G20 Research Group, Universitaet Toronto)",
+    "gipfel": [
+      [
+        "2026-06-15",
+        "2026-06-17",
+        "at G7/8 summits since 1975 2026–2032 Evian Summit , France,"
+      ],
+      [
+        "2025-06-15",
+        "2025-06-17",
+        "2019–2025 Kananaskis Summit , Canada,"
+      ],
+      [
+        "2024-06-13",
+        "2024-06-15",
+        "Apulia Summit , Italy,"
+      ],
+      [
+        "2023-05-19",
+        "2023-05-21",
+        "(under Japan's presidency) Hiroshima Summit , Japan,"
+      ],
+      [
+        "2022-06-26",
+        "2022-06-28",
+        "(under Germany's presidency) Elmau Summit , Germany,"
+      ],
+      [
+        "2021-06-11",
+        "2021-06-13",
+        "er UK presidency) Cornwall Summit , England, United Kingdom,"
+      ],
+      [
+        "2019-08-24",
+        "2019-08-26",
+        "Biarritz Summit , France,"
+      ],
+      [
+        "2018-06-08",
+        "2018-06-09",
+        "[back to top] 2011–2018 Charlevoix Summit , Canada,"
+      ],
+      [
+        "2017-05-26",
+        "2017-05-27",
+        "Taormina Summit , Italy,"
+      ],
+      [
+        "2016-05-26",
+        "2016-05-27",
+        "Ise-Shima Summit , Japan,"
+      ],
+      [
+        "2015-06-07",
+        "2015-06-08",
+        "Elmau Summit , Garmisch-Partenkirchen, Germany,"
+      ],
+      [
+        "2014-06-04",
+        "2014-06-05",
+        ") Brussels, Belgium ,"
+      ],
+      [
+        "2013-06-17",
+        "2013-06-18",
+        "[suspended] Lough Erne , Northern Ireland, United Kingdom,"
+      ],
+      [
+        "2012-05-18",
+        "2012-05-19",
+        "Camp David , United States,"
+      ],
+      [
+        "2011-05-26",
+        "2011-05-27",
+        ") Deauville , France,"
+      ],
+      [
+        "2010-06-25",
+        "2010-06-26",
+        "[go to top] 2003–2010 Muskoka , Huntsville, Ontario, Canada,"
+      ],
+      [
+        "2009-07-08",
+        "2009-07-10",
+        "L'Aquila (formerly La Maddalena) , Italy,"
+      ],
+      [
+        "2008-07-07",
+        "2008-07-09",
+        "Hokkaido Toyako , Japan,"
+      ],
+      [
+        "2007-06-06",
+        "2007-06-08",
+        "Heiligendamm , Germany,"
+      ],
+      [
+        "2006-07-15",
+        "2006-07-17",
+        "St. Petersburg , Russia,"
+      ],
+      [
+        "2005-07-06",
+        "2005-07-08",
+        "Gleneagles , Scotland, United Kingdom,"
+      ],
+      [
+        "2004-06-08",
+        "2004-06-10",
+        "Sea Island , Georgia, United States,"
+      ],
+      [
+        "2003-06-01",
+        "2003-06-03",
+        "Evian-les-Bains , France,"
+      ],
+      [
+        "2002-06-26",
+        "2002-06-27",
+        "[go to top] 1996–2002 Kananaskis , Alberta, Canada,"
+      ],
+      [
+        "2001-07-20",
+        "2001-07-22",
+        "Genoa , Italy,"
+      ],
+      [
+        "2000-07-21",
+        "2000-07-23",
+        "Okinawa , Japan,"
+      ],
+      [
+        "1999-06-18",
+        "1999-06-20",
+        "Köln , Germany,"
+      ],
+      [
+        "1998-05-15",
+        "1998-05-17",
+        "Birmingham G8 Summit , United Kingdom,"
+      ],
+      [
+        "1997-06-20",
+        "1997-06-22",
+        "Denver Summit of the Eight , U.S.,"
+      ],
+      [
+        "1996-06-27",
+        "1996-06-29",
+        "Lyon, France :"
+      ],
+      [
+        "1995-06-15",
+        "1995-06-17",
+        "[go to top] 1989–1995 Halifax, Canada :"
+      ],
+      [
+        "1994-07-08",
+        "1994-07-10",
+        "Naples, Italy :"
+      ],
+      [
+        "1993-07-07",
+        "1993-07-09",
+        "Tokyo, Japan (\"Tokyo III\"):"
+      ],
+      [
+        "1992-07-06",
+        "1992-07-08",
+        "Munich, Germany :"
+      ],
+      [
+        "1991-07-15",
+        "1991-07-17",
+        "London, UK (\"London III\"):"
+      ],
+      [
+        "1990-07-09",
+        "1990-07-11",
+        "Houston, Texas, USA :"
+      ],
+      [
+        "1989-07-14",
+        "1989-07-16",
+        "Paris, France (\"Summit of the Arch\"):"
+      ],
+      [
+        "1988-06-19",
+        "1988-06-21",
+        "[go to top] 1982–1988 Toronto, Canada :"
+      ],
+      [
+        "1987-06-08",
+        "1987-06-10",
+        "Venice, Italy (\"Venice II\"):"
+      ],
+      [
+        "1986-05-04",
+        "1986-05-06",
+        "Tokyo, Japan (\"Tokyo II\"):"
+      ],
+      [
+        "1985-05-02",
+        "1985-05-04",
+        "Bonn, West Germany (\"Bonn II\"):"
+      ],
+      [
+        "1984-06-07",
+        "1984-06-09",
+        "London, UK (\"London II\"):"
+      ],
+      [
+        "1983-05-28",
+        "1983-05-30",
+        "Williamsburg, Virginia, USA :"
+      ],
+      [
+        "1982-06-04",
+        "1982-06-06",
+        "Versailles, France :"
+      ],
+      [
+        "1981-07-20",
+        "1981-07-21",
+        "[go to top] 1975–1981 Ottawa, Canada (Montebello):"
+      ],
+      [
+        "1980-06-22",
+        "1980-06-23",
+        "Venice, Italy (\"Venice I\"):"
+      ],
+      [
+        "1979-06-28",
+        "1979-06-29",
+        "Tokyo, Japan (\"Tokyo I\"):"
+      ],
+      [
+        "1978-07-16",
+        "1978-07-17",
+        "Bonn, West Germany (\"Bonn I\"):"
+      ],
+      [
+        "1977-05-07",
+        "1977-05-08",
+        "London, UK (\"London I\"):"
+      ],
+      [
+        "1976-06-27",
+        "1976-06-28",
+        "San Juan, Puerto Rico, USA :"
+      ],
+      [
+        "1975-11-15",
+        "1975-11-17",
+        "Rambouillet, France :"
+      ]
+    ]
+  },
+  "g20_gipfel": {
+    "einheit": "Indikator (0/1)",
+    "beschreibung": "1 an jedem Tag eines planmaessigen G20-Gipfels der Staats- und Regierungschefs (ab Washington 2008), sonst 0, je Kalendertag ab 2008-01-01 bis heute. Ohne ausserordentliche Gipfel (2020 COVID-19, 2021 Afghanistan).",
+    "quelle_url": "https://www.g20.utoronto.ca/summits/index.html",
+    "verdichtung": "keine (Ereignistage)",
+    "verfuegbar_nach_tagen": 0,
+    "revidiert": false,
+    "publikation": "taeglich (Gipfeltermine werden Monate im Voraus von der jeweiligen Praesidentschaft angekuendigt; Liste der G7/G20 Research Group, Universitaet Toronto)",
+    "gipfel": [
+      [
+        "2026-12-14",
+        "2026-12-15",
+        "Miami, United States ,"
+      ],
+      [
+        "2025-11-22",
+        "2025-11-23",
+        "also Road to the Miami Summit ) Johannesburg, South Africa ,"
+      ],
+      [
+        "2024-11-18",
+        "2024-11-19",
+        "h Africa's 2025 presidency website ) Rio de Janeiro, Brazil,"
+      ],
+      [
+        "2023-09-09",
+        "2023-09-10",
+        "it and Brazil's 2024 presidency website ) New Delhi , India,"
+      ],
+      [
+        "2022-11-15",
+        "2022-11-16",
+        "and India's 2023 G20 presidency website ) Bali , Indonesia,"
+      ],
+      [
+        "2021-10-30",
+        "2021-10-31",
+        "(see also Road to the Bali Summit ) Rome , Italy,"
+      ],
+      [
+        "2020-11-21",
+        "2020-11-22",
+        "Riyadh , Saudi Arabia,"
+      ],
+      [
+        "2019-06-28",
+        "2019-06-29",
+        ", held under the 2020 Saudi Presidency Osaka , Japan,"
+      ],
+      [
+        "2018-11-30",
+        "2018-12-01",
+        "Buenos Aires , Argentina,"
+      ],
+      [
+        "2017-07-07",
+        "2017-07-08",
+        "Hamburg , Germany,"
+      ],
+      [
+        "2016-09-04",
+        "2016-09-05",
+        "Hangzhou , China,"
+      ],
+      [
+        "2015-11-15",
+        "2015-11-16",
+        "Antalya , Turkey,"
+      ],
+      [
+        "2014-11-15",
+        "2014-11-16",
+        "Brisbane , Australia,"
+      ],
+      [
+        "2013-09-05",
+        "2013-09-06",
+        "St. Petersburg , Russia,"
+      ],
+      [
+        "2012-06-18",
+        "2012-06-19",
+        "Los Cabos , Mexico,"
+      ],
+      [
+        "2011-11-03",
+        "2011-11-04",
+        "Cannes Summit ,"
+      ],
+      [
+        "2010-11-11",
+        "2010-11-12",
+        "Seoul Summit ,"
+      ],
+      [
+        "2010-06-26",
+        "2010-06-27",
+        "Toronto Summit ,"
+      ],
+      [
+        "2009-09-24",
+        "2009-09-25",
+        "Pittsburgh Summit ,"
+      ],
+      [
+        "2009-04-01",
+        "2009-04-02",
+        "London Summit ,"
+      ],
+      [
+        "2008-11-14",
+        "2008-11-15",
+        "Washington Summit ,"
+      ]
+    ]
+  }
+}

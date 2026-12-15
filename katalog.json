@@ -10956,12 +10956,39 @@
     "url": "https://www.g7.utoronto.ca/summit/index.htm",
     "domain": "www.g7.utoronto.ca",
     "bereich": "Internationale Gipfeltreffen",
-    "status": "kandidat",
+    "status": "aktiv",
     "prioritaet": "normal",
     "mechanismus": "Gipfel- und Finanzministertreffen der grossen Industrieländer beschliessen oder signalisieren Währungs-, Handels- und Energiekoordination (Plaza 1985, Louvre 1987), was kurzfristig Dollar, Gold, Anleihen und Schwellenländer gegenüber dem Weltindex bewegen kann.",
-    "grund": "Neuer Bereich der Lernrunde 2026-12-15 (fehlte im Katalog); Historie vor 1990 (zweite Priorität); Termine stehen im Voraus fest und sind je Tag datiert. Quelle: G7 Research Group, Universität Toronto, öffentlich ohne Login, robots.txt sperrt nur /web_archives/; G20 unter https://www.g20.utoronto.ca/summits/index.html. Bekannt: Ereigniszahl klein (rund 50 G7-Gipfel bis 2020), daher eher als Teil eines Kalenderindex.",
-    "reihen": [],
+    "grund": "Neuer Bereich der Lernrunde 2026-12-15 (fehlte im Katalog); Historie vor 1990 (zweite Priorität); Termine stehen im Voraus fest und sind je Tag datiert. Quelle: G7 Research Group, Universität Toronto, öffentlich ohne Login, robots.txt sperrt nur /web_archives/; G20 unter https://www.g20.utoronto.ca/summits/index.html. Bekannt: Ereigniszahl klein (rund 50 G7-Gipfel bis 2020), daher eher als Teil eines Kalenderindex. | Lauf 2026-12-15T12:20Z aufgenommen (aktiv): beide Seiten HTTP 200, robots.txt erlaubt. K1 Kalendertage 0/1; K2 G7 ab 1975-01-01 (51 planmaessige Gipfel 1975-2026, 2020 abgesagt), G20 ab 2008-01-01 (21 Gipfel); K4 Termine vorab angekuendigt, nicht revidiert, verfuegbar_nach_tagen 0; K5 letzter Wert heute, G20 Miami 14.-15.12.2026 enthalten, Listen 2026 nachgefuehrt; K6 neu. Ausgeschlossen (Zusatz 5, damals nicht vorab bekannt): virtuelle und ausserordentliche Treffen (Ukraine, Afghanistan, COVID-19, G7-NATO), Moskau-Nuklear 1996, Sotschi 2014 (ausgesetzt; Ersatz Bruessel 4.-5.6.2014 enthalten), US-Gipfel 2020 (abgesagt); verschobene Gipfel am tatsaechlichen Termin, alter Termin entfernt. Anteil gleicher Folgewerte 99% = Art der Ereignisreihe, nicht verdaechtig. Plaza/Louvre-Abkommen nicht abgelegt (eigene Quelle noetig). Aktiv: g7_gipfel, g20_gipfel.",
+    "reihen": [
+      "g7_gipfel",
+      "g20_gipfel"
+    ],
     "aufgenommen_utc": "2026-12-15T09:45:00Z",
-    "geprueft_utc": null
+    "geprueft_utc": "2026-12-15T12:20Z",
+    "pruefung": {
+      "g7_gipfel": {
+        "zeilen": 18977,
+        "erste": "1975-01-01",
+        "letzte": "2026-12-15",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.9946,
+        "min": 0,
+        "max": 1,
+        "ereignistage": 137,
+        "gipfel": 51
+      },
+      "g20_gipfel": {
+        "zeilen": 6924,
+        "erste": "2008-01-01",
+        "letzte": "2026-12-15",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.9941,
+        "min": 0,
+        "max": 1,
+        "ereignistage": 42,
+        "gipfel": 21
+      }
+    }
   }
 ]
