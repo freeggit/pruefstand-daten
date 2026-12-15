@@ -64,4 +64,12 @@ def explorativ(k):
 for k in ea:
     ok(not explorativ(k), f"{k}: nicht zugleich explorativ")
 ok(explorativ("fred:DTWEXBGS"), "Dollarindex (Einführung 2019, nach Schnitt unter 500 Werte) ganz explorativ")
+
+# 5 Vorschlag 33 (Gegenprüfung gp_2026-12-11_1): VXN, VXD, RVX am belegten Tag geschnitten; täglicher GPR ganz explorativ
+soll = {"neu:fred_aktienvol_vxn_rvx_vxd:vxn": "2003-09-22", "neu:fred_aktienvol_vxn_rvx_vxd:vxd": "2005-04-25",
+        "neu:fred_aktienvol_vxn_rvx_vxd:rvx": "2007-07-06"}
+for k, d in soll.items():
+    ok(ea.get(k, {}).get("datum") == d, f"{k}: Schnitt am {d}")
+for r in ("gprd", "gprd_act", "gprd_threat"):
+    ok(explorativ(f"neu:gpr_geopolitisches_risiko_taeglich:{r}"), f"täglicher GPR ({r}) ganz explorativ (Methode 2021, rückwirkend revidiert)")
 print("alle Tests bestanden")
