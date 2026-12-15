@@ -719,9 +719,12 @@ def entclustern(pos, abstand):
     return np.array(out, dtype=int)
 
 def ereignis_tabelle():
-    """Einmal je Lauf: je Indikator, Extremtyp und Familie die Einstiegsindizes, Laufzeit und Mittelpunkt."""
+    """Einmal je Lauf: je Indikator, Extremtyp und Familie die Einstiegsindizes, Laufzeit und Mittelpunkt.
+    Vorschlag 34 (Wiederholbarkeit, Kontrolllauf 14.12.2026): Indikatoren in fester Reihenfolge nach Namen, nicht in der
+    Ladefolge der Manifeste. Davon hängen die Reihenfolge der Kandidaten (Ergebnis-Prüfsumme) und die 40 Fälle der
+    Kalibrierung ab (Ziehung nach Position); die Werte der Kandidaten hängen nicht davon ab."""
     tab = []
-    for iname, (x, regeln) in ind.items():
+    for iname, (x, regeln) in sorted(ind.items(), key=lambda kv: kv[0]):
         x = x.dropna()
         if len(x) < 160:
             continue
