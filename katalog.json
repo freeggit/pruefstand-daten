@@ -10949,5 +10949,19 @@
     "reihen": [],
     "aufgenommen_utc": "2026-12-15T00:25Z",
     "geprueft_utc": "2026-12-15T00:25Z"
+  },
+  {
+    "id": "g7_g20_gipfeltage",
+    "name": "G7- und G20-Gipfeltreffen: Gipfeltage mit Datum (G7 ab 1975, G20-Gipfel ab 2008; G5/G7-Finanzminister-Abkommen wie Plaza 1985 und Louvre 1987 als Zusatz)",
+    "url": "https://www.g7.utoronto.ca/summit/index.htm",
+    "domain": "www.g7.utoronto.ca",
+    "bereich": "Internationale Gipfeltreffen",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Gipfel- und Finanzministertreffen der grossen Industrieländer beschliessen oder signalisieren Währungs-, Handels- und Energiekoordination (Plaza 1985, Louvre 1987), was kurzfristig Dollar, Gold, Anleihen und Schwellenländer gegenüber dem Weltindex bewegen kann.",
+    "grund": "Neuer Bereich der Lernrunde 2026-12-15 (fehlte im Katalog); Historie vor 1990 (zweite Priorität); Termine stehen im Voraus fest und sind je Tag datiert. Quelle: G7 Research Group, Universität Toronto, öffentlich ohne Login, robots.txt sperrt nur /web_archives/; G20 unter https://www.g20.utoronto.ca/summits/index.html. Bekannt: Ereigniszahl klein (rund 50 G7-Gipfel bis 2020), daher eher als Teil eines Kalenderindex.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-15T09:45:00Z",
+    "geprueft_utc": null
   }
 ]
