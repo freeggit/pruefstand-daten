@@ -18,7 +18,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["suchmaschine.py", "suche_lauf.py", "paare.txt", "mechanismen.txt", "siegel_test.py", "analyse.py", "vorreg.py", "integritaet.py", "einchecken.py", "lauf_status.py", "eingabe.py", "korrekturen_neu.json", "explorativ.json", "verfassung.txt", ".github/workflows/suche.yml", "discovery.py", "nachfuehrung.json", "test_einchecken.py", "test_integritaet.py", "test_lauf_status.py", "test_discovery.py"]
+    paths: ["suchmaschine.py", "suche_lauf.py", "paare.txt", "mechanismen.txt", "siegel_test.py", "analyse.py", "vorreg.py", "integritaet.py", "einchecken.py", "lauf_status.py", "eingabe.py", "korrekturen_neu.json", "explorativ.json", "verfassung.txt", ".github/workflows/suche.yml", "discovery.py", "nachfuehrung.json", "test_einchecken.py", "test_integritaet.py", "test_lauf_status.py", "test_discovery.py", "test_erst_ab.py", "test_reihenfolge.py"]
 permissions:
   contents: write
 concurrency:
@@ -67,10 +67,10 @@ jobs:
       - name: Prüfnachweis für den aktuellen Prüfstand (V3.18 §6, Gutachten 23)
         id: nachweis
         run: python lauf_status.py --nachweis
-      - name: Tests Einchecken, Integrität, Status und Discovery-Stand (bei Code-Änderung, montags und ohne gültigen Nachweis; V3.11 E28, V3.18 §6)
+      - name: Tests Einchecken, Integrität, Status, Discovery-Stand, Einführungstage und Reihenfolge (bei Code-Änderung, montags und ohne gültigen Nachweis; V3.11 E28, V3.18 §6, Vorschläge 33 und 34)
         id: tests
         if: github.event_name == 'push' || steps.nachweis.outputs.gueltig != 'true' || (github.event_name == 'schedule' && steps.tag.outputs.montag == 'true')
-        run: python test_einchecken.py && python test_integritaet.py && python test_lauf_status.py && python test_discovery.py
+        run: python test_einchecken.py && python test_integritaet.py && python test_lauf_status.py && python test_discovery.py && python test_erst_ab.py && python test_reihenfolge.py
         timeout-minutes: 5
       - name: Siegeltest (bei Code-Änderung, montags und ohne gültigen Nachweis; V3.18 §6, ab Fassung 2 auch über den Stand)
         id: siegeltest
