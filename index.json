@@ -2814,9 +2814,15 @@
    "datei": "suche/S0095.json",
    "kandidaten": 626915,
    "in_db": false
+  },
+  {
+   "nr": 96,
+   "datei": "suche/S0096.json",
+   "kandidaten": 626915,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-12-12T00:21Z",
+ "letzter_suchlauf_utc": "2026-12-15T00:51Z",
  "pruefung_lernrunde_utc": "2026-12-14T09:35:00Z",
  "letzter_code_hash": "a14d2d18fae43b92",
  "methode": "M4",
@@ -3500,11 +3506,19 @@
    "lauf_id": "L20261213T193625Z",
    "gesamt": "keine Neuberechnung",
    "importierbar": false
+  },
+  {
+   "datei": "suche/laeufe/L20261214T220019Z.json",
+   "lauf_id": "L20261214T220019Z",
+   "s_dokument": "suche/S0096.json",
+   "ergebnis_hash": "e5d05e7ee9a923e9",
+   "gesamt": "teilweise",
+   "importierbar": false
   }
  ],
- "letzter_lauf_utc": "2026-12-12T00:21Z",
- "letztes_vollarchiv": "suche/S0095_alle.csv.gz",
- "letzter_ergebnis_hash": "a44c04f915e4823e",
+ "letzter_lauf_utc": "2026-12-15T00:51Z",
+ "letztes_vollarchiv": "suche/S0096_alle.csv.gz",
+ "letzter_ergebnis_hash": "e5d05e7ee9a923e9",
  "konflikte": [
   {
    "wo": "index",
@@ -5740,14 +5754,14 @@
  "exposition": {
   "datei": "exposition.json",
   "grundreihen_n": 483,
-  "neu_in_diesem_lauf": 3
+  "neu_in_diesem_lauf": 0
  },
- "letztes_vollarchiv_ergebnis_hash": "a44c04f915e4823e",
+ "letztes_vollarchiv_ergebnis_hash": "e5d05e7ee9a923e9",
  "pruefungen_bestanden": {
   "pruef_hash": "19663543d26d4331",
-  "lauf_id": "L20261210T203814Z",
-  "zeit_utc": "2026-12-10T23:26:59Z",
-  "eingabe_hash": "a05f5f5ecb585209",
+  "lauf_id": "L20261214T220019Z",
+  "zeit_utc": "2026-12-15T00:51:27Z",
+  "eingabe_hash": "460dd6173d594bb5",
   "umgebung": {
    "python": "3.12.15",
    "NPY_DISABLE_CPU_FEATURES": "X86_V4 AVX512_ICL AVX512_SPR",
@@ -5762,5 +5776,5 @@
  },
  "letzter_eingabe_hash": "460dd6173d594bb5",
  "letzter_gueltiger_lauf": "L20261211T213353Z",
- "letzter_entscheidung_hash": "d78f8bf235bee0f6"
+ "letzter_entscheidung_hash": "d9fd8a94229c244b"
 }

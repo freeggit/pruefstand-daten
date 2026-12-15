@@ -1,18 +1,18 @@
 {
- "zeit_utc": "2026-12-12T00:21Z",
- "lauf_id": "L20261211T213353Z",
+ "zeit_utc": "2026-12-15T00:51Z",
+ "lauf_id": "L20261214T220019Z",
  "verfassung": "V3.18",
- "commit_main": "409ccadf6ee7d7aa4db50e9347d90c0affdb391a",
- "commit_energie": "1783cae26102ee19e3f86dcf8b147f73389aa0cc",
- "commit_neu": "f180265063f140cadc36e65012acba3b103f02b6",
- "commit_lernen_vorher": "ba1f2fbbb84b173d31ba87b60e40c3f9826b9344",
+ "commit_main": "fb572a8c9b4cd431c955e78add28802294d52d42",
+ "commit_energie": "37229920d5b93ac6c88b5dbd7a2417b5f6ea9b51",
+ "commit_neu": "fe115b674b91d4979283e088fd786400863ab47c",
+ "commit_lernen_vorher": "a966b7733e2a141e1a76269147cd861bc5cdf90d",
  "code_hash": "a14d2d18fae43b92",
  "sha_suchmaschine": "acf5bad181ccb25e",
  "sha_paare": "faf4e4d850ca9a00",
  "sha_mechanismen": "4bd02c9ab975654f",
- "sha_register_vorher": "c6aec1cb5b40f64d",
- "sha_manifest_main": "916bf970f7b9938b",
- "sha_manifest_neu": "0fb04366f852d96d",
+ "sha_register_vorher": "06d1187dd9efbd5d",
+ "sha_manifest_main": "15335fe14c2223ca",
+ "sha_manifest_neu": "28de865d628e142f",
  "placebo_laeufe": 200,
  "umgebung": {
   "numpy": "2.5.4",
@@ -20,9 +20,9 @@
   "python": "3.12.15",
   "btc_sha": "8c16152e4bd556aa"
  },
- "ergebnis_hash": "a44c04f915e4823e",
+ "ergebnis_hash": "e5d05e7ee9a923e9",
  "kandidaten": 626915,
- "kandidaten_neu": 6913,
+ "kandidaten_neu": 0,
  "huerde_t": 4.57,
  "fund": false,
  "kandidaten_stufe_d": 0,
@@ -30,43 +30,14 @@
  "bausteine": 0,
  "stufen": {
   "suche": "vollständig",
-  "analyse": "vollständig",
+  "analyse": "ausstehend",
   "familie_v": "vollständig",
   "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
-  "tests": "übersprungen",
-  "siegeltest": "übersprungen"
+  "tests": "vollständig",
+  "siegeltest": "vollständig"
  },
- "laufeintrag": "suche/laeufe/L20261211T213353Z.json",
+ "laufeintrag": "suche/laeufe/L20261214T220019Z.json",
  "reihen_entfallen_gegen_vorlauf": [],
- "reihen_neu_gegen_vorlauf": [
-  "neu_wikidata_terroranschlaege_anzahl_ab_10_tote_d1",
-  "neu_wikidata_terroranschlaege_anzahl_ab_10_tote_d20",
-  "neu_wikidata_terroranschlaege_anzahl_ab_10_tote_d5",
-  "neu_wikidata_terroranschlaege_anzahl_ab_10_tote_stand",
-  "neu_wikidata_terroranschlaege_anzahl_ab_10_tote_z252",
-  "neu_wikidata_terroranschlaege_anzahl_alle_d1",
-  "neu_wikidata_terroranschlaege_anzahl_alle_d20",
-  "neu_wikidata_terroranschlaege_anzahl_alle_d5",
-  "neu_wikidata_terroranschlaege_anzahl_alle_stand",
-  "neu_wikidata_terroranschlaege_anzahl_alle_z252",
-  "neu_wikidata_terroranschlaege_anzahl_industrielaender_d1",
-  "neu_wikidata_terroranschlaege_anzahl_industrielaender_d20",
-  "neu_wikidata_terroranschlaege_anzahl_industrielaender_d5",
-  "neu_wikidata_terroranschlaege_anzahl_industrielaender_stand",
-  "neu_wikidata_terroranschlaege_anzahl_industrielaender_z252"
- ],
- "gesamt": "vollständig",
- "letzter_versuch": {
-  "lauf_id": "L20261213T193625Z",
-  "gesamt": "keine Neuberechnung",
-  "stufen": {
-   "suche": "keine Neuberechnung",
-   "analyse": "übersprungen",
-   "familie_v": "übersprungen",
-   "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
-   "tests": "übersprungen",
-   "siegeltest": "übersprungen"
-  },
-  "zeit_utc": "2026-12-13T19:37Z"
- }
+ "reihen_neu_gegen_vorlauf": [],
+ "gesamt": "teilweise"
 }
