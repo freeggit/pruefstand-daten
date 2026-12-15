@@ -10993,5 +10993,21 @@
         "gipfel": 21
       }
     }
+  },
+  {
+    "id": "fedregister_fhfa_hypothekenaufsicht",
+    "name": "Federal Register: FHFA Hypothekenaufsicht (Rules, Proposed Rules, Notices)",
+    "url": "https://www.federalregister.gov/developers/documentation/api/v1",
+    "domain": "federalregister.gov",
+    "bereich": "Firmenereignisse",
+    "prioritaet": "normal",
+    "reihen": [
+      "anzahl"
+    ],
+    "aufgenommen_utc": "2026-12-15T20:20Z",
+    "geprueft_utc": "2026-12-15T20:20Z",
+    "status": "aktiv",
+    "mechanismus": "Regeln und Bekanntmachungen der FHFA (Aufsicht und Konservator von Fannie Mae, Freddie Mac und den Federal Home Loan Banks: Eigenkapitalregeln, Kreditlimiten, Garantiegebuehren) veraendern die Bedingungen der US-Hypothekenfinanzierung und treffen Banken und Immobilien (XLF, XLRE) kurzfristig gegenueber dem Weltindex.",
+    "grund": "Eigene Recherche Lauf 2026-12-15T20:20Z (Zusatz 6 Punkt 5, regulatorische Firmenereignisse; alle offenen Firmenereignis-Kandidaten warten auf Entscheid Reto, EDGAR/Action oder sind gesperrt). FR-API wie fedregister_hud_wohnen (Agentur federal-housing-finance-agency), kein Doppel: FHFA in keiner bestehenden fedregister-Quelle. K1-K7 erfuellt: Zaehlreihe ab 2008-07-30 (Gruendung FHFA, erstes Dokument 2008-09-09), 6712 Zeilen, letzter Wert 2026-12-14 (Nullen bis gestern UTC, laufender Tag erst mit Dokument), Median-Abstand 1, Min 0 Max 6, 547 Dokumente an 458 Tagen; gleiche Folgewerte 87% (Nullfuellung einer seltenen Ereignisreihe, kein Datenfehler). Publikation taeglich (gedrucktes Publikationsdatum), verfuegbar_nach_tagen 0, nicht revidiert. Abruf rund 40 s. Hinweis: Beginn 2008, fuer die Familie Langzeit (Beginn vor 1995) nicht nutzbar."
   }
 ]
