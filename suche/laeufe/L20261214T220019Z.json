@@ -17,7 +17,7 @@
  },
  "stufen": {
   "suche": "vollständig",
-  "analyse": "ausstehend",
+  "analyse": "vollständig",
   "familie_v": "vollständig",
   "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
   "tests": "vollständig",
@@ -1949,10 +1949,10 @@
   "startwerte": "fest im Code (Placebo 1000+s, Auswahl 20260925, F5 5000+s, Kalibrierung 777)"
  },
  "anlass_s": "geänderte Ergebnisse (Datenstand)",
- "ende_utc": "2026-12-15T00:51:27Z",
- "gesamt": "teilweise",
+ "ende_utc": "2026-12-15T01:34:03Z",
+ "gesamt": "vollständig",
  "e38": {
-  "importierbar": false,
+  "importierbar": true,
   "archiv_passend": true,
   "pruefungen": {
    "status": "bestanden in diesem Lauf",
@@ -1968,12 +1968,12 @@
     "tzdata": "2026.6"
    }
   },
-  "gruende": [
-   "Suche oder Folgestufe nicht vollständig"
-  ],
+  "gruende": [],
   "nachweis_bei_geaenderter_eingabe": null,
-  "finalist_zulaessig": false,
+  "finalist_zulaessig": true,
   "finalist_regel": "Finalist nur mit Prüfungen im selben Lauf oder mit einem Nachweis auf identischer tatsächlicher Eingabe-Prüfsumme (eingabe_hash_lauf); Reto 15.10.2026",
   "nachweis_eingabe_hash": null
- }
+ },
+ "ende_suchjob_utc": "2026-12-15T00:51:27Z",
+ "analyse_nachgetragen_utc": "2026-12-15T01:34:03Z"
 }

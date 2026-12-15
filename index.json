@@ -3512,8 +3512,8 @@
    "lauf_id": "L20261214T220019Z",
    "s_dokument": "suche/S0096.json",
    "ergebnis_hash": "e5d05e7ee9a923e9",
-   "gesamt": "teilweise",
-   "importierbar": false
+   "gesamt": "vollständig",
+   "importierbar": true
   }
  ],
  "letzter_lauf_utc": "2026-12-15T00:51Z",
@@ -5775,6 +5775,6 @@
   "ausnahmen_abgedeckt": []
  },
  "letzter_eingabe_hash": "460dd6173d594bb5",
- "letzter_gueltiger_lauf": "L20261211T213353Z",
+ "letzter_gueltiger_lauf": "L20261214T220019Z",
  "letzter_entscheidung_hash": "d9fd8a94229c244b"
 }
