@@ -1,0 +1,20 @@
+{
+  "meldungen": {
+    "beschreibung": "Anzahl von der AMF veroeffentlichter Netto-Leerverkaufsmeldungen in franzoesischen Aktien je Publikationstag (Schwellen 0,5 % und je 0,1 % darueber sowie Unterschreiten von 0,5 %), Doppel entfernt",
+    "einheit": "Anzahl Meldungen",
+    "publikation": "taeglich: Datum ist der Publikationstag der AMF (Spalte 'Date de debut de publication position'); Meldepflicht bis 15:30 Uhr des folgenden Handelstags (Art. 9 Abs. 2 VO (EU) 236/2012), die AMF veroeffentlicht am selben Tag; die Datei auf data.gouv.fr wird werktaeglich neu erzeugt (Dateiname mit Zeitstempel). 1 Tag deckt den Dateistand ab.",
+    "quelle_url": "https://www.data.gouv.fr/datasets/62738e33f1be79935d3e5553",
+    "revidiert": "nein: Einzelmeldungen mit festem Publikationstag; neue Meldungen kommen hinzu. Exakte Doppelzeilen werden entfernt.",
+    "verdichtung": "Anzahl Meldungen je Kalendertag (Publikationstag), 0 an Tagen ohne Meldung",
+    "verfuegbar_nach_tagen": 1
+  },
+  "neue_positionen": {
+    "beschreibung": "Anzahl veroeffentlichter Meldungen, mit denen ein Halter in einer franzoesischen Aktie erstmals oder nach Unterschreiten wieder 0,5 % netto leer verkauft ist",
+    "einheit": "Anzahl Meldungen",
+    "publikation": "taeglich: Datum ist der Publikationstag der AMF (Spalte 'Date de debut de publication position'); Meldepflicht bis 15:30 Uhr des folgenden Handelstags (Art. 9 Abs. 2 VO (EU) 236/2012), die AMF veroeffentlicht am selben Tag; die Datei auf data.gouv.fr wird werktaeglich neu erzeugt (Dateiname mit Zeitstempel). 1 Tag deckt den Dateistand ab.",
+    "quelle_url": "https://www.data.gouv.fr/datasets/62738e33f1be79935d3e5553",
+    "revidiert": "nein: Einzelmeldungen mit festem Publikationstag; neue Meldungen kommen hinzu. Exakte Doppelzeilen werden entfernt.",
+    "verdichtung": "Anzahl neuer Positionen je Kalendertag (Publikationstag), 0 an Tagen ohne",
+    "verfuegbar_nach_tagen": 1
+  }
+}
