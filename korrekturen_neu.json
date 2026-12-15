@@ -327,7 +327,25 @@
    "grund": "VIX9D (bis zur Umbenennung VXST, Short-Term Volatility Index) seit 1.10.2013 veröffentlicht; Werte ab 4.1.2011 zurückgerechnet",
    "beleg": "Cboe 1.10.2013: «CBOE began disseminating values for the new Short-Term Volatility Index today» https://ir.cboe.com/news/news-details/2013/CBOE-Introduces-Short-Term-Volatility-Index-10-01-2013/default.aspx ; Cboe-Whitepaper 2019 nennt VIX9D «Cboe Short-Term Volatility Index»",
    "freigabe": "Reto, 10.12.2026: «und vorschlag 32 b freigegeben» (Vorschlag 32, Option B; Vorbereitung 9.12.2026: «gerne weiter gem. deiner empfehlung»)"
+  },
+  "neu:fred_aktienvol_vxn_rvx_vxd:vxn": {
+   "datum": "2003-09-22",
+   "grund": "heutige VXN-Methode (wie VIX) seit 22.9.2003; Einführung im Januar 2001 mit der alten Methode; Cboe führt Werte ab Januar 1995 (zurückgerechnet)",
+   "beleg": "Cboe-Whitepaper 2003, FAQ 12: «CBOE began calculation and dissemination of the New VIX, and the New VXN, on Monday, September 22.» https://www.kellogg.northwestern.edu/faculty/mcdonald/ftp/d67/vix_cboe_wp.pdf ; Cboe-Methodik der Volatilitätsindizes (Version 10.0, 7.12.2026), Abschnitt 6, Spalten First Value Date und Launch Date: «Cboe Nasdaq-100 Volatility Index VXN January, 1995 January, 2001» https://cdn.cboe.com/api/global/us_indices/governance/Volatility_Index_Methodology_Selected_Broad_Based_Index_Equity_and_ETF_Volatility_Indices.pdf",
+   "freigabe": "Reto, 15.12.2026: «freugeben» (Antwort auf die Empfehlung «33 und 34 freigeben»; Vorbereitung 15.12.2026: «gerne vorbereiten»)"
+  },
+  "neu:fred_aktienvol_vxn_rvx_vxd:vxd": {
+   "datum": "2005-04-25",
+   "grund": "neue VXD (VIX-Methode) laufend veröffentlicht spätestens ab Handelsbeginn der VXD-Futures am 25.4.2005 (angekündigt am 18.3.2005 als «New CBOE DJIA Volatility Index»); der genaue erste Tag ist nicht belegt, darum der früheste belegte Tag; die Werte ab 7.10.1997 stammen aus der Zeit vor der neuen Methode",
+   "beleg": "SEC-Release 34-49563 (14.4.2004): «This new methodology will also be used to calculate VXN and VXD values.» https://www.sec.gov/files/rules/sro/cboe/34-49563.pdf ; CFE 18.3.2005: «CBOE Futures Exchange (CFE) To Launch Futures On The New CBOE DJIA Volatility Index» und «Futures on the VXD are expected to begin trading on April 25, 2005» https://mondovisione.com/news/cboe-futures-exchange-cfe-to-launch-futures-on-the-new-cboe-djia-volatility-inde-2011124/ ; FEG-Studie für Cboe 2007: «Futures on the CBOE DJIA Volatility Index (VXD) began trading on the CBOE Futures Exchange on April 25, 2005.» https://cdn.cboe.com/resources/education/research_publications/FEG_Paper_Jan23_Final_BXD_VXD.pdf",
+   "freigabe": "Reto, 15.12.2026: «freugeben» (Antwort auf die Empfehlung «33 und 34 freigeben»; Vorbereitung 15.12.2026: «gerne vorbereiten»)"
+  },
+  "neu:fred_aktienvol_vxn_rvx_vxd:rvx": {
+   "datum": "2007-07-06",
+   "grund": "RVX laufend veröffentlicht spätestens ab Handelsbeginn der RVX-Futures am 6.7.2007; im Oktober 2006 meldete Cboe eine Rückrechnung ab Januar 2004 und eine künftige Echtzeitberechnung; der genaue erste Tag ist nicht belegt, darum der früheste belegte Tag",
+   "beleg": "SEC-Release 34-54643 (23.10.2006), S. 5: «CBOE has calculated historical index values for the new RVX back to January 2004.» und «CBOE will compute the index on a real-time basis throughout each trading day» https://www.sec.gov/files/rules/sro/cboe/2006/34-54643.pdf ; Cboe-Rundschreiben IC07-104 (17.7.2007): «With the launch of two new contracts on July 6 – futures on the CBOE NASDAQ-100 Volatility Index (VXN) and on the CBOE Russell 2000 Volatility Index (RVX)» https://res-certification.cboe.com/resources/regulation/circulars/general/IC-CBOE-2007-104.pdf",
+   "freigabe": "Reto, 15.12.2026: «freugeben» (Antwort auf die Empfehlung «33 und 34 freigeben»; Vorbereitung 15.12.2026: «gerne vorbereiten»)"
   }
  },
- "hinweis_erst_ab": "erst_ab: {schluessel: {datum, grund, beleg, freigabe}}. Werte vor datum (Tag, ab dem die Quelle die Reihe laufend veröffentlicht) werden beim Laden weggelassen (Ergänzung zu E30, Vorschlag 32, Gegenprüfung gp_2026-12-08_1). Bleiben danach bis zum Stichtag unter 500 Werte, entfällt die Reihe; solche Reihen gehören stattdessen ganz in explorativ.json."
+ "hinweis_erst_ab": "erst_ab: {schluessel: {datum, grund, beleg, freigabe}}. Werte vor datum (Tag, ab dem die Quelle die Reihe laufend veröffentlicht) werden beim Laden weggelassen (Ergänzung zu E30, Vorschlag 32, Gegenprüfung gp_2026-12-08_1). Bleiben danach bis zum Stichtag unter 500 Werte, entfällt die Reihe; solche Reihen gehören stattdessen ganz in explorativ.json. Ist der erste Tag der laufenden Veröffentlichung nicht belegt, gilt der früheste Tag, an dem sie belegt ist (z.B. Handelsbeginn der Futures auf den Index; Vorschlag 33, Gegenprüfung gp_2026-12-11_1)."
 }
