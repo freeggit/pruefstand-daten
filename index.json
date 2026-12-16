@@ -3553,6 +3553,12 @@
    "ergebnis_hash": "692b9901404fa2b1",
    "gesamt": "vollständig",
    "importierbar": true
+  },
+  {
+   "datei": "suche/laeufe/L20261216T154243Z.json",
+   "lauf_id": "L20261216T154243Z",
+   "gesamt": "keine Neuberechnung",
+   "importierbar": false
   }
  ],
  "letzter_lauf_utc": "2026-12-16T04:31Z",

@@ -1,0 +1,131 @@
+{
+ "lauf_id": "L20261216T154243Z",
+ "verfassung": "V3.18",
+ "beginn_utc": "2026-12-16T15:42:43Z",
+ "ende_suche_utc": "2026-12-16T15:43:37Z",
+ "anlass": "schedule",
+ "github_run_id": "49835976501",
+ "datenstand": {
+  "commit_main": "a2a670e3009ff1b3d8aee8eb3ab7d9aa9147b305",
+  "commit_energie": "dfd339f7fb0cddac68f8531519cbf47da22a8d94",
+  "commit_neu": "2e09da138b4dc297f697e335b246cf5d544490f2",
+  "sha_manifest_main": "a28cf7d4c55ec1df",
+  "sha_manifest_hr": "ed5d6f16b3142716",
+  "sha_manifest_sec": "3b234a6249b3fafe",
+  "sha_manifest_neu": "852ece6e4bfe6d89",
+  "sha_manifest_energie": "cfb2794a86a6732b"
+ },
+ "stufen": {
+  "suche": "keine Neuberechnung",
+  "analyse": "übersprungen",
+  "familie_v": "übersprungen",
+  "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
+  "tests": "übersprungen",
+  "siegeltest": "übersprungen"
+ },
+ "e9": {
+  "modus": "bei Änderung (V3.17, E9; V3.18 mit eingefrorenem Stand, Entwurf)",
+  "eingabe_hash": "e75313001ce23e87",
+  "referenz_eingabe_hash": "e75313001ce23e87",
+  "referenz_lauf": "L20261216T010401Z",
+  "anlaesse": [],
+  "eingabe": {
+   "daten": "e8baad30d8f0eeac",
+   "register": "7e056696e4956803",
+   "code": "7b88e52ebadaf195",
+   "vorregistrierung": "ccdd56c94beefacc",
+   "placebo": "200",
+   "teile": {
+    "kurse": "96faad0ff5c5e526",
+    "ind": "13131f0c8abbeec3",
+    "EREIGNIS": "f43668295855ce40",
+    "KAL": "cb2a5be8409f7805",
+    "VERDACHT_POS": "feda7b588336f928",
+    "ZIELE": "4e0f8540f1ee39f0",
+    "QUELLE": "74a788373eba1059",
+    "HERKUNFT": "2eb2a6ae6a2a09af",
+    "LUECKEN": "3e82e3b7d5617a26",
+    "EXPLORATIV": "41c89e2754773ef6",
+    "EXPLORATIV_NAMEN": "a6398f66367a66bb",
+    "KORREKTUREN": "2756cd8bfc0d24e3",
+    "VERFUEGBAR": "44136fa355b3678a",
+    "VERFUEGBAR_KAL": "1632dc0a15929035",
+    "AUSSCHLUSS": "13ac3f72165e2ba7",
+    "ERST_AB": "1634d0dace4e2964",
+    "KUM_VORHER": "6a0ab05b192f8b12",
+    "N_PLACEBO": "27badc983df1780b",
+    "KALIBRIERUNG": "3cbc87c7681f34db",
+    "LANGZEIT": "3cbc87c7681f34db",
+    "DATENMANGEL": "7f4002ffd710abd6",
+    "AUSGESCHLOSSEN": "a269a7f4b6d9ef94",
+    "FAM": "d68171b88acbaaf9",
+    "umgebung": "a21668d34071bb23"
+   }
+  },
+  "stand": {
+   "aktiv": true,
+   "ordner": "discovery/ (claude/lernen)",
+   "dateien_n": 682,
+   "fassung": "71f293a5f898f3ca",
+   "fassung_regel": "Prüfsumme von stand.json nach der Vorprüfung; die Rechnung liest nur die daraus bereitgestellten Dateien (Gutachten 23, M1)",
+   "bereitgestellt": {
+    "dateien_n": 692,
+    "pruefsumme": "fb3c4b2de494d382"
+   },
+   "neu_eingefroren_n": 0,
+   "neu_eingefroren": [],
+   "nachgefuehrt": [],
+   "nachfuehrung_angewandt": [],
+   "nachfuehrung_fehler": [],
+   "nicht_eingefroren": [],
+   "revisionen_n": 52,
+   "revisionen_je_gruppe": {
+    "fred": 2,
+    "french": 2,
+    "kurse": 32,
+    "n__neu": 16
+   },
+   "revisionen_summe": {
+    "geaendert": 79577,
+    "hinzugekommen": 0,
+    "entfallen": 35,
+    "werte_fehlen_im_spiegel": 0,
+    "werte_neu_im_spiegel": 0,
+    "relativ_nicht_definiert": 419
+   },
+   "aufnahme": {
+    "bestaetigungen": 2,
+    "abstand_stunden": 20,
+    "grenze_werte": 0.99,
+    "max_tage_spaeter": 5
+   },
+   "vorgemerkt_n": 5,
+   "vorgemerkt_neu": [],
+   "bestaetigung": [],
+   "zurueckgehalten": [],
+   "vorgemerkt_ueber_7_tage": [],
+   "warnungen_stand_unvollstaendig": [],
+   "warnungen_spiegel_unvollstaendig": [],
+   "revisionen_bericht": "discovery/revisionen.json (nur Bericht, löst nichts aus)",
+   "einfrierpruefung": {
+    "bestanden": true,
+    "verstoesse": [],
+    "befunde_nicht_gelesen": [],
+    "geprueft": "alle gelesenen eingefrorenen Fassungen streng",
+    "nicht_eingefroren": "nicht im Stand; Stichtagskürzung der Suchmaschine wie bisher",
+    "ohne_eintrag_n": 0
+   }
+  }
+ },
+ "ausgaben": {
+  "s_dokument": "suche/S0097.json",
+  "vollarchiv": "suche/S0097_alle.csv.gz",
+  "art": "keine Neuberechnung: Eingaben unverändert gegenüber dem letzten gültigen Lauf; kein neues Ergebnis, kein neuer Befund"
+ },
+ "ende_utc": "2026-12-16T15:43:37Z",
+ "gesamt": "keine Neuberechnung",
+ "e38": {
+  "importierbar": false,
+  "grund": "keine Neuberechnung: kein neues Ergebnis (V3.17 §4)"
+ }
+}

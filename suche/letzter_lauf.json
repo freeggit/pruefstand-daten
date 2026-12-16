@@ -57,5 +57,18 @@
   "neu_g7_g20_gipfeltage_g20_gipfel_stand",
   "neu_g7_g20_gipfeltage_g7_gipfel_stand"
  ],
- "gesamt": "vollständig"
+ "gesamt": "vollständig",
+ "letzter_versuch": {
+  "lauf_id": "L20261216T154243Z",
+  "gesamt": "keine Neuberechnung",
+  "stufen": {
+   "suche": "keine Neuberechnung",
+   "analyse": "übersprungen",
+   "familie_v": "übersprungen",
+   "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
+   "tests": "übersprungen",
+   "siegeltest": "übersprungen"
+  },
+  "zeit_utc": "2026-12-16T15:43Z"
+ }
 }
