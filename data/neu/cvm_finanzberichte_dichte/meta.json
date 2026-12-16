@@ -1,0 +1,13 @@
+{
+  "finanzberichte": {
+    "beschreibung": "CVM Brasilien: Anzahl erstmals eingereichter Finanzberichte (ITR Quartalsberichte ab 2011, DFP Jahresabschluesse ab 2010) aller Emittenten je Tag; Datum = Einreichungstag (DT_RECEB); Neuauflagen mit dem Original zusammengefasst; 0 an Tagen ohne Einreichung",
+    "einheit": "Anzahl Berichte",
+    "hinweis_revision": "Fuehrt die Datei nur eine Neuauflage, zaehlt deren spaeterer Einreichungstag; Werte verschieben sich hoechstens auf spaetere Tage, nie frueher.",
+    "publikation": "taeglich: ITR und DFP werden nach RCVM 80 (vorher ICVM 480) ueber das CVM-System ENET eingereicht und sind am Einreichungstag auf rad.cvm.gov.br und bei der B3 abrufbar; die Sammeldatei auf dados.cvm.gov.br wird woechentlich erneuert",
+    "quelle_url": "https://dados.cvm.gov.br/dataset/cia_aberta-doc-itr",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "Summe (Anzahl Berichte je Einreichungstag, Ortszeit Brasilien)",
+    "verfuegbar_nach_tagen": 1
+  }
+}
