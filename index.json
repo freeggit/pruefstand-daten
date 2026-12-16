@@ -1,5 +1,5 @@
 {
- "kumuliert": 968249,
+ "kumuliert": 971757,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -411,6 +411,16 @@
   "neu_amf_bdif_schwellenmeldungen_schwellenmeldungen_d5",
   "neu_amf_bdif_schwellenmeldungen_schwellenmeldungen_stand",
   "neu_amf_bdif_schwellenmeldungen_schwellenmeldungen_z252",
+  "neu_amf_positions_courtes_frankreich_meldungen_d1",
+  "neu_amf_positions_courtes_frankreich_meldungen_d20",
+  "neu_amf_positions_courtes_frankreich_meldungen_d5",
+  "neu_amf_positions_courtes_frankreich_meldungen_stand",
+  "neu_amf_positions_courtes_frankreich_meldungen_z252",
+  "neu_amf_positions_courtes_frankreich_neue_positionen_d1",
+  "neu_amf_positions_courtes_frankreich_neue_positionen_d20",
+  "neu_amf_positions_courtes_frankreich_neue_positionen_d5",
+  "neu_amf_positions_courtes_frankreich_neue_positionen_stand",
+  "neu_amf_positions_courtes_frankreich_neue_positionen_z252",
   "neu_asic_medienmitteilungen_anzahl_durchsetzung_d1",
   "neu_asic_medienmitteilungen_anzahl_durchsetzung_d20",
   "neu_asic_medienmitteilungen_anzahl_durchsetzung_d5",
@@ -908,6 +918,11 @@
   "neu_fedregister_fda_regeln_anzahl_d5",
   "neu_fedregister_fda_regeln_anzahl_stand",
   "neu_fedregister_fda_regeln_anzahl_z252",
+  "neu_fedregister_fhfa_hypothekenaufsicht_anzahl_d1",
+  "neu_fedregister_fhfa_hypothekenaufsicht_anzahl_d20",
+  "neu_fedregister_fhfa_hypothekenaufsicht_anzahl_d5",
+  "neu_fedregister_fhfa_hypothekenaufsicht_anzahl_stand",
+  "neu_fedregister_fhfa_hypothekenaufsicht_anzahl_z252",
   "neu_fedregister_ftc_fusionen_consent_agreements_d1",
   "neu_fedregister_ftc_fusionen_consent_agreements_d20",
   "neu_fedregister_ftc_fusionen_consent_agreements_d5",
@@ -1228,6 +1243,8 @@
   "neu_fussball_niederlagen_nationalteams_niederlage_che_stand",
   "neu_fussball_niederlagen_nationalteams_niederlage_deu_stand",
   "neu_fussball_niederlagen_nationalteams_niederlage_jpn_stand",
+  "neu_g7_g20_gipfeltage_g20_gipfel_stand",
+  "neu_g7_g20_gipfeltage_g7_gipfel_stand",
   "neu_gcat_raketenstarts_fehlstarts_d1",
   "neu_gcat_raketenstarts_fehlstarts_d20",
   "neu_gcat_raketenstarts_fehlstarts_d5",
@@ -2824,11 +2841,17 @@
    "datei": "suche/S0096.json",
    "kandidaten": 626915,
    "in_db": false
+  },
+  {
+   "nr": 97,
+   "datei": "suche/S0097.json",
+   "kandidaten": 630255,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-12-15T00:51Z",
+ "letzter_suchlauf_utc": "2026-12-16T04:31Z",
  "pruefung_lernrunde_utc": "2026-12-15T09:50:00Z",
- "letzter_code_hash": "a14d2d18fae43b92",
+ "letzter_code_hash": "7b88e52ebadaf195",
  "methode": "M4",
  "vorreg": [
   {
@@ -3518,11 +3541,19 @@
    "ergebnis_hash": "e5d05e7ee9a923e9",
    "gesamt": "vollständig",
    "importierbar": true
+  },
+  {
+   "datei": "suche/laeufe/L20261216T010401Z.json",
+   "lauf_id": "L20261216T010401Z",
+   "s_dokument": "suche/S0097.json",
+   "ergebnis_hash": "692b9901404fa2b1",
+   "gesamt": "teilweise",
+   "importierbar": false
   }
  ],
- "letzter_lauf_utc": "2026-12-15T00:51Z",
- "letztes_vollarchiv": "suche/S0096_alle.csv.gz",
- "letzter_ergebnis_hash": "e5d05e7ee9a923e9",
+ "letzter_lauf_utc": "2026-12-16T04:31Z",
+ "letztes_vollarchiv": "suche/S0097_alle.csv.gz",
+ "letzter_ergebnis_hash": "692b9901404fa2b1",
  "konflikte": [
   {
    "wo": "index",
@@ -5757,15 +5788,15 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 483,
-  "neu_in_diesem_lauf": 0
+  "grundreihen_n": 488,
+  "neu_in_diesem_lauf": 5
  },
- "letztes_vollarchiv_ergebnis_hash": "e5d05e7ee9a923e9",
+ "letztes_vollarchiv_ergebnis_hash": "692b9901404fa2b1",
  "pruefungen_bestanden": {
-  "pruef_hash": "19663543d26d4331",
-  "lauf_id": "L20261214T220019Z",
-  "zeit_utc": "2026-12-15T00:51:27Z",
-  "eingabe_hash": "460dd6173d594bb5",
+  "pruef_hash": "d1126ab2e77b1b8c",
+  "lauf_id": "L20261216T010401Z",
+  "zeit_utc": "2026-12-16T04:31:42Z",
+  "eingabe_hash": "6fe95ee1a700fd5b",
   "umgebung": {
    "python": "3.12.15",
    "NPY_DISABLE_CPU_FEATURES": "X86_V4 AVX512_ICL AVX512_SPR",
@@ -5780,5 +5811,5 @@
  },
  "letzter_eingabe_hash": "460dd6173d594bb5",
  "letzter_gueltiger_lauf": "L20261214T220019Z",
- "letzter_entscheidung_hash": "d9fd8a94229c244b"
+ "letzter_entscheidung_hash": "e8fae0555234771b"
 }

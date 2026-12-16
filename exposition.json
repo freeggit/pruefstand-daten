@@ -157,6 +157,18 @@
    "erst_zeit": "2026-12-02T01:45Z",
    "beleg": "suche/laeufe/L20261201T231854Z.json"
   },
+  "neu_amf_positions_courtes_frankreich_meldungen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261216T010401Z",
+   "erst_zeit": "2026-12-16T04:31Z",
+   "beleg": "suche/laeufe/L20261216T010401Z.json"
+  },
+  "neu_amf_positions_courtes_frankreich_neue_positionen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261216T010401Z",
+   "erst_zeit": "2026-12-16T04:31Z",
+   "beleg": "suche/laeufe/L20261216T010401Z.json"
+  },
   "neu_asic_medienmitteilungen_anzahl_durchsetzung": {
    "erst_dokument": null,
    "erst_lauf": "L20261120T134206Z",
@@ -853,6 +865,12 @@
    "erst_zeit": "30.9.2026, 09:14 (Europe/Zurich)",
    "beleg": "suche/S0015_alle.csv.gz"
   },
+  "neu_fedregister_fhfa_hypothekenaufsicht_anzahl": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261216T010401Z",
+   "erst_zeit": "2026-12-16T04:31Z",
+   "beleg": "suche/laeufe/L20261216T010401Z.json"
+  },
   "neu_fedregister_ftc_fusionen_consent_agreements": {
    "erst_dokument": "S0014",
    "erst_lauf": null,
@@ -1260,6 +1278,18 @@
    "erst_lauf": "L20261113T124343Z",
    "erst_zeit": "2026-11-13T15:59Z",
    "beleg": "suche/laeufe/L20261113T124343Z.json"
+  },
+  "neu_g7_g20_gipfeltage_g20_gipfel": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261216T010401Z",
+   "erst_zeit": "2026-12-16T04:31Z",
+   "beleg": "suche/laeufe/L20261216T010401Z.json"
+  },
+  "neu_g7_g20_gipfeltage_g7_gipfel": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261216T010401Z",
+   "erst_zeit": "2026-12-16T04:31Z",
+   "beleg": "suche/laeufe/L20261216T010401Z.json"
   },
   "neu_gcat_raketenstarts_fehlstarts": {
    "erst_dokument": null,
@@ -2906,8 +2936,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261214T220019Z",
-  "zeit_utc": "2026-12-15T00:51Z",
-  "grundreihen_n": 483
+  "lauf_id": "L20261216T010401Z",
+  "zeit_utc": "2026-12-16T04:31Z",
+  "grundreihen_n": 488
  }
 }

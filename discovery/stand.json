@@ -6170,7 +6170,78 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-12-13T19:37:12Z",
+ "stand_utc": "2026-12-16T01:04:39Z",
  "dateien_n": 682,
- "vorgemerkt": {}
+ "vorgemerkt": {
+  "n__neu__amf_positions_courtes_frankreich__meldungen.csv.gz": {
+   "erstmals_utc": "2026-12-16T01:04:21Z",
+   "beste_werte": 2329,
+   "frueheste_erste": "2012-11-02",
+   "sichtungen": [
+    {
+     "utc": "2026-12-16T01:04:21Z",
+     "lauf_id": "L20261216T010401Z",
+     "werte": 2329,
+     "erste": "2012-11-02",
+     "sha_inhalt": "3de9488a41a4e69f5da6c177b371c7ff7c0bbde609099a41738bb393b7212831"
+    }
+   ]
+  },
+  "n__neu__amf_positions_courtes_frankreich__neue_positionen.csv.gz": {
+   "erstmals_utc": "2026-12-16T01:04:21Z",
+   "beste_werte": 1407,
+   "frueheste_erste": "2012-11-02",
+   "sichtungen": [
+    {
+     "utc": "2026-12-16T01:04:21Z",
+     "lauf_id": "L20261216T010401Z",
+     "werte": 1407,
+     "erste": "2012-11-02",
+     "sha_inhalt": "c2d4e17ad61e45df79dbf7226c187cfb731441287cc95dff349329b62015a487"
+    }
+   ]
+  },
+  "n__neu__fedregister_fhfa_hypothekenaufsicht__anzahl.csv.gz": {
+   "erstmals_utc": "2026-12-16T01:04:25Z",
+   "beste_werte": 337,
+   "frueheste_erste": "2008-07-30",
+   "sichtungen": [
+    {
+     "utc": "2026-12-16T01:04:25Z",
+     "lauf_id": "L20261216T010401Z",
+     "werte": 337,
+     "erste": "2008-07-30",
+     "sha_inhalt": "58131d2516e6dee64876667e6b969f4826af5db417c8f65c8f6a0968483c5c54"
+    }
+   ]
+  },
+  "n__neu__g7_g20_gipfeltage__g20_gipfel.csv.gz": {
+   "erstmals_utc": "2026-12-16T01:04:29Z",
+   "beste_werte": 30,
+   "frueheste_erste": "2008-01-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-16T01:04:29Z",
+     "lauf_id": "L20261216T010401Z",
+     "werte": 30,
+     "erste": "2008-01-01",
+     "sha_inhalt": "81868145aab5dea5955fe6834b2d6b0082b05cd91ed3e7f29c308ec65280294e"
+    }
+   ]
+  },
+  "n__neu__g7_g20_gipfeltage__g7_gipfel.csv.gz": {
+   "erstmals_utc": "2026-12-16T01:04:29Z",
+   "beste_werte": 119,
+   "frueheste_erste": "1975-01-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-16T01:04:29Z",
+     "lauf_id": "L20261216T010401Z",
+     "werte": 119,
+     "erste": "1975-01-01",
+     "sha_inhalt": "fc190f4adff8faffe468a1025b065179bd6f04e30cffe88590e7216770cd827f"
+    }
+   ]
+  }
+ }
 }
