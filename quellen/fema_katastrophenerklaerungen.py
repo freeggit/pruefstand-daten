@@ -19,6 +19,7 @@ ID = "fema_katastrophenerklaerungen"
 BASE = "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries"
 UA = "pruefstand-daten/1.2 (public research mirror; github.com/freeggit/pruefstand-daten)"
 OUT_DIR = os.path.join(os.path.dirname(__file__), "..", "data", "neu", ID)
+SEITE = 10000  # OpenFEMA erlaubt bis 10000 Zeilen je Abruf; 1000 ergab ~71 Abrufe und wiederholt das Zeitlimit 180 s
 STORM = {"Hurricane", "Tropical Storm", "Typhoon", "Coastal Storm", "Severe Storm", "Severe Storm(s)", "Tornado", "Flood"}
 
 
@@ -26,8 +27,19 @@ def fetch_json(url, retries=3):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     for attempt in range(retries):
         try:
-            with urllib.request.urlopen(req, timeout=30) as resp:
+            with urllib.request.urlopen(req, timeout=40) as resp:
                 return json.loads(resp.read().decode("utf-8"))
+        except (TimeoutError, urllib.error.URLError) as e:
+            # Server antwortet sporadisch erst nach >60 s; neuer Versuch ist meist sofort schnell
+            if isinstance(e, urllib.error.HTTPError):
+                if e.code in (429, 503) and attempt < retries - 1:
+                    time.sleep(3 * (attempt + 1))
+                    continue
+                raise
+            if attempt < retries - 1:
+                time.sleep(2)
+                continue
+            raise
         except urllib.error.HTTPError as e:
             if e.code in (429, 503) and attempt < retries - 1:
                 time.sleep(3 * (attempt + 1))
@@ -53,13 +65,13 @@ def main():
     skip = 0
     while True:
         q = urllib.parse.urlencode([("$select", "disasterNumber,declarationDate,incidentType"),
-                                    ("$orderby", "disasterNumber"), ("$top", "1000"), ("$skip", str(skip))])
+                                    ("$orderby", "disasterNumber"), ("$top", str(SEITE)), ("$skip", str(skip))])
         rows = fetch_json(BASE + "?" + q).get("DisasterDeclarationsSummaries", [])
         for r in rows:
             seen[r["disasterNumber"]] = (r["declarationDate"][:10], r.get("incidentType") or "")
-        if len(rows) < 1000:
+        if len(rows) < SEITE:
             break
-        skip += 1000
+        skip += SEITE
     if len(seen) < 3000:
         raise RuntimeError("zu wenige Erklaerungen: %d" % len(seen))
     alle, sturm = {}, {}

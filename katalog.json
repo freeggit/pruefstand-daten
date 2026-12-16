@@ -11051,5 +11051,16 @@
     "domain": "jse.co.za",
     "mechanismus": "Tageszahl der SENS-Pflichtmeldungen misst Informationsdichte des Markts Südafrika (EZA, Rohstoffschwere Schwellenländer) gegenüber dem Weltindex.",
     "grund": "Eigene Recherche Lauf 2026-12-16T08:30Z (Zusatz 6 Punkt 5). senspdf.jse.co.za liefert HTTP 403 (Bot-Schutz-Seite) von dieser Umgebung; Sperre nicht umgangen (Befund), nichts abgelegt. www.jse.co.za/robots.txt HTTP 200 mit Content-Signal-Bedingungen (Zugriff nur nach Content-Signals) – vor Aufbau K3 genau lesen. K2 (SENS seit 1997?) offen. Nächster Lauf erneut."
+  },
+  {
+    "id": "staatsstreiche_cline_coup",
+    "name": "Staatsstreiche und Putschversuche weltweit mit Tagesdatum (Cline Center Coup d'État Project, ab 1945; Ersatz Powell/Thyne ab 1950)",
+    "url": "https://databank.illinois.edu/datasets/IDB-9651987",
+    "domain": "databank.illinois.edu",
+    "bereich": "Staatsstreiche und Regierungsstürze",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Erfolgreiche und gescheiterte Putsche in Schwellen- und Rohstoffländern erhöhen schlagartig Länder- und Lieferrisiken und können Schwellenländer (EEM, EWZ), Öl (USO) und Gold (GLD) kurzfristig gegenüber dem Weltindex bewegen.",
+    "grund": "Neuer Bereich der Lernrunde 2026-12-16 (fehlte im Katalog; Geopolitik bisher nur GPR-Index und ICB-Krisen). Historie vor 1990 (zweite Priorität nach Zusatz 8). Literatur: politische Instabilität und Länderrenditen (z.B. Bekaert, Harvey, Lundblad; Ereignisstudien zu Putschen). Ereignisse mit Tag/Monat/Jahr, öffentlich ohne Login (Illinois Data Bank, CC-Lizenz); Abruf aus dieser Umgebung am 16.12. HTTP 403 (Bot-Schutz?): nicht umgehen, Ersatzquelle Powell/Thyne (früher uky.edu, Pfad derzeit 404) oder Archiv-Kopie prüfen. Vorsicht K4: Datensatz wird jährlich nachgeführt, Ereignisse nur mit ursprünglichem Datum, keine Revision rückwirkend verwenden. Ereigniszahl gross (über 900 Fälle seit 1945), Reihe: Anzahl je Tag, Teilreihe nur erfolgreiche."
   }
 ]
