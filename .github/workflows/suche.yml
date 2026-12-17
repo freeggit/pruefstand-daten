@@ -12,13 +12,17 @@ name: Prüfstand Suche
 # 360 Minuten nahe an der Obergrenze von GitHub. Der Suchjob sichert die Daten der Suche (Cache wie bisher in /tmp/lauf) als
 # Artefakt und trägt die Analyse als «ausstehend» ein; der Analysejob rechnet mit genau diesen Daten und denselben Zweigständen,
 # trägt das Ergebnis nach (lauf_status.py --analyse) und checkt ein. Bis dahin ist der Lauf «teilweise» und nicht importierbar.
+# Vorschlag 35 (17.12.2026): GitHub startet geplante Läufe seit dem 24.10.2026 um Stunden verspätet (am 14.12.2026 der
+# Montagslauf erst um 23:00 Zürcher Zeit). Der Kontrolllauf hängt darum am Montagsplan (zweite Zeile unter schedule),
+# nicht mehr am Wochentag des Starts; der Schritt «Kontrolllauf aus dem Montagsplan» liest dazu github.event.schedule.
 on:
   schedule:
-    - cron: "0 5 * * *"          # täglich 07:00 Sommerzeit, nach Datenspiegel (03:15 UTC) und Strom (02:30 UTC); ab V3.17 nur Prüfung, Rechnung bei Änderung
+    - cron: "0 5 * * 0,2-6"      # täglich ausser montags (06:00 Winterzeit), nach Datenspiegel (03:15 UTC) und Strom (02:30 UTC); ab V3.17 nur Prüfung, Rechnung bei Änderung
+    - cron: "0 5 * * 1"          # montags: Kontrolllauf (V3.17 §4); Vorschlag 35: erkannt an diesem Plan, nicht an der Startzeit
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["suchmaschine.py", "suche_lauf.py", "paare.txt", "mechanismen.txt", "siegel_test.py", "analyse.py", "vorreg.py", "integritaet.py", "einchecken.py", "lauf_status.py", "eingabe.py", "korrekturen_neu.json", "explorativ.json", "verfassung.txt", ".github/workflows/suche.yml", "discovery.py", "nachfuehrung.json", "test_einchecken.py", "test_integritaet.py", "test_lauf_status.py", "test_discovery.py", "test_erst_ab.py", "test_reihenfolge.py"]
+    paths: ["suchmaschine.py", "suche_lauf.py", "paare.txt", "mechanismen.txt", "siegel_test.py", "analyse.py", "vorreg.py", "integritaet.py", "einchecken.py", "lauf_status.py", "eingabe.py", "korrekturen_neu.json", "explorativ.json", "verfassung.txt", ".github/workflows/suche.yml", "discovery.py", "nachfuehrung.json", "test_einchecken.py", "test_integritaet.py", "test_lauf_status.py", "test_discovery.py", "test_erst_ab.py", "test_reihenfolge.py", "test_kontrolllauf.py"]
 permissions:
   contents: write
 concurrency:
@@ -61,18 +65,18 @@ jobs:
             git worktree add -q --detach _lernen HEAD
             cd _lernen && git checkout -q --orphan lernen-neu && git rm -rq --cached . && find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
           fi
-      - name: Wochentag (V3.18 §6, Entwurf)
+      - name: Kontrolllauf aus dem Montagsplan (V3.17 §4, V3.18 §6; Vorschlag 35, nicht mehr nach dem Wochentag des Starts)
         id: tag
-        run: echo "montag=$([ "$(TZ=Europe/Zurich date +%u)" = 1 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+        run: echo "montag=${{ github.event_name == 'schedule' && github.event.schedule == '0 5 * * 1' && 'true' || 'false' }}" >> "$GITHUB_OUTPUT"
       - name: Prüfnachweis für den aktuellen Prüfstand (V3.18 §6, Gutachten 23)
         id: nachweis
         run: python lauf_status.py --nachweis
-      - name: Tests Einchecken, Integrität, Status, Discovery-Stand, Einführungstage und Reihenfolge (bei Code-Änderung, montags und ohne gültigen Nachweis; V3.11 E28, V3.18 §6, Vorschläge 33 und 34)
+      - name: Tests Einchecken, Integrität, Status, Discovery-Stand, Einführungstage, Reihenfolge und Kontrolllauf (bei Code-Änderung, im Kontrolllauf und ohne gültigen Nachweis; V3.11 E28, V3.18 §6, Vorschläge 33 bis 35)
         id: tests
         if: github.event_name == 'push' || steps.nachweis.outputs.gueltig != 'true' || (github.event_name == 'schedule' && steps.tag.outputs.montag == 'true')
-        run: python test_einchecken.py && python test_integritaet.py && python test_lauf_status.py && python test_discovery.py && python test_erst_ab.py && python test_reihenfolge.py
+        run: python test_einchecken.py && python test_integritaet.py && python test_lauf_status.py && python test_discovery.py && python test_erst_ab.py && python test_reihenfolge.py && python test_kontrolllauf.py
         timeout-minutes: 5
-      - name: Siegeltest (bei Code-Änderung, montags und ohne gültigen Nachweis; V3.18 §6, ab Fassung 2 auch über den Stand)
+      - name: Siegeltest (bei Code-Änderung, im Kontrolllauf und ohne gültigen Nachweis; V3.18 §6, ab Fassung 2 auch über den Stand)
         id: siegeltest
         if: github.event_name == 'push' || steps.nachweis.outputs.gueltig != 'true' || (github.event_name == 'schedule' && steps.tag.outputs.montag == 'true')
         run: python siegel_test.py
@@ -83,6 +87,7 @@ jobs:
         env:
           PS_PLACEBO: "200"
           PS_E9: ${{ github.event_name == 'schedule' && '1' || '0' }}
+          PS_E9_KONTROLLLAUF: ${{ steps.tag.outputs.montag == 'true' && '1' || '0' }}   # Vorschlag 35: Kontrolllauf nach Plan
         timeout-minutes: 300
       - name: Daten der Suche für die Analyse sichern (Vorschlag 26; Analyse als eigener Job)
         id: sichern
