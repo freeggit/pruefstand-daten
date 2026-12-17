@@ -48,7 +48,8 @@ PRUEF_DATEIEN = ("suchmaschine.py", "suche_lauf.py", "paare.txt", "mechanismen.t
                  ".github/workflows/suche.yml",
                  "discovery.py", "nachfuehrung.json",   # V3.18 E9 (Entwurf); im Workflow unter push: paths
                  "test_einchecken.py", "test_integritaet.py", "test_lauf_status.py", "test_discovery.py",   # Gutachten 23, M4
-                 "test_erst_ab.py", "test_reihenfolge.py")   # Vorschlag 33 (gp_2026-12-11_3) und 34: Tests laufen in der Aktion
+                 "test_erst_ab.py", "test_reihenfolge.py",   # Vorschlag 33 (gp_2026-12-11_3) und 34: Tests laufen in der Aktion
+                 "test_kontrolllauf.py")   # Vorschlag 35: Kontrolllauf nach dem Montagsplan
 UMGEBUNG_PAKETE = ("numpy", "pandas", "python-dateutil", "tzdata")
 MAX_ALTER_TAGE = 7   # Soll aus Gutachten 23: spätestens nach 7 Tagen laufen Tests und Siegeltest erneut
 NUR_VERMERKT = ("ImageOS", "ImageVersion")   # Rechner-Abbild: vermerkt, nicht Teil des Prüfstands (siehe umgebung)
