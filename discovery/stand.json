@@ -6170,7 +6170,7 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-12-16T01:04:39Z",
+ "stand_utc": "2026-12-17T11:20:05Z",
  "dateien_n": 682,
  "vorgemerkt": {
   "n__neu__amf_positions_courtes_frankreich__meldungen.csv.gz": {
@@ -6181,6 +6181,13 @@
     {
      "utc": "2026-12-16T01:04:21Z",
      "lauf_id": "L20261216T010401Z",
+     "werte": 2329,
+     "erste": "2012-11-02",
+     "sha_inhalt": "3de9488a41a4e69f5da6c177b371c7ff7c0bbde609099a41738bb393b7212831"
+    },
+    {
+     "utc": "2026-12-17T11:19:49Z",
+     "lauf_id": "L20261217T111933Z",
      "werte": 2329,
      "erste": "2012-11-02",
      "sha_inhalt": "3de9488a41a4e69f5da6c177b371c7ff7c0bbde609099a41738bb393b7212831"
@@ -6198,6 +6205,27 @@
      "werte": 1407,
      "erste": "2012-11-02",
      "sha_inhalt": "c2d4e17ad61e45df79dbf7226c187cfb731441287cc95dff349329b62015a487"
+    },
+    {
+     "utc": "2026-12-17T11:19:50Z",
+     "lauf_id": "L20261217T111933Z",
+     "werte": 1407,
+     "erste": "2012-11-02",
+     "sha_inhalt": "c2d4e17ad61e45df79dbf7226c187cfb731441287cc95dff349329b62015a487"
+    }
+   ]
+  },
+  "n__neu__cvm_finanzberichte_dichte__finanzberichte.csv.gz": {
+   "erstmals_utc": "2026-12-17T11:19:51Z",
+   "beste_werte": 1945,
+   "frueheste_erste": "2011-01-27",
+   "sichtungen": [
+    {
+     "utc": "2026-12-17T11:19:51Z",
+     "lauf_id": "L20261217T111933Z",
+     "werte": 1945,
+     "erste": "2011-01-27",
+     "sha_inhalt": "b93a96ea2c58eb568143d39243b2423b6cbd30e0b8370c81c33034f7ee5f4f90"
     }
    ]
   },
@@ -6209,6 +6237,13 @@
     {
      "utc": "2026-12-16T01:04:25Z",
      "lauf_id": "L20261216T010401Z",
+     "werte": 337,
+     "erste": "2008-07-30",
+     "sha_inhalt": "58131d2516e6dee64876667e6b969f4826af5db417c8f65c8f6a0968483c5c54"
+    },
+    {
+     "utc": "2026-12-17T11:19:53Z",
+     "lauf_id": "L20261217T111933Z",
      "werte": 337,
      "erste": "2008-07-30",
      "sha_inhalt": "58131d2516e6dee64876667e6b969f4826af5db417c8f65c8f6a0968483c5c54"
@@ -6226,6 +6261,13 @@
      "werte": 30,
      "erste": "2008-01-01",
      "sha_inhalt": "81868145aab5dea5955fe6834b2d6b0082b05cd91ed3e7f29c308ec65280294e"
+    },
+    {
+     "utc": "2026-12-17T11:19:55Z",
+     "lauf_id": "L20261217T111933Z",
+     "werte": 30,
+     "erste": "2008-01-01",
+     "sha_inhalt": "81868145aab5dea5955fe6834b2d6b0082b05cd91ed3e7f29c308ec65280294e"
     }
    ]
   },
@@ -6237,6 +6279,13 @@
     {
      "utc": "2026-12-16T01:04:29Z",
      "lauf_id": "L20261216T010401Z",
+     "werte": 119,
+     "erste": "1975-01-01",
+     "sha_inhalt": "fc190f4adff8faffe468a1025b065179bd6f04e30cffe88590e7216770cd827f"
+    },
+    {
+     "utc": "2026-12-17T11:19:56Z",
+     "lauf_id": "L20261217T111933Z",
      "werte": 119,
      "erste": "1975-01-01",
      "sha_inhalt": "fc190f4adff8faffe468a1025b065179bd6f04e30cffe88590e7216770cd827f"

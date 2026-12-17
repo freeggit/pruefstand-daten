@@ -1,5 +1,5 @@
 {
- "kumuliert": 971757,
+ "kumuliert": 973453,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -617,6 +617,11 @@
   "neu_cpsc_ruckrufe_ruckrufe_d5",
   "neu_cpsc_ruckrufe_ruckrufe_stand",
   "neu_cpsc_ruckrufe_ruckrufe_z252",
+  "neu_cvm_finanzberichte_dichte_finanzberichte_d1",
+  "neu_cvm_finanzberichte_dichte_finanzberichte_d20",
+  "neu_cvm_finanzberichte_dichte_finanzberichte_d5",
+  "neu_cvm_finanzberichte_dichte_finanzberichte_stand",
+  "neu_cvm_finanzberichte_dichte_finanzberichte_z252",
   "neu_cvm_ipe_fatos_relevantes_comunicado_mercado_d1",
   "neu_cvm_ipe_fatos_relevantes_comunicado_mercado_d20",
   "neu_cvm_ipe_fatos_relevantes_comunicado_mercado_d5",
@@ -2851,9 +2856,15 @@
    "datei": "suche/S0097.json",
    "kandidaten": 630255,
    "in_db": false
+  },
+  {
+   "nr": 98,
+   "datei": "suche/S0098.json",
+   "kandidaten": 631951,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-12-16T04:31Z",
+ "letzter_suchlauf_utc": "2026-12-17T13:56Z",
  "pruefung_lernrunde_utc": "2026-12-17T09:33:00Z",
  "letzter_code_hash": "7b88e52ebadaf195",
  "methode": "M4",
@@ -3559,11 +3570,19 @@
    "lauf_id": "L20261216T154243Z",
    "gesamt": "keine Neuberechnung",
    "importierbar": false
+  },
+  {
+   "datei": "suche/laeufe/L20261217T111933Z.json",
+   "lauf_id": "L20261217T111933Z",
+   "s_dokument": "suche/S0098.json",
+   "ergebnis_hash": "8f72aefa65192121",
+   "gesamt": "teilweise",
+   "importierbar": false
   }
  ],
- "letzter_lauf_utc": "2026-12-16T04:31Z",
- "letztes_vollarchiv": "suche/S0097_alle.csv.gz",
- "letzter_ergebnis_hash": "692b9901404fa2b1",
+ "letzter_lauf_utc": "2026-12-17T13:56Z",
+ "letztes_vollarchiv": "suche/S0098_alle.csv.gz",
+ "letzter_ergebnis_hash": "8f72aefa65192121",
  "konflikte": [
   {
    "wo": "index",
@@ -5798,10 +5817,10 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 488,
-  "neu_in_diesem_lauf": 5
+  "grundreihen_n": 489,
+  "neu_in_diesem_lauf": 1
  },
- "letztes_vollarchiv_ergebnis_hash": "692b9901404fa2b1",
+ "letztes_vollarchiv_ergebnis_hash": "8f72aefa65192121",
  "pruefungen_bestanden": {
   "pruef_hash": "d1126ab2e77b1b8c",
   "lauf_id": "L20261216T010401Z",
@@ -5821,5 +5840,5 @@
  },
  "letzter_eingabe_hash": "e75313001ce23e87",
  "letzter_gueltiger_lauf": "L20261216T010401Z",
- "letzter_entscheidung_hash": "e8fae0555234771b"
+ "letzter_entscheidung_hash": "d79f218e4238ed3c"
 }

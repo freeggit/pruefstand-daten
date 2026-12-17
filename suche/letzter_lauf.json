@@ -1,18 +1,18 @@
 {
- "zeit_utc": "2026-12-16T04:31Z",
- "lauf_id": "L20261216T010401Z",
+ "zeit_utc": "2026-12-17T13:56Z",
+ "lauf_id": "L20261217T111933Z",
  "verfassung": "V3.18",
- "commit_main": "9c443f4431ec4fb1b4fcd415a2fd01d018bca66e",
- "commit_energie": "730f941edafa359ff93c5c15ee48c2a70adec023",
- "commit_neu": "74007aca89f08e0f24ee4fc507d34e1607f4048b",
- "commit_lernen_vorher": "08458de076af9a302a979af962e747a97e8904d5",
+ "commit_main": "f05fdf051c6624611179ee00b6f4b0b26b8bdf84",
+ "commit_energie": "c9ba7b28983fc523e5fcf39b6abc8f24478c3491",
+ "commit_neu": "91e9464d7f62c6489ccb834d81726b308bdbace2",
+ "commit_lernen_vorher": "057745b931912642bcf074973417a86b264c36da",
  "code_hash": "7b88e52ebadaf195",
  "sha_suchmaschine": "09cb0a7adb8b1368",
  "sha_paare": "faf4e4d850ca9a00",
  "sha_mechanismen": "4bd02c9ab975654f",
- "sha_register_vorher": "06d1187dd9efbd5d",
- "sha_manifest_main": "30f9d49fa667cfe1",
- "sha_manifest_neu": "713038cfe8b5d817",
+ "sha_register_vorher": "00128f71cc494b5e",
+ "sha_manifest_main": "d24b5b09c9943fdc",
+ "sha_manifest_neu": "7500c595ff8ecf51",
  "placebo_laeufe": 200,
  "umgebung": {
   "numpy": "2.5.4",
@@ -20,9 +20,9 @@
   "python": "3.12.15",
   "btc_sha": "8c16152e4bd556aa"
  },
- "ergebnis_hash": "692b9901404fa2b1",
- "kandidaten": 630255,
- "kandidaten_neu": 3508,
+ "ergebnis_hash": "8f72aefa65192121",
+ "kandidaten": 631951,
+ "kandidaten_neu": 1696,
  "huerde_t": 4.57,
  "fund": false,
  "kandidaten_stufe_d": 0,
@@ -30,45 +30,20 @@
  "bausteine": 0,
  "stufen": {
   "suche": "vollständig",
-  "analyse": "vollständig",
+  "analyse": "ausstehend",
   "familie_v": "vollständig",
   "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
-  "tests": "vollständig",
-  "siegeltest": "vollständig"
+  "tests": "übersprungen",
+  "siegeltest": "übersprungen"
  },
- "laufeintrag": "suche/laeufe/L20261216T010401Z.json",
+ "laufeintrag": "suche/laeufe/L20261217T111933Z.json",
  "reihen_entfallen_gegen_vorlauf": [],
  "reihen_neu_gegen_vorlauf": [
-  "neu_amf_positions_courtes_frankreich_meldungen_d1",
-  "neu_amf_positions_courtes_frankreich_meldungen_d20",
-  "neu_amf_positions_courtes_frankreich_meldungen_d5",
-  "neu_amf_positions_courtes_frankreich_meldungen_stand",
-  "neu_amf_positions_courtes_frankreich_meldungen_z252",
-  "neu_amf_positions_courtes_frankreich_neue_positionen_d1",
-  "neu_amf_positions_courtes_frankreich_neue_positionen_d20",
-  "neu_amf_positions_courtes_frankreich_neue_positionen_d5",
-  "neu_amf_positions_courtes_frankreich_neue_positionen_stand",
-  "neu_amf_positions_courtes_frankreich_neue_positionen_z252",
-  "neu_fedregister_fhfa_hypothekenaufsicht_anzahl_d1",
-  "neu_fedregister_fhfa_hypothekenaufsicht_anzahl_d20",
-  "neu_fedregister_fhfa_hypothekenaufsicht_anzahl_d5",
-  "neu_fedregister_fhfa_hypothekenaufsicht_anzahl_stand",
-  "neu_fedregister_fhfa_hypothekenaufsicht_anzahl_z252",
-  "neu_g7_g20_gipfeltage_g20_gipfel_stand",
-  "neu_g7_g20_gipfeltage_g7_gipfel_stand"
+  "neu_cvm_finanzberichte_dichte_finanzberichte_d1",
+  "neu_cvm_finanzberichte_dichte_finanzberichte_d20",
+  "neu_cvm_finanzberichte_dichte_finanzberichte_d5",
+  "neu_cvm_finanzberichte_dichte_finanzberichte_stand",
+  "neu_cvm_finanzberichte_dichte_finanzberichte_z252"
  ],
- "gesamt": "vollständig",
- "letzter_versuch": {
-  "lauf_id": "L20261216T154243Z",
-  "gesamt": "keine Neuberechnung",
-  "stufen": {
-   "suche": "keine Neuberechnung",
-   "analyse": "übersprungen",
-   "familie_v": "übersprungen",
-   "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
-   "tests": "übersprungen",
-   "siegeltest": "übersprungen"
-  },
-  "zeit_utc": "2026-12-16T15:43Z"
- }
+ "gesamt": "teilweise"
 }

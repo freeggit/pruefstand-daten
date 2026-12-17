@@ -457,6 +457,12 @@
    "erst_zeit": "28.9.2026, 09:04 (Europe/Zurich)",
    "beleg": "suche/S0013_alle.csv.gz"
   },
+  "neu_cvm_finanzberichte_dichte_finanzberichte": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261217T111933Z",
+   "erst_zeit": "2026-12-17T13:56Z",
+   "beleg": "suche/laeufe/L20261217T111933Z.json"
+  },
   "neu_cvm_ipe_fatos_relevantes_comunicado_mercado": {
    "erst_dokument": null,
    "erst_lauf": "L20261125T150510Z",
@@ -2936,8 +2942,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261216T010401Z",
-  "zeit_utc": "2026-12-16T04:31Z",
-  "grundreihen_n": 488
+  "lauf_id": "L20261217T111933Z",
+  "zeit_utc": "2026-12-17T13:56Z",
+  "grundreihen_n": 489
  }
 }
