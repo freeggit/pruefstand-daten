@@ -45,6 +45,11 @@ Fassung 2 (28.10.2026, Astra-Gutachten 23):
   vergleicht Ergebnis-Prüfsumme und Entscheidungs-Prüfsumme (Positivliste in eingabe.py: Placebo-Pfad, Hürden, Route C,
   Kandidaten der Stufe D, Kalibrierung). Register und kumulierte Zahl gehen nicht in Entscheidungen ein (nur Kennzeichen
   «neu», Zähler und Bonferroni-Bericht), solange mindestens 40 Placebo-Läufe rechnen (Betrieb: 200).
+
+Vorschlag 35 (17.12.2026): GitHub startet die geplanten Läufe seit dem 24.10.2026 um Stunden verspätet (Wochenmedian
+zuletzt 15 bis 17 Stunden, einzelne Läufe über 23 Stunden). Der Kontrolllauf hängt darum am Montagsplan, nicht mehr am
+Wochentag des Starts: Der Workflow meldet über PS_E9_KONTROLLLAUF «1», wenn der Lauf aus dem Montagsplan stammt, sonst
+«0» (Funktion kontrolllauf_heute). Fehlt die Variable (z. B. lokaler Lauf), gilt wie bisher der Wochentag des Starts.
 """
 import gzip, hashlib, json, os, shutil, subprocess, sys
 from datetime import datetime, timezone
@@ -69,6 +74,19 @@ def schreibe_json(obj, pfad):
     Anlass: S0022 enthielt NaN in bausteine[0].t_bestaetigung_etf und liess sich nicht in die Datenbank übernehmen."""
     with open(pfad, "w", encoding="utf-8") as f:
         json.dump(ohne_nan(obj), f, ensure_ascii=False, indent=1, allow_nan=False)
+
+def kontrolllauf_heute(umgebung, beginn):
+    """Vorschlag 35: Ist dieser geplante Lauf der Kontrolllauf (V3.17 §4)? Rückgabe (ja/nein, Grundlage).
+    Massgebend ist der Plan, aus dem der Lauf stammt (PS_E9_KONTROLLLAUF «1» oder «0», gesetzt vom Workflow), nicht der
+    Wochentag des Starts: GitHub startet geplante Läufe seit dem 24.10.2026 um Stunden verspätet, der Montagslauf am
+    14.12.2026 erst um 23:00 Zürcher Zeit. Ohne gültige Angabe gilt wie bisher der Wochentag des Starts in Zürich.
+    PS_E9_WOCHENTAG_TEST (nur für Tests) geht allem vor."""
+    if "PS_E9_WOCHENTAG_TEST" in umgebung:
+        return int(umgebung["PS_E9_WOCHENTAG_TEST"]) == 0, "Testwert Wochentag"
+    plan = umgebung.get("PS_E9_KONTROLLLAUF")
+    if plan in ("0", "1"):
+        return plan == "1", "Montagsplan"
+    return beginn.astimezone(ZoneInfo("Europe/Zurich")).weekday() == 0, "Wochentag des Starts"
 
 LERNEN = os.path.join(ROOT, "_lernen")
 LAUF = os.environ.get("PS_LAUF", "/tmp/lauf")
@@ -375,8 +393,7 @@ E9 = {"modus": "immer (Push oder manuell)", "eingabe_hash": eg_vor, "stand": STA
 if os.environ.get("PS_E9") == "1":
     eg, eg_teile = eg_vor, eg_vor_teile
     ref = index.get("letzter_eingabe_hash")
-    wtag = int(os.environ.get("PS_E9_WOCHENTAG_TEST", BEGINN.astimezone(ZoneInfo("Europe/Zurich")).weekday()))   # Variable nur für Tests
-    montag = wtag == 0
+    montag, kontrolllauf_grundlage = kontrolllauf_heute(os.environ, BEGINN)   # Vorschlag 35: Plan statt Startzeit
     anlaesse = []
     if eg is None:
         anlaesse.append("Eingabe nicht lesbar")
@@ -387,13 +404,14 @@ if os.environ.get("PS_E9") == "1":
     if montag:
         anlaesse.append("Kontrolllauf (Montag)")
     E9 = {"modus": "bei Änderung (V3.17, E9; V3.18 mit eingefrorenem Stand, Entwurf)", "eingabe_hash": eg, "referenz_eingabe_hash": ref,
-          "referenz_lauf": index.get("letzter_gueltiger_lauf"), "anlaesse": anlaesse, "eingabe": eg_teile, "stand": STAND_KURZ}
+          "referenz_lauf": index.get("letzter_gueltiger_lauf"), "anlaesse": anlaesse, "eingabe": eg_teile, "stand": STAND_KURZ,
+          "kontrolllauf_grundlage": kontrolllauf_grundlage}
     if not anlaesse:
         laufeintrag({"stufen": {"suche": "keine Neuberechnung"}, "e9": E9,
                      "ausgaben": {"s_dokument": letzter_s, "vollarchiv": index.get("letztes_vollarchiv"),
                                   "art": "keine Neuberechnung: Eingaben unverändert gegenüber dem letzten gültigen Lauf; kein neues Ergebnis, kein neuer Befund"}})
         github_ausgabe("gerechnet", "false")
-        print(f"Lauf {LAUF_ID}: keine Neuberechnung (Eingabe {eg} = Referenz, kein Montag)."); sys.exit(0)
+        print(f"Lauf {LAUF_ID}: keine Neuberechnung (Eingabe {eg} = Referenz, kein Kontrolllauf)."); sys.exit(0)
     print("V3.17 E9: gerechnet wird –", ", ".join(anlaesse))
 github_ausgabe("gerechnet", "true")
 
