@@ -1,5 +1,5 @@
 {
- "erzeugt_utc": "2026-12-17T02:31:04Z",
+ "erzeugt_utc": "2026-12-18T02:31:03Z",
  "reihen": {
   "energie:preis_ch": {
    "dateien": [
@@ -16,8 +16,8 @@
     "data/hr/energie/preis_ch_2025.csv.gz",
     "data/hr/energie/preis_ch_2026.csv.gz"
    ],
-   "zeilen": 108020,
-   "letzte": "2026-12-17T22:45:00Z",
+   "zeilen": 108116,
+   "letzte": "2026-12-18T22:45:00Z",
    "einheit": "EUR/MWh",
    "aufloesung": "1h",
    "quelle": "energy-charts.info",
@@ -38,8 +38,8 @@
     "data/hr/energie/erzeugung_ch_2025.csv.gz",
     "data/hr/energie/erzeugung_ch_2026.csv.gz"
    ],
-   "zeilen": 104831,
-   "letzte": "2026-12-16T22:00:00Z",
+   "zeilen": 104856,
+   "letzte": "2026-12-17T23:00:00Z",
    "einheit": "MW",
    "quelle": "energy-charts.info",
    "erste": "2015-01-01T00:00:00Z"
@@ -59,8 +59,8 @@
     "data/hr/energie/preis_de_2025.csv.gz",
     "data/hr/energie/preis_de_2026.csv.gz"
    ],
-   "zeilen": 136754,
-   "letzte": "2026-12-17T22:45:00Z",
+   "zeilen": 136850,
+   "letzte": "2026-12-18T22:45:00Z",
    "einheit": "EUR/MWh",
    "aufloesung": "1h",
    "quelle": "energy-charts.info",
@@ -81,8 +81,8 @@
     "data/hr/energie/erzeugung_de_2025.csv.gz",
     "data/hr/energie/erzeugung_de_2026.csv.gz"
    ],
-   "zeilen": 419332,
-   "letzte": "2026-12-17T00:45:00Z",
+   "zeilen": 419429,
+   "letzte": "2026-12-18T01:00:00Z",
    "einheit": "MW",
    "quelle": "energy-charts.info",
    "erste": "2015-01-01T00:00:00Z"
