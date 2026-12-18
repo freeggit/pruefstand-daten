@@ -10161,10 +10161,10 @@
     "status": "kandidat",
     "prioritaet": "tief",
     "mechanismus": "Rückrufwellen am grössten Automarkt treffen Hersteller und Zulieferer und könnten zyklischen Konsum (XLY) und China-Aktien gegenüber dem Weltindex kurzfristig belasten.",
-    "grund": "Eigene Recherche Lauf 2026-12-07T16:08Z: www.samr.gov.cn/zljds/ HTTP 200, aber Inhalt per JavaScript (CMS) geladen, keine Listen-URL im HTML; Pfad /zljds/qczh/ HTTP 404. Nächster Lauf: Listen-Schnittstelle (dpac.samr.gov.cn) und Nutzungsbedingungen suchen, Historie ab 2004 prüfen. Abgrenzung: japan_mlit, kba, nhtsa, transportcanada, uk_dvsa (andere Märkte). Nachtrag: Fahrzeug- und Produktrückrufe führt das Defect Product Administrative Center (dpac.samr.gov.cn, www.dpac.org.cn); beide von hier ohne Verbindung (curl 000). Abteilungsseiten /zljds/* listen nur Abteilungsnachrichten. Nicht umgangen; nächster Lauf erneut. | Test 2026-12-08T00:06Z: dpac.samr.gov.cn und www.dpac.org.cn weiterhin ohne Verbindung (curl 000); nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-10T20:07Z: weiterhin HTTP 000 (keine Verbindung) von dieser Umgebung; nicht umgangen, nächster Lauf erneut.",
+    "grund": "Eigene Recherche Lauf 2026-12-07T16:08Z: www.samr.gov.cn/zljds/ HTTP 200, aber Inhalt per JavaScript (CMS) geladen, keine Listen-URL im HTML; Pfad /zljds/qczh/ HTTP 404. Nächster Lauf: Listen-Schnittstelle (dpac.samr.gov.cn) und Nutzungsbedingungen suchen, Historie ab 2004 prüfen. Abgrenzung: japan_mlit, kba, nhtsa, transportcanada, uk_dvsa (andere Märkte). Nachtrag: Fahrzeug- und Produktrückrufe führt das Defect Product Administrative Center (dpac.samr.gov.cn, www.dpac.org.cn); beide von hier ohne Verbindung (curl 000). Abteilungsseiten /zljds/* listen nur Abteilungsnachrichten. Nicht umgangen; nächster Lauf erneut. | Test 2026-12-08T00:06Z: dpac.samr.gov.cn und www.dpac.org.cn weiterhin ohne Verbindung (curl 000); nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-10T20:07Z: weiterhin HTTP 000 (keine Verbindung) von dieser Umgebung; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-18T16:10Z: dpac.samr.gov.cn und www.dpac.org.cn weiterhin ohne Verbindung (Proxy: connect_unreachable); nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-12-07T16:08Z",
-    "geprueft_utc": "2026-12-10T20:07Z"
+    "geprueft_utc": "2026-12-18T16:10Z"
   },
   {
     "bereich": "Firmenereignisse",
