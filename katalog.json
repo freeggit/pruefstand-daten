@@ -11094,5 +11094,16 @@
     "reihen": [],
     "aufgenommen_utc": "2026-12-17T00:07Z",
     "geprueft_utc": "2026-12-17T00:07Z"
+  },
+  {
+    "id": "doe_spr_freigaben_bestand",
+    "name": "US-Strategische Ölreserve (SPR): Bestand wöchentlich und Freigabe-Ankündigungen",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W",
+    "domain": "www.eia.gov",
+    "bereich": "Staatliche Ölreserven",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Angekündigte Notverkäufe oder Tauschgeschäfte aus der SPR erhöhen kurzfristig das Rohölangebot und könnten Energie (XLE, USO) gegenüber dem Weltindex innert Tagen drücken; Bestandsänderungen sind wöchentlich öffentlich (EIA, Mittwoch).",
+    "grund": "Lernrunde 2026-12-18: neuer Bereich (Pflicht je Runde). Bestand EIA WCSSTUS1 ab 1982 (Publikationsfrist EIA wöchentlich beachten); Ankündigungstage aus DOE-Liste https://www.energy.gov/ceser/history-spr-releases (1985, 1991, 2005, 2011 u.a.; wenige Ereignisse, eher für einen Energie-Index). Historie vor 1990 vorhanden. Literatur: Studien zu SPR-Ankündigungen und Ölpreis; veröffentlichte Effekte werden oft schwächer (L3)."
   }
 ]
