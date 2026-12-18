@@ -1,18 +1,18 @@
 {
- "zeit_utc": "2026-12-17T13:56Z",
- "lauf_id": "L20261217T111933Z",
+ "zeit_utc": "2026-12-18T13:57Z",
+ "lauf_id": "L20261218T110957Z",
  "verfassung": "V3.18",
- "commit_main": "f05fdf051c6624611179ee00b6f4b0b26b8bdf84",
- "commit_energie": "c9ba7b28983fc523e5fcf39b6abc8f24478c3491",
- "commit_neu": "91e9464d7f62c6489ccb834d81726b308bdbace2",
- "commit_lernen_vorher": "057745b931912642bcf074973417a86b264c36da",
- "code_hash": "7b88e52ebadaf195",
+ "commit_main": "805d552261788863d56b1aca8dc99965d5c1fc47",
+ "commit_energie": "b4173a0262d77662c98e7d08d5b1dfa72f2d9fd9",
+ "commit_neu": "03641cf21f35e3eb434813f386ae3865107fcd18",
+ "commit_lernen_vorher": "4d78fbb9b20b35fa4c496ffd9625ab1dc453b7f9",
+ "code_hash": "11de19df10ffc172",
  "sha_suchmaschine": "09cb0a7adb8b1368",
  "sha_paare": "faf4e4d850ca9a00",
  "sha_mechanismen": "4bd02c9ab975654f",
- "sha_register_vorher": "00128f71cc494b5e",
- "sha_manifest_main": "d24b5b09c9943fdc",
- "sha_manifest_neu": "7500c595ff8ecf51",
+ "sha_register_vorher": "0bbc45a0c481df09",
+ "sha_manifest_main": "ef1746e3ab836aa1",
+ "sha_manifest_neu": "5405df62c095db24",
  "placebo_laeufe": 200,
  "umgebung": {
   "numpy": "2.5.4",
@@ -22,7 +22,7 @@
  },
  "ergebnis_hash": "8f72aefa65192121",
  "kandidaten": 631951,
- "kandidaten_neu": 1696,
+ "kandidaten_neu": 0,
  "huerde_t": 4.57,
  "fund": false,
  "kandidaten_stufe_d": 0,
@@ -30,20 +30,14 @@
  "bausteine": 0,
  "stufen": {
   "suche": "vollständig",
-  "analyse": "vollständig",
+  "analyse": "ausstehend",
   "familie_v": "vollständig",
   "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
-  "tests": "übersprungen",
-  "siegeltest": "übersprungen"
+  "tests": "vollständig",
+  "siegeltest": "vollständig"
  },
- "laufeintrag": "suche/laeufe/L20261217T111933Z.json",
+ "laufeintrag": "suche/laeufe/L20261218T110957Z.json",
  "reihen_entfallen_gegen_vorlauf": [],
- "reihen_neu_gegen_vorlauf": [
-  "neu_cvm_finanzberichte_dichte_finanzberichte_d1",
-  "neu_cvm_finanzberichte_dichte_finanzberichte_d20",
-  "neu_cvm_finanzberichte_dichte_finanzberichte_d5",
-  "neu_cvm_finanzberichte_dichte_finanzberichte_stand",
-  "neu_cvm_finanzberichte_dichte_finanzberichte_z252"
- ],
- "gesamt": "vollständig"
+ "reihen_neu_gegen_vorlauf": [],
+ "gesamt": "teilweise"
 }

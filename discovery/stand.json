@@ -2585,6 +2585,24 @@
    "aufgenommen_utc": "2026-12-04T05:40:02Z",
    "lauf_id": "L20261204T053942Z"
   },
+  "n__neu__amf_positions_courtes_frankreich__meldungen.csv.gz": {
+   "datei": "n__neu__amf_positions_courtes_frankreich__meldungen.csv.gz@8de960cc5b1a3263",
+   "sha": "8de960cc5b1a326363330c7c3b534e0da1c2e67b709846567187f4b2ded173e0",
+   "sha_inhalt": "3de9488a41a4e69f5da6c177b371c7ff7c0bbde609099a41738bb393b7212831",
+   "zeilen": 2982,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-18T11:10:18Z",
+   "lauf_id": "L20261218T110957Z"
+  },
+  "n__neu__amf_positions_courtes_frankreich__neue_positionen.csv.gz": {
+   "datei": "n__neu__amf_positions_courtes_frankreich__neue_positionen.csv.gz@5d1e2597b3d63edd",
+   "sha": "5d1e2597b3d63eddd9c3fe2871d34305cd1c188129441ea6a873dd054fef7c1e",
+   "sha_inhalt": "c2d4e17ad61e45df79dbf7226c187cfb731441287cc95dff349329b62015a487",
+   "zeilen": 2982,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-18T11:10:18Z",
+   "lauf_id": "L20261218T110957Z"
+  },
   "n__neu__asic_medienmitteilungen__anzahl_durchsetzung.csv.gz": {
    "datei": "n__neu__asic_medienmitteilungen__anzahl_durchsetzung.csv.gz@578d96605eb0bea2",
    "sha": "578d96605eb0bea2af28bf4a17690b7456d36d0991e5e35307cc180187e677cc",
@@ -3611,6 +3629,15 @@
    "aufgenommen_utc": "2026-10-28T10:53:35Z",
    "lauf_id": "L20261028T105311Z"
   },
+  "n__neu__fedregister_fhfa_hypothekenaufsicht__anzahl.csv.gz": {
+   "datei": "n__neu__fedregister_fhfa_hypothekenaufsicht__anzahl.csv.gz@711ecdccb47a3eab",
+   "sha": "711ecdccb47a3eab7bbf5fab397dd695c68efa46e414e28dd21634fb1a14586a",
+   "sha_inhalt": "58131d2516e6dee64876667e6b969f4826af5db417c8f65c8f6a0968483c5c54",
+   "zeilen": 4538,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-18T11:10:21Z",
+   "lauf_id": "L20261218T110957Z"
+  },
   "n__neu__fedregister_ftc_fusionen__consent_agreements.csv.gz": {
    "datei": "n__neu__fedregister_ftc_fusionen__consent_agreements.csv.gz@8efc4ba6cddeefbb",
    "sha": "8efc4ba6cddeefbb07d55effa43737e13f5781f49c6b10f179c4946957214da7",
@@ -4222,6 +4249,24 @@
    "datum": "iso:datum",
    "aufgenommen_utc": "2026-11-15T12:21:36Z",
    "lauf_id": "L20261115T122117Z"
+  },
+  "n__neu__g7_g20_gipfeltage__g20_gipfel.csv.gz": {
+   "datei": "n__neu__g7_g20_gipfeltage__g20_gipfel.csv.gz@df82820182b18f60",
+   "sha": "df82820182b18f60f3689ba8de36b15aa0b343e8c42fdc1a7a31ce572221ec0e",
+   "sha_inhalt": "81868145aab5dea5955fe6834b2d6b0082b05cd91ed3e7f29c308ec65280294e",
+   "zeilen": 4749,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-18T11:10:24Z",
+   "lauf_id": "L20261218T110957Z"
+  },
+  "n__neu__g7_g20_gipfeltage__g7_gipfel.csv.gz": {
+   "datei": "n__neu__g7_g20_gipfeltage__g7_gipfel.csv.gz@2e80f741775e574a",
+   "sha": "2e80f741775e574a12a94eac2e17b6016673f3e194811308c14b94c7093b2322",
+   "sha_inhalt": "fc190f4adff8faffe468a1025b065179bd6f04e30cffe88590e7216770cd827f",
+   "zeilen": 16802,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-18T11:10:24Z",
+   "lauf_id": "L20261218T110957Z"
   },
   "n__neu__gcat_raketenstarts__fehlstarts.csv.gz": {
    "datei": "n__neu__gcat_raketenstarts__fehlstarts.csv.gz@2f4c8396edb33e50",
@@ -6170,51 +6215,9 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-12-17T11:20:05Z",
- "dateien_n": 682,
+ "stand_utc": "2026-12-18T11:10:33Z",
+ "dateien_n": 687,
  "vorgemerkt": {
-  "n__neu__amf_positions_courtes_frankreich__meldungen.csv.gz": {
-   "erstmals_utc": "2026-12-16T01:04:21Z",
-   "beste_werte": 2329,
-   "frueheste_erste": "2012-11-02",
-   "sichtungen": [
-    {
-     "utc": "2026-12-16T01:04:21Z",
-     "lauf_id": "L20261216T010401Z",
-     "werte": 2329,
-     "erste": "2012-11-02",
-     "sha_inhalt": "3de9488a41a4e69f5da6c177b371c7ff7c0bbde609099a41738bb393b7212831"
-    },
-    {
-     "utc": "2026-12-17T11:19:49Z",
-     "lauf_id": "L20261217T111933Z",
-     "werte": 2329,
-     "erste": "2012-11-02",
-     "sha_inhalt": "3de9488a41a4e69f5da6c177b371c7ff7c0bbde609099a41738bb393b7212831"
-    }
-   ]
-  },
-  "n__neu__amf_positions_courtes_frankreich__neue_positionen.csv.gz": {
-   "erstmals_utc": "2026-12-16T01:04:21Z",
-   "beste_werte": 1407,
-   "frueheste_erste": "2012-11-02",
-   "sichtungen": [
-    {
-     "utc": "2026-12-16T01:04:21Z",
-     "lauf_id": "L20261216T010401Z",
-     "werte": 1407,
-     "erste": "2012-11-02",
-     "sha_inhalt": "c2d4e17ad61e45df79dbf7226c187cfb731441287cc95dff349329b62015a487"
-    },
-    {
-     "utc": "2026-12-17T11:19:50Z",
-     "lauf_id": "L20261217T111933Z",
-     "werte": 1407,
-     "erste": "2012-11-02",
-     "sha_inhalt": "c2d4e17ad61e45df79dbf7226c187cfb731441287cc95dff349329b62015a487"
-    }
-   ]
-  },
   "n__neu__cvm_finanzberichte_dichte__finanzberichte.csv.gz": {
    "erstmals_utc": "2026-12-17T11:19:51Z",
    "beste_werte": 1945,
@@ -6226,69 +6229,13 @@
      "werte": 1945,
      "erste": "2011-01-27",
      "sha_inhalt": "b93a96ea2c58eb568143d39243b2423b6cbd30e0b8370c81c33034f7ee5f4f90"
-    }
-   ]
-  },
-  "n__neu__fedregister_fhfa_hypothekenaufsicht__anzahl.csv.gz": {
-   "erstmals_utc": "2026-12-16T01:04:25Z",
-   "beste_werte": 337,
-   "frueheste_erste": "2008-07-30",
-   "sichtungen": [
-    {
-     "utc": "2026-12-16T01:04:25Z",
-     "lauf_id": "L20261216T010401Z",
-     "werte": 337,
-     "erste": "2008-07-30",
-     "sha_inhalt": "58131d2516e6dee64876667e6b969f4826af5db417c8f65c8f6a0968483c5c54"
     },
     {
-     "utc": "2026-12-17T11:19:53Z",
-     "lauf_id": "L20261217T111933Z",
-     "werte": 337,
-     "erste": "2008-07-30",
-     "sha_inhalt": "58131d2516e6dee64876667e6b969f4826af5db417c8f65c8f6a0968483c5c54"
-    }
-   ]
-  },
-  "n__neu__g7_g20_gipfeltage__g20_gipfel.csv.gz": {
-   "erstmals_utc": "2026-12-16T01:04:29Z",
-   "beste_werte": 30,
-   "frueheste_erste": "2008-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-16T01:04:29Z",
-     "lauf_id": "L20261216T010401Z",
-     "werte": 30,
-     "erste": "2008-01-01",
-     "sha_inhalt": "81868145aab5dea5955fe6834b2d6b0082b05cd91ed3e7f29c308ec65280294e"
-    },
-    {
-     "utc": "2026-12-17T11:19:55Z",
-     "lauf_id": "L20261217T111933Z",
-     "werte": 30,
-     "erste": "2008-01-01",
-     "sha_inhalt": "81868145aab5dea5955fe6834b2d6b0082b05cd91ed3e7f29c308ec65280294e"
-    }
-   ]
-  },
-  "n__neu__g7_g20_gipfeltage__g7_gipfel.csv.gz": {
-   "erstmals_utc": "2026-12-16T01:04:29Z",
-   "beste_werte": 119,
-   "frueheste_erste": "1975-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-16T01:04:29Z",
-     "lauf_id": "L20261216T010401Z",
-     "werte": 119,
-     "erste": "1975-01-01",
-     "sha_inhalt": "fc190f4adff8faffe468a1025b065179bd6f04e30cffe88590e7216770cd827f"
-    },
-    {
-     "utc": "2026-12-17T11:19:56Z",
-     "lauf_id": "L20261217T111933Z",
-     "werte": 119,
-     "erste": "1975-01-01",
-     "sha_inhalt": "fc190f4adff8faffe468a1025b065179bd6f04e30cffe88590e7216770cd827f"
+     "utc": "2026-12-18T11:10:19Z",
+     "lauf_id": "L20261218T110957Z",
+     "werte": 1945,
+     "erste": "2011-01-27",
+     "sha_inhalt": "b93a96ea2c58eb568143d39243b2423b6cbd30e0b8370c81c33034f7ee5f4f90"
     }
    ]
   }
