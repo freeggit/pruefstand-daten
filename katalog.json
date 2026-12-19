@@ -11106,5 +11106,16 @@
     "mechanismus": "Angekündigte Notverkäufe oder Tauschgeschäfte aus der SPR erhöhen kurzfristig das Rohölangebot und könnten Energie (XLE, USO) gegenüber dem Weltindex innert Tagen drücken; Bestandsänderungen sind wöchentlich öffentlich (EIA, Mittwoch).",
     "grund": "Lernrunde 2026-12-18: neuer Bereich (Pflicht je Runde). Bestand EIA WCSSTUS1 ab 1982 (Publikationsfrist EIA wöchentlich beachten); Ankündigungstage aus DOE-Liste https://www.energy.gov/ceser/history-spr-releases (1985, 1991, 2005, 2011 u.a.; wenige Ereignisse, eher für einen Energie-Index). Historie vor 1990 vorhanden. Literatur: Studien zu SPR-Ankündigungen und Ölpreis; veröffentlichte Effekte werden oft schwächer (L3). | Lauf 2026-12-18T12:20Z: abgelehnt. (1) Bestand WCSSTUS1 ist wöchentlich (K1 verletzt; EIA-Seite HTTP 200, aber Wochenwerte). (2) Ankündigungstage stammen aus derselben DOE-Seite (jetzt https://www.energy.gov/hgeo/opr/history-spr-releases, HTTP 200) wie spr_verkaeufe_ankuendigungen, dort schon abgelehnt (K4/Bekanntgabetag); nur vier Notfreigaben (2005, 2011, 2022, 1991) plus Tauschgeschäfte, erzählender Text ohne laufende Liste (K5 nicht belegt). Doppel (K6). Nichts abgelegt.",
     "geprueft_utc": "2026-12-18T12:20Z"
+  },
+  {
+    "id": "dfo_grossueberschwemmungen",
+    "name": "Dartmouth Flood Observatory: Archiv grosser Überschwemmungen (Beginn- und Enddatum je Ereignis, ab 1985)",
+    "url": "https://floodobservatory.colorado.edu/Archives/index.html",
+    "domain": "floodobservatory.colorado.edu",
+    "bereich": "Überschwemmungen und Lieferketten",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Grosse Überschwemmungen in Produktionszentren (z.B. Thailand 2011 bei Festplatten, Mittlerer Westen der USA bei Getreide) stören Lieferketten und Ernten innert Tagen und können Halbleiter (SMH), Agrar (DBA) und betroffene Länder-ETF gegenüber dem Weltindex bewegen.",
+    "grund": "Lernrunde 2026-12-19: neuer Bereich (Pflicht je Runde), Literatur zu Naturkatastrophen und Lieferketten (z.B. Barrot/Sauvagnat 2016). Öffentliche Tabelle ohne Login (Global Active Archive of Large Flood Events, Excel). Indikator: Anzahl Ereignisse mit Schweregrad ab 1.5 je Tag; Publikationsfrist prüfen (Archiv wird nachgeführt, Beginndatum nicht sofort öffentlich: Enddatum oder Beginn plus Frist verwenden). Abgrenzung: gdacs_katastrophenwarnungen erst ab 2000er Jahren, kein Doppel."
   }
 ]
