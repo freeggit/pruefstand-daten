@@ -3035,6 +3035,15 @@
    "aufgenommen_utc": "2026-10-28T10:53:34Z",
    "lauf_id": "L20261028T105311Z"
   },
+  "n__neu__cvm_finanzberichte_dichte__finanzberichte.csv.gz": {
+   "datei": "n__neu__cvm_finanzberichte_dichte__finanzberichte.csv.gz@bb31ca52e80da2b6",
+   "sha": "bb31ca52e80da2b65507a05d75dc449917824736b19de68cb24a859d07428dd1",
+   "sha_inhalt": "b93a96ea2c58eb568143d39243b2423b6cbd30e0b8370c81c33034f7ee5f4f90",
+   "zeilen": 3627,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-19T10:29:05Z",
+   "lauf_id": "L20261219T102842Z"
+  },
   "n__neu__cvm_ipe_fatos_relevantes__comunicado_mercado.csv.gz": {
    "datei": "n__neu__cvm_ipe_fatos_relevantes__comunicado_mercado.csv.gz@a98fa9121f818b5f",
    "sha": "a98fa9121f818b5f8bfd766f6f617f2d93584f6bdd54fe25b0067fefb7a92bc6",
@@ -6215,29 +6224,7 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-12-18T11:10:33Z",
- "dateien_n": 687,
- "vorgemerkt": {
-  "n__neu__cvm_finanzberichte_dichte__finanzberichte.csv.gz": {
-   "erstmals_utc": "2026-12-17T11:19:51Z",
-   "beste_werte": 1945,
-   "frueheste_erste": "2011-01-27",
-   "sichtungen": [
-    {
-     "utc": "2026-12-17T11:19:51Z",
-     "lauf_id": "L20261217T111933Z",
-     "werte": 1945,
-     "erste": "2011-01-27",
-     "sha_inhalt": "b93a96ea2c58eb568143d39243b2423b6cbd30e0b8370c81c33034f7ee5f4f90"
-    },
-    {
-     "utc": "2026-12-18T11:10:19Z",
-     "lauf_id": "L20261218T110957Z",
-     "werte": 1945,
-     "erste": "2011-01-27",
-     "sha_inhalt": "b93a96ea2c58eb568143d39243b2423b6cbd30e0b8370c81c33034f7ee5f4f90"
-    }
-   ]
-  }
- }
+ "stand_utc": "2026-12-19T10:29:22Z",
+ "dateien_n": 688,
+ "vorgemerkt": {}
 }

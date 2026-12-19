@@ -3600,6 +3600,12 @@
    "ergebnis_hash": "8f72aefa65192121",
    "gesamt": "vollständig",
    "importierbar": true
+  },
+  {
+   "datei": "suche/laeufe/L20261219T102842Z.json",
+   "lauf_id": "L20261219T102842Z",
+   "gesamt": "keine Neuberechnung",
+   "importierbar": false
   }
  ],
  "letzter_lauf_utc": "2026-12-18T13:57Z",

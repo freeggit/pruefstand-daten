@@ -1,0 +1,143 @@
+{
+ "lauf_id": "L20261219T102842Z",
+ "verfassung": "V3.18",
+ "beginn_utc": "2026-12-19T10:28:42Z",
+ "ende_suche_utc": "2026-12-19T10:29:26Z",
+ "anlass": "schedule",
+ "github_run_id": "50476255994",
+ "datenstand": {
+  "commit_main": "219def0a30c2c890c48a2ca162d415b4c86ee799",
+  "commit_energie": "eb182db2c281f47164d76a050fcaa0205f461da8",
+  "commit_neu": "791732e3ff6d66ca2da581fb3f705dccf6c40d93",
+  "sha_manifest_main": "e70ca0a9ff59bb0f",
+  "sha_manifest_hr": "7f8999e9b8edbc12",
+  "sha_manifest_sec": "239f652f6fe267af",
+  "sha_manifest_neu": "5c1f3a81f81f2752",
+  "sha_manifest_energie": "d12e689336ca1011"
+ },
+ "stufen": {
+  "suche": "keine Neuberechnung",
+  "analyse": "übersprungen",
+  "familie_v": "übersprungen",
+  "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
+  "tests": "übersprungen",
+  "siegeltest": "übersprungen"
+ },
+ "e9": {
+  "modus": "bei Änderung (V3.17, E9; V3.18 mit eingefrorenem Stand, Entwurf)",
+  "eingabe_hash": "84242e7f29d53823",
+  "referenz_eingabe_hash": "84242e7f29d53823",
+  "referenz_lauf": "L20261218T110957Z",
+  "anlaesse": [],
+  "eingabe": {
+   "daten": "0cdc13e44159cd61",
+   "register": "e107eb40fd19751b",
+   "code": "11de19df10ffc172",
+   "vorregistrierung": "ccdd56c94beefacc",
+   "placebo": "200",
+   "teile": {
+    "kurse": "96faad0ff5c5e526",
+    "ind": "170e1758d97cb324",
+    "EREIGNIS": "f43668295855ce40",
+    "KAL": "cb2a5be8409f7805",
+    "VERDACHT_POS": "feda7b588336f928",
+    "ZIELE": "4e0f8540f1ee39f0",
+    "QUELLE": "918135260c624aac",
+    "HERKUNFT": "1fcfa5ddb082d1ab",
+    "LUECKEN": "3e82e3b7d5617a26",
+    "EXPLORATIV": "41c89e2754773ef6",
+    "EXPLORATIV_NAMEN": "a6398f66367a66bb",
+    "KORREKTUREN": "2756cd8bfc0d24e3",
+    "VERFUEGBAR": "44136fa355b3678a",
+    "VERFUEGBAR_KAL": "1632dc0a15929035",
+    "AUSSCHLUSS": "13ac3f72165e2ba7",
+    "ERST_AB": "1634d0dace4e2964",
+    "KUM_VORHER": "bd171d4d7e19b7d9",
+    "N_PLACEBO": "27badc983df1780b",
+    "KALIBRIERUNG": "3cbc87c7681f34db",
+    "LANGZEIT": "3cbc87c7681f34db",
+    "DATENMANGEL": "7f4002ffd710abd6",
+    "AUSGESCHLOSSEN": "a269a7f4b6d9ef94",
+    "FAM": "d68171b88acbaaf9",
+    "umgebung": "a21668d34071bb23"
+   }
+  },
+  "stand": {
+   "aktiv": true,
+   "ordner": "discovery/ (claude/lernen)",
+   "dateien_n": 688,
+   "fassung": "48901e7d99892369",
+   "fassung_regel": "Prüfsumme von stand.json nach der Vorprüfung; die Rechnung liest nur die daraus bereitgestellten Dateien (Gutachten 23, M1)",
+   "bereitgestellt": {
+    "dateien_n": 693,
+    "pruefsumme": "72e5978b816fa61e"
+   },
+   "neu_eingefroren_n": 1,
+   "neu_eingefroren": [
+    "n__neu__cvm_finanzberichte_dichte__finanzberichte.csv.gz"
+   ],
+   "nachgefuehrt": [],
+   "nachfuehrung_angewandt": [],
+   "nachfuehrung_fehler": [],
+   "nicht_eingefroren": [],
+   "revisionen_n": 52,
+   "revisionen_je_gruppe": {
+    "fred": 2,
+    "french": 2,
+    "kurse": 32,
+    "n__neu": 16
+   },
+   "revisionen_summe": {
+    "geaendert": 85571,
+    "hinzugekommen": 0,
+    "entfallen": 36,
+    "werte_fehlen_im_spiegel": 0,
+    "werte_neu_im_spiegel": 0,
+    "relativ_nicht_definiert": 420
+   },
+   "aufnahme": {
+    "bestaetigungen": 2,
+    "abstand_stunden": 20,
+    "grenze_werte": 0.99,
+    "max_tage_spaeter": 5
+   },
+   "vorgemerkt_n": 0,
+   "vorgemerkt_neu": [],
+   "bestaetigung": [
+    {
+     "datei": "n__neu__cvm_finanzberichte_dichte__finanzberichte.csv.gz",
+     "sichtung": 3,
+     "von": 3,
+     "werte": 1945,
+     "beste_werte": 1945,
+     "eingefroren": true
+    }
+   ],
+   "zurueckgehalten": [],
+   "vorgemerkt_ueber_7_tage": [],
+   "warnungen_stand_unvollstaendig": [],
+   "warnungen_spiegel_unvollstaendig": [],
+   "revisionen_bericht": "discovery/revisionen.json (nur Bericht, löst nichts aus)",
+   "einfrierpruefung": {
+    "bestanden": true,
+    "verstoesse": [],
+    "befunde_nicht_gelesen": [],
+    "geprueft": "alle gelesenen eingefrorenen Fassungen streng",
+    "nicht_eingefroren": "nicht im Stand; Stichtagskürzung der Suchmaschine wie bisher",
+    "ohne_eintrag_n": 0
+   }
+  },
+  "kontrolllauf_grundlage": "Montagsplan"
+ },
+ "ausgaben": {
+  "s_dokument": "suche/S0099.json",
+  "vollarchiv": "suche/S0099_alle.csv.gz",
+  "art": "keine Neuberechnung: Eingaben unverändert gegenüber dem letzten gültigen Lauf; kein neues Ergebnis, kein neuer Befund"
+ },
+ "ende_utc": "2026-12-19T10:29:26Z",
+ "gesamt": "keine Neuberechnung",
+ "e38": {
+  "importierbar": false,
+  "grund": "keine Neuberechnung: kein neues Ergebnis (V3.17 §4)"
+ }
+}
