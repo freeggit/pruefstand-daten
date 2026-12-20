@@ -41,7 +41,7 @@
  "reihen_neu_gegen_vorlauf": [],
  "gesamt": "vollständig",
  "letzter_versuch": {
-  "lauf_id": "L20261219T102842Z",
+  "lauf_id": "L20261220T103639Z",
   "gesamt": "keine Neuberechnung",
   "stufen": {
    "suche": "keine Neuberechnung",
@@ -51,6 +51,6 @@
    "tests": "übersprungen",
    "siegeltest": "übersprungen"
   },
-  "zeit_utc": "2026-12-19T10:29Z"
+  "zeit_utc": "2026-12-20T10:37Z"
  }
 }
