@@ -1,8 +1,8 @@
 {
- "erzeugt_utc": "2026-12-19T09:04:11Z",
+ "erzeugt_utc": "2026-12-20T09:15:07Z",
  "reihen": {
   "kurse:spy": {
-   "abruf_utc": "2026-12-19T09:04:11Z",
+   "abruf_utc": "2026-12-20T09:15:07Z",
    "datei": "data/kurse/spy_d.csv",
    "zeilen": 8531,
    "erste": "1993-01-29",
@@ -14,7 +14,7 @@
    "granularitaet": "1d"
   },
   "kurse:acwi": {
-   "abruf_utc": "2026-12-19T09:04:12Z",
+   "abruf_utc": "2026-12-20T09:15:08Z",
    "datei": "data/kurse/acwi_d.csv",
    "zeilen": 4713,
    "erste": "2008-03-28",
@@ -27,7 +27,7 @@
    "luecken_60t": []
   },
   "kurse:efa": {
-   "abruf_utc": "2026-12-19T09:04:13Z",
+   "abruf_utc": "2026-12-20T09:15:09Z",
    "datei": "data/kurse/efa_d.csv",
    "zeilen": 6366,
    "erste": "2001-08-27",
@@ -40,7 +40,7 @@
    "luecken_60t": []
   },
   "kurse:ewj": {
-   "abruf_utc": "2026-12-19T09:04:14Z",
+   "abruf_utc": "2026-12-20T09:15:10Z",
    "datei": "data/kurse/ewj_d.csv",
    "zeilen": 7740,
    "erste": "1996-03-18",
@@ -53,7 +53,7 @@
    "luecken_60t": []
   },
   "kurse:xlb": {
-   "abruf_utc": "2026-12-19T09:04:15Z",
+   "abruf_utc": "2026-12-20T09:15:11Z",
    "datei": "data/kurse/xlb_d.csv",
    "zeilen": 7041,
    "erste": "1998-12-22",
@@ -66,7 +66,7 @@
    "luecken_60t": []
   },
   "kurse:xlc": {
-   "abruf_utc": "2026-12-19T09:04:16Z",
+   "abruf_utc": "2026-12-20T09:15:11Z",
    "datei": "data/kurse/xlc_d.csv",
    "zeilen": 2138,
    "erste": "2018-06-19",
@@ -79,7 +79,7 @@
    "luecken_60t": []
   },
   "kurse:xle": {
-   "abruf_utc": "2026-12-19T09:04:17Z",
+   "abruf_utc": "2026-12-20T09:15:12Z",
    "datei": "data/kurse/xle_d.csv",
    "zeilen": 7041,
    "erste": "1998-12-22",
@@ -92,7 +92,7 @@
    "luecken_60t": []
   },
   "kurse:xlf": {
-   "abruf_utc": "2026-12-19T09:04:18Z",
+   "abruf_utc": "2026-12-20T09:15:13Z",
    "datei": "data/kurse/xlf_d.csv",
    "zeilen": 7041,
    "erste": "1998-12-22",
@@ -105,7 +105,7 @@
    "luecken_60t": []
   },
   "kurse:xli": {
-   "abruf_utc": "2026-12-19T09:04:19Z",
+   "abruf_utc": "2026-12-20T09:15:14Z",
    "datei": "data/kurse/xli_d.csv",
    "zeilen": 7041,
    "erste": "1998-12-22",
@@ -118,7 +118,7 @@
    "luecken_60t": []
   },
   "kurse:xlk": {
-   "abruf_utc": "2026-12-19T09:04:20Z",
+   "abruf_utc": "2026-12-20T09:15:15Z",
    "datei": "data/kurse/xlk_d.csv",
    "zeilen": 7041,
    "erste": "1998-12-22",
@@ -131,7 +131,7 @@
    "luecken_60t": []
   },
   "kurse:xlp": {
-   "abruf_utc": "2026-12-19T09:04:21Z",
+   "abruf_utc": "2026-12-20T09:15:16Z",
    "datei": "data/kurse/xlp_d.csv",
    "zeilen": 7041,
    "erste": "1998-12-22",
@@ -144,7 +144,7 @@
    "luecken_60t": []
   },
   "kurse:xlre": {
-   "abruf_utc": "2026-12-19T09:04:22Z",
+   "abruf_utc": "2026-12-20T09:15:17Z",
    "datei": "data/kurse/xlre_d.csv",
    "zeilen": 2816,
    "erste": "2015-10-08",
@@ -157,7 +157,7 @@
    "luecken_60t": []
   },
   "kurse:xlu": {
-   "abruf_utc": "2026-12-19T09:04:23Z",
+   "abruf_utc": "2026-12-20T09:15:17Z",
    "datei": "data/kurse/xlu_d.csv",
    "zeilen": 7041,
    "erste": "1998-12-22",
@@ -170,7 +170,7 @@
    "luecken_60t": []
   },
   "kurse:xlv": {
-   "abruf_utc": "2026-12-19T09:04:24Z",
+   "abruf_utc": "2026-12-20T09:15:18Z",
    "datei": "data/kurse/xlv_d.csv",
    "zeilen": 7041,
    "erste": "1998-12-22",
@@ -183,7 +183,7 @@
    "luecken_60t": []
   },
   "kurse:xly": {
-   "abruf_utc": "2026-12-19T09:04:26Z",
+   "abruf_utc": "2026-12-20T09:15:19Z",
    "datei": "data/kurse/xly_d.csv",
    "zeilen": 7041,
    "erste": "1998-12-22",
@@ -196,7 +196,7 @@
    "luecken_60t": []
   },
   "kurse:ewl": {
-   "abruf_utc": "2026-12-19T09:04:27Z",
+   "abruf_utc": "2026-12-20T09:15:20Z",
    "datei": "data/kurse/ewl_d.csv",
    "zeilen": 7740,
    "erste": "1996-03-18",
@@ -209,7 +209,7 @@
    "luecken_60t": []
   },
   "kurse:ewg": {
-   "abruf_utc": "2026-12-19T09:04:28Z",
+   "abruf_utc": "2026-12-20T09:15:21Z",
    "datei": "data/kurse/ewg_d.csv",
    "zeilen": 7740,
    "erste": "1996-03-18",
@@ -222,7 +222,7 @@
    "luecken_60t": []
   },
   "kurse:uso": {
-   "abruf_utc": "2026-12-19T09:04:29Z",
+   "abruf_utc": "2026-12-20T09:15:22Z",
    "datei": "data/kurse/uso_d.csv",
    "zeilen": 5207,
    "erste": "2006-04-10",
@@ -235,7 +235,7 @@
    "luecken_60t": []
   },
   "kurse:ung": {
-   "abruf_utc": "2026-12-19T09:04:30Z",
+   "abruf_utc": "2026-12-20T09:15:22Z",
    "datei": "data/kurse/ung_d.csv",
    "zeilen": 4951,
    "erste": "2007-04-18",
@@ -248,7 +248,7 @@
    "luecken_60t": []
   },
   "kurse:gld": {
-   "abruf_utc": "2026-12-19T09:04:31Z",
+   "abruf_utc": "2026-12-20T09:15:23Z",
    "datei": "data/kurse/gld_d.csv",
    "zeilen": 5556,
    "erste": "2004-11-18",
@@ -261,7 +261,7 @@
    "luecken_60t": []
   },
   "kurse:dba": {
-   "abruf_utc": "2026-12-19T09:04:32Z",
+   "abruf_utc": "2026-12-20T09:15:24Z",
    "datei": "data/kurse/dba_d.csv",
    "zeilen": 5021,
    "erste": "2007-01-05",
@@ -274,7 +274,7 @@
    "luecken_60t": []
   },
   "kurse:tlt": {
-   "abruf_utc": "2026-12-19T09:04:33Z",
+   "abruf_utc": "2026-12-20T09:15:25Z",
    "datei": "data/kurse/tlt_d.csv",
    "zeilen": 6138,
    "erste": "2002-07-30",
@@ -287,7 +287,7 @@
    "luecken_60t": []
   },
   "kurse:bas.de": {
-   "abruf_utc": "2026-12-19T09:04:34Z",
+   "abruf_utc": "2026-12-20T09:15:26Z",
    "datei": "data/kurse/bas.de_d.csv",
    "zeilen": 7687,
    "erste": "1996-12-16",
@@ -299,7 +299,7 @@
    "granularitaet": "1d"
   },
   "kurse:hlag.de": {
-   "abruf_utc": "2026-12-19T09:04:35Z",
+   "abruf_utc": "2026-12-20T09:15:27Z",
    "datei": "data/kurse/hlag.de_d.csv",
    "zeilen": 2827,
    "erste": "2015-11-06",
@@ -311,7 +311,7 @@
    "granularitaet": "1d"
   },
   "kurse:knin.sw": {
-   "abruf_utc": "2026-12-19T09:04:36Z",
+   "abruf_utc": "2026-12-20T09:15:27Z",
    "datei": "data/kurse/knin.sw_d.csv",
    "zeilen": 6745,
    "erste": "2000-05-22",
@@ -323,7 +323,7 @@
    "granularitaet": "1d"
   },
   "kurse:eem": {
-   "abruf_utc": "2026-12-19T09:04:38Z",
+   "abruf_utc": "2026-12-20T09:15:28Z",
    "datei": "data/kurse/eem_d.csv",
    "zeilen": 5960,
    "erste": "2003-04-14",
@@ -336,7 +336,7 @@
    "luecken_60t": []
   },
   "kurse:ewz": {
-   "abruf_utc": "2026-12-19T09:04:39Z",
+   "abruf_utc": "2026-12-20T09:15:29Z",
    "datei": "data/kurse/ewz_d.csv",
    "zeilen": 6648,
    "erste": "2000-07-14",
@@ -349,7 +349,7 @@
    "luecken_60t": []
   },
   "kurse:fxi": {
-   "abruf_utc": "2026-12-19T09:04:40Z",
+   "abruf_utc": "2026-12-20T09:15:30Z",
    "datei": "data/kurse/fxi_d.csv",
    "zeilen": 5585,
    "erste": "2004-10-08",
@@ -362,7 +362,7 @@
    "luecken_60t": []
   },
   "kurse:smh": {
-   "abruf_utc": "2026-12-19T09:04:41Z",
+   "abruf_utc": "2026-12-20T09:15:31Z",
    "datei": "data/kurse/smh_d.csv",
    "zeilen": 6676,
    "erste": "2000-06-05",
@@ -375,7 +375,7 @@
    "luecken_60t": []
   },
   "kurse:ibb": {
-   "abruf_utc": "2026-12-19T09:04:42Z",
+   "abruf_utc": "2026-12-20T09:15:31Z",
    "datei": "data/kurse/ibb_d.csv",
    "zeilen": 6502,
    "erste": "2001-02-12",
@@ -388,7 +388,7 @@
    "luecken_60t": []
   },
   "kurse:tip": {
-   "abruf_utc": "2026-12-19T09:04:43Z",
+   "abruf_utc": "2026-12-20T09:15:32Z",
    "datei": "data/kurse/tip_d.csv",
    "zeilen": 5796,
    "erste": "2003-12-05",
@@ -401,7 +401,7 @@
    "luecken_60t": []
   },
   "kurse:lqd": {
-   "abruf_utc": "2026-12-19T09:04:44Z",
+   "abruf_utc": "2026-12-20T09:15:33Z",
    "datei": "data/kurse/lqd_d.csv",
    "zeilen": 6138,
    "erste": "2002-07-30",
@@ -414,7 +414,7 @@
    "luecken_60t": []
   },
   "kurse:ief": {
-   "abruf_utc": "2026-12-19T09:04:45Z",
+   "abruf_utc": "2026-12-20T09:15:34Z",
    "datei": "data/kurse/ief_d.csv",
    "zeilen": 6138,
    "erste": "2002-07-30",
@@ -427,7 +427,7 @@
    "luecken_60t": []
   },
   "kurse:shy": {
-   "abruf_utc": "2026-12-19T09:04:46Z",
+   "abruf_utc": "2026-12-20T09:15:35Z",
    "datei": "data/kurse/shy_d.csv",
    "zeilen": 6138,
    "erste": "2002-07-30",
@@ -440,7 +440,7 @@
    "luecken_60t": []
   },
   "kurse:ewu": {
-   "abruf_utc": "2026-12-19T09:04:48Z",
+   "abruf_utc": "2026-12-20T09:15:36Z",
    "datei": "data/kurse/ewu_d.csv",
    "zeilen": 7740,
    "erste": "1996-03-18",
@@ -456,10 +456,18 @@
    "fehler": "Abruf: HTTP Error 403: Forbidden"
   },
   "fred:BAA10Y": {
-   "fehler": "Abruf: HTTP Error 403: Forbidden"
+   "abruf_utc": "2026-12-20T09:16:31Z",
+   "datei": "data/fred/BAA10Y.csv",
+   "zeilen": 10686,
+   "erste": "1986-01-02",
+   "letzte": "2026-12-17"
   },
   "fred:DGS10": {
-   "fehler": "Abruf: HTTP Error 403: Forbidden"
+   "abruf_utc": "2026-12-20T09:16:40Z",
+   "datei": "data/fred/DGS10.csv",
+   "zeilen": 16948,
+   "erste": "1962-01-02",
+   "letzte": "2026-12-17"
   },
   "fred:VIXCLS": {
    "fehler": "Abruf: HTTP Error 403: Forbidden"
@@ -474,14 +482,18 @@
    "fehler": "Abruf: HTTP Error 403: Forbidden"
   },
   "fred:SP500": {
-   "abruf_utc": "2026-12-19T09:10:09Z",
+   "abruf_utc": "2026-12-20T09:19:48Z",
    "datei": "data/fred/SP500.csv",
    "zeilen": 2609,
    "erste": "2016-12-19",
    "letzte": "2026-12-17"
   },
   "fred:DCOILWTICO": {
-   "fehler": "Abruf: HTTP Error 403: Forbidden"
+   "abruf_utc": "2026-12-20T09:19:58Z",
+   "datei": "data/fred/DCOILWTICO.csv",
+   "zeilen": 10684,
+   "erste": "1986-01-02",
+   "letzte": "2026-12-15"
   },
   "fred:DHHNGSP": {
    "fehler": "Abruf: HTTP Error 403: Forbidden"
@@ -490,62 +502,66 @@
    "fehler": "Abruf: HTTP Error 403: Forbidden"
   },
   "fred:BAMLH0A0HYM2": {
-   "abruf_utc": "2026-12-19T09:12:32Z",
+   "abruf_utc": "2026-12-20T09:21:39Z",
    "datei": "data/fred/BAMLH0A0HYM2.csv",
    "zeilen": 794,
    "erste": "2023-12-19",
    "letzte": "2026-12-17"
   },
   "fred:T10YIE": {
-   "fehler": "Abruf: HTTP Error 403: Forbidden"
+   "abruf_utc": "2026-12-20T09:21:50Z",
+   "datei": "data/fred/T10YIE.csv",
+   "zeilen": 6252,
+   "erste": "2003-01-02",
+   "letzte": "2026-12-18"
   },
   "fred:USEPUINDXD": {
    "fehler": "Abruf: HTTP Error 403: Forbidden"
   },
   "fred:DTWEXBGS": {
-   "abruf_utc": "2026-12-19T09:14:14Z",
+   "abruf_utc": "2026-12-20T09:22:43Z",
    "datei": "data/fred/DTWEXBGS.csv",
    "zeilen": 5465,
    "erste": "2006-01-02",
    "letzte": "2026-12-11"
   },
   "french:F-F_Research_Data_Factors_CSV.zip": {
-   "abruf_utc": "2026-12-19T09:04:11Z",
+   "abruf_utc": "2026-12-20T09:15:07Z",
    "dateien": [
     "F-F_Research_Data_Factors.csv"
    ],
    "bytes": 13094
   },
   "french:F-F_Research_Data_5_Factors_2x3_CSV.zip": {
-   "abruf_utc": "2026-12-19T09:04:11Z",
+   "abruf_utc": "2026-12-20T09:15:07Z",
    "dateien": [
     "F-F_Research_Data_5_Factors_2x3.csv"
    ],
    "bytes": 11961
   },
   "french:12_Industry_Portfolios_CSV.zip": {
-   "abruf_utc": "2026-12-19T09:04:11Z",
+   "abruf_utc": "2026-12-20T09:15:07Z",
    "dateien": [
     "12_Industry_Portfolios.csv"
    ],
    "bytes": 139331
   },
   "french:F-F_Momentum_Factor_CSV.zip": {
-   "abruf_utc": "2026-12-19T09:04:11Z",
+   "abruf_utc": "2026-12-20T09:15:07Z",
    "dateien": [
     "F-F_Momentum_Factor.csv"
    ],
    "bytes": 5612
   },
   "french:12_Industry_Portfolios_daily_CSV.zip": {
-   "abruf_utc": "2026-12-19T09:04:11Z",
+   "abruf_utc": "2026-12-20T09:15:07Z",
    "dateien": [
     "12_Industry_Portfolios_Daily.csv"
    ],
    "bytes": 1095361
   },
   "french:F-F_Research_Data_Factors_daily_CSV.zip": {
-   "abruf_utc": "2026-12-19T09:04:11Z",
+   "abruf_utc": "2026-12-20T09:15:07Z",
    "dateien": [
     "F-F_Research_Data_Factors_daily.csv"
    ],
