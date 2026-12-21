@@ -1,18 +1,18 @@
 {
- "zeit_utc": "2026-12-18T13:57Z",
- "lauf_id": "L20261218T110957Z",
+ "zeit_utc": "2026-12-21T15:30Z",
+ "lauf_id": "L20261221T124220Z",
  "verfassung": "V3.18",
- "commit_main": "805d552261788863d56b1aca8dc99965d5c1fc47",
- "commit_energie": "b4173a0262d77662c98e7d08d5b1dfa72f2d9fd9",
- "commit_neu": "03641cf21f35e3eb434813f386ae3865107fcd18",
- "commit_lernen_vorher": "4d78fbb9b20b35fa4c496ffd9625ab1dc453b7f9",
+ "commit_main": "ea23efb7e6ebd6b6a7efccbf827f13d3170bf1dd",
+ "commit_energie": "5466998bbf990bb488fd750a0a626eeefcb56a76",
+ "commit_neu": "9eed67d4d165e445889c372aff2455280489aa5d",
+ "commit_lernen_vorher": "fa5027d5f0caa2b1765be05afbaccff7a4cc70f0",
  "code_hash": "11de19df10ffc172",
  "sha_suchmaschine": "09cb0a7adb8b1368",
  "sha_paare": "faf4e4d850ca9a00",
  "sha_mechanismen": "4bd02c9ab975654f",
  "sha_register_vorher": "0bbc45a0c481df09",
- "sha_manifest_main": "ef1746e3ab836aa1",
- "sha_manifest_neu": "5405df62c095db24",
+ "sha_manifest_main": "3fe08395ff1c4bb4",
+ "sha_manifest_neu": "991fdb81e0bf32ff",
  "placebo_laeufe": 200,
  "umgebung": {
   "numpy": "2.5.4",
@@ -30,27 +30,14 @@
  "bausteine": 0,
  "stufen": {
   "suche": "vollständig",
-  "analyse": "vollständig",
+  "analyse": "ausstehend",
   "familie_v": "vollständig",
   "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
   "tests": "vollständig",
   "siegeltest": "vollständig"
  },
- "laufeintrag": "suche/laeufe/L20261218T110957Z.json",
+ "laufeintrag": "suche/laeufe/L20261221T124220Z.json",
  "reihen_entfallen_gegen_vorlauf": [],
  "reihen_neu_gegen_vorlauf": [],
- "gesamt": "vollständig",
- "letzter_versuch": {
-  "lauf_id": "L20261220T103639Z",
-  "gesamt": "keine Neuberechnung",
-  "stufen": {
-   "suche": "keine Neuberechnung",
-   "analyse": "übersprungen",
-   "familie_v": "übersprungen",
-   "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
-   "tests": "übersprungen",
-   "siegeltest": "übersprungen"
-  },
-  "zeit_utc": "2026-12-20T10:37Z"
- }
+ "gesamt": "teilweise"
 }

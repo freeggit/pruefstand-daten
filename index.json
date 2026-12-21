@@ -3612,9 +3612,17 @@
    "lauf_id": "L20261220T103639Z",
    "gesamt": "keine Neuberechnung",
    "importierbar": false
+  },
+  {
+   "datei": "suche/laeufe/L20261221T124220Z.json",
+   "lauf_id": "L20261221T124220Z",
+   "s_dokument": "suche/S0099.json",
+   "ergebnis_hash": "8f72aefa65192121",
+   "gesamt": "teilweise",
+   "importierbar": false
   }
  ],
- "letzter_lauf_utc": "2026-12-18T13:57Z",
+ "letzter_lauf_utc": "2026-12-21T15:30Z",
  "letztes_vollarchiv": "suche/S0099_alle.csv.gz",
  "letzter_ergebnis_hash": "8f72aefa65192121",
  "konflikte": [
@@ -5857,8 +5865,8 @@
  "letztes_vollarchiv_ergebnis_hash": "8f72aefa65192121",
  "pruefungen_bestanden": {
   "pruef_hash": "55141f1b046cd028",
-  "lauf_id": "L20261218T110957Z",
-  "zeit_utc": "2026-12-18T13:57:11Z",
+  "lauf_id": "L20261221T124220Z",
+  "zeit_utc": "2026-12-21T15:30:46Z",
   "eingabe_hash": "84242e7f29d53823",
   "umgebung": {
    "python": "3.12.15",
