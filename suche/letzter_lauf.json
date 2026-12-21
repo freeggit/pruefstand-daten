@@ -30,7 +30,7 @@
  "bausteine": 0,
  "stufen": {
   "suche": "vollständig",
-  "analyse": "ausstehend",
+  "analyse": "vollständig",
   "familie_v": "vollständig",
   "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
   "tests": "vollständig",
@@ -39,5 +39,5 @@
  "laufeintrag": "suche/laeufe/L20261221T124220Z.json",
  "reihen_entfallen_gegen_vorlauf": [],
  "reihen_neu_gegen_vorlauf": [],
- "gesamt": "teilweise"
+ "gesamt": "vollständig"
 }
