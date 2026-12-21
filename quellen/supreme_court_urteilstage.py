@@ -81,6 +81,10 @@ def slip_counts(today):
             raise RuntimeError("Slip-Liste Term %d leer" % term)
         for s in ds:
             dt = datetime.datetime.strptime(s, "%m/%d/%y").date()
+            # 21.12.2026: supremecourt.gov lieferte unter /22 die Liste des laufenden Terms
+            # (2023 wurde 0, 2026 doppelt). Fremde Daten = Abruffehler, alte Datei bleibt.
+            if not datetime.date(term, 10, 1) <= dt <= datetime.date(term + 1, 10, 31):
+                raise RuntimeError("Slip-Liste Term %d enthaelt fremdes Datum %s" % (term, dt))
             if dt >= SEAM:
                 counts[dt] = counts.get(dt, 0) + 1
     return counts
