@@ -93,6 +93,9 @@ def main():
     if fehler and not c["tage"]:
         raise SystemExit(fehler)
     if fehlt:
+        # 22.12.2026: Abruffehler melden statt still enden (Reihe stand ab 4.12. unbemerkt still).
+        if fehler:
+            raise SystemExit(fehler)
         return
     for k, n in enumerate(Q):
         rows = [(x, c["tage"][x][k]) for x in alle]
