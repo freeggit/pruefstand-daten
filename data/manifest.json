@@ -1,12 +1,12 @@
 {
- "erzeugt_utc": "2026-12-21T10:24:34Z",
+ "erzeugt_utc": "2026-12-22T10:02:54Z",
  "reihen": {
   "kurse:spy": {
-   "abruf_utc": "2026-12-21T10:24:34Z",
+   "abruf_utc": "2026-12-22T10:02:54Z",
    "datei": "data/kurse/spy_d.csv",
-   "zeilen": 8531,
+   "zeilen": 8532,
    "erste": "1993-01-29",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -14,11 +14,11 @@
    "granularitaet": "1d"
   },
   "kurse:acwi": {
-   "abruf_utc": "2026-12-21T10:24:35Z",
+   "abruf_utc": "2026-12-22T10:02:55Z",
    "datei": "data/kurse/acwi_d.csv",
-   "zeilen": 4713,
+   "zeilen": 4714,
    "erste": "2008-03-28",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -27,11 +27,11 @@
    "luecken_60t": []
   },
   "kurse:efa": {
-   "abruf_utc": "2026-12-21T10:24:36Z",
+   "abruf_utc": "2026-12-22T10:02:56Z",
    "datei": "data/kurse/efa_d.csv",
-   "zeilen": 6366,
+   "zeilen": 6367,
    "erste": "2001-08-27",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -40,11 +40,11 @@
    "luecken_60t": []
   },
   "kurse:ewj": {
-   "abruf_utc": "2026-12-21T10:24:37Z",
+   "abruf_utc": "2026-12-22T10:02:57Z",
    "datei": "data/kurse/ewj_d.csv",
-   "zeilen": 7740,
+   "zeilen": 7741,
    "erste": "1996-03-18",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -53,11 +53,11 @@
    "luecken_60t": []
   },
   "kurse:xlb": {
-   "abruf_utc": "2026-12-21T10:24:37Z",
+   "abruf_utc": "2026-12-22T10:02:58Z",
    "datei": "data/kurse/xlb_d.csv",
-   "zeilen": 7041,
+   "zeilen": 7042,
    "erste": "1998-12-22",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -66,11 +66,11 @@
    "luecken_60t": []
   },
   "kurse:xlc": {
-   "abruf_utc": "2026-12-21T10:24:38Z",
+   "abruf_utc": "2026-12-22T10:02:58Z",
    "datei": "data/kurse/xlc_d.csv",
-   "zeilen": 2138,
+   "zeilen": 2139,
    "erste": "2018-06-19",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -79,11 +79,11 @@
    "luecken_60t": []
   },
   "kurse:xle": {
-   "abruf_utc": "2026-12-21T10:24:39Z",
+   "abruf_utc": "2026-12-22T10:02:59Z",
    "datei": "data/kurse/xle_d.csv",
-   "zeilen": 7041,
+   "zeilen": 7042,
    "erste": "1998-12-22",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -92,11 +92,11 @@
    "luecken_60t": []
   },
   "kurse:xlf": {
-   "abruf_utc": "2026-12-21T10:24:40Z",
+   "abruf_utc": "2026-12-22T10:03:00Z",
    "datei": "data/kurse/xlf_d.csv",
-   "zeilen": 7041,
+   "zeilen": 7042,
    "erste": "1998-12-22",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -105,11 +105,11 @@
    "luecken_60t": []
   },
   "kurse:xli": {
-   "abruf_utc": "2026-12-21T10:24:41Z",
+   "abruf_utc": "2026-12-22T10:03:01Z",
    "datei": "data/kurse/xli_d.csv",
-   "zeilen": 7041,
+   "zeilen": 7042,
    "erste": "1998-12-22",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -118,11 +118,11 @@
    "luecken_60t": []
   },
   "kurse:xlk": {
-   "abruf_utc": "2026-12-21T10:24:41Z",
+   "abruf_utc": "2026-12-22T10:03:02Z",
    "datei": "data/kurse/xlk_d.csv",
-   "zeilen": 7041,
+   "zeilen": 7042,
    "erste": "1998-12-22",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -131,11 +131,11 @@
    "luecken_60t": []
   },
   "kurse:xlp": {
-   "abruf_utc": "2026-12-21T10:24:42Z",
+   "abruf_utc": "2026-12-22T10:03:03Z",
    "datei": "data/kurse/xlp_d.csv",
-   "zeilen": 7041,
+   "zeilen": 7042,
    "erste": "1998-12-22",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -144,11 +144,11 @@
    "luecken_60t": []
   },
   "kurse:xlre": {
-   "abruf_utc": "2026-12-21T10:24:43Z",
+   "abruf_utc": "2026-12-22T10:03:04Z",
    "datei": "data/kurse/xlre_d.csv",
-   "zeilen": 2816,
+   "zeilen": 2817,
    "erste": "2015-10-08",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -157,11 +157,11 @@
    "luecken_60t": []
   },
   "kurse:xlu": {
-   "abruf_utc": "2026-12-21T10:24:44Z",
+   "abruf_utc": "2026-12-22T10:03:05Z",
    "datei": "data/kurse/xlu_d.csv",
-   "zeilen": 7041,
+   "zeilen": 7042,
    "erste": "1998-12-22",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -170,11 +170,11 @@
    "luecken_60t": []
   },
   "kurse:xlv": {
-   "abruf_utc": "2026-12-21T10:24:45Z",
+   "abruf_utc": "2026-12-22T10:03:06Z",
    "datei": "data/kurse/xlv_d.csv",
-   "zeilen": 7041,
+   "zeilen": 7042,
    "erste": "1998-12-22",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -183,11 +183,11 @@
    "luecken_60t": []
   },
   "kurse:xly": {
-   "abruf_utc": "2026-12-21T10:24:45Z",
+   "abruf_utc": "2026-12-22T10:03:07Z",
    "datei": "data/kurse/xly_d.csv",
-   "zeilen": 7041,
+   "zeilen": 7042,
    "erste": "1998-12-22",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -196,11 +196,11 @@
    "luecken_60t": []
   },
   "kurse:ewl": {
-   "abruf_utc": "2026-12-21T10:24:46Z",
+   "abruf_utc": "2026-12-22T10:03:08Z",
    "datei": "data/kurse/ewl_d.csv",
-   "zeilen": 7740,
+   "zeilen": 7741,
    "erste": "1996-03-18",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -209,11 +209,11 @@
    "luecken_60t": []
   },
   "kurse:ewg": {
-   "abruf_utc": "2026-12-21T10:24:47Z",
+   "abruf_utc": "2026-12-22T10:03:08Z",
    "datei": "data/kurse/ewg_d.csv",
-   "zeilen": 7740,
+   "zeilen": 7741,
    "erste": "1996-03-18",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -222,11 +222,11 @@
    "luecken_60t": []
   },
   "kurse:uso": {
-   "abruf_utc": "2026-12-21T10:24:48Z",
+   "abruf_utc": "2026-12-22T10:03:09Z",
    "datei": "data/kurse/uso_d.csv",
-   "zeilen": 5207,
+   "zeilen": 5208,
    "erste": "2006-04-10",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -235,11 +235,11 @@
    "luecken_60t": []
   },
   "kurse:ung": {
-   "abruf_utc": "2026-12-21T10:24:48Z",
+   "abruf_utc": "2026-12-22T10:03:10Z",
    "datei": "data/kurse/ung_d.csv",
-   "zeilen": 4951,
+   "zeilen": 4952,
    "erste": "2007-04-18",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -248,11 +248,11 @@
    "luecken_60t": []
   },
   "kurse:gld": {
-   "abruf_utc": "2026-12-21T10:24:49Z",
+   "abruf_utc": "2026-12-22T10:03:11Z",
    "datei": "data/kurse/gld_d.csv",
-   "zeilen": 5556,
+   "zeilen": 5557,
    "erste": "2004-11-18",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -261,11 +261,11 @@
    "luecken_60t": []
   },
   "kurse:dba": {
-   "abruf_utc": "2026-12-21T10:24:50Z",
+   "abruf_utc": "2026-12-22T10:03:11Z",
    "datei": "data/kurse/dba_d.csv",
-   "zeilen": 5021,
+   "zeilen": 5022,
    "erste": "2007-01-05",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -274,11 +274,11 @@
    "luecken_60t": []
   },
   "kurse:tlt": {
-   "abruf_utc": "2026-12-21T10:24:51Z",
+   "abruf_utc": "2026-12-22T10:03:12Z",
    "datei": "data/kurse/tlt_d.csv",
-   "zeilen": 6138,
+   "zeilen": 6139,
    "erste": "2002-07-30",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -287,11 +287,11 @@
    "luecken_60t": []
   },
   "kurse:bas.de": {
-   "abruf_utc": "2026-12-21T10:24:52Z",
+   "abruf_utc": "2026-12-22T10:03:13Z",
    "datei": "data/kurse/bas.de_d.csv",
-   "zeilen": 7687,
+   "zeilen": 7688,
    "erste": "1996-12-16",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -299,11 +299,11 @@
    "granularitaet": "1d"
   },
   "kurse:hlag.de": {
-   "abruf_utc": "2026-12-21T10:24:52Z",
+   "abruf_utc": "2026-12-22T10:03:14Z",
    "datei": "data/kurse/hlag.de_d.csv",
-   "zeilen": 2827,
+   "zeilen": 2828,
    "erste": "2015-11-06",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -311,11 +311,11 @@
    "granularitaet": "1d"
   },
   "kurse:knin.sw": {
-   "abruf_utc": "2026-12-21T10:24:53Z",
+   "abruf_utc": "2026-12-22T10:03:15Z",
    "datei": "data/kurse/knin.sw_d.csv",
-   "zeilen": 6745,
+   "zeilen": 6746,
    "erste": "2000-05-22",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -323,11 +323,11 @@
    "granularitaet": "1d"
   },
   "kurse:eem": {
-   "abruf_utc": "2026-12-21T10:24:54Z",
+   "abruf_utc": "2026-12-22T10:03:16Z",
    "datei": "data/kurse/eem_d.csv",
-   "zeilen": 5960,
+   "zeilen": 5961,
    "erste": "2003-04-14",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -336,11 +336,11 @@
    "luecken_60t": []
   },
   "kurse:ewz": {
-   "abruf_utc": "2026-12-21T10:24:55Z",
+   "abruf_utc": "2026-12-22T10:03:16Z",
    "datei": "data/kurse/ewz_d.csv",
-   "zeilen": 6648,
+   "zeilen": 6649,
    "erste": "2000-07-14",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -349,11 +349,11 @@
    "luecken_60t": []
   },
   "kurse:fxi": {
-   "abruf_utc": "2026-12-21T10:24:55Z",
+   "abruf_utc": "2026-12-22T10:03:17Z",
    "datei": "data/kurse/fxi_d.csv",
-   "zeilen": 5585,
+   "zeilen": 5586,
    "erste": "2004-10-08",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -362,11 +362,11 @@
    "luecken_60t": []
   },
   "kurse:smh": {
-   "abruf_utc": "2026-12-21T10:24:56Z",
+   "abruf_utc": "2026-12-22T10:03:18Z",
    "datei": "data/kurse/smh_d.csv",
-   "zeilen": 6676,
+   "zeilen": 6677,
    "erste": "2000-06-05",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -375,11 +375,11 @@
    "luecken_60t": []
   },
   "kurse:ibb": {
-   "abruf_utc": "2026-12-21T10:24:57Z",
+   "abruf_utc": "2026-12-22T10:03:19Z",
    "datei": "data/kurse/ibb_d.csv",
-   "zeilen": 6502,
+   "zeilen": 6503,
    "erste": "2001-02-12",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -388,11 +388,11 @@
    "luecken_60t": []
   },
   "kurse:tip": {
-   "abruf_utc": "2026-12-21T10:24:58Z",
+   "abruf_utc": "2026-12-22T10:03:20Z",
    "datei": "data/kurse/tip_d.csv",
-   "zeilen": 5796,
+   "zeilen": 5797,
    "erste": "2003-12-05",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -401,11 +401,11 @@
    "luecken_60t": []
   },
   "kurse:lqd": {
-   "abruf_utc": "2026-12-21T10:24:59Z",
+   "abruf_utc": "2026-12-22T10:03:20Z",
    "datei": "data/kurse/lqd_d.csv",
-   "zeilen": 6138,
+   "zeilen": 6139,
    "erste": "2002-07-30",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -414,11 +414,11 @@
    "luecken_60t": []
   },
   "kurse:ief": {
-   "abruf_utc": "2026-12-21T10:24:59Z",
+   "abruf_utc": "2026-12-22T10:03:21Z",
    "datei": "data/kurse/ief_d.csv",
-   "zeilen": 6138,
+   "zeilen": 6139,
    "erste": "2002-07-30",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -427,11 +427,11 @@
    "luecken_60t": []
   },
   "kurse:shy": {
-   "abruf_utc": "2026-12-21T10:25:00Z",
+   "abruf_utc": "2026-12-22T10:03:22Z",
    "datei": "data/kurse/shy_d.csv",
-   "zeilen": 6138,
+   "zeilen": 6139,
    "erste": "2002-07-30",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -440,11 +440,11 @@
    "luecken_60t": []
   },
   "kurse:ewu": {
-   "abruf_utc": "2026-12-21T10:25:01Z",
+   "abruf_utc": "2026-12-22T10:03:23Z",
    "datei": "data/kurse/ewu_d.csv",
-   "zeilen": 7740,
+   "zeilen": 7741,
    "erste": "1996-03-18",
-   "letzte": "2026-12-18",
+   "letzte": "2026-12-21",
    "quelle": "yahoo-chart",
    "stooq_fehler": "übersprungen (Stooq sperrt Rechenzentrums-IPs; STOOQ=1 zum Versuchen)",
    "kurzabfrage_ergaenzt": [],
@@ -453,99 +453,147 @@
    "luecken_60t": []
   },
   "fred:T10Y2Y": {
-   "fehler": "Abruf: HTTP Error 403: Forbidden"
+   "abruf_utc": "2026-12-22T10:03:24Z",
+   "datei": "data/fred/T10Y2Y.csv",
+   "zeilen": 13190,
+   "erste": "1976-06-01",
+   "letzte": "2026-12-21"
   },
   "fred:BAA10Y": {
-   "fehler": "Abruf: HTTP Error 403: Forbidden"
+   "abruf_utc": "2026-12-22T10:03:25Z",
+   "datei": "data/fred/BAA10Y.csv",
+   "zeilen": 10687,
+   "erste": "1986-01-02",
+   "letzte": "2026-12-18"
   },
   "fred:DGS10": {
-   "abruf_utc": "2026-12-21T10:26:36Z",
+   "abruf_utc": "2026-12-22T10:03:26Z",
    "datei": "data/fred/DGS10.csv",
-   "zeilen": 16948,
+   "zeilen": 16949,
    "erste": "1962-01-02",
-   "letzte": "2026-12-17"
+   "letzte": "2026-12-18"
   },
   "fred:VIXCLS": {
-   "fehler": "Abruf: HTTP Error 403: Forbidden"
+   "abruf_utc": "2026-12-22T10:03:27Z",
+   "datei": "data/fred/VIXCLS.csv",
+   "zeilen": 9644,
+   "erste": "1990-01-02",
+   "letzte": "2026-12-18"
   },
   "fred:ICSA": {
-   "fehler": "Abruf: HTTP Error 403: Forbidden"
+   "abruf_utc": "2026-12-22T10:03:28Z",
+   "datei": "data/fred/ICSA.csv",
+   "zeilen": 3128,
+   "erste": "1967-01-07",
+   "letzte": "2026-12-12"
   },
   "fred:WALCL": {
-   "abruf_utc": "2026-12-21T10:28:28Z",
+   "abruf_utc": "2026-12-22T10:03:29Z",
    "datei": "data/fred/WALCL.csv",
    "zeilen": 1253,
    "erste": "2002-12-18",
    "letzte": "2026-12-16"
   },
   "fred:WEI": {
-   "fehler": "Abruf: HTTP Error 403: Forbidden"
+   "abruf_utc": "2026-12-22T10:03:30Z",
+   "datei": "data/fred/WEI.csv",
+   "zeilen": 989,
+   "erste": "2008-01-05",
+   "letzte": "2026-12-12"
   },
   "fred:SP500": {
-   "fehler": "Abruf: HTTP Error 403: Forbidden"
+   "abruf_utc": "2026-12-22T10:03:31Z",
+   "datei": "data/fred/SP500.csv",
+   "zeilen": 2607,
+   "erste": "2016-12-22",
+   "letzte": "2026-12-18"
   },
   "fred:DCOILWTICO": {
-   "fehler": "Abruf: HTTP Error 403: Forbidden"
+   "abruf_utc": "2026-12-22T10:03:32Z",
+   "datei": "data/fred/DCOILWTICO.csv",
+   "zeilen": 10684,
+   "erste": "1986-01-02",
+   "letzte": "2026-12-15"
   },
   "fred:DHHNGSP": {
-   "fehler": "Abruf: HTTP Error 403: Forbidden"
+   "abruf_utc": "2026-12-22T10:03:33Z",
+   "datei": "data/fred/DHHNGSP.csv",
+   "zeilen": 7810,
+   "erste": "1997-01-07",
+   "letzte": "2026-12-15"
   },
   "fred:DEXSZUS": {
-   "fehler": "Abruf: HTTP Error 403: Forbidden"
+   "abruf_utc": "2026-12-22T10:03:35Z",
+   "datei": "data/fred/DEXSZUS.csv",
+   "zeilen": 14600,
+   "erste": "1971-01-04",
+   "letzte": "2026-12-18"
   },
   "fred:BAMLH0A0HYM2": {
-   "fehler": "Abruf: HTTP Error 403: Forbidden"
+   "abruf_utc": "2026-12-22T10:03:36Z",
+   "datei": "data/fred/BAMLH0A0HYM2.csv",
+   "zeilen": 792,
+   "erste": "2023-12-22",
+   "letzte": "2026-12-18"
   },
   "fred:T10YIE": {
-   "fehler": "Abruf: HTTP Error 403: Forbidden"
+   "abruf_utc": "2026-12-22T10:03:37Z",
+   "datei": "data/fred/T10YIE.csv",
+   "zeilen": 6253,
+   "erste": "2003-01-02",
+   "letzte": "2026-12-21"
   },
   "fred:USEPUINDXD": {
-   "fehler": "Abruf: HTTP Error 403: Forbidden"
+   "abruf_utc": "2026-12-22T10:03:38Z",
+   "datei": "data/fred/USEPUINDXD.csv",
+   "zeilen": 15329,
+   "erste": "1985-01-01",
+   "letzte": "2026-12-20"
   },
   "fred:DTWEXBGS": {
-   "abruf_utc": "2026-12-21T10:34:40Z",
+   "abruf_utc": "2026-12-22T10:03:39Z",
    "datei": "data/fred/DTWEXBGS.csv",
-   "zeilen": 5465,
+   "zeilen": 5470,
    "erste": "2006-01-02",
-   "letzte": "2026-12-11"
+   "letzte": "2026-12-18"
   },
   "french:F-F_Research_Data_Factors_CSV.zip": {
-   "abruf_utc": "2026-12-21T10:24:34Z",
+   "abruf_utc": "2026-12-22T10:02:54Z",
    "dateien": [
     "F-F_Research_Data_Factors.csv"
    ],
    "bytes": 13094
   },
   "french:F-F_Research_Data_5_Factors_2x3_CSV.zip": {
-   "abruf_utc": "2026-12-21T10:24:34Z",
+   "abruf_utc": "2026-12-22T10:02:54Z",
    "dateien": [
     "F-F_Research_Data_5_Factors_2x3.csv"
    ],
    "bytes": 11961
   },
   "french:12_Industry_Portfolios_CSV.zip": {
-   "abruf_utc": "2026-12-21T10:24:34Z",
+   "abruf_utc": "2026-12-22T10:02:54Z",
    "dateien": [
     "12_Industry_Portfolios.csv"
    ],
    "bytes": 139331
   },
   "french:F-F_Momentum_Factor_CSV.zip": {
-   "abruf_utc": "2026-12-21T10:24:34Z",
+   "abruf_utc": "2026-12-22T10:02:54Z",
    "dateien": [
     "F-F_Momentum_Factor.csv"
    ],
    "bytes": 5612
   },
   "french:12_Industry_Portfolios_daily_CSV.zip": {
-   "abruf_utc": "2026-12-21T10:24:34Z",
+   "abruf_utc": "2026-12-22T10:02:54Z",
    "dateien": [
     "12_Industry_Portfolios_Daily.csv"
    ],
    "bytes": 1095361
   },
   "french:F-F_Research_Data_Factors_daily_CSV.zip": {
-   "abruf_utc": "2026-12-21T10:24:34Z",
+   "abruf_utc": "2026-12-22T10:02:54Z",
    "dateien": [
     "F-F_Research_Data_Factors_daily.csv"
    ],
