@@ -5549,7 +5549,7 @@
     "bereich": "Justiz",
     "status": "aktiv",
     "mechanismus": "Urteile zu Regulierung (Gesundheit, Energie, Umwelt, Banken) kommen an vorab angekuendigten Tagen und koennen die betroffenen Sektoren (XLV, XLE, XLF) kurzfristig gegenueber dem Weltindex bewegen.",
-    "grund": "Lernrunde 2026-11-13: NEUER BEREICH «Justiz» (fehlte bisher). Slip Opinions mit Datum ab Term 2004 auf supremecourt.gov (HTTP 302/200); fruehere Daten aus dem Supreme Court Database (scdb.la.psu.edu, ab 1946, vor 1990). | Lauf 2026-11-13T16:50Z: supremecourt.gov/opinions/slipopinion/<Term> liefert Urteilslisten mit Datum nur ab Term 19 (Okt. 2019), fruehere Terme leiten auf USReports.aspx um (K2 allein nicht erfuellt). Historie ueber scdb.la.psu.edu/data/ geplant: HTTP 403 von dieser Umgebung, Sperre nicht umgangen (Befund). Naechster Lauf erneut SCDB pruefen. | Erneut 2026-11-14T04:20Z: scdb.la.psu.edu Datendatei HTTP 403, nicht umgangen. | Test 2026-11-15T00:10Z: scdb.la.psu.edu weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-16T04:20Z: scdb.la.psu.edu weiterhin HTTP 403 (supremecourt.gov 200, allein K2 nicht erfuellt); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-17T08:17Z: scdb.la.psu.edu weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-18T00:25Z: weiterhin scdb.la.psu.edu HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-19T04:30Z: weiterhin scdb.la.psu.edu 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-20T08:20Z: scdb.la.psu.edu weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-21T20:10Z: scdb.la.psu.edu weiterhin HTTP 403 (nach Weiterleitung); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-22T20:35Z: scdb.la.psu.edu weiterhin 301 auf gesperrte Seite; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-24T04:05Z: scdb.la.psu.edu weiter 301 auf gesperrte Seite; Sperre nicht umgangen, nächster Lauf erneut. | Test 2026-11-25T08:18Z: weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-26T04:10Z: scdb.la.psu.edu 301 auf gesperrte Seite; nicht umgangen, nächster Lauf erneut. | Test 2026-11-27T04:20Z: scdb.la.psu.edu weiterhin HTTP 403; nicht umgangen, nächster Lauf erneut. | Lauf 2026-11-28T08:30Z: aufgenommen. scdb.la.psu.edu weiter 403 (nicht umgangen); die offizielle SCDB-Projektseite scdb.wustl.edu (Washington University, Release SCDB_2026_01 vom 7.9.2026, Terme 1946-2025) liefert die Daten frei (HTTP 200) – kein Spiegel Dritter, sondern der Herausgeber selbst. Bis 30.9.2019 SCDB (dateDecision, ohne decisionType 4), ab Term 2019 Slip-Opinion-Listen supremecourt.gov. Abgleich Terme 2019-2024: Tageszahlen an 158 von 171 Tagen identisch, Slip-Listen mit wenigen zusätzlichen Per-Curiam-Tagen; Naht daher 1.10.2019. Prüfung: 29231 Zeilen, 1946-11-18 bis 2026-11-28, Median-Abstand 1 Tag, 2717 Tage mit Urteil, Summe 9362, Min 0, Max 32, Anteil gleicher Folgewerte 0.84 (erwartet bei Ereigniszählung mit Nullen), 67 KB. Datum = Verkündungstag, verfuegbar_nach_tagen 0, publikation taeglich (Slip Opinion gleichentags). Reihe aktiv: anzahl_urteile. Paarvorschlag: keiner. | Lauf 2026-12-21T20:13Z: supremecourt.gov lieferte unter slipopinion/22 zeitweise die Liste des laufenden Terms; dadurch wurden 21 Tage 2023 auf 0 gesetzt und 3 Tage 2026 doppelt gezählt. Vor dem Commit bemerkt, Daten wiederhergestellt; Skript prüft neu, dass jedes Datum zum Term gehört, sonst Abruffehler und alte Datei bleibt.",
+    "grund": "Lernrunde 2026-11-13: NEUER BEREICH «Justiz» (fehlte bisher). Slip Opinions mit Datum ab Term 2004 auf supremecourt.gov (HTTP 302/200); fruehere Daten aus dem Supreme Court Database (scdb.la.psu.edu, ab 1946, vor 1990). | Lauf 2026-11-13T16:50Z: supremecourt.gov/opinions/slipopinion/<Term> liefert Urteilslisten mit Datum nur ab Term 19 (Okt. 2019), fruehere Terme leiten auf USReports.aspx um (K2 allein nicht erfuellt). Historie ueber scdb.la.psu.edu/data/ geplant: HTTP 403 von dieser Umgebung, Sperre nicht umgangen (Befund). Naechster Lauf erneut SCDB pruefen. | Erneut 2026-11-14T04:20Z: scdb.la.psu.edu Datendatei HTTP 403, nicht umgangen. | Test 2026-11-15T00:10Z: scdb.la.psu.edu weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-16T04:20Z: scdb.la.psu.edu weiterhin HTTP 403 (supremecourt.gov 200, allein K2 nicht erfuellt); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-17T08:17Z: scdb.la.psu.edu weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-18T00:25Z: weiterhin scdb.la.psu.edu HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-19T04:30Z: weiterhin scdb.la.psu.edu 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-20T08:20Z: scdb.la.psu.edu weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-21T20:10Z: scdb.la.psu.edu weiterhin HTTP 403 (nach Weiterleitung); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-22T20:35Z: scdb.la.psu.edu weiterhin 301 auf gesperrte Seite; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-24T04:05Z: scdb.la.psu.edu weiter 301 auf gesperrte Seite; Sperre nicht umgangen, nächster Lauf erneut. | Test 2026-11-25T08:18Z: weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-26T04:10Z: scdb.la.psu.edu 301 auf gesperrte Seite; nicht umgangen, nächster Lauf erneut. | Test 2026-11-27T04:20Z: scdb.la.psu.edu weiterhin HTTP 403; nicht umgangen, nächster Lauf erneut. | Lauf 2026-11-28T08:30Z: aufgenommen. scdb.la.psu.edu weiter 403 (nicht umgangen); die offizielle SCDB-Projektseite scdb.wustl.edu (Washington University, Release SCDB_2026_01 vom 7.9.2026, Terme 1946-2025) liefert die Daten frei (HTTP 200) – kein Spiegel Dritter, sondern der Herausgeber selbst. Bis 30.9.2019 SCDB (dateDecision, ohne decisionType 4), ab Term 2019 Slip-Opinion-Listen supremecourt.gov. Abgleich Terme 2019-2024: Tageszahlen an 158 von 171 Tagen identisch, Slip-Listen mit wenigen zusätzlichen Per-Curiam-Tagen; Naht daher 1.10.2019. Prüfung: 29231 Zeilen, 1946-11-18 bis 2026-11-28, Median-Abstand 1 Tag, 2717 Tage mit Urteil, Summe 9362, Min 0, Max 32, Anteil gleicher Folgewerte 0.84 (erwartet bei Ereigniszählung mit Nullen), 67 KB. Datum = Verkündungstag, verfuegbar_nach_tagen 0, publikation taeglich (Slip Opinion gleichentags). Reihe aktiv: anzahl_urteile. Paarvorschlag: keiner. | Lauf 2026-12-21T20:13Z: supremecourt.gov lieferte unter slipopinion/22 zeitweise die Liste des laufenden Terms; dadurch wurden 21 Tage 2023 auf 0 gesetzt und 3 Tage 2026 doppelt gezählt. Vor dem Commit bemerkt, Daten wiederhergestellt; Skript prüft neu, dass jedes Datum zum Term gehört, sonst Abruffehler und alte Datei bleibt. | Lernrunde 2026-12-22: Skript nutzt bei leerer oder fremder Liste eines abgeschlossenen Terms den Bestand dieses Terms, statt ganz abzubrechen; Test: Datei unverändert, laufender Term wird nachgeführt.",
     "reihen": [
       "anzahl_urteile"
     ],
@@ -11160,5 +11160,70 @@
     "reihen": [],
     "aufgenommen_utc": null,
     "geprueft_utc": "2026-12-22T08:15Z"
+  },
+  {
+    "id": "vix_schwelle_sprungmonat",
+    "name": "VIX: Schwellenüberschreitung, Signal am Handelstag t0+21 (0/1)",
+    "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
+    "domain": "cboe.com",
+    "bereich": "Volatilität",
+    "status": "kandidat",
+    "prioritaet": "hoch",
+    "mechanismus": "Nach Volatilitätssprüngen erholen sich Aktien, Anleihen und Gold zeitversetzt (Bansal/Connolly/Stivers 2022).",
+    "grund": "Herkunft «Analyse» (meta/scout_empfehlungen, Eintrag K1, Stand 21.12.2026), übernommen Lernrunde 2026-12-22 nach Zusatz 9. Auftrag Reto 21.11.2026. Reihe vix_schwelle_sprungmonat_stand. Bauregel unverändert übernehmen: t0 = erster Handelstag mit VIX-Schluss über dem 80%-Perzentil der vorangehenden 252 Handelstage, nachdem er mindestens 21 Handelstage darunter lag; Wert 1 am Handelstag t0+21, sonst 0; Perzentil nur aus Werten vor t0. verfuegbar_nach_tagen 1. Cboe-Daten sind geschützt: Bedingungen zuerst klären, bis dahin nicht in den öffentlichen Spiegel. Entscheid Reto.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-22T09:45Z"
+  },
+  {
+    "id": "fomc_ueberraschung_dgs2",
+    "name": "FOMC-Überraschung aus der 2-jährigen Treasury-Rendite am Entscheidtag (dovish/hawkish, je 0/1)",
+    "url": "https://www.federalreserve.gov/releases/h15/",
+    "domain": "federalreserve.gov",
+    "bereich": "Geldpolitik",
+    "status": "kandidat",
+    "prioritaet": "hoch",
+    "mechanismus": "Trennt dovishe Überraschung von Krisenflucht; Drift nach geldpolitischen Überraschungen in Richtung des Vorzeichens.",
+    "grund": "Herkunft «Analyse» (meta/scout_empfehlungen, Eintrag K2, Stand 21.12.2026), übernommen Lernrunde 2026-12-22 nach Zusatz 9. Auftrag Reto 21.11.2026. Reihen fomc_ueberraschung_dovish_stand und fomc_ueberraschung_hawkish_stand. Bauregel unverändert übernehmen: an jedem FOMC-Entscheidtag (kalender_ereignisse fomc_sitzung) Änderung DGS2 gegen Vortag; dovish = 1 unter -1, hawkish = 1 über +1 Standardabweichung der Änderungen an den vorangehenden 24 FOMC-Tagen; sonst 0. verfuegbar_nach_tagen 1. H.15 ist gemeinfrei. Quelle: FRED am 22.12. wieder erreichbar, massgebend bleibt aber Weg C (Primärquellen, Vorschlag 36 ab 28.12.2026); vorher nicht bauen. ",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-22T09:45Z"
+  },
+  {
+    "id": "ezb_ueberraschung_aktien",
+    "name": "EZB-Überraschung aus der Tagesrendite des Euro Stoxx 50 am Sitzungstag (positiv/negativ, je 0/1)",
+    "url": "https://econpapers.repec.org/RePEc:ecb:ecbwps:20192281",
+    "domain": "ecb.europa.eu",
+    "bereich": "Geldpolitik",
+    "status": "kandidat",
+    "prioritaet": "hoch",
+    "mechanismus": "Euro-Aktien driften rund 20 Tage in Richtung der Überraschung (Valentin 2022, Post-ECB Announcement Drift).",
+    "grund": "Herkunft «Analyse» (meta/scout_empfehlungen, Eintrag K3, Stand 21.12.2026), übernommen Lernrunde 2026-12-22 nach Zusatz 9. Auftrag Reto 21.11.2026. Reihen ezb_ueberraschung_positiv_stand und ezb_ueberraschung_negativ_stand. Bauregel unverändert übernehmen: an jedem EZB-Sitzungstag (ecb_ratssitzungen_termine) Tagesrendite Euro Stoxx 50 gegen Vortag, Ersatz EWG aus dem Kursspiegel; positiv = 1 über +1, negativ = 1 unter -1 Standardabweichung der Tagesrenditen der vorangehenden 252 Handelstage. verfuegbar_nach_tagen 1. Mit dem Ersatz EWG ohne FRED baubar. Kein Doppel zu ecb_ratssitzungen_termine (dort nur Termine).",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-22T09:45Z"
+  },
+  {
+    "id": "eia_wti_terminkurs_rclc1",
+    "name": "EIA: WTI-Terminkurs, vorderster Kontrakt (RCLC1), Tagesschluss",
+    "url": "https://www.eia.gov/dnav/pet/pet_pri_fut_s1_d.htm",
+    "domain": "eia.gov",
+    "bereich": "Energie",
+    "status": "kandidat",
+    "prioritaet": "hoch",
+    "mechanismus": "Nach einem Ölpreissturz verzögerte Rotation in ölferne defensive Sektoren (Driesprong/Jacobsen/Maat 2008).",
+    "grund": "Herkunft «Analyse» (meta/scout_empfehlungen, Eintrag S6, Stand 21.12.2026), übernommen Lernrunde 2026-12-22 nach Zusatz 9. Replikation von DCOILWTICO_d1|tief|ibb|5 (Regel L1). Einschränkung: Termin- und Spotkurs desselben Öls sind eng verwandt, also nur teilweise unabhängig; eine Bestätigung zählt darum schwächer. eia.gov s.W. nur über die Action abrufbar; Publikationsfrist der EIA (wöchentlich) übernehmen; vor Spiegelung Lieferant und Bedingungen prüfen. Entscheid Reto.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-22T09:45Z"
+  },
+  {
+    "id": "bergbau_dammbrueche_wise",
+    "name": "WISE Uranium Project: Chronologie grosser Dammbrüche an Bergbau-Absetzbecken, je Ereignistag, ab 1960",
+    "url": "https://www.wise-uranium.org/mdaf.html",
+    "domain": "www.wise-uranium.org",
+    "bereich": "Bergbau-Dammbrüche",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Dammbrüche stoppen Minen und lösen Prüfungen in der ganzen Branche aus; das kann Grundstoffe (XLB) und Förderländer wie Brasilien (EWZ) gegenüber dem Weltindex über 1 bis 20 Handelstage belasten.",
+    "grund": "Lernrunde 2026-12-22: neuer Bereich (Pflicht je Runde). Literatur: Ereignisstudien zu Samarco 2015 und Brumadinho 2019 mit deutlich negativen Überrenditen der Betreiber, Ansteckung der Branche nur teilweise belegt (IRLE 73, 2023, und weitere; Volltexte nicht gelesen). Seite HTTP 200, robots.txt erlaubt den Pfad. Erster Abzug: 170 Einträge mit Tagesdatum, davon 72 in 1999 bis 2020 und 67 vor 1999. Vorher prüfen: Nutzungsbedingungen, späte Nachträge (Tag der Bekanntgabe gegen Ereignistag), genügend Ereignisse je Ziel. Abgrenzung: msha_bergbauunfaelle zählt Unfälle in US-Minen, wikidata_industrieunfaelle allgemeine Unfälle.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-22T09:45Z"
   }
 ]

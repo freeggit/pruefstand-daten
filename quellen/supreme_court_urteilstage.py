@@ -71,16 +71,36 @@ def scdb_counts():
     return counts, rel
 
 
+def bestand_term(term):
+    """Tageszahlen eines abgeschlossenen Terms aus der bestehenden Datei (1.10. bis 30.9.)."""
+    pfad = os.path.join(OUT_DIR, "anzahl_urteile.csv.gz")
+    von, bis = "%d-10-01" % term, "%d-09-30" % (term + 1)
+    out = {}
+    with gzip.open(pfad, "rt", encoding="utf-8", newline="") as f:
+        for row in csv.DictReader(f):
+            if von <= row["datum"] <= bis and int(row["wert"]) > 0:
+                out[datetime.date.fromisoformat(row["datum"])] = int(row["wert"])
+    if not out:
+        raise RuntimeError("Term %d: Slip-Liste unbrauchbar und kein Bestand" % term)
+    return out
+
+
 def slip_counts(today):
     last_term = today.year if today.month >= 10 else today.year - 1
     counts = {}
     for term in range(2019, last_term + 1):
         html = fetch(SLIP % (term % 100)).decode("utf-8", "replace")
         ds = re.findall(r"<td[^>]*>\s*(\d{1,2}/\d{1,2}/\d{2})\s*</td>", html)
-        if not ds and term < last_term:
-            raise RuntimeError("Slip-Liste Term %d leer" % term)
-        for s in ds:
-            dt = datetime.datetime.strptime(s, "%m/%d/%y").date()
+        tage = [datetime.datetime.strptime(s, "%m/%d/%y").date() for s in ds]
+        fremd = [d for d in tage if not datetime.date(term, 10, 1) <= d <= datetime.date(term + 1, 10, 31)]
+        if term < last_term and (not tage or fremd):
+            # 22.12.2026 (Lernrunde): Liste eines abgeschlossenen Terms leer oder fremd -> dieser Term
+            # bleibt auf dem Bestand, damit der laufende Term weiter nachgefuehrt wird.
+            print("Hinweis: Slip-Liste Term %d unbrauchbar, Bestand verwendet" % term)
+            for d, n in bestand_term(term).items():
+                counts[d] = counts.get(d, 0) + n
+            continue
+        for dt in tage:
             # 21.12.2026: supremecourt.gov lieferte unter /22 die Liste des laufenden Terms
             # (2023 wurde 0, 2026 doppelt). Fremde Daten = Abruffehler, alte Datei bleibt.
             if not datetime.date(term, 10, 1) <= dt <= datetime.date(term + 1, 10, 31):
