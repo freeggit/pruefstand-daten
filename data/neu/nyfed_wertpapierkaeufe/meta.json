@@ -1,0 +1,20 @@
+{
+  "bills_netto": {
+    "beschreibung": "Dauerhafte Offenmarktgeschaefte der New York Fed in Treasury Bills: angenommene Kaeufe minus Verkaeufe am Operationstag; 0 = keine Operation. Enthaelt kleine Testoperationen (meist 25 bis 75 Mio USD). Quelle: Federal Reserve Bank of New York, Nutzung nach deren Terms of Use.",
+    "einheit": "Milliarden USD Nennwert",
+    "publikation": "taeglich (Ergebnis wird unmittelbar nach Schluss der Operation am selben Tag auf newyorkfed.org veroeffentlicht; Feld lastUpdated aktueller Operationen liegt Sekunden nach closeTime)",
+    "quelle_url": "https://markets.newyorkfed.org/api/tsy/all/results/summary/search.json",
+    "revidiert": false,
+    "verdichtung": "Summe der Operationen je Kalendertag (New York)",
+    "verfuegbar_nach_tagen": 0
+  },
+  "laufzeit_netto": {
+    "beschreibung": "Dauerhafte Offenmarktgeschaefte der New York Fed in Coupon-Papiere und TIPS: angenommene Kaeufe minus Verkaeufe am Operationstag; 0 = keine Operation. Enthaelt kleine Testoperationen (meist 25 bis 75 Mio USD). Quelle: Federal Reserve Bank of New York, Nutzung nach deren Terms of Use.",
+    "einheit": "Milliarden USD Nennwert",
+    "publikation": "taeglich (Ergebnis wird unmittelbar nach Schluss der Operation am selben Tag auf newyorkfed.org veroeffentlicht; Feld lastUpdated aktueller Operationen liegt Sekunden nach closeTime)",
+    "quelle_url": "https://markets.newyorkfed.org/api/tsy/all/results/summary/search.json",
+    "revidiert": false,
+    "verdichtung": "Summe der Operationen je Kalendertag (New York)",
+    "verfuegbar_nach_tagen": 0
+  }
+}
