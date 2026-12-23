@@ -1,5 +1,5 @@
 {
- "kumuliert": 973453,
+ "kumuliert": 978818,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -1266,6 +1266,11 @@
   "neu_fussball_niederlagen_nationalteams_niederlage_jpn_stand",
   "neu_g7_g20_gipfeltage_g20_gipfel_stand",
   "neu_g7_g20_gipfeltage_g7_gipfel_stand",
+  "neu_gba_nutzenbewertung_beschluesse_d1",
+  "neu_gba_nutzenbewertung_beschluesse_d20",
+  "neu_gba_nutzenbewertung_beschluesse_d5",
+  "neu_gba_nutzenbewertung_beschluesse_stand",
+  "neu_gba_nutzenbewertung_beschluesse_z252",
   "neu_gcat_raketenstarts_fehlstarts_d1",
   "neu_gcat_raketenstarts_fehlstarts_d20",
   "neu_gcat_raketenstarts_fehlstarts_d5",
@@ -1496,6 +1501,21 @@
   "neu_nyfed_rrp_rrp_d5",
   "neu_nyfed_rrp_rrp_stand",
   "neu_nyfed_rrp_rrp_z252",
+  "neu_nyfed_wertpapierkaeufe_bills_netto_d1",
+  "neu_nyfed_wertpapierkaeufe_bills_netto_d20",
+  "neu_nyfed_wertpapierkaeufe_bills_netto_d5",
+  "neu_nyfed_wertpapierkaeufe_bills_netto_stand",
+  "neu_nyfed_wertpapierkaeufe_bills_netto_z252",
+  "neu_nyfed_wertpapierkaeufe_laufzeit_netto_d1",
+  "neu_nyfed_wertpapierkaeufe_laufzeit_netto_d20",
+  "neu_nyfed_wertpapierkaeufe_laufzeit_netto_d5",
+  "neu_nyfed_wertpapierkaeufe_laufzeit_netto_stand",
+  "neu_nyfed_wertpapierkaeufe_laufzeit_netto_z252",
+  "neu_nyfed_wertpapierleihe_verliehen_d1",
+  "neu_nyfed_wertpapierleihe_verliehen_d20",
+  "neu_nyfed_wertpapierleihe_verliehen_d5",
+  "neu_nyfed_wertpapierleihe_verliehen_stand",
+  "neu_nyfed_wertpapierleihe_verliehen_z252",
   "neu_occ_optionsvolumen_taeglich_equity_d1",
   "neu_occ_optionsvolumen_taeglich_equity_d20",
   "neu_occ_optionsvolumen_taeglich_equity_d5",
@@ -2880,9 +2900,15 @@
    "datei": "suche/S0099.json",
    "kandidaten": 631951,
    "in_db": false
+  },
+  {
+   "nr": 100,
+   "datei": "suche/S0100.json",
+   "kandidaten": 637316,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-12-18T13:57Z",
+ "letzter_suchlauf_utc": "2026-12-23T15:14Z",
  "pruefung_lernrunde_utc": "2026-12-23T09:37:00Z",
  "letzter_code_hash": "11de19df10ffc172",
  "methode": "M4",
@@ -3630,11 +3656,19 @@
    "lauf_id": "L20261222T122611Z",
    "gesamt": "keine Neuberechnung",
    "importierbar": false
+  },
+  {
+   "datei": "suche/laeufe/L20261223T120024Z.json",
+   "lauf_id": "L20261223T120024Z",
+   "s_dokument": "suche/S0100.json",
+   "ergebnis_hash": "d97fac1a39291602",
+   "gesamt": "teilweise",
+   "importierbar": false
   }
  ],
- "letzter_lauf_utc": "2026-12-21T15:30Z",
- "letztes_vollarchiv": "suche/S0099_alle.csv.gz",
- "letzter_ergebnis_hash": "8f72aefa65192121",
+ "letzter_lauf_utc": "2026-12-23T15:14Z",
+ "letztes_vollarchiv": "suche/S0100_alle.csv.gz",
+ "letzter_ergebnis_hash": "d97fac1a39291602",
  "konflikte": [
   {
    "wo": "index",
@@ -5869,10 +5903,10 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 489,
-  "neu_in_diesem_lauf": 0
+  "grundreihen_n": 493,
+  "neu_in_diesem_lauf": 4
  },
- "letztes_vollarchiv_ergebnis_hash": "8f72aefa65192121",
+ "letztes_vollarchiv_ergebnis_hash": "d97fac1a39291602",
  "pruefungen_bestanden": {
   "pruef_hash": "55141f1b046cd028",
   "lauf_id": "L20261221T124220Z",
@@ -5892,5 +5926,5 @@
  },
  "letzter_eingabe_hash": "84242e7f29d53823",
  "letzter_gueltiger_lauf": "L20261221T124220Z",
- "letzter_entscheidung_hash": "d79f218e4238ed3c"
+ "letzter_entscheidung_hash": "7769e157342fcba1"
 }

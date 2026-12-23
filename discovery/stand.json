@@ -6224,7 +6224,64 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-12-19T10:29:22Z",
+ "stand_utc": "2026-12-23T12:01:05Z",
  "dateien_n": 688,
- "vorgemerkt": {}
+ "vorgemerkt": {
+  "n__neu__gba_nutzenbewertung__beschluesse.csv.gz": {
+   "erstmals_utc": "2026-12-23T12:00:55Z",
+   "beste_werte": 162,
+   "frueheste_erste": "2012-03-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-23T12:00:55Z",
+     "lauf_id": "L20261223T120024Z",
+     "werte": 162,
+     "erste": "2012-03-01",
+     "sha_inhalt": "3e635956d01721c26f47241d2379c737d108d1eca4e3c12d41aba49a20caff7f"
+    }
+   ]
+  },
+  "n__neu__nyfed_wertpapierkaeufe__bills_netto.csv.gz": {
+   "erstmals_utc": "2026-12-23T12:00:58Z",
+   "beste_werte": 64,
+   "frueheste_erste": "2005-08-25",
+   "sichtungen": [
+    {
+     "utc": "2026-12-23T12:00:58Z",
+     "lauf_id": "L20261223T120024Z",
+     "werte": 64,
+     "erste": "2005-08-25",
+     "sha_inhalt": "87bad9a6f8382d9915571f6849d270233435ff6306b07d769561bc4be859a7e9"
+    }
+   ]
+  },
+  "n__neu__nyfed_wertpapierkaeufe__laufzeit_netto.csv.gz": {
+   "erstmals_utc": "2026-12-23T12:00:58Z",
+   "beste_werte": 1197,
+   "frueheste_erste": "2005-08-25",
+   "sichtungen": [
+    {
+     "utc": "2026-12-23T12:00:58Z",
+     "lauf_id": "L20261223T120024Z",
+     "werte": 1197,
+     "erste": "2005-08-25",
+     "sha_inhalt": "99e73c64a045e768239550e02f783db19a37b8733f9fdafc3952cec8249e4ddb"
+    }
+   ]
+  },
+  "n__neu__nyfed_wertpapierleihe__verliehen.csv.gz": {
+   "erstmals_utc": "2026-12-23T12:00:58Z",
+   "beste_werte": 5362,
+   "frueheste_erste": "1999-04-29",
+   "sichtungen": [
+    {
+     "utc": "2026-12-23T12:00:58Z",
+     "lauf_id": "L20261223T120024Z",
+     "werte": 5362,
+     "erste": "1999-04-29",
+     "sha_inhalt": "a0e2c854b5821f9510371d4d0379225bfef37a8f27948bc6565115e710cccfda"
+    }
+   ]
+  }
+ }
 }

@@ -1297,6 +1297,12 @@
    "erst_zeit": "2026-12-16T04:31Z",
    "beleg": "suche/laeufe/L20261216T010401Z.json"
   },
+  "neu_gba_nutzenbewertung_beschluesse": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261223T120024Z",
+   "erst_zeit": "2026-12-23T15:14Z",
+   "beleg": "suche/laeufe/L20261223T120024Z.json"
+  },
   "neu_gcat_raketenstarts_fehlstarts": {
    "erst_dokument": null,
    "erst_lauf": "L20261129T135227Z",
@@ -1620,6 +1626,24 @@
    "erst_lauf": null,
    "erst_zeit": "25.9.2026, 15:23 (Europe/Zurich)",
    "beleg": "suche/S0009_alle.csv.gz"
+  },
+  "neu_nyfed_wertpapierkaeufe_bills_netto": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261223T120024Z",
+   "erst_zeit": "2026-12-23T15:14Z",
+   "beleg": "suche/laeufe/L20261223T120024Z.json"
+  },
+  "neu_nyfed_wertpapierkaeufe_laufzeit_netto": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261223T120024Z",
+   "erst_zeit": "2026-12-23T15:14Z",
+   "beleg": "suche/laeufe/L20261223T120024Z.json"
+  },
+  "neu_nyfed_wertpapierleihe_verliehen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261223T120024Z",
+   "erst_zeit": "2026-12-23T15:14Z",
+   "beleg": "suche/laeufe/L20261223T120024Z.json"
   },
   "neu_occ_optionsvolumen_taeglich_equity": {
    "erst_dokument": null,
@@ -2942,8 +2966,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261221T124220Z",
-  "zeit_utc": "2026-12-21T15:30Z",
-  "grundreihen_n": 489
+  "lauf_id": "L20261223T120024Z",
+  "zeit_utc": "2026-12-23T15:14Z",
+  "grundreihen_n": 493
  }
 }
