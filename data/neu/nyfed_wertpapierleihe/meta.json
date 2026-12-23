@@ -1,0 +1,11 @@
+{
+  "verliehen": {
+    "beschreibung": "Von der New York Fed ueber Nacht aus dem SOMA-Bestand verliehene Staatspapiere (zugeteilter Betrag der taeglichen Auktion), ohne Verlaengerungen; nur Operationstage. Quelle: Federal Reserve Bank of New York, Nutzung nach deren Terms of Use.",
+    "einheit": "Milliarden USD Nennwert",
+    "publikation": "taeglich (Ergebnis wird unmittelbar nach Auktionsschluss um 12:15 New York auf newyorkfed.org veroeffentlicht; Feld lastUpdated aktueller Operationen liegt Sekunden bis Minuten nach closeTime)",
+    "quelle_url": "https://markets.newyorkfed.org/api/seclending/all/results/summary/search.json",
+    "revidiert": false,
+    "verdichtung": "Summe der Operationen je Tag (New York), fast immer genau eine",
+    "verfuegbar_nach_tagen": 0
+  }
+}
