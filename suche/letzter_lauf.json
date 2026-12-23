@@ -30,7 +30,7 @@
  "bausteine": 0,
  "stufen": {
   "suche": "vollständig",
-  "analyse": "ausstehend",
+  "analyse": "vollständig",
   "familie_v": "vollständig",
   "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
   "tests": "übersprungen",
@@ -60,5 +60,5 @@
   "neu_nyfed_wertpapierleihe_verliehen_stand",
   "neu_nyfed_wertpapierleihe_verliehen_z252"
  ],
- "gesamt": "teilweise"
+ "gesamt": "vollständig"
 }
