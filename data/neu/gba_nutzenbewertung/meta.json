@@ -1,0 +1,12 @@
+{
+  "beschluesse": {
+    "beschreibung": "Taegliche Anzahl Beschluesse des Gemeinsamen Bundesausschusses (Deutschland) zur fruehen Nutzenbewertung neuer Arzneimittel und Anwendungsgebiete (AMNOG, Anlage XII der Arzneimittel-Richtlinie), ohne Folge- und Verwaltungsbeschluesse; 0 an Tagen ohne Beschluss.",
+    "einheit": "Anzahl Beschluesse",
+    "publikation": "taeglich: Beschluesse zu Anlage XII treten mit Veroeffentlichung auf g-ba.de in Kraft (g-ba.de, Ablauf der Nutzenbewertung); das Datum des Inkrafttretens in der Liste ist bei fast allen Beschluessen der Beschlusstag; 1 Tag Reserve, da Uhrzeit unbekannt",
+    "quelle_url": "https://www.g-ba.de/beschluesse/zum-thema/197/",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "Zaehlung je Kalendertag (Beschlussdatum; Tag des Inkrafttretens, falls spaeter)",
+    "verfuegbar_nach_tagen": 1
+  }
+}

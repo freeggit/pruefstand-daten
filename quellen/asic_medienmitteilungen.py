@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """ASIC (Australian Securities and Investments Commission): Medienmitteilungen je Tag.
 
-Liste der Mitteilungen aus der oeffentlichen sitemap.xml von asic.gov.au, Datum je
+Liste der Mitteilungen aus den oeffentlichen JSON-Listen der ASIC-Medienseite (seit 23.12.2026;
+vorher sitemap.xml, die seither HTTP 404 liefert). Schon gezaehlte Seiten im Zwischenstand bleiben. Datum je
 Mitteilung aus dem Meta-Feld displayDate der Detailseite (= Veroeffentlichungstag,
 australische Ortszeit). Zwischenstand je Jahr in data/neu/<id>/_cache/<jahr>.json,
 damit keine Seite doppelt geholt wird. Die CSV-Dateien werden erst geschrieben, wenn
@@ -20,14 +21,15 @@ from concurrent.futures import ThreadPoolExecutor
 
 ID = "asic_medienmitteilungen"
 UA = "pruefstand-daten/1.2 (public research mirror; github.com/freeggit/pruefstand-daten)"
-SITEMAP = "https://www.asic.gov.au/sitemap.xml"
+LISTEN = ("https://download.asic.gov.au/asic-nga/data/newsroom/newsroom-mr-archive.json",
+          "https://download.asic.gov.au/asic-nga/data/newsroom/newsroom-mr-latest.json")
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "data", "neu", ID)
 CACHE = os.path.join(OUT, "_cache")
 START = "2015-01-01"  # Sitemap vor 2015 lueckenhaft (2014: 203 von 347 Nummern, 2008: 33 von 219); ab 2015 >= 92 %
 BUDGET_S = float(os.environ.get("ASIC_BUDGET_S", "160"))
 WORKERS = 6
-LOC = re.compile(r"<loc>(https://www\.asic\.gov\.au/about-asic/news-centre/find-a-media-release/(\d{4})-releases/[^<]+)</loc>")
+LOC = re.compile(r"https://www\.asic\.gov\.au/about-asic/news-centre/find-a-media-release/(\d{4})-releases/.+")
 # displayDate = angezeigtes Veroeffentlichungsdatum; dcterms.date.created ist teils das Datum einer CMS-Migration
 DATE = re.compile(r'name="displayDate"\s+content="(\d{1,2} [A-Za-z]+ \d{4})"')
 TITLE = re.compile(r"<title>(.*?)</title>", re.S | re.I)
@@ -78,13 +80,22 @@ def gz(path, rows):
 def main():
     t0 = time.time()
     os.makedirs(CACHE, exist_ok=True)
-    sm = get(SITEMAP)
     jahre = {}
-    for url, j in LOC.findall(sm):
-        if "/attachment" in url:
-            continue
-        if j >= START[:4]:
-            jahre.setdefault(j, set()).add(url)
+    for liste in LISTEN:
+        t = get(liste)
+        eintraege = json.loads(t.lstrip("\ufeff")) if t else []
+        if not eintraege:
+            raise SystemExit("Liste leer oder nicht gefunden: %s" % liste)
+        for e in eintraege:
+            url = "https://www.asic.gov.au" + (e.get("url") or "").rstrip("/")
+            m = LOC.fullmatch(url)
+            if m and "/attachment" not in url and m.group(1) >= START[:4]:
+                jahre.setdefault(m.group(1), set()).add(url)
+    # schon gezaehlte Seiten bleiben, auch wenn die Liste sie nicht mehr fuehrt
+    for j in range(int(START[:4]), datetime.datetime.now(datetime.timezone.utc).year + 1):
+        p = os.path.join(CACHE, "%d.json" % j)
+        if os.path.exists(p):
+            jahre.setdefault(str(j), set()).update(json.load(open(p)))
     offen = 0
     for j in sorted(jahre):
         p = os.path.join(CACHE, f"{j}.json")
@@ -138,7 +149,7 @@ def main():
     meta = {
         "anzahl_mitteilungen": dict(gem, beschreibung=(
             "Taegliche Anzahl Medienmitteilungen der australischen Finanzmarktaufsicht ASIC ab 2015 "
-            "(Liste aus der oeffentlichen sitemap.xml, Datum = angezeigtes Veroeffentlichungsdatum displayDate der Mitteilung, australische Ortszeit), "
+            "(Liste aus den oeffentlichen JSON-Listen der ASIC-Medienseite, Datum = angezeigtes Veroeffentlichungsdatum displayDate der Mitteilung, australische Ortszeit), "
             "0 an Tagen ohne Mitteilung. Hinweis: von ASIC spaeter entfernte Mitteilungen fehlen (Zaehlung kann "
             "nachtraeglich leicht sinken)."),
             verdichtung="Anzahl Mitteilungen je Kalendertag (Veroeffentlichungsdatum)"),
