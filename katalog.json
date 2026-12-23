@@ -6177,7 +6177,7 @@
     "status": "aktiv",
     "prioritaet": "normal",
     "mechanismus": "Neue oeffentliche Leerverkaufspositionen in italienischen Aktien (v.a. Banken) als Signal informierter Haendler; kurzfristig relevant fuer Finanzwerte Europa (XLF-Gegenstueck, EWI).",
-    "grund": "Test 2026-11-16T04:20Z: Seite /web/area-pubblica/pnc erreichbar (HTTP 200), Datei PncPubbl.xlsx liefert aber eine Radware-Captcha-Seite statt der Datei (Bot-Sperre wie 403); nicht umgangen, naechster Lauf erneut. Hinweis: robots.txt Crawl-delay 3200 s; Datei enthaelt laut Seite aktuelle und spaeter geaenderte Positionen (Historie-Blatt), Beginn Nov. 2012 (EU-SSR 236/2012) - K2 erst nach Pruefung der Historie belegt. | Test 2026-11-17T08:17Z: Seite HTTP 200, Datei nicht erneut geprueft (Captcha-Befund vom Vorlauf unveraendert angenommen); naechster Lauf erneut. | Test 2026-11-18T04:25Z: Datei PncPubbl.xlsx jetzt ohne Captcha abrufbar (HTTP 200, 760 KB xlsx, robots.txt Crawl-delay 3 s, 2 Anfragen je Lauf). Blaetter Correnti+Storiche, 25706 Meldungen, Positionsdatum ab 2012-08-30 (K2 erfuellt), Stand 'Pubb. Data' 17/11/2026, letzte Position 2026-11-16 (K5). K1 Tageszaehlung mit 0 an Tagen ohne Meldung, K4 Einzelmeldungen nicht revidiert (verspaetete Meldungen koennen alten Tag erhoehen, im meta vermerkt), K7 3 s. Anteil gleicher Folgewerte 0.23 bzw. 0.48 durch Nullen an Wochenenden (Ereigniszaehlung, erwartet). Min 0, Max 30 plausibel. Datum = Positionsdatum, Publikation bis 15:30 Folgehandelstag (Art. 9 VO 236/2012), verfuegbar_nach_tagen 4. AKTIV: meldungen, neue_positionen (2 Reihen, Zusatz 3 eingehalten). Paarvorschlag fuer Reto: neue_positionen gegen Banken Italien/Europa (EWI, XLF). | Hinweis 2026-11-18T04:35Z: dritter Abruf binnen 15 min (zweiter run_all-Durchlauf) lieferte wieder die Radware-Captcha-Seite (15 KB HTML); Skript bricht ab, Dateien vom ersten Abruf stehen, Fehler im Manifest. Sperre offenbar ratenabhaengig; nicht umgangen. Bleibt aktiv; liefert die Quelle in den naechsten Laeufen dauerhaft Captcha, auf fehler setzen. | Lauf 2026-12-22T08:15Z: Abruf liefert HTML statt xlsx (15109 Bytes, vermutlich Bot-Sperre), auch im Nachlauf; nicht umgangen, bisherige Datei bleibt.",
+    "grund": "Test 2026-11-16T04:20Z: Seite /web/area-pubblica/pnc erreichbar (HTTP 200), Datei PncPubbl.xlsx liefert aber eine Radware-Captcha-Seite statt der Datei (Bot-Sperre wie 403); nicht umgangen, naechster Lauf erneut. Hinweis: robots.txt Crawl-delay 3200 s; Datei enthaelt laut Seite aktuelle und spaeter geaenderte Positionen (Historie-Blatt), Beginn Nov. 2012 (EU-SSR 236/2012) - K2 erst nach Pruefung der Historie belegt. | Test 2026-11-17T08:17Z: Seite HTTP 200, Datei nicht erneut geprueft (Captcha-Befund vom Vorlauf unveraendert angenommen); naechster Lauf erneut. | Test 2026-11-18T04:25Z: Datei PncPubbl.xlsx jetzt ohne Captcha abrufbar (HTTP 200, 760 KB xlsx, robots.txt Crawl-delay 3 s, 2 Anfragen je Lauf). Blaetter Correnti+Storiche, 25706 Meldungen, Positionsdatum ab 2012-08-30 (K2 erfuellt), Stand 'Pubb. Data' 17/11/2026, letzte Position 2026-11-16 (K5). K1 Tageszaehlung mit 0 an Tagen ohne Meldung, K4 Einzelmeldungen nicht revidiert (verspaetete Meldungen koennen alten Tag erhoehen, im meta vermerkt), K7 3 s. Anteil gleicher Folgewerte 0.23 bzw. 0.48 durch Nullen an Wochenenden (Ereigniszaehlung, erwartet). Min 0, Max 30 plausibel. Datum = Positionsdatum, Publikation bis 15:30 Folgehandelstag (Art. 9 VO 236/2012), verfuegbar_nach_tagen 4. AKTIV: meldungen, neue_positionen (2 Reihen, Zusatz 3 eingehalten). Paarvorschlag fuer Reto: neue_positionen gegen Banken Italien/Europa (EWI, XLF). | Hinweis 2026-11-18T04:35Z: dritter Abruf binnen 15 min (zweiter run_all-Durchlauf) lieferte wieder die Radware-Captcha-Seite (15 KB HTML); Skript bricht ab, Dateien vom ersten Abruf stehen, Fehler im Manifest. Sperre offenbar ratenabhaengig; nicht umgangen. Bleibt aktiv; liefert die Quelle in den naechsten Laeufen dauerhaft Captcha, auf fehler setzen. | Lauf 2026-12-22T08:15Z: Abruf liefert HTML statt xlsx (15109 Bytes, vermutlich Bot-Sperre), auch im Nachlauf; nicht umgangen, bisherige Datei bleibt. | Lauf 2026-12-23T12:10Z: Weiterleitung auf Radware-Captcha, auch im Nachlauf; nicht umgangen, bisherige Datei bleibt. Die Sperre tritt nur in einem Teil der Läufe auf, darum weiter aktiv.",
     "reihen": [
       "meldungen",
       "neue_positionen"
@@ -11315,6 +11315,53 @@
     "reihen": [],
     "aufgenommen_utc": "2026-12-23T08:04Z",
     "geprueft_utc": "2026-12-23T08:04Z",
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "hkma_bankenliquiditaet",
+    "name": "HKMA: Aggregate Balance (Guthaben der Banken bei der Hongkonger Notenbank), Tagesschluss",
+    "url": "https://api.hkma.gov.hk/public/market-data-and-statistics/daily-monetary-statistics/daily-figures-interbank-liquidity",
+    "domain": "hkma.gov.hk",
+    "bereich": "Geldmarkt",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "Verteidigt die HKMA die Dollarbindung, sinkt das Bankenguthaben: ein tagesgenaues Zeichen für Kapitalabfluss aus Hongkong/China und Dollarknappheit, das rohstoff- und exportnahe Anlagen (XLB, EWG, EWJ) in den folgenden Tagen gegenüber dem Weltindex bewegen könnte.",
+    "grund": "Eigene Recherche Lauf 2026-12-23T12:10Z (Zusatz 2 Punkt 2; offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren). K1 Median 1 Tag, nur Geschäftstage. K2 ab 2002-01-02, 6396 Zeilen (Langzeit-Familie: nein). K3 offene API ohne Schlüssel; Datensatz auf data.gov.hk gelistet (hk-hkma-dms-daily-figures-interbank-liquidity), deren Bedingungen erlauben Weitergabe kostenlos mit Quellenangabe; die eigene Bedingungsseite der HKMA war unter der geprüften Adresse nicht auffindbar (404). K4 Tagesschlussstand; Vergleich Schlussstand gegen Eröffnungsstand des nächsten Geschäftstags: 13 Abweichungen in 6397 Tagen, meist unter 30 Mio HKD, zwei grössere: 2008-03-25 (4723 gegen 723, der Schlussstand passt zu den Nachbartagen, der Fehler liegt also im nicht verwendeten Eröffnungsstand) und 2010-12-16 (148214 gegen 149214, nicht geklärt); Werte der Quelle unverändert; ein Vergleich zweier Abrufe über längere Zeit fehlt noch. K5 letzter Wert 2026-12-22 (Reihe bis Vortag). K6 kein Doppel. K7 7 Anfragen, 20 s. Prüfung: Min 282 (2002-10-09), Max 461767 (2021-01-04), gleiche Folgewerte 39.0% (über 20%, erklärbar: der Saldo ändert sich nur durch Interventionen, Emissionen von Exchange Fund Bills, Zinsen und Diskontfenster). Einschränkungen: starke Regimewechsel im Niveau (2002 unter 1 Mrd, 2009 207 Mrd, 2021 443 Mrd, 2026 54 Mrd HKD), nur als Veränderung aussagekräftig; Emissionen von Exchange Fund Bills senken den Saldo ohne Kapitalabfluss und sind meist vorab angekündigt. HIBOR und TWI derselben Quelle nicht abgelegt (Qualität vor Menge). Aktiv: aggregate_balance.",
+    "reihen": [
+      "aggregate_balance"
+    ],
+    "aufgenommen_utc": "2026-12-23T12:10Z",
+    "geprueft_utc": "2026-12-23T12:10Z",
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "energinet_strompreis_dk1",
+    "name": "Energinet: Day-Ahead-Strompreis Westdänemark (DK1), Tagesmittel ab 1999",
+    "url": "https://api.energidataservice.dk/dataset/DayAheadPrices",
+    "domain": "energidataservice.dk",
+    "bereich": "Rohstoffe",
+    "status": "fehler",
+    "prioritaet": "normal",
+    "mechanismus": "Hohe Grosshandelspreise für Strom in Nordwesteuropa verteuern die Industrieproduktion und könnten deutsche Aktien (EWG) über einige Tage gegenüber dem Weltindex belasten.",
+    "grund": "Eigene Recherche Lauf 2026-12-23T12:10Z. HTTP 429 nach wenigen Jahresanfragen in kurzer Folge; ein zweiter Aufruf wenige Sekunden später (Ablauf im selben Befehl) ebenfalls 429, danach keine weitere Anfrage. Nichts abgelegt. Das Skript quellen/energinet_strompreis_dk1.py ist auf zwei Anfragen für die ganze Historie umgestellt, in dieser Form aber noch nicht gegen die API gelaufen. Nächster Lauf: einmal ausführen. Vorprüfung: Elspotprices (Stundenwerte 1999-07-01 bis 2025-09-30, eingestellt) und DayAheadPrices (Viertelstunden ab 2025-10-01) schliessen aneinander an; Lizenz laut Websuche CC BY 4.0, auf der Seite selbst noch zu bestätigen. Offen K6: Strom DE-LU liegt im Spiegel, DK1 ist eng verbunden; Mehrwert ist vor allem die längere Historie.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-23T12:10Z",
+    "geprueft_utc": "2026-12-23T12:10Z",
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "nyiso_strompreis_dayahead",
+    "name": "NYISO: Day-Ahead-Strompreis New York, Tagesmittel ab 1999",
+    "url": "http://mis.nyiso.com/public/csv/damlbmp/",
+    "domain": "nyiso.com",
+    "bereich": "Rohstoffe",
+    "status": "kandidat",
+    "prioritaet": "tief",
+    "mechanismus": "Hohe Day-Ahead-Preise zeigen Kälte, Hitze oder Gasknappheit im Nordosten der USA und könnten Versorger (XLU) und Erdgas (UNG) über einige Tage gegenüber dem Weltindex bewegen.",
+    "grund": "Eigene Recherche Lauf 2026-12-23T12:10Z. Monatsdateien ab 1999-11-18 ohne Login abrufbar (HTTP 200, rund 100 KB je Monat, Abruf je 0.2 s), neueste Datei 2026-12-23. OFFEN K3: Die Legal Notice (nyiso.com/legal-notice) sagt, der Zugang verleihe keine Lizenz am Inhalt, und behält alle Rechte vor; eine Erlaubnis zur Weitergabe im öffentlichen Spiegel fehlt. Entscheid Reto nötig (nachfragen oder ablehnen). Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-23T12:10Z",
+    "geprueft_utc": "2026-12-23T12:10Z",
     "herkunft": "eigene Recherche"
   }
 ]

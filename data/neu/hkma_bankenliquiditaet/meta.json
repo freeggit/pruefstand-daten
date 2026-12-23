@@ -1,0 +1,11 @@
+{
+  "aggregate_balance": {
+    "beschreibung": "Schlussstand des Aggregate Balance: Summe der Verrechnungsguthaben der Banken bei der Hong Kong Monetary Authority; nur Geschaeftstage. Quelle: Hong Kong Monetary Authority (HKMA).",
+    "einheit": "Millionen HKD",
+    "publikation": "taeglich (HKMA Daily Monetary Statistics; der Schlussstand steht am Abend desselben Tages in Hongkong in der API, beobachtet am 2026-12-23 um 12:08 UTC)",
+    "quelle_url": "https://api.hkma.gov.hk/public/market-data-and-statistics/daily-monetary-statistics/daily-figures-interbank-liquidity",
+    "revidiert": false,
+    "verdichtung": "keine (Tagesschlussstand)",
+    "verfuegbar_nach_tagen": 0
+  }
+}
