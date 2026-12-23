@@ -1,14 +1,20 @@
 #!/usr/bin/env python3
+import csv
 import gzip
 import io
 import json
 import os
+import time
+import urllib.error
 import urllib.request
 
 ID = "ecb_fx"
 UA = "pruefstand-daten/1.2 (public research mirror; github.com/freeggit/pruefstand-daten)"
 OUT_DIR = os.path.join(os.path.dirname(__file__), "..", "data", "neu", ID)
-BASE = "https://data-api.ecb.europa.eu/service/data/EXR/D.%s.EUR.SP00.A?format=csvdata&startPeriod=1999-01-01"
+# Eine Abfrage fuer alle Waehrungen, nur Werte (dataonly): drei Vollabfragen brauchten je ueber 20 s und liefen
+# wiederholt ins Zeitlimit (Lernrunde 2026-12-23)
+BASE = ("https://data-api.ecb.europa.eu/service/data/EXR/D.%s.EUR.SP00.A"
+        "?format=csvdata&detail=dataonly&startPeriod=1999-01-01")
 
 PAIRS = {
     "eurchf": "CHF",
@@ -17,32 +23,31 @@ PAIRS = {
 }
 
 
-def fetch(currency):
-    url = BASE % currency
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return resp.read().decode("utf-8")
+def fetch(currencies, versuche=3):
+    req = urllib.request.Request(BASE % "+".join(currencies), headers={"User-Agent": UA})
+    for i in range(versuche):
+        try:
+            with urllib.request.urlopen(req, timeout=50) as resp:
+                return resp.read().decode("utf-8")
+        except urllib.error.HTTPError:
+            raise
+        except (TimeoutError, urllib.error.URLError, ConnectionError):
+            if i == versuche - 1:
+                raise
+            time.sleep(3)
 
 
 def parse(text):
-    lines = text.splitlines()
-    header = lines[0].split(",")
-    ti = header.index("TIME_PERIOD")
-    vi = header.index("OBS_VALUE")
-    rows = {}
-    for line in lines[1:]:
-        if not line:
-            continue
-        parts = line.split(",")
-        d, v = parts[ti], parts[vi]
-        if not v:
-            continue
+    """{Waehrung: [(Datum, Wert), ...]}"""
+    out = {}
+    for z in csv.DictReader(io.StringIO(text)):
         try:
-            fv = float(v)
+            fv = float(z["OBS_VALUE"])
         except ValueError:
             continue
-        rows[d] = fv
-    return sorted(rows.items())
+        if fv == fv:
+            out.setdefault(z["CURRENCY"], {})[z["TIME_PERIOD"]] = fv
+    return {w: sorted(r.items()) for w, r in out.items()}
 
 
 def gzip_write(path, rows):
@@ -60,10 +65,12 @@ def gzip_write(path, rows):
 
 def main():
     meta = {}
-    for reihe, currency in PAIRS.items():
-        rows = parse(fetch(currency))
-        if not rows:
+    daten = parse(fetch(PAIRS.values()))
+    for currency in PAIRS.values():   # zuerst alles pruefen, dann schreiben
+        if not daten.get(currency):
             raise SystemExit("keine Daten fuer %s" % currency)
+    for reihe, currency in PAIRS.items():
+        rows = daten[currency]
         gzip_write(os.path.join(OUT_DIR, reihe + ".csv.gz"), rows)
         meta[reihe] = {
             "einheit": "%s je EUR" % currency,

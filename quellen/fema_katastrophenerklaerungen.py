@@ -24,11 +24,24 @@ STORM = {"Hurricane", "Tropical Storm", "Typhoon", "Coastal Storm", "Severe Stor
 
 
 def fetch_json(url, retries=3):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "gzip"})
     for attempt in range(retries):
         try:
             with urllib.request.urlopen(req, timeout=40) as resp:
-                return json.loads(resp.read().decode("utf-8"))
+                roh = resp.read()
+                if roh[:2] == b"\x1f\x8b":
+                    roh = gzip.decompress(roh)
+                return json.loads(roh.decode("utf-8"))
+        except json.JSONDecodeError:
+            # Zwischenspeicher der FEMA liefert zeitweise ca. 2 min lang HTTP 200 mit 0 Byte (Lernrunde 2026-12-23);
+            # gleichwertige Adresse (json ist Vorgabe) umgeht den fehlerhaften Eintrag
+            if attempt < retries - 1:
+                if "format=json" not in url:
+                    url += "&%24format=json"
+                    req = urllib.request.Request(url, headers=dict(req.header_items()))
+                time.sleep(3 * (attempt + 1))
+                continue
+            raise
         except (TimeoutError, urllib.error.URLError) as e:
             # Server antwortet sporadisch erst nach >60 s; neuer Versuch ist meist sofort schnell
             if isinstance(e, urllib.error.HTTPError):
