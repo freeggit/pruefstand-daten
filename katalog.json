@@ -11525,12 +11525,13 @@
     "url": "https://www.ospo.noaa.gov/products/atmosphere/vaac/2010.html",
     "domain": "ospo.noaa.gov",
     "bereich": "Vulkanasche und Luftraum",
-    "status": "kandidat",
+    "status": "abgelehnt",
     "prioritaet": "tief",
     "mechanismus": "Aschewarnungen erzwingen Umleitungen und Flugausfälle über Mexiko, Mittelamerika und dem Nordpazifik; das könnte Industrie und Transport (XLI) gegenüber dem Weltindex über 1 bis 5 Handelstage belasten.",
-    "grund": "Lernrunde 2026-12-24: neuer Bereich (Pflicht je Runde). Eine Seite je Jahr (1999.html bis 2026.html, HTTP 200, 0,1 bis 2,2 MB), jede Warnung mit Ausgabezeit im Link (JJJJ, Monat A bis L, Tag, Stunde, Minute UTC). Tage mit Warnung: 1999 252, 2003 344, 2010 207, 2020 365. Darum nicht 0/1, sondern Zahl der Warnungen oder der aktiven Vulkane. Bundesbehörde der USA. Literatur nur zum Ausbruch 2010 in Island (Ragona/Hansstein/Mazzocchi 2011, nur Zusammenfassung gelesen); eine Studienarbeit fand geringe Signifikanz, darum tief. Vorher prüfen: Nutzungsbedingungen; Island gehört zum VAAC London und fehlt hier; Strukturbruch der Meldezahl; nachträglich ergänzte Warnungen (K4). Abgrenzung: ngdc_vulkanausbrueche (abgelehnt, nur nachträglich kompilierte Ausbruchstage).",
+    "grund": "Lernrunde 2026-12-24: neuer Bereich (Pflicht je Runde). Eine Seite je Jahr (1999.html bis 2026.html, HTTP 200, 0,1 bis 2,2 MB), jede Warnung mit Ausgabezeit im Link (JJJJ, Monat A bis L, Tag, Stunde, Minute UTC). Tage mit Warnung: 1999 252, 2003 344, 2010 207, 2020 365. Darum nicht 0/1, sondern Zahl der Warnungen oder der aktiven Vulkane. Bundesbehörde der USA. Literatur nur zum Ausbruch 2010 in Island (Ragona/Hansstein/Mazzocchi 2011, nur Zusammenfassung gelesen); eine Studienarbeit fand geringe Signifikanz, darum tief. Vorher prüfen: Nutzungsbedingungen; Island gehört zum VAAC London und fehlt hier; Strukturbruch der Meldezahl; nachträglich ergänzte Warnungen (K4). Abgrenzung: ngdc_vulkanausbrueche (abgelehnt, nur nachträglich kompilierte Ausbruchstage). | Lauf 2026-12-24T12:08Z: abgelehnt, Grund «kein Mechanismus». Alle 28 Jahresseiten gezählt (Links mit Ausgabezeit): Warnungen 1999 1067, 2010 1212, 2015 2360, 2020 4466, 2025 5639; Tage mit Warnung 252, 216, 332, 366, 365. Seit etwa 2018 also praktisch jeden Tag eine Warnung; die Zahl folgt wenigen dauernd aktiven Vulkanen in Mexiko, Guatemala, Ecuador und Kolumbien (Fuego, Popocatépetl, Reventador, Sangay), nicht grossen Flugstörungen. Der einzige belegte Fall (Island 2010) gehört zum VAAC London und fehlt hier. Dazu Strukturbruch: Meldezahl steigt auf das Vier- bis Fünffache. Nichts abgelegt.",
     "reihen": [],
-    "aufgenommen_utc": "2026-12-24T09:45Z"
+    "aufgenommen_utc": "2026-12-24T09:45Z",
+    "geprueft_utc": "2026-12-24T12:08Z"
   },
   {
     "id": "imf_pressemitteilungen_programme",
@@ -11538,11 +11539,12 @@
     "url": "https://www.imf.org/en/News/Articles/2015/09/14/01/49/pr1501",
     "domain": "imf.org",
     "bereich": "Staat",
-    "status": "kandidat",
+    "status": "abgelehnt",
     "prioritaet": "normal",
     "mechanismus": "Die Genehmigung eines IWF-Programms senkt die Risikoaufschläge des Landes und kann Schwellenländer-Aktien (EEM, EWZ) gegenüber dem Weltindex über einige Tage stützen.",
-    "grund": "Lernrunde 2026-12-24: greift die im Eintrag imf_programmgenehmigungen (abgelehnt, K5 und K7: Liste nur zum Monatsende) genannte Alternative auf. Literatur: Studien zu Kreditankündigungen des IWF berichten Bewegungen an Aktien- und Devisenmärkten und eine Drift der Risikoaufschläge nach Pressemitteilungen (nur Zusammenfassungen gelesen); veröffentlichter Effekt, evtl. abgeschwächt (L3). Einzelseite HTTP 200. OFFEN: die Suchseite der Mitteilungen gab HTTP 404, eine Liste mit Tagesdatum ist noch zu finden; Nutzungsbedingungen (K3) nicht gelesen. Nur Neugenehmigungen zählen, keine Überprüfungen.",
+    "grund": "Lernrunde 2026-12-24: greift die im Eintrag imf_programmgenehmigungen (abgelehnt, K5 und K7: Liste nur zum Monatsende) genannte Alternative auf. Literatur: Studien zu Kreditankündigungen des IWF berichten Bewegungen an Aktien- und Devisenmärkten und eine Drift der Risikoaufschläge nach Pressemitteilungen (nur Zusammenfassungen gelesen); veröffentlichter Effekt, evtl. abgeschwächt (L3). Einzelseite HTTP 200. OFFEN: die Suchseite der Mitteilungen gab HTTP 404, eine Liste mit Tagesdatum ist noch zu finden; Nutzungsbedingungen (K3) nicht gelesen. Nur Neugenehmigungen zählen, keine Überprüfungen. | Lauf 2026-12-24T12:08Z: abgelehnt, K3 nicht erfüllt. Nutzungsbedingungen (imf.org/en/about/copyright-and-terms) gelesen: systematisches Kopieren oder Herunterladen von Inhalten nur mit schriftlicher Erlaubnis, Massenabruf durch automatisierte Technik ohne ausdrückliche Erlaubnis untersagt; die freie Weiterverwendung gilt nur für statistische Daten, nicht für Pressemitteilungen. Zudem keine Liste mit Tagesdatum gefunden (Suchseite, RSS, sitemap.xml: HTTP 404). Nichts abgelegt.",
     "reihen": [],
-    "aufgenommen_utc": "2026-12-24T09:45Z"
+    "aufgenommen_utc": "2026-12-24T09:45Z",
+    "geprueft_utc": "2026-12-24T12:08Z"
   }
 ]
