@@ -14,6 +14,7 @@ import gzip
 import io
 import json
 import os
+import time
 import urllib.error
 import urllib.request
 
@@ -37,12 +38,17 @@ def schreibe(name, rows):
 
 
 def hole(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return r.read()
-    except urllib.error.HTTPError as e:
-        raise SystemExit("HTTP %d bei %s" % (e.code, url))
+    # Lernrunde 24.12.2026: Beim Austausch der Jahresdatei meldet die NVD kurz 404; Minuten spaeter ist sie da.
+    # Darum bei 404 und 5xx hoechstens zwei weitere Versuche, danach Abbruch wie bisher.
+    for versuch in range(3):
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if versuch == 2 or not (e.code == 404 or e.code >= 500):
+                raise SystemExit("HTTP %d bei %s" % (e.code, url))
+        time.sleep(10 * (versuch + 1))
 
 
 def main():

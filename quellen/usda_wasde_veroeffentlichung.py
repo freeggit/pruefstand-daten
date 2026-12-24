@@ -34,6 +34,7 @@ ROW_PAT = re.compile(
     r'<time datetime="(\d{4}-\d{2}-\d{2})T'
 )
 MAX_PAGES = 90
+ERSTER = datetime.date(1973, 9, 17)  # fruehester in ESMIS gelisteter Bericht = Ende der Liste
 # Korrektur 2.10.2026 (Datenaudit): Neuauflage eines schon erschienenen Berichts, kein eigener Termin.
 # https://usda.gov/oce/commodity-markets/wasde/historical-revisions: "On December 14 2018, the December
 # WASDE report ... was reposted to correct the forecast exports"; regulaerer Bericht am 11.12.2018.
@@ -56,27 +57,24 @@ def fetch_page(page):
 
 
 def fetch_all_dates():
+    # Lernrunde 24.12.2026: Statt der verlangten Seite liefert das Archiv manchmal eine ohne neuen Termin (leer oder
+    # nur der neuste Bericht); dann fehlte eine ganze Seite. Dieselbe Antwort kommt nach dem Listenende. Darum: Schluss
+    # erst, wenn der frueheste Bericht (ERSTER) erreicht ist; vorher bis zu drei Versuche, dann Abruffehler.
     dates = set()
-    empty_streak = 0
     for page in range(MAX_PAGES):
-        html = fetch_page(page)
-        found = ROW_PAT.findall(html)
-        if not found:
-            empty_streak += 1
-            if empty_streak >= 2:
+        for versuch in range(3):
+            found = {datetime.date.fromisoformat(s) for s in ROW_PAT.findall(fetch_page(page))}
+            if found - dates:
                 break
+            time.sleep(1 + versuch)
         else:
-            if empty_streak:
-                # Vorschlaege 17/20 (Reto, 7.11.2026): leere Seite vor einer Seite mit Terminen = Abruffehler
-                raise SystemExit("Abruffehler %s: leere Seite %d vor Seite %d mit Terminen; "
-                                 "bisherige Datei bleibt" % (ID, page - 1, page))
-            empty_streak = 0
-            for s in found:
-                dates.add(datetime.date.fromisoformat(s))
+            raise SystemExit("Abruffehler %s: Seite %d ohne neuen Termin vor dem Listenende; "
+                             "bisherige Datei bleibt" % (ID, page))
+        dates |= found
+        if min(dates) <= ERSTER:
+            return dates
         time.sleep(0.1)
-    if not dates:
-        raise SystemExit("keine WASDE-Termine gefunden")
-    return dates
+    raise SystemExit("Abruffehler %s: Listenende nicht erreicht; bisherige Datei bleibt" % ID)
 
 
 def gzip_write(path, rows):

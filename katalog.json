@@ -11518,5 +11518,31 @@
     "aufgenommen_utc": "2026-12-24T08:28Z",
     "geprueft_utc": "2026-12-24T08:28Z",
     "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "noaa_vaac_vulkanasche",
+    "name": "NOAA VAAC Washington: Vulkanasche-Warnungen für den Luftverkehr je Ausgabetag, ab 1999",
+    "url": "https://www.ospo.noaa.gov/products/atmosphere/vaac/2010.html",
+    "domain": "ospo.noaa.gov",
+    "bereich": "Vulkanasche und Luftraum",
+    "status": "kandidat",
+    "prioritaet": "tief",
+    "mechanismus": "Aschewarnungen erzwingen Umleitungen und Flugausfälle über Mexiko, Mittelamerika und dem Nordpazifik; das könnte Industrie und Transport (XLI) gegenüber dem Weltindex über 1 bis 5 Handelstage belasten.",
+    "grund": "Lernrunde 2026-12-24: neuer Bereich (Pflicht je Runde). Eine Seite je Jahr (1999.html bis 2026.html, HTTP 200, 0,1 bis 2,2 MB), jede Warnung mit Ausgabezeit im Link (JJJJ, Monat A bis L, Tag, Stunde, Minute UTC). Tage mit Warnung: 1999 252, 2003 344, 2010 207, 2020 365. Darum nicht 0/1, sondern Zahl der Warnungen oder der aktiven Vulkane. Bundesbehörde der USA. Literatur nur zum Ausbruch 2010 in Island (Ragona/Hansstein/Mazzocchi 2011, nur Zusammenfassung gelesen); eine Studienarbeit fand geringe Signifikanz, darum tief. Vorher prüfen: Nutzungsbedingungen; Island gehört zum VAAC London und fehlt hier; Strukturbruch der Meldezahl; nachträglich ergänzte Warnungen (K4). Abgrenzung: ngdc_vulkanausbrueche (abgelehnt, nur nachträglich kompilierte Ausbruchstage).",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-24T09:45Z"
+  },
+  {
+    "id": "imf_pressemitteilungen_programme",
+    "name": "IWF: Pressemitteilungen des Exekutivrats zu Programmgenehmigungen je Veröffentlichungstag",
+    "url": "https://www.imf.org/en/News/Articles/2015/09/14/01/49/pr1501",
+    "domain": "imf.org",
+    "bereich": "Staat",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Die Genehmigung eines IWF-Programms senkt die Risikoaufschläge des Landes und kann Schwellenländer-Aktien (EEM, EWZ) gegenüber dem Weltindex über einige Tage stützen.",
+    "grund": "Lernrunde 2026-12-24: greift die im Eintrag imf_programmgenehmigungen (abgelehnt, K5 und K7: Liste nur zum Monatsende) genannte Alternative auf. Literatur: Studien zu Kreditankündigungen des IWF berichten Bewegungen an Aktien- und Devisenmärkten und eine Drift der Risikoaufschläge nach Pressemitteilungen (nur Zusammenfassungen gelesen); veröffentlichter Effekt, evtl. abgeschwächt (L3). Einzelseite HTTP 200. OFFEN: die Suchseite der Mitteilungen gab HTTP 404, eine Liste mit Tagesdatum ist noch zu finden; Nutzungsbedingungen (K3) nicht gelesen. Nur Neugenehmigungen zählen, keine Überprüfungen.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-24T09:45Z"
   }
 ]
