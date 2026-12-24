@@ -1,0 +1,20 @@
+{
+  "auktion_lang": {
+    "beschreibung": "1 an Tagen mit Auktion nominaler japanischer Staatsanleihen mit 10, 20, 30 oder 40 Jahren Laufzeit, sonst 0. Ohne inflationsindexierte, variable, GX-Anleihen und Liquiditaetsauktionen. Quelle: Ministry of Finance Japan, Public Data License 1.0, vom Projekt bearbeitet.",
+    "einheit": "0/1 (1 = Ereignistag)",
+    "publikation": "taeglich (MOF: Ergebnisseite am Auktionstag, z.B. Auktion vom 2026-12-24 mit Zeitstempel 2026-12-24 03:35 UTC, also 12:35 in Tokio); Termine vorab im Auktionskalender",
+    "quelle_url": "https://www.mof.go.jp/english/policy/jgbs/auction/past_auction_results/index.html",
+    "revidiert": false,
+    "verdichtung": "Ereignistag 0/1",
+    "verfuegbar_nach_tagen": 0
+  },
+  "schwache_auktion_lang": {
+    "beschreibung": "1, wenn bei einer Auktion nominaler japanischer Staatsanleihen (10, 20, 30, 40 Jahre) das Verhaeltnis Gebote zu Zuteilung (Preiswettbewerb) unter dem tiefsten Wert der vorangehenden 12 Auktionen derselben Laufzeit lag, sonst 0; nur Werte bis zum Auktionstag. Quelle: Ministry of Finance Japan, Public Data License 1.0, vom Projekt bearbeitet.",
+    "einheit": "0/1 (1 = Ereignistag)",
+    "publikation": "taeglich (MOF: Ergebnisseite am Auktionstag, z.B. Auktion vom 2026-12-24 mit Zeitstempel 2026-12-24 03:35 UTC, also 12:35 in Tokio)",
+    "quelle_url": "https://www.mof.go.jp/english/policy/jgbs/auction/past_auction_results/index.html",
+    "revidiert": false,
+    "verdichtung": "Ereignistag 0/1",
+    "verfuegbar_nach_tagen": 0
+  }
+}
