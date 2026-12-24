@@ -1,0 +1,20 @@
+{
+  "abbau": {
+    "beschreibung": "Firmenmeldungen mit angekuendigtem Stellenabbau (Schliessung, Konkurs, Restrukturierung, Verlagerung) in der EU und Norwegen je Tag (ohne Vereinigtes Koenigreich, dort endet die Erfassung Ende 2020); ab 100 Stellen oder 10% der Belegschaft an Standorten ueber 250 Personen. Laendergruppen «European Union» und «World» ausgeschlossen. Quelle: Eurofound, European Restructuring Monitor.",
+    "einheit": "Anzahl Meldungen",
+    "publikation": "verzoegert: Das Datum ist der Tag der ersten Medienmeldung (Methodenseite der Quelle). Die Korrespondenten erfassen den Fall spaeter; aus der Reihenfolge der Fallnummern geschaetzt sind nach 35 Tagen je nach Jahr rund 80 bis 95% der Faelle eingetragen.",
+    "quelle_url": "https://apps.eurofound.europa.eu/restructuring-events/search",
+    "revidiert": true,
+    "verdichtung": "Anzahl Faelle je Kalendertag (Announcement date), 0 ohne Fall",
+    "verfuegbar_nach_tagen": 35
+  },
+  "aufbau": {
+    "beschreibung": "Firmenmeldungen mit angekuendigtem Stellenaufbau (vor allem Erweiterungen) in der EU und Norwegen je Tag (ohne Vereinigtes Koenigreich, dort endet die Erfassung Ende 2020); ab 100 Stellen oder 10% der Belegschaft an Standorten ueber 250 Personen. Laendergruppen «European Union» und «World» ausgeschlossen. Quelle: Eurofound, European Restructuring Monitor.",
+    "einheit": "Anzahl Meldungen",
+    "publikation": "verzoegert: Das Datum ist der Tag der ersten Medienmeldung (Methodenseite der Quelle). Die Korrespondenten erfassen den Fall spaeter; aus der Reihenfolge der Fallnummern geschaetzt sind nach 35 Tagen je nach Jahr rund 80 bis 95% der Faelle eingetragen.",
+    "quelle_url": "https://apps.eurofound.europa.eu/restructuring-events/search",
+    "revidiert": true,
+    "verdichtung": "Anzahl Faelle je Kalendertag (Announcement date), 0 ohne Fall",
+    "verfuegbar_nach_tagen": 35
+  }
+}
