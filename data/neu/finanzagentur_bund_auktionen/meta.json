@@ -1,0 +1,20 @@
+{
+  "auktion_lang": {
+    "beschreibung": "1 an Tagen mit Auktion nominaler Bundesanleihen ab 10 Jahren Laufzeitsegment (Bund und Gruene, 10 bis 30 Jahre), sonst 0. Ohne inflationsindexierte, Syndikate und Eigenbestand. Quelle: Bundesrepublik Deutschland - Finanzagentur GmbH.",
+    "einheit": "0/1 (1 = Auktionstag)",
+    "publikation": "taeglich (Finanzagentur: Ergebnis nach Ablauf der Bietungsfrist ueber Nachrichtendienste und Webseite; Datei der Auktion vom 2026-12-08 trug den Zeitstempel 2026-12-08 10:40 UTC); Termine vorab im Emissionskalender",
+    "quelle_url": "https://www.deutsche-finanzagentur.de/fileadmin/user_upload/Institutionelle-investoren/auktionen/emissionshistorie_en.xlsx",
+    "revidiert": false,
+    "verdichtung": "Ereignistag 0/1",
+    "verfuegbar_nach_tagen": 0
+  },
+  "unterdeckte_auktionen": {
+    "beschreibung": "Zahl der Auktionen verzinslicher Bundeswertpapiere (Bund, Gruene, Bobl, Schatz, inflationsindexierte), bei denen die Gebote unter dem angekuendigten Emissionsvolumen lagen; 0 an allen anderen Kalendertagen. Ohne Bubills und Syndikate. Quelle: Bundesrepublik Deutschland - Finanzagentur GmbH.",
+    "einheit": "Anzahl Auktionen je Tag",
+    "publikation": "taeglich (Finanzagentur: Ergebnis nach Ablauf der Bietungsfrist ueber Nachrichtendienste und Webseite; Datei der Auktion vom 2026-12-08 trug den Zeitstempel 2026-12-08 10:40 UTC)",
+    "quelle_url": "https://www.deutsche-finanzagentur.de/fileadmin/user_upload/Institutionelle-investoren/auktionen/emissionshistorie_en.xlsx",
+    "revidiert": false,
+    "verdichtung": "Anzahl je Tag; Auktionen mit mehreren Wertpapieren unter einer Nummer zusammengefasst",
+    "verfuegbar_nach_tagen": 0
+  }
+}

@@ -11462,13 +11462,31 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13621/dados?formato=json",
     "domain": "api.bcb.gov.br",
     "bereich": "Staat und Geldmarkt",
-    "status": "kandidat",
+    "status": "abgelehnt",
     "prioritaet": "normal",
     "mechanismus": "Sinkende Reserven zeigen Verkäufe der Zentralbank zur Stützung des Real, also Kapitalabfluss aus Brasilien und Schwellenländern; das könnte Rohstoffe (XLB) in den folgenden Tagen gegenüber dem Weltindex bewegen.",
-    "grund": "Eigene Recherche Lauf 2026-12-24T00:08Z, zurückgestellt, weil im selben Lauf ein Firmenereignis aufgenommen wurde (Zusatz 6). Test: API ohne Schlüssel HTTP 200, Tageswerte ab 1998-09-01, letzter Wert 2026-12-22 (355728 Mio. USD); Lizenz ODbL laut Datenportal des BCB; je Abfrage höchstens 10 Jahre. OFFEN: K4 (nachträgliche Korrekturen), Publikationsfrist, Bewertungseffekte und Einmaleffekte im Kassenkonzept. Nichts abgelegt.",
+    "grund": "Eigene Recherche Lauf 2026-12-24T00:08Z, zurückgestellt, weil im selben Lauf ein Firmenereignis aufgenommen wurde (Zusatz 6). Test: API ohne Schlüssel HTTP 200, Tageswerte ab 1998-09-01, letzter Wert 2026-12-22 (355728 Mio. USD); Lizenz ODbL laut Datenportal des BCB; je Abfrage höchstens 10 Jahre. OFFEN: K4 (nachträgliche Korrekturen), Publikationsfrist, Bewertungseffekte und Einmaleffekte im Kassenkonzept. Nichts abgelegt. | Lauf 2026-12-24T04:04Z: abgelehnt, Grund «kein tragfähiger Mechanismus». Der angenommene Weg (sinkende Reserven = Stützungsverkäufe) trägt nicht: Die mittlere Tagesänderung seit 2012 beträgt nur 0,07% (Median), wie es auch reine Bewertungseffekte der Anlagen erzeugen, und die Reihe trennt Bewertung, Zinsen und Eingriffe nicht. Grosse Sprünge sind Einmalzahlungen (z.B. 2005-12-23 −19,9%, 2002-06-21 +30,8%). In der Stützungsphase 2013 bis 2015 änderten sich die Reserven kaum (358,8 / 363,6 / 356,5 Mrd. USD zum Jahresende); die Zentralbank griff damals nach Fachwissen vor allem über Devisenswaps ein, die hier nicht erscheinen (nicht nachgeschlagen). Technisch wären K1, K2 und K5 erfüllt (7108 Werte ab 1998-09-01, letzter 2026-12-22, gleiche Folgewerte 0,2%); Monatsendwerte stimmen in 335 von 339 Monaten mit der Monatsreihe SGS 3546 überein. Nichts abgelegt.",
     "reihen": [],
     "aufgenommen_utc": "2026-12-24T00:08Z",
-    "geprueft_utc": "2026-12-24T00:08Z",
+    "geprueft_utc": "2026-12-24T04:04Z",
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "finanzagentur_bund_auktionen",
+    "name": "Finanzagentur: Ergebnisse der Bund-Auktionen (unterdeckte Auktionen, Auktionstage ab 10 Jahren)",
+    "url": "https://www.deutsche-finanzagentur.de/en/download-center",
+    "domain": "deutsche-finanzagentur.de",
+    "bereich": "Staat und Geldmarkt",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "Liegen die Gebote unter dem angebotenen Volumen, fehlt Nachfrage nach Bundesanleihen: das könnte europäische Zinsen und über sie lange US-Anleihen (TLT) und Deutschland (EWG) einige Tage bewegen. An Auktionstagen langer Laufzeiten nehmen Händler zusätzliches Zinsrisiko auf; der Preisdruck davor und die Erholung danach sind für US-Staatsanleihen beschrieben (Lou, Yan, Zhang 2013), evtl. abgeschwächt.",
+    "grund": "Eigene Recherche Lauf 2026-12-24T04:04Z (Zusatz 2 Punkt 2; offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren, eine Suche nach neuen ergab nichts Brauchbares). K1 Kalendertage, Median 1 Tag. K2 ab 1999-01-01, 10219 Zeilen (Beginn der Datei; Langzeit-Familie: nein, sie verlangt Beginn vor 1995). K3 ohne Login und Schlüssel; Impressum erlaubt Speichern, Weitergeben und Vervielfältigen unverändert mit Quellenangabe und bittet bei Veröffentlichung um ein Belegexemplar (Hinweis an Reto). K4 Auktionsergebnis steht am Auktionstag fest; Historiendatei und Datei des laufenden Jahres stimmen bei den Geboten in 191 von 191 Zeilen überein; ein Vergleich zweier Abrufe über längere Zeit fehlt noch. K5 Datei bis zur letzten Auktion 2026-12-08, Zeitstempel der Datei 10:40 UTC desselben Tages; laut Emissionskalender Q4 folgt 2026 keine weitere, darum Nullen bis zum Vortag; liegt die letzte Auktion mehr als 40 Tage zurück, bricht das Skript ab. K6 neu (treasury_auktionen betrifft nur die USA). K7 eine Anfrage, 0,4 MB, 1 s. Prüfung: Gebote/Volumen gegen die Spalte Bid/Offer der Quelle ohne Abweichung über 0,02; bekannte Unterdeckung vom 2011-11-23 enthalten. unterdeckte_auktionen: 188 Ereignistage, Min 0, Max 1, gleiche Folgewerte 96,4%. auktion_lang: 537 Ereignistage, gleiche Folgewerte 89,8% (beide über 20%, erklärbar: Ereignisreihen). Einschränkungen: Ereignisse fast nur mittwochs und dienstags (Wochentagseffekt möglich); Unterdeckung in manchen Jahren null (2001, 2002, 2004, 2006, 2013, 2024); Zahl der langen Auktionen steigt von rund 8 auf 45 je Jahr. Bubills, Syndikate und Eigenbestand ausgeschlossen. Aktiv: unterdeckte_auktionen, auktion_lang.",
+    "reihen": [
+      "unterdeckte_auktionen",
+      "auktion_lang"
+    ],
+    "aufgenommen_utc": "2026-12-24T04:04Z",
+    "geprueft_utc": "2026-12-24T04:04Z",
     "herkunft": "eigene Recherche"
   }
 ]
