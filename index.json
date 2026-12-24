@@ -1,5 +1,5 @@
 {
- "kumuliert": 978818,
+ "kumuliert": 983964,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -771,6 +771,16 @@
   "neu_eu_wettbewerbsentscheide_kartellverfahren_d5",
   "neu_eu_wettbewerbsentscheide_kartellverfahren_stand",
   "neu_eu_wettbewerbsentscheide_kartellverfahren_z252",
+  "neu_eurofound_restrukturierungen_abbau_d1",
+  "neu_eurofound_restrukturierungen_abbau_d20",
+  "neu_eurofound_restrukturierungen_abbau_d5",
+  "neu_eurofound_restrukturierungen_abbau_stand",
+  "neu_eurofound_restrukturierungen_abbau_z252",
+  "neu_eurofound_restrukturierungen_aufbau_d1",
+  "neu_eurofound_restrukturierungen_aufbau_d20",
+  "neu_eurofound_restrukturierungen_aufbau_d5",
+  "neu_eurofound_restrukturierungen_aufbau_stand",
+  "neu_eurofound_restrukturierungen_aufbau_z252",
   "neu_fda_generika_zulassungen_generika_d1",
   "neu_fda_generika_zulassungen_generika_d20",
   "neu_fda_generika_zulassungen_generika_d5",
@@ -1053,6 +1063,8 @@
   "neu_fi_blankning_schweden_neue_positionen_d5",
   "neu_fi_blankning_schweden_neue_positionen_stand",
   "neu_fi_blankning_schweden_neue_positionen_z252",
+  "neu_finanzagentur_bund_auktionen_auktion_lang_stand",
+  "neu_finanzagentur_bund_auktionen_unterdeckte_auktionen_stand",
   "neu_finfsa_shortselling_finnland_meldungen_d1",
   "neu_finfsa_shortselling_finnland_meldungen_d20",
   "neu_finfsa_shortselling_finnland_meldungen_d5",
@@ -1315,6 +1327,11 @@
   "neu_healthcanada_noc_zulassungen_nas_zulassungen_d5",
   "neu_healthcanada_noc_zulassungen_nas_zulassungen_stand",
   "neu_healthcanada_noc_zulassungen_nas_zulassungen_z252",
+  "neu_hkma_bankenliquiditaet_aggregate_balance_d1",
+  "neu_hkma_bankenliquiditaet_aggregate_balance_d20",
+  "neu_hkma_bankenliquiditaet_aggregate_balance_d5",
+  "neu_hkma_bankenliquiditaet_aggregate_balance_stand",
+  "neu_hkma_bankenliquiditaet_aggregate_balance_z252",
   "neu_house_ptr_meldungen_ptr_meldungen_d1",
   "neu_house_ptr_meldungen_ptr_meldungen_d20",
   "neu_house_ptr_meldungen_ptr_meldungen_d5",
@@ -1674,6 +1691,11 @@
   "neu_treasury_debt_penny_oeffentlich_gehalten_d5",
   "neu_treasury_debt_penny_oeffentlich_gehalten_stand",
   "neu_treasury_debt_penny_oeffentlich_gehalten_z252",
+  "neu_treasury_dts_snap_auszahlungen_d1",
+  "neu_treasury_dts_snap_auszahlungen_d20",
+  "neu_treasury_dts_snap_auszahlungen_d5",
+  "neu_treasury_dts_snap_auszahlungen_stand",
+  "neu_treasury_dts_snap_auszahlungen_z252",
   "neu_treasury_tga_tga_d1",
   "neu_treasury_tga_tga_d20",
   "neu_treasury_tga_tga_d5",
@@ -2910,9 +2932,15 @@
    "datei": "suche/S0100.json",
    "kandidaten": 637316,
    "in_db": false
+  },
+  {
+   "nr": 101,
+   "datei": "suche/S0101.json",
+   "kandidaten": 642462,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-12-23T15:14Z",
+ "letzter_suchlauf_utc": "2026-12-24T15:38Z",
  "pruefung_lernrunde_utc": "2026-12-24T09:37:00Z",
  "letzter_code_hash": "11de19df10ffc172",
  "methode": "M4",
@@ -3668,11 +3696,19 @@
    "ergebnis_hash": "d97fac1a39291602",
    "gesamt": "vollständig",
    "importierbar": true
+  },
+  {
+   "datei": "suche/laeufe/L20261224T120913Z.json",
+   "lauf_id": "L20261224T120913Z",
+   "s_dokument": "suche/S0101.json",
+   "ergebnis_hash": "087e1a1a47d5fdae",
+   "gesamt": "teilweise",
+   "importierbar": false
   }
  ],
- "letzter_lauf_utc": "2026-12-23T15:14Z",
- "letztes_vollarchiv": "suche/S0100_alle.csv.gz",
- "letzter_ergebnis_hash": "d97fac1a39291602",
+ "letzter_lauf_utc": "2026-12-24T15:38Z",
+ "letztes_vollarchiv": "suche/S0101_alle.csv.gz",
+ "letzter_ergebnis_hash": "087e1a1a47d5fdae",
  "konflikte": [
   {
    "wo": "index",
@@ -5907,10 +5943,10 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 493,
-  "neu_in_diesem_lauf": 4
+  "grundreihen_n": 499,
+  "neu_in_diesem_lauf": 6
  },
- "letztes_vollarchiv_ergebnis_hash": "d97fac1a39291602",
+ "letztes_vollarchiv_ergebnis_hash": "087e1a1a47d5fdae",
  "pruefungen_bestanden": {
   "pruef_hash": "55141f1b046cd028",
   "lauf_id": "L20261221T124220Z",
@@ -5930,5 +5966,5 @@
  },
  "letzter_eingabe_hash": "e915e6337e0a11bd",
  "letzter_gueltiger_lauf": "L20261223T120024Z",
- "letzter_entscheidung_hash": "7769e157342fcba1"
+ "letzter_entscheidung_hash": "f044f9027118cf04"
 }

@@ -637,6 +637,18 @@
    "erst_zeit": "2026-11-12T16:35Z",
    "beleg": "suche/laeufe/L20261112T132422Z.json"
   },
+  "neu_eurofound_restrukturierungen_abbau": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261224T120913Z",
+   "erst_zeit": "2026-12-24T15:38Z",
+   "beleg": "suche/laeufe/L20261224T120913Z.json"
+  },
+  "neu_eurofound_restrukturierungen_aufbau": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261224T120913Z",
+   "erst_zeit": "2026-12-24T15:38Z",
+   "beleg": "suche/laeufe/L20261224T120913Z.json"
+  },
   "neu_fda_generika_zulassungen_generika": {
    "erst_dokument": null,
    "erst_lauf": "L20261113T124343Z",
@@ -1003,6 +1015,18 @@
    "erst_zeit": "2026-11-29T16:07Z",
    "beleg": "suche/laeufe/L20261129T135227Z.json"
   },
+  "neu_finanzagentur_bund_auktionen_auktion_lang": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261224T120913Z",
+   "erst_zeit": "2026-12-24T15:38Z",
+   "beleg": "suche/laeufe/L20261224T120913Z.json"
+  },
+  "neu_finanzagentur_bund_auktionen_unterdeckte_auktionen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261224T120913Z",
+   "erst_zeit": "2026-12-24T15:38Z",
+   "beleg": "suche/laeufe/L20261224T120913Z.json"
+  },
   "neu_finfsa_shortselling_finnland_meldungen": {
    "erst_dokument": null,
    "erst_lauf": "L20261201T231854Z",
@@ -1350,6 +1374,12 @@
    "erst_lauf": "L20261114T115120Z",
    "erst_zeit": "2026-11-14T13:46Z",
    "beleg": "suche/laeufe/L20261114T115120Z.json"
+  },
+  "neu_hkma_bankenliquiditaet_aggregate_balance": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261224T120913Z",
+   "erst_zeit": "2026-12-24T15:38Z",
+   "beleg": "suche/laeufe/L20261224T120913Z.json"
   },
   "neu_house_ptr_meldungen_ptr_meldungen": {
    "erst_dokument": null,
@@ -1872,6 +1902,12 @@
    "erst_lauf": null,
    "erst_zeit": "25.9.2026, 15:23 (Europe/Zurich)",
    "beleg": "suche/S0009_alle.csv.gz"
+  },
+  "neu_treasury_dts_snap_auszahlungen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261224T120913Z",
+   "erst_zeit": "2026-12-24T15:38Z",
+   "beleg": "suche/laeufe/L20261224T120913Z.json"
   },
   "neu_treasury_tga_tga": {
    "erst_dokument": "S0009",
@@ -2966,8 +3002,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261223T120024Z",
-  "zeit_utc": "2026-12-23T15:14Z",
-  "grundreihen_n": 493
+  "lauf_id": "L20261224T120913Z",
+  "zeit_utc": "2026-12-24T15:38Z",
+  "grundreihen_n": 499
  }
 }

@@ -6224,9 +6224,65 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-12-23T12:01:05Z",
+ "stand_utc": "2026-12-24T12:09:52Z",
  "dateien_n": 688,
  "vorgemerkt": {
+  "n__neu__eurofound_restrukturierungen__abbau.csv.gz": {
+   "erstmals_utc": "2026-12-24T12:09:36Z",
+   "beste_werte": 3973,
+   "frueheste_erste": "2005-01-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-24T12:09:36Z",
+     "lauf_id": "L20261224T120913Z",
+     "werte": 3973,
+     "erste": "2005-01-01",
+     "sha_inhalt": "c69ffdef3d194442f324777563a0b25675023bbdee7a5a90239ae920751ed117"
+    }
+   ]
+  },
+  "n__neu__eurofound_restrukturierungen__aufbau.csv.gz": {
+   "erstmals_utc": "2026-12-24T12:09:36Z",
+   "beste_werte": 3735,
+   "frueheste_erste": "2005-01-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-24T12:09:36Z",
+     "lauf_id": "L20261224T120913Z",
+     "werte": 3735,
+     "erste": "2005-01-01",
+     "sha_inhalt": "ed5db982c38cccb3b487e72b2e79293fdc6188e8c65877f3520ff1313d8da221"
+    }
+   ]
+  },
+  "n__neu__finanzagentur_bund_auktionen__auktion_lang.csv.gz": {
+   "erstmals_utc": "2026-12-24T12:09:39Z",
+   "beste_werte": 303,
+   "frueheste_erste": "1999-01-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-24T12:09:39Z",
+     "lauf_id": "L20261224T120913Z",
+     "werte": 303,
+     "erste": "1999-01-01",
+     "sha_inhalt": "8297971fcd1f773f2522a24abb8db7f54de5b24fa07d4d2df22e6ce7214f0a29"
+    }
+   ]
+  },
+  "n__neu__finanzagentur_bund_auktionen__unterdeckte_auktionen.csv.gz": {
+   "erstmals_utc": "2026-12-24T12:09:39Z",
+   "beste_werte": 126,
+   "frueheste_erste": "1999-01-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-24T12:09:39Z",
+     "lauf_id": "L20261224T120913Z",
+     "werte": 126,
+     "erste": "1999-01-01",
+     "sha_inhalt": "ed0a52dd731328cb3b367fba165fc001c54a2a33105c67f1ab6a05af0fff86c1"
+    }
+   ]
+  },
   "n__neu__gba_nutzenbewertung__beschluesse.csv.gz": {
    "erstmals_utc": "2026-12-23T12:00:55Z",
    "beste_werte": 162,
@@ -6238,6 +6294,27 @@
      "werte": 162,
      "erste": "2012-03-01",
      "sha_inhalt": "3e635956d01721c26f47241d2379c737d108d1eca4e3c12d41aba49a20caff7f"
+    },
+    {
+     "utc": "2026-12-24T12:09:41Z",
+     "lauf_id": "L20261224T120913Z",
+     "werte": 162,
+     "erste": "2012-03-01",
+     "sha_inhalt": "3e635956d01721c26f47241d2379c737d108d1eca4e3c12d41aba49a20caff7f"
+    }
+   ]
+  },
+  "n__neu__hkma_bankenliquiditaet__aggregate_balance.csv.gz": {
+   "erstmals_utc": "2026-12-24T12:09:42Z",
+   "beste_werte": 4922,
+   "frueheste_erste": "2002-01-02",
+   "sichtungen": [
+    {
+     "utc": "2026-12-24T12:09:42Z",
+     "lauf_id": "L20261224T120913Z",
+     "werte": 4922,
+     "erste": "2002-01-02",
+     "sha_inhalt": "1adcab012c900eb0ee5a3667040c2e2270e41b822cb63fad0f69ab0c7a01c88f"
     }
    ]
   },
@@ -6249,6 +6326,13 @@
     {
      "utc": "2026-12-23T12:00:58Z",
      "lauf_id": "L20261223T120024Z",
+     "werte": 64,
+     "erste": "2005-08-25",
+     "sha_inhalt": "87bad9a6f8382d9915571f6849d270233435ff6306b07d769561bc4be859a7e9"
+    },
+    {
+     "utc": "2026-12-24T12:09:44Z",
+     "lauf_id": "L20261224T120913Z",
      "werte": 64,
      "erste": "2005-08-25",
      "sha_inhalt": "87bad9a6f8382d9915571f6849d270233435ff6306b07d769561bc4be859a7e9"
@@ -6266,6 +6350,13 @@
      "werte": 1197,
      "erste": "2005-08-25",
      "sha_inhalt": "99e73c64a045e768239550e02f783db19a37b8733f9fdafc3952cec8249e4ddb"
+    },
+    {
+     "utc": "2026-12-24T12:09:44Z",
+     "lauf_id": "L20261224T120913Z",
+     "werte": 1197,
+     "erste": "2005-08-25",
+     "sha_inhalt": "99e73c64a045e768239550e02f783db19a37b8733f9fdafc3952cec8249e4ddb"
     }
    ]
   },
@@ -6280,6 +6371,27 @@
      "werte": 5362,
      "erste": "1999-04-29",
      "sha_inhalt": "a0e2c854b5821f9510371d4d0379225bfef37a8f27948bc6565115e710cccfda"
+    },
+    {
+     "utc": "2026-12-24T12:09:44Z",
+     "lauf_id": "L20261224T120913Z",
+     "werte": 5362,
+     "erste": "1999-04-29",
+     "sha_inhalt": "a0e2c854b5821f9510371d4d0379225bfef37a8f27948bc6565115e710cccfda"
+    }
+   ]
+  },
+  "n__neu__treasury_dts_snap__auszahlungen.csv.gz": {
+   "erstmals_utc": "2026-12-24T12:09:46Z",
+   "beste_werte": 1571,
+   "frueheste_erste": "2014-10-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-24T12:09:46Z",
+     "lauf_id": "L20261224T120913Z",
+     "werte": 1571,
+     "erste": "2014-10-01",
+     "sha_inhalt": "f55aa3b7d96f220349977ad926605bb3583bc1f1ffce89fdc616c08330940a24"
     }
    ]
   }
