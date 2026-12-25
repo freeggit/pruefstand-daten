@@ -1,0 +1,20 @@
+{
+  "rollfenster": {
+    "beschreibung": "1 an den Geschaeftstagen 5 bis 9 des Monats (Rollfenster des S&P GSCI, je Tag 20% der Positionen), sonst 0. Geschaeftstage nach planmaessigem NYSE-Feiertagskalender (Annahme).",
+    "einheit": "Indikator (0/1)",
+    "publikation": "taeglich (Rollregel seit Lancierung des Index im November 1991 oeffentlich, Termine folgen im Voraus aus dem Feiertagskalender; Mou, Columbia University)",
+    "quelle_url": "https://doi.org/10.7916/D8DR32JG",
+    "revidiert": false,
+    "verdichtung": "keine (deterministische Kalenderreihe)",
+    "verfuegbar_nach_tagen": 0
+  },
+  "vorfenster": {
+    "beschreibung": "1 an den 5 Geschaeftstagen vor dem Rollfenster des S&P GSCI (letzter Geschaeftstag des Vormonats bis 4. Geschaeftstag), sonst 0. Geschaeftstage nach planmaessigem NYSE-Feiertagskalender (Annahme).",
+    "einheit": "Indikator (0/1)",
+    "publikation": "taeglich (Rollregel seit Lancierung des Index im November 1991 oeffentlich, Termine folgen im Voraus aus dem Feiertagskalender; Mou, Columbia University)",
+    "quelle_url": "https://doi.org/10.7916/D8DR32JG",
+    "revidiert": false,
+    "verdichtung": "keine (deterministische Kalenderreihe)",
+    "verfuegbar_nach_tagen": 0
+  }
+}
