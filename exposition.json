@@ -547,11 +547,35 @@
    "erst_zeit": "25.9.2026, 15:23 (Europe/Zurich)",
    "beleg": "suche/S0009_alle.csv.gz"
   },
+  "neu_ecb_kurve_euroraum_kurz": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261225T115732Z",
+   "erst_zeit": "2026-12-25T15:28Z",
+   "beleg": "suche/laeufe/L20261225T115732Z.json"
+  },
+  "neu_ecb_kurve_euroraum_niveau": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261225T115732Z",
+   "erst_zeit": "2026-12-25T15:28Z",
+   "beleg": "suche/laeufe/L20261225T115732Z.json"
+  },
+  "neu_ecb_kurve_euroraum_steilheit": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261225T115732Z",
+   "erst_zeit": "2026-12-25T15:28Z",
+   "beleg": "suche/laeufe/L20261225T115732Z.json"
+  },
   "neu_ecb_ratssitzungen_termine_sitzung": {
    "erst_dokument": null,
    "erst_lauf": "L20261111T121632Z",
    "erst_zeit": "2026-11-11T14:21Z",
    "beleg": "suche/laeufe/L20261111T121632Z.json"
+  },
+  "neu_ecb_usd_tender_usd_ausstehend": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261225T115732Z",
+   "erst_zeit": "2026-12-25T15:28Z",
+   "beleg": "suche/laeufe/L20261225T115732Z.json"
   },
   "neu_eex_eua_auktionsergebnisse_deckungsquote": {
    "erst_dokument": null,
@@ -1471,6 +1495,18 @@
    "erst_zeit": "2026-11-18T16:01Z",
    "beleg": "suche/laeufe/L20261118T133228Z.json"
   },
+  "neu_mof_jgb_auktionen_auktion_lang": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261225T115732Z",
+   "erst_zeit": "2026-12-25T15:28Z",
+   "beleg": "suche/laeufe/L20261225T115732Z.json"
+  },
+  "neu_mof_jgb_auktionen_schwache_auktion_lang": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261225T115732Z",
+   "erst_zeit": "2026-12-25T15:28Z",
+   "beleg": "suche/laeufe/L20261225T115732Z.json"
+  },
   "neu_mof_jgb_zinsen_kurz": {
    "erst_dokument": "S0009",
    "erst_lauf": null,
@@ -1626,6 +1662,24 @@
    "erst_lauf": "L20261114T115120Z",
    "erst_zeit": "2026-11-14T13:46Z",
    "beleg": "suche/laeufe/L20261114T115120Z.json"
+  },
+  "neu_norges_bank_kurve_kurz": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261225T115732Z",
+   "erst_zeit": "2026-12-25T15:28Z",
+   "beleg": "suche/laeufe/L20261225T115732Z.json"
+  },
+  "neu_norges_bank_kurve_niveau": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261225T115732Z",
+   "erst_zeit": "2026-12-25T15:28Z",
+   "beleg": "suche/laeufe/L20261225T115732Z.json"
+  },
+  "neu_norges_bank_kurve_steilheit": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261225T115732Z",
+   "erst_zeit": "2026-12-25T15:28Z",
+   "beleg": "suche/laeufe/L20261225T115732Z.json"
   },
   "neu_norges_bank_leitzins_entscheidtage_aenderungstage": {
    "erst_dokument": null,
@@ -3002,8 +3056,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261224T120913Z",
-  "zeit_utc": "2026-12-24T15:38Z",
-  "grundreihen_n": 499
+  "lauf_id": "L20261225T115732Z",
+  "zeit_utc": "2026-12-25T15:28Z",
+  "grundreihen_n": 508
  }
 }

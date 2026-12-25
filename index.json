@@ -1,5 +1,5 @@
 {
- "kumuliert": 983964,
+ "kumuliert": 991710,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -708,7 +708,27 @@
   "neu_ecb_fx_eurjpy_d5",
   "neu_ecb_fx_eurjpy_stand",
   "neu_ecb_fx_eurjpy_z252",
+  "neu_ecb_kurve_euroraum_kurz_d1",
+  "neu_ecb_kurve_euroraum_kurz_d20",
+  "neu_ecb_kurve_euroraum_kurz_d5",
+  "neu_ecb_kurve_euroraum_kurz_stand",
+  "neu_ecb_kurve_euroraum_kurz_z252",
+  "neu_ecb_kurve_euroraum_niveau_d1",
+  "neu_ecb_kurve_euroraum_niveau_d20",
+  "neu_ecb_kurve_euroraum_niveau_d5",
+  "neu_ecb_kurve_euroraum_niveau_stand",
+  "neu_ecb_kurve_euroraum_niveau_z252",
+  "neu_ecb_kurve_euroraum_steilheit_d1",
+  "neu_ecb_kurve_euroraum_steilheit_d20",
+  "neu_ecb_kurve_euroraum_steilheit_d5",
+  "neu_ecb_kurve_euroraum_steilheit_stand",
+  "neu_ecb_kurve_euroraum_steilheit_z252",
   "neu_ecb_ratssitzungen_termine_sitzung_stand",
+  "neu_ecb_usd_tender_usd_ausstehend_d1",
+  "neu_ecb_usd_tender_usd_ausstehend_d20",
+  "neu_ecb_usd_tender_usd_ausstehend_d5",
+  "neu_ecb_usd_tender_usd_ausstehend_stand",
+  "neu_ecb_usd_tender_usd_ausstehend_z252",
   "neu_eex_eua_auktionsergebnisse_deckungsquote_d1",
   "neu_eex_eua_auktionsergebnisse_deckungsquote_d20",
   "neu_eex_eua_auktionsergebnisse_deckungsquote_d5",
@@ -1383,6 +1403,8 @@
   "neu_mhra_arzneimittel_sicherheitswarnungen_arzneimittel_rueckrufe_d5",
   "neu_mhra_arzneimittel_sicherheitswarnungen_arzneimittel_rueckrufe_stand",
   "neu_mhra_arzneimittel_sicherheitswarnungen_arzneimittel_rueckrufe_z252",
+  "neu_mof_jgb_auktionen_auktion_lang_stand",
+  "neu_mof_jgb_auktionen_schwache_auktion_lang_stand",
   "neu_mof_jgb_zinsen_kurz_d1",
   "neu_mof_jgb_zinsen_kurz_d20",
   "neu_mof_jgb_zinsen_kurz_d5",
@@ -1505,6 +1527,21 @@
   "neu_noaa_ghcn_central_park_wetter_tmax_c_d5",
   "neu_noaa_ghcn_central_park_wetter_tmax_c_stand",
   "neu_noaa_ghcn_central_park_wetter_tmax_c_z252",
+  "neu_norges_bank_kurve_kurz_d1",
+  "neu_norges_bank_kurve_kurz_d20",
+  "neu_norges_bank_kurve_kurz_d5",
+  "neu_norges_bank_kurve_kurz_stand",
+  "neu_norges_bank_kurve_kurz_z252",
+  "neu_norges_bank_kurve_niveau_d1",
+  "neu_norges_bank_kurve_niveau_d20",
+  "neu_norges_bank_kurve_niveau_d5",
+  "neu_norges_bank_kurve_niveau_stand",
+  "neu_norges_bank_kurve_niveau_z252",
+  "neu_norges_bank_kurve_steilheit_d1",
+  "neu_norges_bank_kurve_steilheit_d20",
+  "neu_norges_bank_kurve_steilheit_d5",
+  "neu_norges_bank_kurve_steilheit_stand",
+  "neu_norges_bank_kurve_steilheit_z252",
   "neu_norges_bank_leitzins_entscheidtage_aenderungstage_stand",
   "neu_ntsb_luftfahrtunfaelle_fatal_d1",
   "neu_ntsb_luftfahrtunfaelle_fatal_d20",
@@ -2942,9 +2979,15 @@
    "datei": "suche/S0101.json",
    "kandidaten": 642462,
    "in_db": false
+  },
+  {
+   "nr": 102,
+   "datei": "suche/S0102.json",
+   "kandidaten": 650208,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-12-24T15:38Z",
+ "letzter_suchlauf_utc": "2026-12-25T15:28Z",
  "pruefung_lernrunde_utc": "2026-12-25T09:40:00Z",
  "letzter_code_hash": "11de19df10ffc172",
  "methode": "M4",
@@ -3708,11 +3751,19 @@
    "ergebnis_hash": "087e1a1a47d5fdae",
    "gesamt": "vollständig",
    "importierbar": true
+  },
+  {
+   "datei": "suche/laeufe/L20261225T115732Z.json",
+   "lauf_id": "L20261225T115732Z",
+   "s_dokument": "suche/S0102.json",
+   "ergebnis_hash": "56b1e78e7aedb43d",
+   "gesamt": "teilweise",
+   "importierbar": false
   }
  ],
- "letzter_lauf_utc": "2026-12-24T15:38Z",
- "letztes_vollarchiv": "suche/S0101_alle.csv.gz",
- "letzter_ergebnis_hash": "087e1a1a47d5fdae",
+ "letzter_lauf_utc": "2026-12-25T15:28Z",
+ "letztes_vollarchiv": "suche/S0102_alle.csv.gz",
+ "letzter_ergebnis_hash": "56b1e78e7aedb43d",
  "konflikte": [
   {
    "wo": "index",
@@ -5947,10 +5998,10 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 499,
-  "neu_in_diesem_lauf": 6
+  "grundreihen_n": 508,
+  "neu_in_diesem_lauf": 9
  },
- "letztes_vollarchiv_ergebnis_hash": "087e1a1a47d5fdae",
+ "letztes_vollarchiv_ergebnis_hash": "56b1e78e7aedb43d",
  "pruefungen_bestanden": {
   "pruef_hash": "55141f1b046cd028",
   "lauf_id": "L20261221T124220Z",
@@ -5970,5 +6021,5 @@
  },
  "letzter_eingabe_hash": "2872dd32795e1352",
  "letzter_gueltiger_lauf": "L20261224T120913Z",
- "letzter_entscheidung_hash": "f044f9027118cf04"
+ "letzter_entscheidung_hash": "842fd026ca1d133d"
 }
