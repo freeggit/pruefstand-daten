@@ -1,0 +1,12 @@
+{
+  "usd_ausstehend": {
+    "beschreibung": "Ausstehende Dollar-Kredite der EZB an Banken im Euroraum (Repo und Devisenswap ueber die Fed-Swaplinie), Bestand am Tagesende. Quelle: EZB.",
+    "einheit": "Mio. USD",
+    "publikation": "taeglich: Die EZB gibt jede Zuteilung am Zuteilungstag bekannt (Feld t_allot_pub_time, heute 10:50), also an oder vor dem Valutatag; der Bestand steht damit am selben Tag fest.",
+    "quelle_url": "https://www.ecb.europa.eu/mopo/implement/omo/html/tops.zip",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "Summe der Zuteilungen mit Valuta <= Tag < Faelligkeit, Montag bis Freitag",
+    "verfuegbar_nach_tagen": 0
+  }
+}
