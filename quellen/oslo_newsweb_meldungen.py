@@ -11,6 +11,7 @@ Reihen (Datum = Tag der Veroeffentlichung in UTC, 0 an Tagen ohne Meldung, bis g
 (Kategorie 1007 eigene Aktien geprueft 24.11.2026: erst ab 2017-02-15, K2 verfehlt, nicht abgelegt.)
 Berichtigungen (correctionForMessageId != 0) und Testmeldungen werden nicht gezaehlt.
 """
+import concurrent.futures
 import datetime
 import gzip
 import io
@@ -30,6 +31,9 @@ BASE = "https://api3.oslo.oslobors.no/v1/newsreader/list"
 UA = "pruefstand-daten/1.2 (public research mirror; github.com/freeggit/pruefstand-daten)"
 OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "neu", ID)
 START = datetime.date(1990, 1, 1)
+# Teilzeitraeume, die gleichzeitig (3 Verbindungen) geblaettert werden: nacheinander dauerte der Abruf
+# 98 bis ueber 180 s und lief wiederholt ins Zeitlimit von run_all.py.
+TEILGRENZEN = [datetime.date(2007, 7, 1), datetime.date(2014, 8, 1)]
 KAPPE = 600  # Antworten mit >= KAPPE Meldungen gelten als abgeschnitten
 REIHEN = {
     "primaerinsider_handel": (1102, "MANAGERS' TRANSACTION (Meldepliktig handel for primaerinnsidere)"),
@@ -55,11 +59,11 @@ def hole(kat, von, bis, tries=4):
         time.sleep(2 * (i + 1))
 
 
-def sammle(kat, bis):
+def sammle_teil(kat, von, bis):
     seen = {}
     oben = bis
     while True:
-        msgs = hole(kat, START, oben)
+        msgs = hole(kat, von, oben)
         for m in msgs:
             if m.get("test"):
                 continue
@@ -74,6 +78,16 @@ def sammle(kat, bis):
             # ein einzelner Tag mit >= KAPPE Meldungen: nicht vollstaendig abrufbar
             raise RuntimeError("Tag %s mit mindestens %d Meldungen, Liste abgeschnitten" % (oben, KAPPE))
         oben = neu_oben
+    return seen
+
+
+def sammle(kat, bis):
+    anf = [START] + TEILGRENZEN
+    ende = [g - datetime.timedelta(days=1) for g in TEILGRENZEN] + [bis]
+    seen = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
+        for teil in ex.map(lambda ve: sammle_teil(kat, *ve), zip(anf, ende)):
+            seen.update(teil)
     return seen
 
 

@@ -11196,7 +11196,7 @@
     "status": "kandidat",
     "prioritaet": "hoch",
     "mechanismus": "Euro-Aktien driften rund 20 Tage in Richtung der Überraschung (Valentin 2022, Post-ECB Announcement Drift).",
-    "grund": "Herkunft «Analyse» (meta/scout_empfehlungen, Eintrag K3, Stand 21.12.2026), übernommen Lernrunde 2026-12-22 nach Zusatz 9. Auftrag Reto 21.11.2026. Reihen ezb_ueberraschung_positiv_stand und ezb_ueberraschung_negativ_stand. Bauregel unverändert übernehmen: an jedem EZB-Sitzungstag (ecb_ratssitzungen_termine) Tagesrendite Euro Stoxx 50 gegen Vortag, Ersatz EWG aus dem Kursspiegel; positiv = 1 über +1, negativ = 1 unter -1 Standardabweichung der Tagesrenditen der vorangehenden 252 Handelstage. verfuegbar_nach_tagen 1. Mit dem Ersatz EWG ohne FRED baubar. Kein Doppel zu ecb_ratssitzungen_termine (dort nur Termine).",
+    "grund": "Herkunft «Analyse» (meta/scout_empfehlungen, Eintrag K3, Stand 21.12.2026), übernommen Lernrunde 2026-12-22 nach Zusatz 9. Auftrag Reto 21.11.2026. Reihen ezb_ueberraschung_positiv_stand und ezb_ueberraschung_negativ_stand. Bauregel unverändert übernehmen: an jedem EZB-Sitzungstag (ecb_ratssitzungen_termine) Tagesrendite Euro Stoxx 50 gegen Vortag, Ersatz EWG aus dem Kursspiegel; positiv = 1 über +1, negativ = 1 unter -1 Standardabweichung der Tagesrenditen der vorangehenden 252 Handelstage. verfuegbar_nach_tagen 1. Mit dem Ersatz EWG ohne FRED baubar. Kein Doppel zu ecb_ratssitzungen_termine (dort nur Termine). | Lernrunde 2026-12-25: als NÄCHSTES bauen. Kein Quellenhindernis: EWG-Schlusskurse ab 1996-03-18 unter https://raw.githubusercontent.com/freeggit/pruefstand-daten/main/data/kurse/ewg_d.csv, Sitzungstage in data/neu/ecb_ratssitzungen_termine/sitzung.csv.gz. Falls nicht baubar, den Grund hier eintragen.",
     "reihen": [],
     "aufgenommen_utc": "2026-12-22T09:45Z"
   },
@@ -11813,5 +11813,18 @@
       }
     },
     "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "rohstoffindex_rollfenster",
+    "name": "Rollfenster der Rohstoffindizes (S&P GSCI): 5. bis 9. Geschäftstag des Monats und die 5 Geschäftstage davor (je 0/1)",
+    "url": "https://www.spglobal.com/spdji/en/indices/commodities/sp-gsci/",
+    "domain": "spglobal.com",
+    "bereich": "Rohstoffindex-Umschichtungen",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Indexfonds verkaufen im festen Rollfenster den nächstfälligen und kaufen den folgenden Terminkontrakt; dieser Preisdruck könnte Rohstofffonds (USO, UNG, DBA) über 1 bis 5 Handelstage gegenüber dem Weltindex belasten (Mou, Limits to Arbitrage and Commodity Index Investment).",
+    "grund": "Lernrunde 2026-12-25, neuer Bereich (L3, Fachliteratur, https://papers.ssrn.com/abstract=1716841). Regelbasiert aus dem Börsenkalender berechenbar. Vor dem Bau in der Indexmethodik belegen: genaues Fenster (5. bis 9. Geschäftstag ist aus Vorwissen, noch nicht geprüft) und Beginn; Nutzungsbedingungen prüfen. Vorbehalt: laut Arbeit sinkt der Ertrag mit mehr Arbitragekapital, der Effekt kann seit der Veröffentlichung schwächer sein. Kein Doppel zu den Verfallsterminen (vix_verfall_termine).",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-25T09:45Z"
   }
 ]
