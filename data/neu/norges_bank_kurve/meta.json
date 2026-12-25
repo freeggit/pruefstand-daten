@@ -1,0 +1,32 @@
+{
+  "kurz": {
+    "beschreibung": "Norwegen, Nullkupon-Rendite 12 Monate (3 Monate nicht vorhanden)",
+    "einheit": "Prozent",
+    "publikation": "taeglich: 'Data is published daily after 9.00 a.m.' (norges-bank.no, Zero coupon yields), also am Morgen des folgenden Bankwerktags; darum 1 Tag.",
+    "quelle_url": "https://data.norges-bank.no/api/data/GOVT_ZEROCOUPON/B.10Y+2Y+12M.?startPeriod=1980-01-01&format=csv&locale=en",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (Tageswert)",
+    "verfuegbar_nach_tagen": 1
+  },
+  "niveau": {
+    "beschreibung": "Norwegen, Nullkupon-Rendite Staatspapiere 10 Jahre (Norges Bank, Schaetzung Nelson-Siegel-Svensson)",
+    "einheit": "Prozent",
+    "publikation": "taeglich: 'Data is published daily after 9.00 a.m.' (norges-bank.no, Zero coupon yields), also am Morgen des folgenden Bankwerktags; darum 1 Tag.",
+    "quelle_url": "https://data.norges-bank.no/api/data/GOVT_ZEROCOUPON/B.10Y+2Y+12M.?startPeriod=1980-01-01&format=csv&locale=en",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (Tageswert)",
+    "verfuegbar_nach_tagen": 1
+  },
+  "steilheit": {
+    "beschreibung": "Norwegen, Nullkupon-Rendite 10 Jahre minus 2 Jahre",
+    "einheit": "Prozentpunkte",
+    "publikation": "taeglich: 'Data is published daily after 9.00 a.m.' (norges-bank.no, Zero coupon yields), also am Morgen des folgenden Bankwerktags; darum 1 Tag.",
+    "quelle_url": "https://data.norges-bank.no/api/data/GOVT_ZEROCOUPON/B.10Y+2Y+12M.?startPeriod=1980-01-01&format=csv&locale=en",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (Tageswert, Differenz gleicher Tag)",
+    "verfuegbar_nach_tagen": 1
+  }
+}
