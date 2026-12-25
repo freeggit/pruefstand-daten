@@ -11737,5 +11737,53 @@
     "aufgenommen_utc": "2026-12-25T00:15Z",
     "geprueft_utc": "2026-12-25T00:15Z",
     "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "ecb_kurve_euroraum",
+    "name": "EZB: Nullkupon-Zinskurve aller Staatsanleihen des Euroraums (10 J., 10 minus 2 J., 3 Mt.)",
+    "url": "https://data-api.ecb.europa.eu/service/data/YC",
+    "domain": "data-api.ecb.europa.eu",
+    "bereich": "Zinsen",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "Die Kurve enthält alle Euro-Staaten, auch die hoch verschuldeten; steigt ihr Niveau stärker als die deutsche Rendite, zeigt das Stress an der Euro-Peripherie, der Europa (EWG) und Banken (XLF) in 1 bis 20 Tagen gegenüber dem Weltindex belasten und US-Anleihen (TLT) stützen könnte.",
+    "grund": "Eigene Recherche Lauf 2026-12-25T04:07Z (Zusatz 6 Rückfall: offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren). K1 Median 1 Tag, grösste Lücke 6 Tage. K2 abgelegt ab 2007-07-09: Die EZB liefert Werte ab 2004-09-06, veröffentlicht die Kurven aber erst seit 2007-07-10 (Pressemitteilung pr070710); frühere Werte waren damals nicht öffentlich und sind weggelassen (Zusatz 5). K3 offene Schnittstelle ohne Schlüssel; die ESZB-Statistik darf mit Quellenangabe frei weiterverwendet werden. VORBEHALT K3: Die Regel nimmt Daten Dritter aus; die Kurve berechnet die EZB selbst, aber aus Preisen von MTS und Ratings von Fitch, und die Kurvenseite nennt als Zweck nur öffentliche Information. K4 Abfragen mit updatedAfter (2024-01-01, 2026-06-01, 2026-12-01, 2026-12-20) liefern je nur Tage ab dem letzten Handelstag davor oder später (bei 2024-01-01 ab 2023-11-03), also keine Neuberechnung der Historie. K5 letzter Wert 2026-12-23. K6 neu: bundesbank_umlauf enthält nur Deutschland. K7 eine Anfrage, 23 s beim ersten Abruf. Zusatz 3: genau 3 Reihen. Paarvorschlag, Entscheid Reto: ecb_kurve_euroraum:niveau minus bundesbank_umlauf:bund10y (Risikoaufschlag Euroraum; Nullkupon gegen laufende Rendite, also nicht ganz deckungsgleich).",
+    "reihen": [
+      "niveau",
+      "steilheit",
+      "kurz"
+    ],
+    "aufgenommen_utc": "2026-12-25T04:07Z",
+    "geprueft_utc": "2026-12-25T04:07Z",
+    "pruefung": {
+      "niveau": {
+        "zeilen": 4974,
+        "erste": "2007-07-09",
+        "letzte": "2026-12-23",
+        "median_abstand_tage": 1,
+        "anteil_gleich": 0.0004,
+        "min": -0.264,
+        "max": 5.0686
+      },
+      "steilheit": {
+        "zeilen": 4974,
+        "erste": "2007-07-09",
+        "letzte": "2026-12-23",
+        "median_abstand_tage": 1,
+        "anteil_gleich": 0.0004,
+        "min": -0.1903,
+        "max": 2.7223
+      },
+      "kurz": {
+        "zeilen": 4974,
+        "erste": "2007-07-09",
+        "letzte": "2026-12-23",
+        "median_abstand_tage": 1,
+        "anteil_gleich": 0.0004,
+        "min": -0.833,
+        "max": 4.2912
+      }
+    },
+    "herkunft": "eigene Recherche"
   }
 ]

@@ -1,0 +1,32 @@
+{
+  "kurz": {
+    "beschreibung": "Euroraum, alle Staatsanleihen (alle Ratings), Nullkupon-Rendite 3 Monate",
+    "einheit": "Prozent",
+    "publikation": "taeglich: 'published on the ECB's website every TARGET working day at 12 noon', auf Basis der Schlusspreise des Vortags (EZB-Pressemitteilung 10.7.2007), also am folgenden Bankwerktag; darum 1 Tag.",
+    "quelle_url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_C.SV_C_YM.SR_10Y+SR_2Y+SR_3M?startPeriod=2007-07-09&format=csvdata&detail=dataonly",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (Tageswert)",
+    "verfuegbar_nach_tagen": 1
+  },
+  "niveau": {
+    "beschreibung": "Euroraum, alle Staatsanleihen (alle Ratings), Nullkupon-Rendite 10 Jahre (EZB, Svensson-Modell)",
+    "einheit": "Prozent",
+    "publikation": "taeglich: 'published on the ECB's website every TARGET working day at 12 noon', auf Basis der Schlusspreise des Vortags (EZB-Pressemitteilung 10.7.2007), also am folgenden Bankwerktag; darum 1 Tag.",
+    "quelle_url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_C.SV_C_YM.SR_10Y+SR_2Y+SR_3M?startPeriod=2007-07-09&format=csvdata&detail=dataonly",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (Tageswert)",
+    "verfuegbar_nach_tagen": 1
+  },
+  "steilheit": {
+    "beschreibung": "Euroraum, alle Staatsanleihen (alle Ratings), Nullkupon-Rendite 10 Jahre minus 2 Jahre",
+    "einheit": "Prozentpunkte",
+    "publikation": "taeglich: 'published on the ECB's website every TARGET working day at 12 noon', auf Basis der Schlusspreise des Vortags (EZB-Pressemitteilung 10.7.2007), also am folgenden Bankwerktag; darum 1 Tag.",
+    "quelle_url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_C.SV_C_YM.SR_10Y+SR_2Y+SR_3M?startPeriod=2007-07-09&format=csvdata&detail=dataonly",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (Tageswert, Differenz gleicher Tag)",
+    "verfuegbar_nach_tagen": 1
+  }
+}
