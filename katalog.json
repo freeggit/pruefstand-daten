@@ -118,7 +118,7 @@
     "domain": "fred.stlouisfed.org",
     "bereich": "Geldmarkt",
     "status": "aktiv",
-    "grund": "K1-K7 erfuellt: taeglich an Handelstagen (Gesamt-Median 1 Tag; die direkte NY-Fed-API markets.newyorkfed.org/api/rp/... unter mehreren dokumentierten Pfadvarianten (last/N.json, results/search.json mit startDate/endDate) liefert entweder nur ein rollendes Fenster von max. ca. 900 Operationen (400 Bad Request darueber) oder 400 ohne Body fuer die Datumsbereichs-Suche, daher stattdessen die von NY Fed gespeiste, oeffentliche FRED-CSV-Spiegelung RRPONTSYD ohne Login/Schluessel verwendet, Wert 2026-09-23 = 0.461 Mrd. deckt sich mit dem direkt bei der NY-Fed-API abgefragten Tageswert totalAmtAccepted=461000000 USD). Historie ab 2003 mit vereinzelten Werten vor 2013 (Testoperationen) und durchgehend taeglich seit September 2013, erster Wert 2003-02-07 weit vor 31.12.2015, ueber 3300 Werte. Reihe ist das tatsaechliche, nicht revidierbare Ergebnis abgeschlossener Fed-Operationen (kein Schaetzwert), letzter Wert vom Abruftag selbst. Nicht im bestehenden Spiegel (RRPONTSYD ist keine der gelisteten FRED-Serien). Datei klein, Abruf <5 Sek. Werte 0 bis 2553.7 Mrd. plausibel (Hoechststand 2022/2023 bekannt). | Zusatz 5 (25.9.2026): Publikationsregel geprueft, Feld publikation ('taeglich', mit Beleg) im Manifest ergaenzt; verfuegbar_nach_tagen unveraendert korrekt (keine Wochenbuendelung festgestellt). | Lauf 2026-12-19T20:15Z: markets.newyorkfed.org liefert erstmals HTTP 403 (auch Wiederholung); Sperre nicht umgangen, alte Datei (letzter Wert 2026-12-18) bleibt, Manifest mit Feld fehler; nächster Lauf erneut.",
+    "grund": "K1-K7 erfuellt: taeglich an Handelstagen (Gesamt-Median 1 Tag; die direkte NY-Fed-API markets.newyorkfed.org/api/rp/... unter mehreren dokumentierten Pfadvarianten (last/N.json, results/search.json mit startDate/endDate) liefert entweder nur ein rollendes Fenster von max. ca. 900 Operationen (400 Bad Request darueber) oder 400 ohne Body fuer die Datumsbereichs-Suche, daher stattdessen die von NY Fed gespeiste, oeffentliche FRED-CSV-Spiegelung RRPONTSYD ohne Login/Schluessel verwendet, Wert 2026-09-23 = 0.461 Mrd. deckt sich mit dem direkt bei der NY-Fed-API abgefragten Tageswert totalAmtAccepted=461000000 USD). Historie ab 2003 mit vereinzelten Werten vor 2013 (Testoperationen) und durchgehend taeglich seit September 2013, erster Wert 2003-02-07 weit vor 31.12.2015, ueber 3300 Werte. Reihe ist das tatsaechliche, nicht revidierbare Ergebnis abgeschlossener Fed-Operationen (kein Schaetzwert), letzter Wert vom Abruftag selbst. Nicht im bestehenden Spiegel (RRPONTSYD ist keine der gelisteten FRED-Serien). Datei klein, Abruf <5 Sek. Werte 0 bis 2553.7 Mrd. plausibel (Hoechststand 2022/2023 bekannt). | Zusatz 5 (25.9.2026): Publikationsregel geprueft, Feld publikation ('taeglich', mit Beleg) im Manifest ergaenzt; verfuegbar_nach_tagen unveraendert korrekt (keine Wochenbuendelung festgestellt). | Lauf 2026-12-19T20:15Z: markets.newyorkfed.org liefert erstmals HTTP 403 (auch Wiederholung); Sperre nicht umgangen, alte Datei (letzter Wert 2026-12-18) bleibt, Manifest mit Feld fehler; nächster Lauf erneut. | Hinweis Lauf 2026-12-25T16:08Z: Die Primärquelle der NY Fed ist über /api/rp/results/search.json (startDate, endDate, operationTypes) mit Datumsbereich abrufbar, je Kalenderjahr; der Umweg über FRED wäre damit ersetzbar. Für Repo geprüft, für Reverse Repo nicht. Skript unverändert, Entscheid Reto.",
     "reihen": [
       {
         "reihe": "rrp",
@@ -132,7 +132,7 @@
       }
     ],
     "aufgenommen_utc": "2026-09-23T15:44:36Z",
-    "geprueft_utc": "2026-09-23T20:47:00Z",
+    "geprueft_utc": "2026-12-25T16:08Z",
     "prioritaet": "normal"
   },
   {
@@ -828,10 +828,10 @@
     "status": "abgelehnt",
     "mechanismus": "Ungewoehnlich hohe taegliche Inanspruchnahme der staendigen Repo-Fazilitaet (SRF) zeigt akuten Dollar-/Sicherheiten-Engpass im Interbankenmarkt an und koennte kurzfristig Finanzwerte (XLF) sowie kurzfristige Zinspapiere gegenueber dem Weltindex bewegen, bevor sich der Stress in anderen Marktdaten zeigt.",
     "prioritaet": "tief",
-    "grund": "Test am 2026-09-24T22:05:00Z: die oeffentliche NY-Fed-Markets-API (markets.newyorkfed.org/api/rp/...) liefert ohne Login/Schluessel taegliche Ergebnisse der Repo-Operationen (u.a. SRF, 'operationMethod': 'Full Allotment', Satz aktuell 4.0%). Erreichbare Endpunkte: nur 'last/<N>.json' mit N<1000 (N=999 funktioniert, N=1000 liefert HTTP 400); ein datumsbereichsbasierter Endpunkt (mehrere getestete Varianten von 'search.json' mit startDate/endDate, 'propositions/search.json', 'before/.../N.json') liefert durchgehend HTTP 400 und wurde nicht gefunden -- Rueckabruf der vollen Historie ueber Pagination ist aus dieser API praktisch nicht moeglich. Unabhaengig davon: die Standing Repo Facility wurde erst am 2021-07-28 als staendige Einrichtung eingefuehrt (vorher nur sporadische, nicht taegliche Repo-Operationen der Fed in Krisen 2008 und 2019/2020, mit mehrjaehrigen Luecken dazwischen). Damit ist ein erster Wert spaetestens 31.12.2015 (K2) strukturell nicht erreichbar -- abgelehnt wegen K2, unabhaengig vom API-Zugriffsproblem. Kein Skript geschrieben, keine Daten abgelegt.",
+    "grund": "Test am 2026-09-24T22:05:00Z: die oeffentliche NY-Fed-Markets-API (markets.newyorkfed.org/api/rp/...) liefert ohne Login/Schluessel taegliche Ergebnisse der Repo-Operationen (u.a. SRF, 'operationMethod': 'Full Allotment', Satz aktuell 4.0%). Erreichbare Endpunkte: nur 'last/<N>.json' mit N<1000 (N=999 funktioniert, N=1000 liefert HTTP 400); ein datumsbereichsbasierter Endpunkt (mehrere getestete Varianten von 'search.json' mit startDate/endDate, 'propositions/search.json', 'before/.../N.json') liefert durchgehend HTTP 400 und wurde nicht gefunden -- Rueckabruf der vollen Historie ueber Pagination ist aus dieser API praktisch nicht moeglich. Unabhaengig davon: die Standing Repo Facility wurde erst am 2021-07-28 als staendige Einrichtung eingefuehrt (vorher nur sporadische, nicht taegliche Repo-Operationen der Fed in Krisen 2008 und 2019/2020, mit mehrjaehrigen Luecken dazwischen). Damit ist ein erster Wert spaetestens 31.12.2015 (K2) strukturell nicht erreichbar -- abgelehnt wegen K2, unabhaengig vom API-Zugriffsproblem. Kein Skript geschrieben, keine Daten abgelegt. | Lauf 2026-12-25T16:08Z: Befund zum Endpunkt überholt; der Datumsbereich ist über /api/rp/results/search.json abrufbar, Archiv ab 2000-07-07. Status bleibt abgelehnt, weil nyfed_repo die Standing Repo Facility enthält.",
     "reihen": [],
     "aufgenommen_utc": "2026-09-24T22:05:00Z",
-    "geprueft_utc": "2026-09-24T22:05:00Z"
+    "geprueft_utc": "2026-12-25T16:08Z"
   },
   {
     "id": "edgar_daily_index_meldungen",
@@ -2531,9 +2531,9 @@
     "bereich": "Firmenereignisse",
     "prioritaet": "hoch",
     "mechanismus": "Haeufungen von SEC-Handelsaussetzungen zeigen Betrugs- und Manipulationswellen bei Kleinwerten und erhoehen die Risikoscheu, was defensive Sektoren (XLP, XLU) kurzfristig gegenueber dem Weltindex stuetzen kann.",
-    "grund": "Test 2026-09-30T12:28Z: sec.gov liefert HTTP 403 ('Request Rate Threshold Exceeded') von dieser Umgebung; Zusatz 6: EDGAR/SEC-Quellen nicht selbst versuchen, SEC-Beschaffung nur ueber GitHub Action auf main. Nicht umgangen. | Erneut 2026-11-30T04:30Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Test 2026-12-01T16:10Z: keine Verbindung (Code 000); EDGAR/SEC ohnehin über die Action; Sperre nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-04T20:20Z: keine Verbindung (curl 000); nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-06T00:05Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-07T20:15Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-09T16:30Z: keine Verbindung (000); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-11T00:07Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-12T00:09Z: keine Verbindung (000); nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-13T04:30Z: Erreichbarkeit unverändert (403 bzw. keine Verbindung oder Inhalt nur per JavaScript/Unterseite gesperrt), nicht umgangen; nächster Lauf erneut. | Test 2026-12-14T08:30Z: HTTP 403; unveraendert, nicht umgangen; naechster Lauf erneut. | Erneut 2026-12-17T12:20Z: HTTP 403; unveraendert, nicht umgangen, naechster Lauf erneut. | Test 2026-12-18T20:25Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-21T16:20Z: HTTP 403; unverändert, nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-22T16:12Z: HTTP 403; unverändert, nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-23T08:04Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-24T08:28Z: HTTP 403; nicht umgangen, nächster Lauf erneut.",
+    "grund": "Test 2026-09-30T12:28Z: sec.gov liefert HTTP 403 ('Request Rate Threshold Exceeded') von dieser Umgebung; Zusatz 6: EDGAR/SEC-Quellen nicht selbst versuchen, SEC-Beschaffung nur ueber GitHub Action auf main. Nicht umgangen. | Erneut 2026-11-30T04:30Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Test 2026-12-01T16:10Z: keine Verbindung (Code 000); EDGAR/SEC ohnehin über die Action; Sperre nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-04T20:20Z: keine Verbindung (curl 000); nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-06T00:05Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-07T20:15Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-09T16:30Z: keine Verbindung (000); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-11T00:07Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-12T00:09Z: keine Verbindung (000); nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-13T04:30Z: Erreichbarkeit unverändert (403 bzw. keine Verbindung oder Inhalt nur per JavaScript/Unterseite gesperrt), nicht umgangen; nächster Lauf erneut. | Test 2026-12-14T08:30Z: HTTP 403; unveraendert, nicht umgangen; naechster Lauf erneut. | Erneut 2026-12-17T12:20Z: HTTP 403; unveraendert, nicht umgangen, naechster Lauf erneut. | Test 2026-12-18T20:25Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-21T16:20Z: HTTP 403; unverändert, nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-22T16:12Z: HTTP 403; unverändert, nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-23T08:04Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-24T08:28Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-25T16:08Z: HTTP 403; nicht umgangen, nächster Lauf erneut.",
     "status": "fehler",
-    "geprueft_utc": "2026-12-24T08:28Z"
+    "geprueft_utc": "2026-12-25T16:08Z"
   },
   {
     "id": "fema_katastrophenerklaerungen",
@@ -11196,9 +11196,10 @@
     "status": "kandidat",
     "prioritaet": "hoch",
     "mechanismus": "Euro-Aktien driften rund 20 Tage in Richtung der Überraschung (Valentin 2022, Post-ECB Announcement Drift).",
-    "grund": "Herkunft «Analyse» (meta/scout_empfehlungen, Eintrag K3, Stand 21.12.2026), übernommen Lernrunde 2026-12-22 nach Zusatz 9. Auftrag Reto 21.11.2026. Reihen ezb_ueberraschung_positiv_stand und ezb_ueberraschung_negativ_stand. Bauregel unverändert übernehmen: an jedem EZB-Sitzungstag (ecb_ratssitzungen_termine) Tagesrendite Euro Stoxx 50 gegen Vortag, Ersatz EWG aus dem Kursspiegel; positiv = 1 über +1, negativ = 1 unter -1 Standardabweichung der Tagesrenditen der vorangehenden 252 Handelstage. verfuegbar_nach_tagen 1. Mit dem Ersatz EWG ohne FRED baubar. Kein Doppel zu ecb_ratssitzungen_termine (dort nur Termine). | Lernrunde 2026-12-25: als NÄCHSTES bauen. Kein Quellenhindernis: EWG-Schlusskurse ab 1996-03-18 unter https://raw.githubusercontent.com/freeggit/pruefstand-daten/main/data/kurse/ewg_d.csv, Sitzungstage in data/neu/ecb_ratssitzungen_termine/sitzung.csv.gz. Falls nicht baubar, den Grund hier eintragen.",
+    "grund": "Herkunft «Analyse» (meta/scout_empfehlungen, Eintrag K3, Stand 21.12.2026), übernommen Lernrunde 2026-12-22 nach Zusatz 9. Auftrag Reto 21.11.2026. Reihen ezb_ueberraschung_positiv_stand und ezb_ueberraschung_negativ_stand. Bauregel unverändert übernehmen: an jedem EZB-Sitzungstag (ecb_ratssitzungen_termine) Tagesrendite Euro Stoxx 50 gegen Vortag, Ersatz EWG aus dem Kursspiegel; positiv = 1 über +1, negativ = 1 unter -1 Standardabweichung der Tagesrenditen der vorangehenden 252 Handelstage. verfuegbar_nach_tagen 1. Mit dem Ersatz EWG ohne FRED baubar. Kein Doppel zu ecb_ratssitzungen_termine (dort nur Termine). | Lernrunde 2026-12-25: als NÄCHSTES bauen. Kein Quellenhindernis: EWG-Schlusskurse ab 1996-03-18 unter https://raw.githubusercontent.com/freeggit/pruefstand-daten/main/data/kurse/ewg_d.csv, Sitzungstage in data/neu/ecb_ratssitzungen_termine/sitzung.csv.gz. Falls nicht baubar, den Grund hier eintragen. | Lauf 2026-12-25T16:08Z: nicht gebaut. Die Bauregel berechnet die Reihe aus Tagesrenditen (EWG, auch ab 2021). Der Auftrag des Scouts verbietet jeden Blick auf Kurse und Renditen, die Jahre ab 2021 sind versiegelt (S4); eine Ausnahme dafür steht nicht im Auftrag. Entscheid Reto nötig: Ausnahme in den Auftrag aufnehmen oder die Reihe in der Suchmaschine bilden, wo die Kurse ohnehin liegen.",
     "reihen": [],
-    "aufgenommen_utc": "2026-12-22T09:45Z"
+    "aufgenommen_utc": "2026-12-22T09:45Z",
+    "geprueft_utc": "2026-12-25T16:08Z"
   },
   {
     "id": "eia_wti_terminkurs_rclc1",
@@ -11830,5 +11831,33 @@
     ],
     "aufgenommen_utc": "2026-12-25T09:45Z",
     "geprueft_utc": "2026-12-25T12:07Z"
+  },
+  {
+    "id": "nyfed_repo",
+    "name": "NY Fed: ausstehende Repo-Geschäfte der Fed (befristete Dollar-Kredite gegen Wertpapiere), Bestand je Tag",
+    "url": "https://markets.newyorkfed.org/api/rp/results/search.json",
+    "domain": "newyorkfed.org",
+    "bereich": "Geldmarkt",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "Leihen sich Händler bei der Fed plötzlich viel Geld gegen Wertpapiere, ist der private Repo-Markt angespannt (September 2001, 2008, September 2019, März 2020); das könnte Banken (XLF) in den folgenden 1 bis 20 Handelstagen gegenüber dem Weltindex belasten und US-Anleihen (TLT) bewegen.",
+    "grund": "Eigene Recherche Lauf 2026-12-25T16:08Z (Zusatz 6 Rückfall: offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren). Ersetzt nyfed_srf: der damals nicht gefundene Datumsbereich geht über /api/rp/results/search.json mit startDate, endDate, operationTypes, je Kalenderjahr eine Anfrage; das Archiv reicht bis 2000-07-07. K1 Median 1 Tag (Montag bis Freitag). K2 ab 2000-10-09 (gut 90 Tage nach Archivbeginn, weil ältere, noch laufende Geschäfte im Archiv fehlen; längste Laufzeit im Archiv rund 85 Tage). K3 offen ohne Schlüssel, gleiche Terms of Use wie nyfed_wertpapierkaeufe (nicht erneut gelesen). K4 Operationsergebnisse; Altbestand trägt lastUpdated 2013-09-28 (Migration), ob dabei Beträge geändert wurden, ist nicht belegbar. K5 letzte Operation 2026-12-24. K6 kein Doppel (nyfed_rrp = Reverse Repo, nyfed_wertpapierkaeufe = endgültige Käufe, ecb_usd_tender = Euroraum). K7 27 Anfragen, 12 s. Berechnung: Summe der Zuteilungen mit Valuta <= Tag < Fälligkeit, 4889 Operationen. Gegenprobe: 255.619 Mrd USD am 2020-01-01 stimmt mit dem Fed-Ausweis H.4.1 vom 2.1.2020 überein. Höchstwert 495.7 Mrd am 2020-03-17. VORBEHALTE: 56% Nulltage, darum 58% gleiche Folgewerte (kein Abruffehler); 2010 bis August 2019 praktisch null (nur Testgeschäfte), 2000 bis 2008 dagegen tägliche Routinesteuerung, also starke Regimewechsel; aussagekräftig vor allem als Veränderung in Stressphasen.",
+    "reihen": [
+      "repo_ausstehend"
+    ],
+    "aufgenommen_utc": "2026-12-25T16:08Z",
+    "geprueft_utc": "2026-12-25T16:08Z",
+    "pruefung": {
+      "repo_ausstehend": {
+        "zeilen": 6839,
+        "erste": "2000-10-09",
+        "letzte": "2026-12-24",
+        "median_abstand_tage": 1,
+        "anteil_gleich": 0.5816,
+        "min": 0.0,
+        "max": 495.7
+      }
+    },
+    "herkunft": "eigene Recherche"
   }
 ]

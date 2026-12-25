@@ -1,0 +1,12 @@
+{
+  "repo_ausstehend": {
+    "beschreibung": "Ausstehende Repo-Geschaefte der Fed (Kredit gegen Wertpapiere, einschliesslich Standing Repo Facility), Bestand am Tagesende. Quelle: Federal Reserve Bank of New York, Nutzung nach deren Terms of Use.",
+    "einheit": "Milliarden USD",
+    "publikation": "taeglich: Die New York Fed veroeffentlicht das Ergebnis jeder Operation kurz nach deren Schluss (Feld lastUpdated Sekunden bis Minuten nach closeTime, z.B. 31.12.2019: Schluss 08:00, Ergebnis 08:00:45), also am oder vor dem Valutatag.",
+    "quelle_url": "https://markets.newyorkfed.org/api/rp/results/search.json",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "Summe der Zuteilungen mit Valuta <= Tag < Faelligkeit, Montag bis Freitag",
+    "verfuegbar_nach_tagen": 0
+  }
+}
