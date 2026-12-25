@@ -1,5 +1,5 @@
 {
- "erzeugt_utc": "2026-12-24T02:34:46Z",
+ "erzeugt_utc": "2026-12-25T02:31:01Z",
  "reihen": {
   "energie:preis_ch": {
    "dateien": [
@@ -17,7 +17,7 @@
     "data/hr/energie/preis_ch_2026.csv.gz"
    ],
    "zeilen": 108596,
-   "fehler": "2026: <urlopen error [Errno 104] Connection reset by peer>",
+   "fehler": "2026: HTTP Error 503: Service Unavailable",
    "erste": "2015-01-01T00:00:00Z",
    "letzte": "2026-12-23T22:45:00Z"
   },
@@ -37,7 +37,7 @@
     "data/hr/energie/erzeugung_ch_2026.csv.gz"
    ],
    "zeilen": 104975,
-   "fehler": "2026: <urlopen error [Errno 104] Connection reset by peer>",
+   "fehler": "2026: HTTP Error 503: Service Unavailable",
    "erste": "2015-01-01T00:00:00Z",
    "letzte": "2026-12-22T22:00:00Z"
   },
@@ -57,7 +57,7 @@
     "data/hr/energie/preis_de_2026.csv.gz"
    ],
    "zeilen": 137330,
-   "fehler": "2026: <urlopen error [Errno 104] Connection reset by peer>",
+   "fehler": "2026: HTTP Error 503: Service Unavailable",
    "erste": "2015-01-01T00:00:00Z",
    "letzte": "2026-12-23T22:45:00Z"
   },
@@ -77,7 +77,7 @@
     "data/hr/energie/erzeugung_de_2026.csv.gz"
    ],
    "zeilen": 419906,
-   "fehler": "2026: <urlopen error [Errno 104] Connection reset by peer>",
+   "fehler": "2026: HTTP Error 503: Service Unavailable",
    "erste": "2015-01-01T00:00:00Z",
    "letzte": "2026-12-23T00:15:00Z"
   }
