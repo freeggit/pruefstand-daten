@@ -1717,10 +1717,10 @@
   "url": "https://www.sec.gov/Archives/edgar/full-index/2026/QTR3/master.gz"
  },
  "edgar_2026q4": {
-  "abruf_utc": "2026-12-25T10:22:49Z",
+  "abruf_utc": "2026-12-26T09:50:53Z",
   "bytes": 24094380,
   "meldungen": 15832,
-  "sha256": "16ae435c16029b57d9474dda523f0d492915fb928098b5c3864417ac9dc4dc83",
+  "sha256": "5f47bb3848cb7391239f973e17897f93843f3e7f77d285be0cb325b87490b327",
   "url": "https://www.sec.gov/Archives/edgar/full-index/2026/QTR4/master.gz"
  }
 }
