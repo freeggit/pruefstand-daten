@@ -3812,8 +3812,8 @@
    "lauf_id": "L20261226T114218Z",
    "s_dokument": "suche/S0103.json",
    "ergebnis_hash": "4f2b243dff25e388",
-   "gesamt": "teilweise",
-   "importierbar": false
+   "gesamt": "vollständig",
+   "importierbar": true
   }
  ],
  "letzter_lauf_utc": "2026-12-26T14:40Z",
@@ -6074,7 +6074,7 @@
   },
   "ausnahmen_abgedeckt": []
  },
- "letzter_eingabe_hash": "55378f95100541f8",
- "letzter_gueltiger_lauf": "L20261225T115732Z",
+ "letzter_eingabe_hash": "a6b1c9cece36e6b6",
+ "letzter_gueltiger_lauf": "L20261226T114218Z",
  "letzter_entscheidung_hash": "add511c74ffd9625"
 }
