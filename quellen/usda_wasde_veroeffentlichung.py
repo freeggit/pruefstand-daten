@@ -34,6 +34,7 @@ ROW_PAT = re.compile(
     r'<time datetime="(\d{4}-\d{2}-\d{2})T'
 )
 MAX_PAGES = 90
+WARTEN = (1, 3, 8, 15, 25)  # Sekunden zwischen den Versuchen je Seite
 ERSTER = datetime.date(1973, 9, 17)  # fruehester in ESMIS gelisteter Bericht = Ende der Liste
 # Korrektur 2.10.2026 (Datenaudit): Neuauflage eines schon erschienenen Berichts, kein eigener Termin.
 # https://usda.gov/oce/commodity-markets/wasde/historical-revisions: "On December 14 2018, the December
@@ -49,8 +50,10 @@ def daterange(start, end):
         d += one
 
 
-def fetch_page(page):
+def fetch_page(page, versuch=0):
     url = BASE_URL if page == 0 else "%s?page=%d" % (BASE_URL, page)
+    if versuch >= 2:  # Lernrunde 26.12.2026: eigene Adresse, damit nicht dieselbe zwischengespeicherte Antwort kommt
+        url += "%sversuch=%d" % ("&" if page else "?", versuch)
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=30) as resp:
         return resp.read().decode("utf-8", "replace")
@@ -59,14 +62,16 @@ def fetch_page(page):
 def fetch_all_dates():
     # Lernrunde 24.12.2026: Statt der verlangten Seite liefert das Archiv manchmal eine ohne neuen Termin (leer oder
     # nur der neuste Bericht); dann fehlte eine ganze Seite. Dieselbe Antwort kommt nach dem Listenende. Darum: Schluss
-    # erst, wenn der frueheste Bericht (ERSTER) erreicht ist; vorher bis zu drei Versuche, dann Abruffehler.
+    # erst, wenn der frueheste Bericht (ERSTER) erreicht ist; vorher mehrere Versuche, dann Abruffehler.
+    # Lernrunde 26.12.2026: sechs statt drei Versuche (WARTEN), weil 1 bis 3 s Abstand oft nicht reichten.
     dates = set()
     for page in range(MAX_PAGES):
-        for versuch in range(3):
-            found = {datetime.date.fromisoformat(s) for s in ROW_PAT.findall(fetch_page(page))}
+        for versuch in range(len(WARTEN) + 1):
+            found = {datetime.date.fromisoformat(s) for s in ROW_PAT.findall(fetch_page(page, versuch))}
             if found - dates:
                 break
-            time.sleep(1 + versuch)
+            if versuch < len(WARTEN):
+                time.sleep(WARTEN[versuch])
         else:
             raise SystemExit("Abruffehler %s: Seite %d ohne neuen Termin vor dem Listenende; "
                              "bisherige Datei bleibt" % (ID, page))

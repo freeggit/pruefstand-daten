@@ -11430,7 +11430,7 @@
     "status": "aktiv",
     "prioritaet": "hoch",
     "mechanismus": "Gehäufte Meldungen über Werkschliessungen, Konkurse und Stellenabbau (rund die Hälfte der Fälle aus der Industrie) zeigen eine Nachfrageschwäche in Europa an und könnten Deutschland (EWG) und zyklische Sektoren (XLI, XLB) über einige Wochen gegenüber dem Weltindex belasten; gehäufter Stellenaufbau umgekehrt.",
-    "grund": "Eigene Recherche Lauf 2026-12-24T00:08Z (Zusatz 6 Punkt 5, Werkschliessungen). K1 Kalendertage, Median 1 Tag. K2 ab 2005-01-01, 8022 Zeilen; die Datenbank beginnt 2002, die Jahre 2002 bis 2004 sind weggelassen, weil viele Fälle erst Monate später erfasst wurden (Fallnummern gegen Datum). K3 Export-Knopf der Webseite ohne Login und Schlüssel, robots.txt fehlt (404); laut Suchergebnis erlaubt die Seite «Legal information» die Weiterverwendung auch kommerziell mit Quellenangabe, die Seite selbst antwortete mit 429 und wurde nicht im Wortlaut gelesen (nachholen). K4 EINSCHRÄNKUNG: Liste wird nachträglich ergänzt und Fälle werden bei neuen Tatsachen angepasst (revidiert = true); Datum ist die erste Medienmeldung, kein Rückdatieren durch uns. Aus den Fallnummern geschätzt sind nach 14 Tagen rund 70 bis 94%, nach 35 Tagen rund 80 bis 97%, nach 90 Tagen rund 86 bis 99% der Fälle erfasst; darum verfuegbar_nach_tagen 35. Ein Rest bleibt später ergänzt, der Vergleich zweier Abrufe fehlt noch. K5 letzter Fall 2026-12-18; Nullen nur bis zum jüngsten Fall. K6 neu. K7 eine Anfrage, 2,8 MB, 4 s. Vereinigtes Königreich ausgeschlossen (Erfassung endet Anfang 2021, sonst Strukturbruch), ebenso «European Union» und «World» (Doppelzählung laut Methodenseite). Restlicher Bruch: Norwegen ab 2006, Kroatien ab 2012. 250 Fälle der ganzen Datenbank ohne Stellenzahl sind keiner Richtung zugeteilt. Gleiche Folgewerte 27,9% und 28,8% (über 20%, erklärbar: kleine Zählwerte, Wochenenden mit 0). Deutlicher Wochenrhythmus. Nur 2 Reihen, keine Aufteilung nach Land oder Sektor (Qualität vor Menge). Aktiv: abbau, aufbau.",
+    "grund": "Eigene Recherche Lauf 2026-12-24T00:08Z (Zusatz 6 Punkt 5, Werkschliessungen). K1 Kalendertage, Median 1 Tag. K2 ab 2005-01-01, 8022 Zeilen; die Datenbank beginnt 2002, die Jahre 2002 bis 2004 sind weggelassen, weil viele Fälle erst Monate später erfasst wurden (Fallnummern gegen Datum). K3 Export-Knopf der Webseite ohne Login und Schlüssel, robots.txt fehlt (404); laut Suchergebnis erlaubt die Seite «Legal information» die Weiterverwendung auch kommerziell mit Quellenangabe, die Seite selbst antwortete mit 429 und wurde nicht im Wortlaut gelesen (nachholen). K4 EINSCHRÄNKUNG: Liste wird nachträglich ergänzt und Fälle werden bei neuen Tatsachen angepasst (revidiert = true); Datum ist die erste Medienmeldung, kein Rückdatieren durch uns. Aus den Fallnummern geschätzt sind nach 14 Tagen rund 70 bis 94%, nach 35 Tagen rund 80 bis 97%, nach 90 Tagen rund 86 bis 99% der Fälle erfasst; darum verfuegbar_nach_tagen 35. Ein Rest bleibt später ergänzt, der Vergleich zweier Abrufe fehlt noch. K5 letzter Fall 2026-12-18; Nullen nur bis zum jüngsten Fall. K6 neu. K7 eine Anfrage, 2,8 MB, 4 s. Vereinigtes Königreich ausgeschlossen (Erfassung endet Anfang 2021, sonst Strukturbruch), ebenso «European Union» und «World» (Doppelzählung laut Methodenseite). Restlicher Bruch: Norwegen ab 2006, Kroatien ab 2012. 250 Fälle der ganzen Datenbank ohne Stellenzahl sind keiner Richtung zugeteilt. Gleiche Folgewerte 27,9% und 28,8% (über 20%, erklärbar: kleine Zählwerte, Wochenenden mit 0). Deutlicher Wochenrhythmus. Nur 2 Reihen, keine Aufteilung nach Land oder Sektor (Qualität vor Menge). Aktiv: abbau, aufbau. | Lernrunde 2026-12-26: Der offene Export ist zu. Die Seite https://apps.eurofound.europa.eu/restructuring-events zeigt statt «Export data» den Knopf «Request data access (.csv)» (Antragsformular) und 0 Ereignisse der letzten 100 Tage; factsheetscsv liefert nur die Kopfzeile. Kein Fehler im Skript, nichts umgehen. Entscheid Reto: Zugang beantragen oder ruhend setzen. Alte Daten bleiben.",
     "reihen": [
       {
         "reihe": "abbau",
@@ -12081,5 +12081,20 @@
       }
     },
     "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "opec_ankuendigungstage_kaenzig",
+    "name": "OPEC: Ankündigungstage der Förderentscheide 1983 bis 2017 (Känzig 2021, Tabelle B.1)",
+    "url": "https://mpra.ub.uni-muenchen.de/106249/1/MPRA_paper_106249.pdf",
+    "domain": "mpra.ub.uni-muenchen.de",
+    "bereich": "Rohstoffkartelle (Förderentscheide)",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Förderentscheide der OPEC verschieben die Erwartung zum künftigen Ölangebot; Energie (XLE) und Öl (USO) könnten darauf über 1 bis 5 Handelstage gegenüber dem Weltindex reagieren, nach Kürzungen eher als nach Erhöhungen.",
+    "grund": "Eigene Recherche Lernrunde 2026-12-26 (neuer Bereich). Kein Doppel: opec_ministertreffen_tage wurde nur abgelehnt, weil opec.org sperrt (403); diese Quelle ist ein öffentlich abrufbares Arbeitspapier (HTTP 200, 6.7 MB) mit allen Ankündigungstagen ab 19.7.1983 (Zusatz 4: Beginn vor 1990). Literatur uneinheitlich: Demirer/Kutan 2010 finden Nachlauf im Ölpreis nur nach Kürzungen; IMF WP 2022/183 findet keine lange Wirkung. OFFEN: (1) K5: Tabelle endet 2017; für die Fortsetzung fehlt eine offene Quelle, ohne sie ist kein Vorwärtstest möglich. (2) Nur Termine: die Richtung (Kürzung, unverändert, Erhöhung) fehlt und dürfte nicht aus Kursen abgeleitet werden. (3) K3: Nutzung der Tabelle prüfen (Reto). (4) Nur die Spalte «Announcement date» nehmen, nie «Control date»; Ankündigungen nach Börsenschluss: verfuegbar_nach_tagen 1. Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": null,
+    "geprueft_utc": "2026-12-26T09:35Z",
+    "herkunft": "Lernrunde"
   }
 ]
