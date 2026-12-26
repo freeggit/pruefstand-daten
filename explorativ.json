@@ -1,6 +1,6 @@
 {
  "titel": "Explorative Grundreihen (Verfassung V3.11/V3.12, E30)",
- "stand": "2026-12-15",
+ "stand": "2026-12-26",
  "grundsatz": "Bestätigungsfähig ist eine Reihe nur mit Beleg, dass der Wert damals öffentlich war. Die hier genannten Grundreihen bleiben im Suchraum, sind gekennzeichnet und können kein Finalist werden. Das gilt auch für Paare und Indizes, die aus ihnen gebildet sind.",
  "freigabe": "Reto, 6.10.2026: «gerne weiter gem deinen empfehlungen» (Empfehlung im Zwischenbericht vom 5.10.2026: Liste freigeben)",
  "schluessel": {
@@ -15,7 +15,8 @@
   "neu:usfs_fpa_fod_waldbraende:": "USFS/NIFC Waldbrand-Einsätze (IRWIN/WFIGS): Wert am Einstiegstag nicht als öffentlich belegt, Daten später bereinigt (Gegenprüfung gp_2026-12-01_2)",
   "neu:wikidata_flugunfaelle:anzahl_alle": "Wikidata-Flugunfälle, alle Unfälle: kleinere Unfälle werden teils Jahre später nachgetragen; Wert am Einstiegstag nicht als öffentlich belegt (Gegenprüfung gp_2026-12-04_1)",
   "neu:cboe_korrelation_dispersion:": "Cboe-Korrelations- und Dispersionsindizes (COR1M, COR3M, DSPX): erst 2021 bzw. 2023 eingeführt, Werte davor von Cboe rückgerechnet; kein Wert der Discovery war am Einstiegstag öffentlich (Gegenprüfung gp_2026-12-08_1)",
-  "neu:gpr_geopolitisches_risiko_taeglich:": "Täglicher Geopolitical Risk Index (Caldara/Iacoviello): Suchbegriffe 2021 geändert, Reihe ab 1985 mit der neuen Methode geführt und rückwirkend revidiert; kein Wert der Discovery war in dieser Form am Einstiegstag öffentlich (Vorschlag 33, Gegenprüfung gp_2026-12-11_1)"
+  "neu:gpr_geopolitisches_risiko_taeglich:": "Täglicher Geopolitical Risk Index (Caldara/Iacoviello): Suchbegriffe 2021 geändert, Reihe ab 1985 mit der neuen Methode geführt und rückwirkend revidiert; kein Wert der Discovery war in dieser Form am Einstiegstag öffentlich (Vorschlag 33, Gegenprüfung gp_2026-12-11_1)",
+  "neu:eurofound_restrukturierungen:": "Eurofound-Restrukturierungen (Abbau, Aufbau): Fälle stehen mit dem Tag der ersten Medienmeldung, werden aber Monate bis Jahre später nachgetragen oder angepasst; nach 35 Tagen sind s.W. 5 bis 15% der Fälle noch nicht erfasst; Wert am Einstiegstag nicht als öffentlich belegt (Gegenprüfung gp_2026-12-25_1)"
  },
  "muster": {
   "^sec:[^:]+:(?!markt_)": "SEC-Sektorreihen: Zuordnung der Firma zum Sektor zum Meldezeitpunkt steht noch aus (Paket 3)"
@@ -50,6 +51,12 @@
    "eintrag": "praefixe: neu:gpr_geopolitisches_risiko_taeglich:",
    "grund": "Gegenprüfung 11.12.2026, Befund gp_2026-12-11_1 (Klasse B): alle Cboe- und Indexreihen gegen Einführungstage abgleichen. «The search terms of the index were last changed in 2021 and incorporate a slightly different methodology relative to the old (2018) index (GPR_OLD).» und «in some cases there could be minor revisions of the data extending further back» https://www.matteoiacoviello.com/gpr.htm ; «The Geopolitical Risk Index has been revised in October 2021 with a slightly updated methodology.» https://www.matteoiacoviello.com/gpr2019.htm",
    "freigabe": "Reto, 15.12.2026: «freugeben» (Antwort auf die Empfehlung «33 und 34 freigeben»; Vorbereitung 15.12.2026: «gerne vorbereiten»)"
+  },
+  {
+   "datum": "2026-12-26",
+   "eintrag": "praefixe: neu:eurofound_restrukturierungen:",
+   "grund": "Gegenprüfung 25.12.2026, Befund gp_2026-12-25_1 (Klasse B), Vorschlag 1; Manifest (claude/daten-neu): «Die Korrespondenten erfassen den Fall spaeter; aus der Reihenfolge der Fallnummern geschaetzt sind nach 35 Tagen je nach Jahr rund 80 bis 95% der Faelle eingetragen.»; Katalog: «Liste wird nachträglich ergänzt und Fälle werden bei neuen Tatsachen angepasst (revidiert = true)»",
+   "freigabe": "Reto, 26.12.2026: «freigeben» (Vorschlag meta/vorschlag_explorativ_eurofound_2026-12-26 zu Gegenprüfung gp_2026-12-25_1; Vorbereitung im Update vom 26.12.2026)"
   }
  ]
 }
