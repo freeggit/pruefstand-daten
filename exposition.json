@@ -199,6 +199,18 @@
    "erst_zeit": "2026-11-19T16:01Z",
    "beleg": "suche/laeufe/L20261119T140005Z.json"
   },
+  "neu_bis_leitzinsen_schwellenlaender_erhoehungen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261226T114218Z",
+   "erst_zeit": "2026-12-26T14:40Z",
+   "beleg": "suche/laeufe/L20261226T114218Z.json"
+  },
+  "neu_bis_leitzinsen_schwellenlaender_senkungen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261226T114218Z",
+   "erst_zeit": "2026-12-26T14:40Z",
+   "beleg": "suche/laeufe/L20261226T114218Z.json"
+  },
   "neu_bitcoin_onchain_gebuehren": {
    "erst_dokument": "S0009",
    "erst_lauf": null,
@@ -571,6 +583,12 @@
    "erst_zeit": "2026-11-11T14:21Z",
    "beleg": "suche/laeufe/L20261111T121632Z.json"
   },
+  "neu_ecb_spitzenrefinanzierung_nutzung_spitzenrefinanzierung": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261226T114218Z",
+   "erst_zeit": "2026-12-26T14:40Z",
+   "beleg": "suche/laeufe/L20261226T114218Z.json"
+  },
   "neu_ecb_usd_tender_usd_ausstehend": {
    "erst_dokument": null,
    "erst_lauf": "L20261225T115732Z",
@@ -600,6 +618,12 @@
    "erst_lauf": "L20261114T115120Z",
    "erst_zeit": "2026-11-14T13:46Z",
    "beleg": "suche/laeufe/L20261114T115120Z.json"
+  },
+  "neu_esma_aktienprospekte_aktienprospekte": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261226T114218Z",
+   "erst_zeit": "2026-12-26T14:40Z",
+   "beleg": "suche/laeufe/L20261226T114218Z.json"
   },
   "neu_eu_beihilfe_entscheide_genehmigungen": {
    "erst_dokument": null,
@@ -1651,6 +1675,18 @@
    "erst_zeit": "2026-10-07T20:47Z",
    "beleg": "suche/laeufe/L20261007T180559Z.json"
   },
+  "neu_noaa_cpc_zirkulation_ao": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261226T114218Z",
+   "erst_zeit": "2026-12-26T14:40Z",
+   "beleg": "suche/laeufe/L20261226T114218Z.json"
+  },
+  "neu_noaa_cpc_zirkulation_pna": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261226T114218Z",
+   "erst_zeit": "2026-12-26T14:40Z",
+   "beleg": "suche/laeufe/L20261226T114218Z.json"
+  },
   "neu_noaa_ghcn_central_park_wetter_niederschlag_mm": {
    "erst_dokument": null,
    "erst_lauf": "L20261114T115120Z",
@@ -1704,6 +1740,12 @@
    "erst_lauf": "L20261113T124343Z",
    "erst_zeit": "2026-11-13T15:59Z",
    "beleg": "suche/laeufe/L20261113T124343Z.json"
+  },
+  "neu_nyfed_repo_repo_ausstehend": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261226T114218Z",
+   "erst_zeit": "2026-12-26T14:40Z",
+   "beleg": "suche/laeufe/L20261226T114218Z.json"
   },
   "neu_nyfed_rrp_rrp": {
    "erst_dokument": "S0009",
@@ -1854,6 +1896,18 @@
    "erst_lauf": "L20261205T135508Z",
    "erst_zeit": "2026-12-05T16:35Z",
    "beleg": "suche/laeufe/L20261205T135508Z.json"
+  },
+  "neu_rohstoffindex_rollfenster_rollfenster": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261226T114218Z",
+   "erst_zeit": "2026-12-26T14:40Z",
+   "beleg": "suche/laeufe/L20261226T114218Z.json"
+  },
+  "neu_rohstoffindex_rollfenster_vorfenster": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261226T114218Z",
+   "erst_zeit": "2026-12-26T14:40Z",
+   "beleg": "suche/laeufe/L20261226T114218Z.json"
   },
   "neu_rrc_texas_bohrgenehmigungen_genehmigungen_alle": {
    "erst_dokument": null,
@@ -3056,8 +3110,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261225T115732Z",
-  "zeit_utc": "2026-12-25T15:28Z",
-  "grundreihen_n": 508
+  "lauf_id": "L20261226T114218Z",
+  "zeit_utc": "2026-12-26T14:40Z",
+  "grundreihen_n": 517
  }
 }

@@ -1,5 +1,5 @@
 {
- "kumuliert": 991710,
+ "kumuliert": 1004275,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -462,6 +462,16 @@
   "neu_b3_ibovespa_rebalancing_termine_erste_vorschau_stand",
   "neu_b3_ibovespa_rebalancing_termine_letzte_vorschau_stand",
   "neu_b3_ibovespa_rebalancing_termine_stichtag_stand",
+  "neu_bis_leitzinsen_schwellenlaender_erhoehungen_d1",
+  "neu_bis_leitzinsen_schwellenlaender_erhoehungen_d20",
+  "neu_bis_leitzinsen_schwellenlaender_erhoehungen_d5",
+  "neu_bis_leitzinsen_schwellenlaender_erhoehungen_stand",
+  "neu_bis_leitzinsen_schwellenlaender_erhoehungen_z252",
+  "neu_bis_leitzinsen_schwellenlaender_senkungen_d1",
+  "neu_bis_leitzinsen_schwellenlaender_senkungen_d20",
+  "neu_bis_leitzinsen_schwellenlaender_senkungen_d5",
+  "neu_bis_leitzinsen_schwellenlaender_senkungen_stand",
+  "neu_bis_leitzinsen_schwellenlaender_senkungen_z252",
   "neu_bitcoin_onchain_gebuehren_d1",
   "neu_bitcoin_onchain_gebuehren_d20",
   "neu_bitcoin_onchain_gebuehren_d5",
@@ -728,6 +738,11 @@
   "neu_ecb_kurve_euroraum_steilheit_stand",
   "neu_ecb_kurve_euroraum_steilheit_z252",
   "neu_ecb_ratssitzungen_termine_sitzung_stand",
+  "neu_ecb_spitzenrefinanzierung_nutzung_spitzenrefinanzierung_d1",
+  "neu_ecb_spitzenrefinanzierung_nutzung_spitzenrefinanzierung_d20",
+  "neu_ecb_spitzenrefinanzierung_nutzung_spitzenrefinanzierung_d5",
+  "neu_ecb_spitzenrefinanzierung_nutzung_spitzenrefinanzierung_stand",
+  "neu_ecb_spitzenrefinanzierung_nutzung_spitzenrefinanzierung_z252",
   "neu_ecb_usd_tender_usd_ausstehend_d1",
   "neu_ecb_usd_tender_usd_ausstehend_d20",
   "neu_ecb_usd_tender_usd_ausstehend_d5",
@@ -753,6 +768,11 @@
   "neu_ema_zulassungsentscheide_zulassungen_neu_d5",
   "neu_ema_zulassungsentscheide_zulassungen_neu_stand",
   "neu_ema_zulassungsentscheide_zulassungen_neu_z252",
+  "neu_esma_aktienprospekte_aktienprospekte_d1",
+  "neu_esma_aktienprospekte_aktienprospekte_d20",
+  "neu_esma_aktienprospekte_aktienprospekte_d5",
+  "neu_esma_aktienprospekte_aktienprospekte_stand",
+  "neu_esma_aktienprospekte_aktienprospekte_z252",
   "neu_eu_beihilfe_entscheide_genehmigungen_d1",
   "neu_eu_beihilfe_entscheide_genehmigungen_d20",
   "neu_eu_beihilfe_entscheide_genehmigungen_d5",
@@ -1521,6 +1541,16 @@
   "neu_noaa_cpc_heizgradtage_taeglich_hdd_conus_d5",
   "neu_noaa_cpc_heizgradtage_taeglich_hdd_conus_stand",
   "neu_noaa_cpc_heizgradtage_taeglich_hdd_conus_z252",
+  "neu_noaa_cpc_zirkulation_ao_d1",
+  "neu_noaa_cpc_zirkulation_ao_d20",
+  "neu_noaa_cpc_zirkulation_ao_d5",
+  "neu_noaa_cpc_zirkulation_ao_stand",
+  "neu_noaa_cpc_zirkulation_ao_z252",
+  "neu_noaa_cpc_zirkulation_pna_d1",
+  "neu_noaa_cpc_zirkulation_pna_d20",
+  "neu_noaa_cpc_zirkulation_pna_d5",
+  "neu_noaa_cpc_zirkulation_pna_stand",
+  "neu_noaa_cpc_zirkulation_pna_z252",
   "neu_noaa_ghcn_central_park_wetter_niederschlag_mm_d1",
   "neu_noaa_ghcn_central_park_wetter_niederschlag_mm_d20",
   "neu_noaa_ghcn_central_park_wetter_niederschlag_mm_d5",
@@ -1562,6 +1592,11 @@
   "neu_nvd_kritische_schwachstellen_anzahl_neu_d5",
   "neu_nvd_kritische_schwachstellen_anzahl_neu_stand",
   "neu_nvd_kritische_schwachstellen_anzahl_neu_z252",
+  "neu_nyfed_repo_repo_ausstehend_d1",
+  "neu_nyfed_repo_repo_ausstehend_d20",
+  "neu_nyfed_repo_repo_ausstehend_d5",
+  "neu_nyfed_repo_repo_ausstehend_stand",
+  "neu_nyfed_repo_repo_ausstehend_z252",
   "neu_nyfed_rrp_rrp_d1",
   "neu_nyfed_rrp_rrp_d20",
   "neu_nyfed_rrp_rrp_d5",
@@ -1663,6 +1698,8 @@
   "neu_riksbank_schweden_kurve_steilheit_d5",
   "neu_riksbank_schweden_kurve_steilheit_stand",
   "neu_riksbank_schweden_kurve_steilheit_z252",
+  "neu_rohstoffindex_rollfenster_rollfenster_stand",
+  "neu_rohstoffindex_rollfenster_vorfenster_stand",
   "neu_rrc_texas_bohrgenehmigungen_genehmigungen_alle_d1",
   "neu_rrc_texas_bohrgenehmigungen_genehmigungen_alle_d20",
   "neu_rrc_texas_bohrgenehmigungen_genehmigungen_alle_d5",
@@ -2989,11 +3026,17 @@
    "datei": "suche/S0102.json",
    "kandidaten": 650208,
    "in_db": false
+  },
+  {
+   "nr": 103,
+   "datei": "suche/S0103.json",
+   "kandidaten": 662773,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-12-25T15:28Z",
+ "letzter_suchlauf_utc": "2026-12-26T14:40Z",
  "pruefung_lernrunde_utc": "2026-12-26T09:40:00Z",
- "letzter_code_hash": "11de19df10ffc172",
+ "letzter_code_hash": "aaff92f95c2a9671",
  "methode": "M4",
  "vorreg": [
   {
@@ -3763,11 +3806,19 @@
    "ergebnis_hash": "56b1e78e7aedb43d",
    "gesamt": "vollständig",
    "importierbar": true
+  },
+  {
+   "datei": "suche/laeufe/L20261226T114218Z.json",
+   "lauf_id": "L20261226T114218Z",
+   "s_dokument": "suche/S0103.json",
+   "ergebnis_hash": "4f2b243dff25e388",
+   "gesamt": "teilweise",
+   "importierbar": false
   }
  ],
- "letzter_lauf_utc": "2026-12-25T15:28Z",
- "letztes_vollarchiv": "suche/S0102_alle.csv.gz",
- "letzter_ergebnis_hash": "56b1e78e7aedb43d",
+ "letzter_lauf_utc": "2026-12-26T14:40Z",
+ "letztes_vollarchiv": "suche/S0103_alle.csv.gz",
+ "letzter_ergebnis_hash": "4f2b243dff25e388",
  "konflikte": [
   {
    "wo": "index",
@@ -6002,15 +6053,15 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 508,
+  "grundreihen_n": 517,
   "neu_in_diesem_lauf": 9
  },
- "letztes_vollarchiv_ergebnis_hash": "56b1e78e7aedb43d",
+ "letztes_vollarchiv_ergebnis_hash": "4f2b243dff25e388",
  "pruefungen_bestanden": {
-  "pruef_hash": "55141f1b046cd028",
-  "lauf_id": "L20261221T124220Z",
-  "zeit_utc": "2026-12-21T15:30:46Z",
-  "eingabe_hash": "84242e7f29d53823",
+  "pruef_hash": "da85ea42c729430a",
+  "lauf_id": "L20261226T114218Z",
+  "zeit_utc": "2026-12-26T14:41:08Z",
+  "eingabe_hash": "cb870a4a471d66d3",
   "umgebung": {
    "python": "3.12.15",
    "NPY_DISABLE_CPU_FEATURES": "X86_V4 AVX512_ICL AVX512_SPR",
@@ -6025,5 +6076,5 @@
  },
  "letzter_eingabe_hash": "55378f95100541f8",
  "letzter_gueltiger_lauf": "L20261225T115732Z",
- "letzter_entscheidung_hash": "842fd026ca1d133d"
+ "letzter_entscheidung_hash": "add511c74ffd9625"
 }

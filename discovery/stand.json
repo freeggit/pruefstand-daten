@@ -3314,6 +3314,24 @@
    "aufgenommen_utc": "2026-11-14T11:51:42Z",
    "lauf_id": "L20261114T115120Z"
   },
+  "n__neu__eurofound_restrukturierungen__abbau.csv.gz": {
+   "datei": "n__neu__eurofound_restrukturierungen__abbau.csv.gz@0e01c7e9e734b396",
+   "sha": "0e01c7e9e734b39687ae59cc0549812378ae7f48a0ae94317b4aadc8dcd7fb78",
+   "sha_inhalt": "c69ffdef3d194442f324777563a0b25675023bbdee7a5a90239ae920751ed117",
+   "zeilen": 5844,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-26T11:42:42Z",
+   "lauf_id": "L20261226T114218Z"
+  },
+  "n__neu__eurofound_restrukturierungen__aufbau.csv.gz": {
+   "datei": "n__neu__eurofound_restrukturierungen__aufbau.csv.gz@ee4fb88f3c44ee43",
+   "sha": "ee4fb88f3c44ee43d17cf5eabf279f0e1499d9bfd5780be432b6a68ee7f0ba10",
+   "sha_inhalt": "ed5db982c38cccb3b487e72b2e79293fdc6188e8c65877f3520ff1313d8da221",
+   "zeilen": 5844,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-26T11:42:42Z",
+   "lauf_id": "L20261226T114218Z"
+  },
   "n__neu__fda_generika_zulassungen__generika.csv.gz": {
    "datei": "n__neu__fda_generika_zulassungen__generika.csv.gz@aa8b89a53dcca7b6",
    "sha": "aa8b89a53dcca7b62755a2029b04c3574ac162c5fb8f147f9bb79a356d050394",
@@ -3836,6 +3854,24 @@
    "aufgenommen_utc": "2026-12-01T23:19:19Z",
    "lauf_id": "L20261201T231854Z"
   },
+  "n__neu__finanzagentur_bund_auktionen__auktion_lang.csv.gz": {
+   "datei": "n__neu__finanzagentur_bund_auktionen__auktion_lang.csv.gz@0cc46a23cd9f1321",
+   "sha": "0cc46a23cd9f132111a693777de5aa8a9c1dc60e64cce64d0d169111dfe41fb7",
+   "sha_inhalt": "8297971fcd1f773f2522a24abb8db7f54de5b24fa07d4d2df22e6ce7214f0a29",
+   "zeilen": 8036,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-26T11:42:45Z",
+   "lauf_id": "L20261226T114218Z"
+  },
+  "n__neu__finanzagentur_bund_auktionen__unterdeckte_auktionen.csv.gz": {
+   "datei": "n__neu__finanzagentur_bund_auktionen__unterdeckte_auktionen.csv.gz@f02324837cfad319",
+   "sha": "f02324837cfad319131d1b0486085c0234eddc99b2c491230f2674e030b452cc",
+   "sha_inhalt": "ed0a52dd731328cb3b367fba165fc001c54a2a33105c67f1ab6a05af0fff86c1",
+   "zeilen": 8036,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-26T11:42:45Z",
+   "lauf_id": "L20261226T114218Z"
+  },
   "n__neu__finfsa_shortselling_finnland__meldungen.csv.gz": {
    "datei": "n__neu__finfsa_shortselling_finnland__meldungen.csv.gz@665a93195cf8cb0c",
    "sha": "665a93195cf8cb0c3f226d24214be9ec5218e33c227af9e40bc9ac5c888c234a",
@@ -4357,6 +4393,15 @@
    "datum": "iso:datum",
    "aufgenommen_utc": "2026-11-16T13:27:17Z",
    "lauf_id": "L20261116T132647Z"
+  },
+  "n__neu__hkma_bankenliquiditaet__aggregate_balance.csv.gz": {
+   "datei": "n__neu__hkma_bankenliquiditaet__aggregate_balance.csv.gz@3b21d22b7f69f42b",
+   "sha": "3b21d22b7f69f42b44d28ff870958c0be4093590721cded365dc7f7b99195328",
+   "sha_inhalt": "1adcab012c900eb0ee5a3667040c2e2270e41b822cb63fad0f69ab0c7a01c88f",
+   "zeilen": 4922,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-26T11:42:47Z",
+   "lauf_id": "L20261226T114218Z"
   },
   "n__neu__house_ptr_meldungen__ptr_meldungen.csv.gz": {
    "datei": "n__neu__house_ptr_meldungen__ptr_meldungen.csv.gz@f5ca1a29c54f750b",
@@ -5140,6 +5185,15 @@
    "datum": "iso:datum",
    "aufgenommen_utc": "2026-10-28T10:53:39Z",
    "lauf_id": "L20261028T105311Z"
+  },
+  "n__neu__treasury_dts_snap__auszahlungen.csv.gz": {
+   "datei": "n__neu__treasury_dts_snap__auszahlungen.csv.gz@017140df04d88e04",
+   "sha": "017140df04d88e04f48b3dfb9c8051f2e50edcb90a58c16b2e27140ecd2f40d4",
+   "sha_inhalt": "f55aa3b7d96f220349977ad926605bb3583bc1f1ffce89fdc616c08330940a24",
+   "zeilen": 1571,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-26T11:42:52Z",
+   "lauf_id": "L20261226T114218Z"
   },
   "n__neu__treasury_tga__tga.csv.gz": {
    "datei": "n__neu__treasury_tga__tga.csv.gz@ba5aa5c1d3311126",
@@ -6260,9 +6314,37 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-12-25T11:58:11Z",
- "dateien_n": 692,
+ "stand_utc": "2026-12-26T11:42:58Z",
+ "dateien_n": 698,
  "vorgemerkt": {
+  "n__neu__bis_leitzinsen_schwellenlaender__erhoehungen.csv.gz": {
+   "erstmals_utc": "2026-12-26T11:42:39Z",
+   "beste_werte": 278,
+   "frueheste_erste": "2001-08-10",
+   "sichtungen": [
+    {
+     "utc": "2026-12-26T11:42:39Z",
+     "lauf_id": "L20261226T114218Z",
+     "werte": 278,
+     "erste": "2001-08-10",
+     "sha_inhalt": "40d9cbbf1dbe945063256f924fb6328c085656450514156cf0ca5548c9d54fb2"
+    }
+   ]
+  },
+  "n__neu__bis_leitzinsen_schwellenlaender__senkungen.csv.gz": {
+   "erstmals_utc": "2026-12-26T11:42:39Z",
+   "beste_werte": 417,
+   "frueheste_erste": "2001-08-10",
+   "sichtungen": [
+    {
+     "utc": "2026-12-26T11:42:39Z",
+     "lauf_id": "L20261226T114218Z",
+     "werte": 417,
+     "erste": "2001-08-10",
+     "sha_inhalt": "c9a5f4b9cb6c96dc38de1d2cf9f793d77c9d58a04d5e20fd19eff8f8d28d9356"
+    }
+   ]
+  },
   "n__neu__ecb_kurve_euroraum__kurz.csv.gz": {
    "erstmals_utc": "2026-12-25T11:57:54Z",
    "beste_werte": 3444,
@@ -6271,6 +6353,13 @@
     {
      "utc": "2026-12-25T11:57:54Z",
      "lauf_id": "L20261225T115732Z",
+     "werte": 3444,
+     "erste": "2007-07-09",
+     "sha_inhalt": "5acd58d9ab7aa61c23af55e185d17e2eb31e234a43e4fbabf8817523da5cc268"
+    },
+    {
+     "utc": "2026-12-26T11:42:41Z",
+     "lauf_id": "L20261226T114218Z",
      "werte": 3444,
      "erste": "2007-07-09",
      "sha_inhalt": "5acd58d9ab7aa61c23af55e185d17e2eb31e234a43e4fbabf8817523da5cc268"
@@ -6288,6 +6377,13 @@
      "werte": 3444,
      "erste": "2007-07-09",
      "sha_inhalt": "49bfe1c816f309b30810b3d87987e481bd5baaae21af1b1825f61d23c3d52399"
+    },
+    {
+     "utc": "2026-12-26T11:42:41Z",
+     "lauf_id": "L20261226T114218Z",
+     "werte": 3444,
+     "erste": "2007-07-09",
+     "sha_inhalt": "49bfe1c816f309b30810b3d87987e481bd5baaae21af1b1825f61d23c3d52399"
     }
    ]
   },
@@ -6302,6 +6398,27 @@
      "werte": 3444,
      "erste": "2007-07-09",
      "sha_inhalt": "eeba87230d20d6c52d1821081d8b741f74cf466d4a245ee5521fd3852ac8fd02"
+    },
+    {
+     "utc": "2026-12-26T11:42:41Z",
+     "lauf_id": "L20261226T114218Z",
+     "werte": 3444,
+     "erste": "2007-07-09",
+     "sha_inhalt": "eeba87230d20d6c52d1821081d8b741f74cf466d4a245ee5521fd3852ac8fd02"
+    }
+   ]
+  },
+  "n__neu__ecb_spitzenrefinanzierung_nutzung__spitzenrefinanzierung.csv.gz": {
+   "erstmals_utc": "2026-12-26T11:42:41Z",
+   "beste_werte": 5246,
+   "frueheste_erste": "1998-12-31",
+   "sichtungen": [
+    {
+     "utc": "2026-12-26T11:42:41Z",
+     "lauf_id": "L20261226T114218Z",
+     "werte": 5246,
+     "erste": "1998-12-31",
+     "sha_inhalt": "83355fe66ee85ff93b85c0bc0c01f5eebda0ccd8950e061a02bf118dd5092577"
     }
    ]
   },
@@ -6316,111 +6433,27 @@
      "werte": 2953,
      "erste": "2007-12-17",
      "sha_inhalt": "d4b37fd3327e671f21ce600582ea70b0e00c3cb56d2e695025962539cf96f073"
+    },
+    {
+     "utc": "2026-12-26T11:42:42Z",
+     "lauf_id": "L20261226T114218Z",
+     "werte": 2953,
+     "erste": "2007-12-17",
+     "sha_inhalt": "d4b37fd3327e671f21ce600582ea70b0e00c3cb56d2e695025962539cf96f073"
     }
    ]
   },
-  "n__neu__eurofound_restrukturierungen__abbau.csv.gz": {
-   "erstmals_utc": "2026-12-24T12:09:36Z",
-   "beste_werte": 3973,
-   "frueheste_erste": "2005-01-01",
+  "n__neu__esma_aktienprospekte__aktienprospekte.csv.gz": {
+   "erstmals_utc": "2026-12-26T11:42:42Z",
+   "beste_werte": 1507,
+   "frueheste_erste": "2014-01-01",
    "sichtungen": [
     {
-     "utc": "2026-12-24T12:09:36Z",
-     "lauf_id": "L20261224T120913Z",
-     "werte": 3973,
-     "erste": "2005-01-01",
-     "sha_inhalt": "c69ffdef3d194442f324777563a0b25675023bbdee7a5a90239ae920751ed117"
-    },
-    {
-     "utc": "2026-12-25T11:57:55Z",
-     "lauf_id": "L20261225T115732Z",
-     "werte": 3973,
-     "erste": "2005-01-01",
-     "sha_inhalt": "c69ffdef3d194442f324777563a0b25675023bbdee7a5a90239ae920751ed117"
-    }
-   ]
-  },
-  "n__neu__eurofound_restrukturierungen__aufbau.csv.gz": {
-   "erstmals_utc": "2026-12-24T12:09:36Z",
-   "beste_werte": 3735,
-   "frueheste_erste": "2005-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-24T12:09:36Z",
-     "lauf_id": "L20261224T120913Z",
-     "werte": 3735,
-     "erste": "2005-01-01",
-     "sha_inhalt": "ed5db982c38cccb3b487e72b2e79293fdc6188e8c65877f3520ff1313d8da221"
-    },
-    {
-     "utc": "2026-12-25T11:57:55Z",
-     "lauf_id": "L20261225T115732Z",
-     "werte": 3735,
-     "erste": "2005-01-01",
-     "sha_inhalt": "ed5db982c38cccb3b487e72b2e79293fdc6188e8c65877f3520ff1313d8da221"
-    }
-   ]
-  },
-  "n__neu__finanzagentur_bund_auktionen__auktion_lang.csv.gz": {
-   "erstmals_utc": "2026-12-24T12:09:39Z",
-   "beste_werte": 303,
-   "frueheste_erste": "1999-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-24T12:09:39Z",
-     "lauf_id": "L20261224T120913Z",
-     "werte": 303,
-     "erste": "1999-01-01",
-     "sha_inhalt": "8297971fcd1f773f2522a24abb8db7f54de5b24fa07d4d2df22e6ce7214f0a29"
-    },
-    {
-     "utc": "2026-12-25T11:57:58Z",
-     "lauf_id": "L20261225T115732Z",
-     "werte": 303,
-     "erste": "1999-01-01",
-     "sha_inhalt": "8297971fcd1f773f2522a24abb8db7f54de5b24fa07d4d2df22e6ce7214f0a29"
-    }
-   ]
-  },
-  "n__neu__finanzagentur_bund_auktionen__unterdeckte_auktionen.csv.gz": {
-   "erstmals_utc": "2026-12-24T12:09:39Z",
-   "beste_werte": 126,
-   "frueheste_erste": "1999-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-24T12:09:39Z",
-     "lauf_id": "L20261224T120913Z",
-     "werte": 126,
-     "erste": "1999-01-01",
-     "sha_inhalt": "ed0a52dd731328cb3b367fba165fc001c54a2a33105c67f1ab6a05af0fff86c1"
-    },
-    {
-     "utc": "2026-12-25T11:57:58Z",
-     "lauf_id": "L20261225T115732Z",
-     "werte": 126,
-     "erste": "1999-01-01",
-     "sha_inhalt": "ed0a52dd731328cb3b367fba165fc001c54a2a33105c67f1ab6a05af0fff86c1"
-    }
-   ]
-  },
-  "n__neu__hkma_bankenliquiditaet__aggregate_balance.csv.gz": {
-   "erstmals_utc": "2026-12-24T12:09:42Z",
-   "beste_werte": 4922,
-   "frueheste_erste": "2002-01-02",
-   "sichtungen": [
-    {
-     "utc": "2026-12-24T12:09:42Z",
-     "lauf_id": "L20261224T120913Z",
-     "werte": 4922,
-     "erste": "2002-01-02",
-     "sha_inhalt": "1adcab012c900eb0ee5a3667040c2e2270e41b822cb63fad0f69ab0c7a01c88f"
-    },
-    {
-     "utc": "2026-12-25T11:58:01Z",
-     "lauf_id": "L20261225T115732Z",
-     "werte": 4922,
-     "erste": "2002-01-02",
-     "sha_inhalt": "1adcab012c900eb0ee5a3667040c2e2270e41b822cb63fad0f69ab0c7a01c88f"
+     "utc": "2026-12-26T11:42:42Z",
+     "lauf_id": "L20261226T114218Z",
+     "werte": 1507,
+     "erste": "2014-01-01",
+     "sha_inhalt": "6b0df400450d3dd025a1f9e30456a3ac16ae45ec9d39f901152814ee7bd5c0e0"
     }
    ]
   },
@@ -6432,6 +6465,13 @@
     {
      "utc": "2026-12-25T11:58:01Z",
      "lauf_id": "L20261225T115732Z",
+     "werte": 876,
+     "erste": "1987-09-01",
+     "sha_inhalt": "2df2a8bf3f70005d2b2325fe123607f2569aaa17e4f56208a17e860e6398c541"
+    },
+    {
+     "utc": "2026-12-26T11:42:48Z",
+     "lauf_id": "L20261226T114218Z",
      "werte": 876,
      "erste": "1987-09-01",
      "sha_inhalt": "2df2a8bf3f70005d2b2325fe123607f2569aaa17e4f56208a17e860e6398c541"
@@ -6449,6 +6489,41 @@
      "werte": 65,
      "erste": "1987-09-01",
      "sha_inhalt": "c804bc4ae4500e7eda9bf6b54f10e107a94a8f1ca2580099ae41bbb55948f976"
+    },
+    {
+     "utc": "2026-12-26T11:42:48Z",
+     "lauf_id": "L20261226T114218Z",
+     "werte": 65,
+     "erste": "1987-09-01",
+     "sha_inhalt": "c804bc4ae4500e7eda9bf6b54f10e107a94a8f1ca2580099ae41bbb55948f976"
+    }
+   ]
+  },
+  "n__neu__noaa_cpc_zirkulation__ao.csv.gz": {
+   "erstmals_utc": "2026-12-26T11:42:49Z",
+   "beste_werte": 25921,
+   "frueheste_erste": "1950-01-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-26T11:42:49Z",
+     "lauf_id": "L20261226T114218Z",
+     "werte": 25921,
+     "erste": "1950-01-01",
+     "sha_inhalt": "ee74544e1ddc6c3c1efe2c9fc69919a7550e89269530c1db2533863a8a639c38"
+    }
+   ]
+  },
+  "n__neu__noaa_cpc_zirkulation__pna.csv.gz": {
+   "erstmals_utc": "2026-12-26T11:42:49Z",
+   "beste_werte": 25922,
+   "frueheste_erste": "1950-01-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-26T11:42:49Z",
+     "lauf_id": "L20261226T114218Z",
+     "werte": 25922,
+     "erste": "1950-01-01",
+     "sha_inhalt": "74711ba366c73488400e4e08624ae1e736b4cd207fc4fd9463b394385d189dbb"
     }
    ]
   },
@@ -6460,6 +6535,13 @@
     {
      "utc": "2026-12-25T11:58:03Z",
      "lauf_id": "L20261225T115732Z",
+     "werte": 1501,
+     "erste": "2015-01-02",
+     "sha_inhalt": "b4cc1abc34b60463898e7545ff79e0176cdc9086fb676e1419ff5bf5781d131c"
+    },
+    {
+     "utc": "2026-12-26T11:42:50Z",
+     "lauf_id": "L20261226T114218Z",
      "werte": 1501,
      "erste": "2015-01-02",
      "sha_inhalt": "b4cc1abc34b60463898e7545ff79e0176cdc9086fb676e1419ff5bf5781d131c"
@@ -6477,6 +6559,13 @@
      "werte": 1503,
      "erste": "2015-01-02",
      "sha_inhalt": "aa27c7746c35217a2722c156d7550dd2cff49996a57bb17023b20bd2d5cbbe7f"
+    },
+    {
+     "utc": "2026-12-26T11:42:50Z",
+     "lauf_id": "L20261226T114218Z",
+     "werte": 1503,
+     "erste": "2015-01-02",
+     "sha_inhalt": "aa27c7746c35217a2722c156d7550dd2cff49996a57bb17023b20bd2d5cbbe7f"
     }
    ]
   },
@@ -6491,27 +6580,55 @@
      "werte": 1503,
      "erste": "2015-01-02",
      "sha_inhalt": "4583fdfea92f041e2dd66011ced152bb9aefe3b2ddd732a85c74bcf64114989b"
+    },
+    {
+     "utc": "2026-12-26T11:42:50Z",
+     "lauf_id": "L20261226T114218Z",
+     "werte": 1503,
+     "erste": "2015-01-02",
+     "sha_inhalt": "4583fdfea92f041e2dd66011ced152bb9aefe3b2ddd732a85c74bcf64114989b"
     }
    ]
   },
-  "n__neu__treasury_dts_snap__auszahlungen.csv.gz": {
-   "erstmals_utc": "2026-12-24T12:09:46Z",
-   "beste_werte": 1571,
-   "frueheste_erste": "2014-10-01",
+  "n__neu__nyfed_repo__repo_ausstehend.csv.gz": {
+   "erstmals_utc": "2026-12-26T11:42:50Z",
+   "beste_werte": 2409,
+   "frueheste_erste": "2000-10-09",
    "sichtungen": [
     {
-     "utc": "2026-12-24T12:09:46Z",
-     "lauf_id": "L20261224T120913Z",
-     "werte": 1571,
-     "erste": "2014-10-01",
-     "sha_inhalt": "f55aa3b7d96f220349977ad926605bb3583bc1f1ffce89fdc616c08330940a24"
-    },
+     "utc": "2026-12-26T11:42:50Z",
+     "lauf_id": "L20261226T114218Z",
+     "werte": 2409,
+     "erste": "2000-10-09",
+     "sha_inhalt": "eaf05d9236fa94bd73c121b93652a460e9fdfaee4cc38f58a403ffba64d5eada"
+    }
+   ]
+  },
+  "n__neu__rohstoffindex_rollfenster__rollfenster.csv.gz": {
+   "erstmals_utc": "2026-12-26T11:42:51Z",
+   "beste_werte": 1740,
+   "frueheste_erste": "1992-01-01",
+   "sichtungen": [
     {
-     "utc": "2026-12-25T11:58:05Z",
-     "lauf_id": "L20261225T115732Z",
-     "werte": 1571,
-     "erste": "2014-10-01",
-     "sha_inhalt": "f55aa3b7d96f220349977ad926605bb3583bc1f1ffce89fdc616c08330940a24"
+     "utc": "2026-12-26T11:42:51Z",
+     "lauf_id": "L20261226T114218Z",
+     "werte": 1740,
+     "erste": "1992-01-01",
+     "sha_inhalt": "9a8bded765eb03e43cfaa67f10212d59aa0aee2be505e6a45797d2df9db3def5"
+    }
+   ]
+  },
+  "n__neu__rohstoffindex_rollfenster__vorfenster.csv.gz": {
+   "erstmals_utc": "2026-12-26T11:42:51Z",
+   "beste_werte": 1740,
+   "frueheste_erste": "1992-01-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-26T11:42:51Z",
+     "lauf_id": "L20261226T114218Z",
+     "werte": 1740,
+     "erste": "1992-01-01",
+     "sha_inhalt": "259bb77cb61ed3f8e1de993ec3919a236fc66865e2f2f1cb5f98dd059e99c652"
     }
    ]
   }
