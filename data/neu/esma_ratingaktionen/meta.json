@@ -1,0 +1,32 @@
+{
+  "herabstufungen_finanz": {
+    "beschreibung": "Verschiedene Emittenten mit Ratingaktion je Tag, langfristiges Emittentenrating, alle Agenturen im Register, weltweit: Herabstufung, Finanzinstitute und Versicherer; 0 = keine. Quelle: ESMA, European Rating Platform; vom Scout zu Tageszahlen umgerechnet, von ESMA weder geprueft noch gebilligt.",
+    "einheit": "Anzahl Emittenten je Tag",
+    "publikation": "verzoegert: Registereintrag im Median 1 bis 2 Tage nach der Aktion, 90% binnen 4 Tagen, 95% binnen 6 Tagen (1450 Aktionen ab 11.11.2026, Feld timestamp, Stand 26.12.2026). Das Register selbst ist erst seit Dezember 2016 oeffentlich.",
+    "quelle_url": "https://registers.esma.europa.eu/solr/esma_registers_radar/select?q=actionsActionType:DG",
+    "revidiert": true,
+    "status": "aktiv",
+    "verdichtung": "Anzahl verschiedener Emittenten je UTC-Kalendertag",
+    "verfuegbar_nach_tagen": 5
+  },
+  "herabstufungen_firmen": {
+    "beschreibung": "Verschiedene Emittenten mit Ratingaktion je Tag, langfristiges Emittentenrating, alle Agenturen im Register, weltweit: Herabstufung, Unternehmen ohne Finanzinstitute und Versicherer; 0 = keine. Quelle: ESMA, European Rating Platform; vom Scout zu Tageszahlen umgerechnet, von ESMA weder geprueft noch gebilligt.",
+    "einheit": "Anzahl Emittenten je Tag",
+    "publikation": "verzoegert: Registereintrag im Median 1 bis 2 Tage nach der Aktion, 90% binnen 4 Tagen, 95% binnen 6 Tagen (1450 Aktionen ab 11.11.2026, Feld timestamp, Stand 26.12.2026). Das Register selbst ist erst seit Dezember 2016 oeffentlich.",
+    "quelle_url": "https://registers.esma.europa.eu/solr/esma_registers_radar/select?q=actionsActionType:DG",
+    "revidiert": true,
+    "status": "aktiv",
+    "verdichtung": "Anzahl verschiedener Emittenten je UTC-Kalendertag",
+    "verfuegbar_nach_tagen": 5
+  },
+  "heraufstufungen_firmen": {
+    "beschreibung": "Verschiedene Emittenten mit Ratingaktion je Tag, langfristiges Emittentenrating, alle Agenturen im Register, weltweit: Heraufstufung, Unternehmen ohne Finanzinstitute und Versicherer; 0 = keine. Quelle: ESMA, European Rating Platform; vom Scout zu Tageszahlen umgerechnet, von ESMA weder geprueft noch gebilligt.",
+    "einheit": "Anzahl Emittenten je Tag",
+    "publikation": "verzoegert: Registereintrag im Median 1 bis 2 Tage nach der Aktion, 90% binnen 4 Tagen, 95% binnen 6 Tagen (1450 Aktionen ab 11.11.2026, Feld timestamp, Stand 26.12.2026). Das Register selbst ist erst seit Dezember 2016 oeffentlich.",
+    "quelle_url": "https://registers.esma.europa.eu/solr/esma_registers_radar/select?q=actionsActionType:UP",
+    "revidiert": true,
+    "status": "aktiv",
+    "verdichtung": "Anzahl verschiedener Emittenten je UTC-Kalendertag",
+    "verfuegbar_nach_tagen": 5
+  }
+}
