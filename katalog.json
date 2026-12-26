@@ -12000,5 +12000,48 @@
     "aufgenommen_utc": null,
     "geprueft_utc": "2026-12-26T00:04Z",
     "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "esma_aktienprospekte",
+    "name": "ESMA-Prospektregister: gebilligte Aktienprospekte im EWR je Tag",
+    "url": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_priii_documents",
+    "domain": "esma.europa.eu",
+    "bereich": "Firmenereignisse",
+    "status": "aktiv",
+    "prioritaet": "hoch",
+    "mechanismus": "Gebilligte Aktienprospekte gehen Börsengängen und Kapitalerhöhungen unmittelbar voraus; eine Häufung bedeutet neues Aktienangebot, das europäische Aktien (EWG, EWL) über 1 bis 20 Handelstage gegenüber dem Weltindex belasten könnte.",
+    "grund": "Eigene Recherche Lauf 2026-12-26T04:04Z (Zusatz 6 Punkt 5; die offenen Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren). Solr-Schnittstelle des Registers ohne Login. Gezählt: Einzelprospekte (STDA) und Wertpapierbeschreibungen (SECN) mit Wertpapierart Aktien (SHRS), Schweden, Frankreich und Deutschland am häufigsten. K1 Tageszählung mit 0. K2 ab 2014-01-01; 2012/2013 weggelassen, weil das Register damals erst nachträglich befüllt wurde. K3: Legal Notice des Registers (registers.esma.europa.eu/publication/legalNoticePage) erlaubt die Wiedergabe mit Quellenangabe; Umrechnungen müssen gekennzeichnet sein (steht in der Beschreibung). VORBEHALT K4: Zählung wird nachträglich ergänzt. Einträge ab 2021, die seither unverändert sind (1829): Median 1 Tag Verzug, 80% binnen 4 Tagen, 90% binnen 11, 95% binnen 40. Darum verfuegbar_nach_tagen 5, letzte 5 Tage nicht abgelegt, revidiert=true. Für 2014 bis 2019 ist der Verzug nicht messbar (Datum durch spätere Änderungen überschrieben). Registerumstellung November 2020 mit Neuübermittlung durch die Aufsichten. K5 Dokumente bis 2026-12-22. K6 neu; Abgrenzung: lse_neuzulassungen_dichte (London), sec_424b_emissionen_dichte (USA, Kandidat). K7 2 Anfragen, 2 s. Gleiche Folgewerte 34% (22.6% nur Werktage): kleine Ganzzahlen und Wochenenden, kein Fehler. Zahl der Prospekte nimmt seit 2021 ab (553 auf rund 200 bis 350 je Jahr).",
+    "reihen": [
+      "aktienprospekte"
+    ],
+    "aufgenommen_utc": "2026-12-26T04:10Z",
+    "geprueft_utc": "2026-12-26T04:10Z",
+    "pruefung": {
+      "aktienprospekte": {
+        "zeilen": 4738,
+        "erste": "2014-01-01",
+        "letzte": "2026-12-21",
+        "median_abstand_tage": 1,
+        "anteil_gleich": 0.3399,
+        "min": 0,
+        "max": 13
+      }
+    },
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "afm_prospekte",
+    "name": "AFM Niederlande: Register gebilligter Prospekte",
+    "url": "https://www.afm.nl/en/sector/registers/meldingenregisters/goedgekeurde-prospectussen",
+    "domain": "afm.nl",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "prioritaet": "normal",
+    "mechanismus": "Prospektbilligungen gehen Emissionen voraus (Kapitalangebot).",
+    "grund": "Lauf 2026-12-26T04:04Z: Redundanz und zu dünn. CSV-Export ohne Login (HTTP 200, rund 4900 Zeilen), aber überwiegend Anleihe- und Zertifikateprogramme samt Nachträgen, keine Spalte für die Wertpapierart. Niederländische Aktienprospekte sind in esma_aktienprospekte enthalten. Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": null,
+    "geprueft_utc": "2026-12-26T04:10Z",
+    "herkunft": "eigene Recherche"
   }
 ]

@@ -1,0 +1,12 @@
+{
+  "aktienprospekte": {
+    "beschreibung": "Gebilligte Aktienprospekte im EWR (Einzelprospekte und Wertpapierbeschreibungen fuer Aktien) nach Billigungsdatum; 0 = keiner. Quelle: ESMA, Prospektregister; vom Scout zu Tageszahlen umgerechnet, von ESMA weder geprueft noch gebilligt.",
+    "einheit": "Anzahl Dokumente je Tag",
+    "publikation": "verzoegert: Median 1 Tag, 80% binnen 4 Tagen, 90% binnen 11 Tagen zwischen Billigung und Registereintrag (1829 unveraenderte Eintraege ab 2021, Feld doc_last_update_date, Stand 26.12.2026).",
+    "quelle_url": "https://registers.esma.europa.eu/solr/esma_registers_priii_documents/select?q=ifii_docType:STDA+AND+ifii_securitiesType:SHRS (ebenso SECN)",
+    "revidiert": true,
+    "status": "aktiv",
+    "verdichtung": "Anzahl verschiedener Dokumente je Kalendertag",
+    "verfuegbar_nach_tagen": 5
+  }
+}
