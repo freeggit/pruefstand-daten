@@ -1,0 +1,22 @@
+{
+  "erhoehungen": {
+    "beschreibung": "Leitzinserhoehungen in 13 Schwellenlaendern (CL, CO, CZ, ID, MX, MY, PE, PH, PL, RO, TH, TR, ZA) am ersten Tag der Gueltigkeit; 0 = keine. Laender treten ab Beginn ihres amtlichen Leitzinses ein: Tuerkei 2002, Rumaenien und Peru 2003, Malaysia 2004, Indonesien 2005, Mexiko 2008. Quelle: BIS, central bank policy rates, nach Angaben der nationalen Zentralbanken; Zaehlung durch den Scout, nicht von der BIS geprueft.",
+    "einheit": "Anzahl Laender je Tag",
+    "publikation": "woechentlich: laut BIS-Dokumentation erscheinen die Tageswerte jeweils um die Wochenmitte (bis.org/statistics/cbpol/cbpol_doc.pdf); die einzelnen Entscheide geben die Zentralbanken selbst spaetestens am Tag der Gueltigkeit bekannt.",
+    "quelle_url": "https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "Anzahl Laender mit Aenderung ab 0.1 Prozentpunkten je Kalendertag",
+    "verfuegbar_nach_tagen": 8
+  },
+  "senkungen": {
+    "beschreibung": "Leitzinssenkungen in 13 Schwellenlaendern (CL, CO, CZ, ID, MX, MY, PE, PH, PL, RO, TH, TR, ZA) am ersten Tag der Gueltigkeit; 0 = keine. Laender treten ab Beginn ihres amtlichen Leitzinses ein: Tuerkei 2002, Rumaenien und Peru 2003, Malaysia 2004, Indonesien 2005, Mexiko 2008. Quelle: BIS, central bank policy rates, nach Angaben der nationalen Zentralbanken; Zaehlung durch den Scout, nicht von der BIS geprueft.",
+    "einheit": "Anzahl Laender je Tag",
+    "publikation": "woechentlich: laut BIS-Dokumentation erscheinen die Tageswerte jeweils um die Wochenmitte (bis.org/statistics/cbpol/cbpol_doc.pdf); die einzelnen Entscheide geben die Zentralbanken selbst spaetestens am Tag der Gueltigkeit bekannt.",
+    "quelle_url": "https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "Anzahl Laender mit Aenderung ab 0.1 Prozentpunkten je Kalendertag",
+    "verfuegbar_nach_tagen": 8
+  }
+}
