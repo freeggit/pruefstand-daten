@@ -5043,9 +5043,9 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Grössere Leitungsunfälle unterbrechen den Transport von Rohöl und Erdgas, verändern regionale Preise und belasten Betreiber; kurzfristig relevant für USO, UNG und XLE.",
-    "grund": "Vorfalldaten statt Regeln (unterscheidet sich von fedregister_phmsa_pipeline); Historie ab 1986, damit auch Historie vor 1990. Vorratsauffüllung Lernrunde 11.11.2026 (Zusatz VORRAT); L3; erste Priorität Firmenereignisse (Zusatz 8); kein Doppel geprüft. | Test 2026-11-11T20:17Z: www.phmsa.dot.gov liefert HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), nächster Lauf erneut. | Test 2026-11-13T00:18Z: weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-14T00:08Z: weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-15T00:10Z: weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-16T04:20Z: www.phmsa.dot.gov weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-17T08:17Z: www.phmsa.dot.gov weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-18T08:15Z: www.phmsa.dot.gov weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-19T08:20Z: www.phmsa.dot.gov weiterhin HTTP 403; nicht umgangen, naechster Lauf erneut. | Test 2026-11-20T08:20Z: www.phmsa.dot.gov weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-21T20:10Z: HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-22T20:35Z: HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-23T20:30Z: HTTP 403; Sperre nicht umgangen, nächster Lauf erneut. | Test 2026-11-25T04:05Z: HTTP 403; Sperre nicht umgangen, nächster Lauf erneut. | Test 2026-11-26T04:10Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Test 2026-11-27T04:20Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Test 2026-11-28T08:30Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Test 2026-11-29T08:15Z: HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-30T12:10Z: HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-01T16:10Z: HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-02T16:20Z: HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-03T16:15Z: HTTP 403; nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-04T20:20Z: HTTP 403; nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-06T00:05Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-07T00:36Z: weiterhin 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-08T08:30Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-09T16:30Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-10T20:07Z: weiterhin HTTP 403 von dieser Umgebung; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-11T20:10Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-13T00:20Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Test 2026-12-14T04:15Z: HTTP 403; Sperre nicht umgangen, nächster Lauf erneut. | Test 2026-12-15T08:20Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Test 2026-12-16T12:20Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Test 2026-12-17T16:15Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Test 2026-12-18T20:25Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-20T00:15Z: HTTP 403; unverändert, nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-21T08:15Z: HTTP 403; unverändert, nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-22T08:15Z: HTTP 403; unverändert, nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-23T04:06Z: HTTP 403; unverändert, nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-24T00:08Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-25T00:15Z: HTTP 403; nicht umgangen, nächster Lauf erneut.",
+    "grund": "Vorfalldaten statt Regeln (unterscheidet sich von fedregister_phmsa_pipeline); Historie ab 1986, damit auch Historie vor 1990. Vorratsauffüllung Lernrunde 11.11.2026 (Zusatz VORRAT); L3; erste Priorität Firmenereignisse (Zusatz 8); kein Doppel geprüft. | Test 2026-11-11T20:17Z: www.phmsa.dot.gov liefert HTTP 403 von dieser Umgebung; Sperre nicht umgangen (Befund), nächster Lauf erneut. | Test 2026-11-13T00:18Z: weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-14T00:08Z: weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-15T00:10Z: weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-16T04:20Z: www.phmsa.dot.gov weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-17T08:17Z: www.phmsa.dot.gov weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-18T08:15Z: www.phmsa.dot.gov weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-19T08:20Z: www.phmsa.dot.gov weiterhin HTTP 403; nicht umgangen, naechster Lauf erneut. | Test 2026-11-20T08:20Z: www.phmsa.dot.gov weiterhin HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-21T20:10Z: HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-22T20:35Z: HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-23T20:30Z: HTTP 403; Sperre nicht umgangen, nächster Lauf erneut. | Test 2026-11-25T04:05Z: HTTP 403; Sperre nicht umgangen, nächster Lauf erneut. | Test 2026-11-26T04:10Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Test 2026-11-27T04:20Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Test 2026-11-28T08:30Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Test 2026-11-29T08:15Z: HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-30T12:10Z: HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-01T16:10Z: HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-12-02T16:20Z: HTTP 403; Sperre nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-03T16:15Z: HTTP 403; nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-04T20:20Z: HTTP 403; nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-06T00:05Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-07T00:36Z: weiterhin 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-08T08:30Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-09T16:30Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-10T20:07Z: weiterhin HTTP 403 von dieser Umgebung; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-11T20:10Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-13T00:20Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Test 2026-12-14T04:15Z: HTTP 403; Sperre nicht umgangen, nächster Lauf erneut. | Test 2026-12-15T08:20Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Test 2026-12-16T12:20Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Test 2026-12-17T16:15Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Test 2026-12-18T20:25Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-20T00:15Z: HTTP 403; unverändert, nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-21T08:15Z: HTTP 403; unverändert, nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-22T08:15Z: HTTP 403; unverändert, nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-23T04:06Z: HTTP 403; unverändert, nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-24T00:08Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-25T00:15Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-26T00:04Z: HTTP 403; nicht umgangen, nächster Lauf erneut.",
     "aufgenommen_utc": "2026-11-11T09:30:00Z",
-    "geprueft_utc": "2026-12-25T00:15Z"
+    "geprueft_utc": "2026-12-26T00:04Z"
   },
   {
     "id": "fra_bahnunfaelle_taeglich",
@@ -10034,8 +10034,8 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "An grossen Onkologie- und Hämatologie-Kongressen werden Studiendaten vieler Biotech- und Pharmafirmen gleichzeitig öffentlich; das bündelt Neubewertungen und kann IBB und XLV in den Tagen um Abstract-Freigabe und Tagung kurzfristig gegenüber dem Weltindex verschieben.",
-    "grund": "Lernrunde 2026-12-06: Pflichtvorschlag neuer Bereich (fehlt im Katalog). Literatur: Ereignisstudien zu Kursreaktionen von Biotech-Aktien um ASCO-Abstracts (z.B. Rothenstein et al. 2011, JNCI) zeigen Bewegungen vor und an der Tagung. Feste Termine, im Voraus bekannt; Historie vor 1990 möglich (ASCO ab 1965). Etwa 4 bis 8 Ereignisse pro Jahr: N_MIN prüfen, eher Familie L (ff_hlth). Bekannte Ereignisse, Effekt nach Veröffentlichung eher schwächer (L3). | Prüfung Lauf 2026-12-06T12:20Z: asco.org/annual-meeting HTTP 403 (Sperre, nicht umgangen); meetings.asco.org nur JavaScript-Hülle ohne Termine; Wikipedia-Artikel ASCO/ASH/ESMO/AACR ohne datierte Tagungsliste; aacr.org Archivseiten HTTP 404; esmo.org/past-meetings ohne Datumsangaben im HTML. Einzig belegt: ASH-Archiv hematology.org/meetings/annual-meeting/past-meetings mit Tagungsdaten 2014-2025 (z.B. 56th 6.-9.12.2014 bis 67th 6.-9.12.2025) und Seite 2026 (12.-15.12.2026, Abstracts online 4.11.2026, Late-Breaking 9.12.2026); Abstract-Freigabetage früherer Jahre dort nicht belegt. Nur ASH ab 2014 = 13 Tagungen, zu wenige Ereignisse und ohne den Kern ASCO; nichts abgelegt, keine Termine erfunden. Nächster Lauf erneut (ASCO-Sperre); sonst Vorschlag an Reto: Abruf der ASCO-Termine über die GitHub Action auf main. | Erneut 2026-12-07T20:15Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-09T04:30Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-10T12:15Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-11T16:20Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-12T20:15Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-14T00:25Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-15T04:20Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-16T08:30Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-17T12:20Z: asco.org HTTP 403; unveraendert, nicht umgangen, naechster Lauf erneut. | Test 2026-12-18T20:25Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-20T08:20Z: asco.org HTTP 403; unverändert, nicht umgangen; nächster Lauf erneut. | Nachtest 2026-12-21T20:13Z: keine Verbindung (Code 000); nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-23T00:14Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-24T00:08Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-25T00:15Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut.",
-    "geprueft_utc": "2026-12-25T00:15Z"
+    "grund": "Lernrunde 2026-12-06: Pflichtvorschlag neuer Bereich (fehlt im Katalog). Literatur: Ereignisstudien zu Kursreaktionen von Biotech-Aktien um ASCO-Abstracts (z.B. Rothenstein et al. 2011, JNCI) zeigen Bewegungen vor und an der Tagung. Feste Termine, im Voraus bekannt; Historie vor 1990 möglich (ASCO ab 1965). Etwa 4 bis 8 Ereignisse pro Jahr: N_MIN prüfen, eher Familie L (ff_hlth). Bekannte Ereignisse, Effekt nach Veröffentlichung eher schwächer (L3). | Prüfung Lauf 2026-12-06T12:20Z: asco.org/annual-meeting HTTP 403 (Sperre, nicht umgangen); meetings.asco.org nur JavaScript-Hülle ohne Termine; Wikipedia-Artikel ASCO/ASH/ESMO/AACR ohne datierte Tagungsliste; aacr.org Archivseiten HTTP 404; esmo.org/past-meetings ohne Datumsangaben im HTML. Einzig belegt: ASH-Archiv hematology.org/meetings/annual-meeting/past-meetings mit Tagungsdaten 2014-2025 (z.B. 56th 6.-9.12.2014 bis 67th 6.-9.12.2025) und Seite 2026 (12.-15.12.2026, Abstracts online 4.11.2026, Late-Breaking 9.12.2026); Abstract-Freigabetage früherer Jahre dort nicht belegt. Nur ASH ab 2014 = 13 Tagungen, zu wenige Ereignisse und ohne den Kern ASCO; nichts abgelegt, keine Termine erfunden. Nächster Lauf erneut (ASCO-Sperre); sonst Vorschlag an Reto: Abruf der ASCO-Termine über die GitHub Action auf main. | Erneut 2026-12-07T20:15Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-09T04:30Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-10T12:15Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-11T16:20Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-12T20:15Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-14T00:25Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-15T04:20Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-16T08:30Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-17T12:20Z: asco.org HTTP 403; unveraendert, nicht umgangen, naechster Lauf erneut. | Test 2026-12-18T20:25Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-20T08:20Z: asco.org HTTP 403; unverändert, nicht umgangen; nächster Lauf erneut. | Nachtest 2026-12-21T20:13Z: keine Verbindung (Code 000); nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-23T00:14Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-24T00:08Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-25T00:15Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-26T00:04Z: asco.org HTTP 403; nicht umgangen, nächster Lauf erneut.",
+    "geprueft_utc": "2026-12-26T00:04Z"
   },
   {
     "id": "ted_eu_vergabebekanntmachungen",
@@ -11732,11 +11732,11 @@
     "bereich": "Zinsen",
     "status": "fehler",
     "mechanismus": "Die Krone ist an den Euro gebunden; der Abstand dänischer zu deutschen Zinsen zeigt Kapitalflüsse in und aus dem Euroraum und könnte Europa (EWG) gegenüber dem Weltindex kurzfristig anzeigen.",
-    "grund": "Eigene Recherche Lauf 2026-12-25T00:15Z (Zusatz 4: vermutlich lange Historie, nicht geprüft). api.statbank.dk von dieser Umgebung nicht erreichbar (Verbindung zurückgesetzt, drei Versuche); nicht umgangen, nächster Lauf erneut. K1 bis K7 nicht geprüft. Vorbehalt: wäre nach Schweden und Norwegen die dritte nordische Kurve (Redundanz). Nichts abgelegt.",
+    "grund": "Eigene Recherche Lauf 2026-12-25T00:15Z (Zusatz 4: vermutlich lange Historie, nicht geprüft). api.statbank.dk von dieser Umgebung nicht erreichbar (Verbindung zurückgesetzt, drei Versuche); nicht umgangen, nächster Lauf erneut. K1 bis K7 nicht geprüft. Vorbehalt: wäre nach Schweden und Norwegen die dritte nordische Kurve (Redundanz). Nichts abgelegt. | Nachtest 2026-12-26T00:04Z: api.statbank.dk weiterhin keine Verbindung; nicht umgangen, nächster Lauf erneut.",
     "prioritaet": "normal",
     "reihen": [],
     "aufgenommen_utc": "2026-12-25T00:15Z",
-    "geprueft_utc": "2026-12-25T00:15Z",
+    "geprueft_utc": "2026-12-26T00:04Z",
     "herkunft": "eigene Recherche"
   },
   {
@@ -11931,6 +11931,74 @@
     "reihen": [],
     "aufgenommen_utc": null,
     "geprueft_utc": "2026-12-25T20:04Z",
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "noaa_cpc_zirkulation",
+    "name": "NOAA CPC: Arktische Oszillation (AO) und Pazifik-Nordamerika-Muster (PNA), täglich ab 1950",
+    "url": "https://ftp.cpc.ncep.noaa.gov/cwlinks/",
+    "domain": "cpc.ncep.noaa.gov",
+    "bereich": "Natur",
+    "status": "aktiv",
+    "prioritaet": "hoch",
+    "mechanismus": "Kippt die AO ins Negative, bricht in den folgenden ein bis zwei Wochen oft Kaltluft in die USA und nach Europa ein; das könnte Heizbedarf und Erdgaspreis (UNG), Energie (XLE) und Versorger (XLU) gegenüber dem Weltindex bewegen. Die PNA verteilt Kälte zwischen West- und Ostküste.",
+    "grund": "Eigene Recherche Lauf 2026-12-26T00:04Z (Zusatz 6 Rückfall: offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren; Zusatz 4: Beginn vor 1990, brauchbar für die Familie Langzeit). K1 täglich. K2 ab 1950-01-01. K3 ohne Login, NWS-Daten gemeinfrei (weather.gov/disclaimer). K4: Tagesdatei und die davon getrennte Monatsfassung (Stand 5.12.2026) stimmen auf allen gemeinsamen Tagen überein; länger zurückliegende Fassungen nicht verglichen. K5 letzter Wert 2026-12-23. K6 neu: noaa_cpc_heizgradtage_taeglich misst eingetretene Kälte, diese Reihen das Zirkulationsmuster davor. K7 2 Anfragen, wenige Sekunden. VORBEHALTE: (1) Muster und Standardabweichung stammen aus 1979-2000 (AO) bzw. 1950-2000 (PNA); Werte vor 2001 sind also nachträglich berechnet und standen damals so nicht öffentlich bereit. (2) Der Markt kennt Wetterprognosen; der Index kann schon eingepreist sein. (3) Sommerwerte sagen über Heizbedarf wenig. NAO nicht abgelegt (Korrelation mit AO 0.54, Redundanz). verfuegbar_nach_tagen 5 (Reanalyse, Zusatz 5).",
+    "reihen": [
+      "ao",
+      "pna"
+    ],
+    "aufgenommen_utc": "2026-12-26T00:04Z",
+    "geprueft_utc": "2026-12-26T00:04Z",
+    "pruefung": {
+      "ao": {
+        "zeilen": 28115,
+        "erste": "1950-01-01",
+        "letzte": "2026-12-23",
+        "median_abstand_tage": 1,
+        "anteil_gleich": 0.0011,
+        "min": -7.433,
+        "max": 6.073
+      },
+      "pna": {
+        "zeilen": 28114,
+        "erste": "1950-01-01",
+        "letzte": "2026-12-23",
+        "median_abstand_tage": 1,
+        "anteil_gleich": 0.0018,
+        "min": -3.971,
+        "max": 3.397
+      }
+    },
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "nyfed_swaplinien",
+    "name": "NY Fed: ausstehende Dollar-Swaps der Fed mit ausländischen Notenbanken, je Tag",
+    "url": "https://markets.newyorkfed.org/api/fxs/usdollar/search.json",
+    "domain": "markets.newyorkfed.org",
+    "bereich": "Staat und Geldmarkt",
+    "status": "abgelehnt",
+    "prioritaet": "tief",
+    "mechanismus": "Ziehen ausländische Notenbanken viele Dollar bei der Fed, fehlt ihren Banken Dollar-Finanzierung; das könnte Banken (XLF) und Japan (EWJ) gegenüber dem Weltindex belasten.",
+    "grund": "Lauf 2026-12-26T00:04Z: technisch einwandfrei, aber Redundanz und zu wenig Information (Zusatz 2, Qualität vor Menge; Zusatz 3). 1582 Swaps ab 2010-05-18 ohne Login abrufbar; Bestand am 2020-04-29 ergibt 438953 Mio. USD, exakt der Wert im H.4.1 der Fed. Probe ohne EZB: 4329 Werktage, 85% gleiche Folgewerte, 1890 Nulltage, nur 778 Tage über 100 Mio. USD, praktisch nur 2011/12 und 2020/21; Korrelation mit ecb_usd_tender 0.79. Publikation wöchentlich (Frist 8 Tage). Korrigiert die Aussage bei fed_swaplines_nutzung, Tageswerte seien nicht frei verfügbar. Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": null,
+    "geprueft_utc": "2026-12-26T00:04Z",
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "rba_australien_kurve",
+    "name": "Reserve Bank of Australia: Renditen australischer Staatsanleihen (Tabelle F2), täglich",
+    "url": "https://www.rba.gov.au/statistics/tables/csv/f2-data.csv",
+    "domain": "rba.gov.au",
+    "bereich": "Zinsen",
+    "status": "abgelehnt",
+    "prioritaet": "tief",
+    "mechanismus": "",
+    "grund": "Lauf 2026-12-26T00:04Z: kein Mechanismus. Kein australisches Ziel im Kursspiegel, und die Kurven von acht Ländern bzw. Räumen sind schon da (Zusatz 2, Qualität vor Menge). Daten wären offen: CC BY 4.0, 10 J. ab 2013-05-20, 2 J. ab 2013-09-02, letzter Wert 2026-12-16, ältere Werte nur als xls. Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": null,
+    "geprueft_utc": "2026-12-26T00:04Z",
     "herkunft": "eigene Recherche"
   }
 ]

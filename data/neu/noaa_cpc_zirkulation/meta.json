@@ -1,0 +1,22 @@
+{
+  "ao": {
+    "beschreibung": "Arktische Oszillation (AO): negativ = schwacher Polarwirbel, Kaltluft stroemt eher in die USA und nach Europa; positiv = Kaltluft bleibt in der Arktis. Quelle: NOAA Climate Prediction Center (gemeinfrei).",
+    "einheit": "Index (standardisiert, dimensionslos)",
+    "publikation": "taeglich: Datei taeglich neu, am 25.12.2026 13:55 UTC mit Werten bis 23.12.2026; Berechnung aus NCEP-Reanalyse (CDAS), darum Frist 5 Tage (Zusatz 5).",
+    "quelle_url": "https://ftp.cpc.ncep.noaa.gov/cwlinks/norm.daily.ao.cdas.z1000.19500101_current.csv",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (ein Wert je Tag, 00 UTC)",
+    "verfuegbar_nach_tagen": 5
+  },
+  "pna": {
+    "beschreibung": "Pazifik-Nordamerika-Muster (PNA): positiv = im Westen Nordamerikas eher mild, im Suedosten der USA eher kalt; negativ umgekehrt. Quelle: NOAA Climate Prediction Center (gemeinfrei).",
+    "einheit": "Index (standardisiert, dimensionslos)",
+    "publikation": "taeglich: Datei taeglich neu, am 25.12.2026 13:55 UTC mit Werten bis 23.12.2026; Berechnung aus NCEP-Reanalyse (CDAS), darum Frist 5 Tage (Zusatz 5).",
+    "quelle_url": "https://ftp.cpc.ncep.noaa.gov/cwlinks/norm.daily.pna.cdas.z500.19500101_current.csv",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (ein Wert je Tag, 00 UTC)",
+    "verfuegbar_nach_tagen": 5
+  }
+}
