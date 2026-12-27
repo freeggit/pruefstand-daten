@@ -55,6 +55,8 @@ def main():
     for i in range(1, 4):
         c["tage"].pop((heute - datetime.timedelta(days=i)).isoformat(), None)
     miss = set(c["nicht_vorhanden"])
+    # 27.12.2026: auch als fehlend gemerkte Tage der letzten 3 Tage neu pruefen (Datei kann kurz fehlen oder leer sein)
+    miss -= {(heute - datetime.timedelta(days=i)).isoformat() for i in range(1, 4)}
     offen = [START + datetime.timedelta(days=i) for i in range((heute - START).days)]
     offen = [x for x in offen if x.isoformat() not in c["tage"] and x.isoformat() not in miss]
     offen = offen[-3:] + offen[:-3]  # juengste Tage zuerst, dann Rueckstand vorwaerts
