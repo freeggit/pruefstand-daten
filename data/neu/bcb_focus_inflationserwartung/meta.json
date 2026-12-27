@@ -1,0 +1,11 @@
+{
+  "ipca_12m_median": {
+    "einheit": "Prozent",
+    "beschreibung": "Median der Markterwartungen fuer die brasilianische Inflation (IPCA) der naechsten 12 Monate, geglaettet, aus der Umfrage Focus bei Banken, Fonds und Beratern; Stand je Arbeitstag 17 Uhr Brasilia, Erwartungen der letzten 30 Tage. Quelle: Banco Central do Brasil, Sistema Expectativas de Mercado, Lizenz ODbL.",
+    "quelle_url": "https://dadosabertos.bcb.gov.br/dataset/expectativas-mercado",
+    "verdichtung": "keine (ein Wert je Arbeitstag)",
+    "verfuegbar_nach_tagen": 8,
+    "publikation": "woechentlich: laut FAQ 13 der Zentralbank erscheinen Bericht und Tagesreihen montags um 8.30 Uhr mit den Daten bis zum Freitag davor, laut Datenportal am ersten Arbeitstag der Woche. 8 Tage decken einen Feiertag am Montag; in der Karnevalswoche kann der Montagswert erst nach 9 Tagen vorliegen.",
+    "revidiert": false
+  }
+}
