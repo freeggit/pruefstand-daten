@@ -9,6 +9,7 @@ Die letzten 5 Tage bleiben weg, weil die Aufsichten die Dokumente mit Verzug mel
 import collections
 import datetime
 import gzip
+import http.client
 import json
 import os
 import time
@@ -34,13 +35,21 @@ def fetch(art):
         "fl": "id,ifii_docVersionDbId,ifii_approvalFilingDate"})
     for versuch in range(3):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            # Komprimiert: weniger Daten bei langsamem Server (Lernrunde 27.12.2026).
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "gzip"})
             with urllib.request.urlopen(req, timeout=30) as r:
-                antwort = json.load(r)["response"]
+                roh = r.read()
+                if r.headers.get("Content-Encoding") == "gzip":
+                    roh = gzip.decompress(roh)
+                antwort = json.loads(roh)["response"]
             break
         except urllib.error.HTTPError as e:
             # Nur Serverfehler wiederholen; 403 und 429 sind ein Befund.
             if e.code not in (500, 502, 503, 504) or versuch == 2:
+                raise
+            time.sleep(5)
+        except (urllib.error.URLError, http.client.HTTPException, TimeoutError, ConnectionError):
+            if versuch == 2:
                 raise
             time.sleep(5)
     if not antwort["docs"] or len(antwort["docs"]) != antwort["numFound"]:
