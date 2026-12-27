@@ -1,0 +1,11 @@
+{
+  "usdcop": {
+    "einheit": "COP je USD",
+    "beschreibung": "Amtlicher Dollarkurs Kolumbiens (TRM): volumengewichtetes Mittel der Kassageschaefte des vorangehenden Bankarbeitstags; datum = erster Gueltigkeitstag. Quelle: Superintendencia Financiera de Colombia, datos.gov.co, CC BY-SA 4.0.",
+    "quelle_url": "https://www.datos.gov.co/d/32sa-8pi3",
+    "verdichtung": "keine (Tageswert)",
+    "verfuegbar_nach_tagen": 0,
+    "publikation": "taeglich: der Kurs wird aus den Geschaeften des Vortags berechnet und vor dem Gueltigkeitstag bekanntgegeben (Banco de la Republica, Circular DOAM-146 vom 4.11.2020: Berechnung aus den Geschaeften des Tages, gueltig ab dem Folgetag).",
+    "revidiert": false
+  }
+}

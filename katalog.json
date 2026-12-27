@@ -12224,5 +12224,57 @@
     "aufgenommen_utc": "2026-12-26T20:16Z",
     "geprueft_utc": "2026-12-26T20:16Z",
     "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "eu_fusionsanmeldungen_amtsblatt",
+    "name": "EU-Fusionsanmeldungen im Amtsblatt je Tag",
+    "url": "https://publications.europa.eu/webapi/rdf/sparql",
+    "domain": "publications.europa.eu",
+    "bereich": "Firmenereignisse",
+    "status": "aktiv",
+    "prioritaet": "hoch",
+    "mechanismus": "Häufungen angemeldeter Zusammenschlüsse zeigen Übernahmewellen und hohe Risikobereitschaft der Käufer; das könnte europäische Aktien (EWG) und Finanzwerte (XLF, Beratungsgebühren) über 1 bis 20 Handelstage gegenüber dem Weltindex bewegen.",
+    "grund": "Eigene Recherche Lauf 2026-12-27T00:04Z (Zusatz 6 Punkt 5; alle offenen Firmenereignis-Kandidaten warten auf Entscheid Reto oder die Action). Kein Doppel zu eu_wettbewerbsentscheide: dort Entscheide laut Pressemitteilung, hier Anmeldungen, rund 5 Wochen früher und vollständig. K1 täglich (Zählung je Kalendertag). K2 ab 1990-09-21 (Geltungsbeginn Verordnung 4064/89), 13246 Zeilen, Langzeit-Familie. K3 ohne Login/Schlüssel, Beschluss 2011/833/EU. K4 Datum = Erscheinungstag des Amtsblatts (geprüft an allen Werken 1990-2025, eine Abweichung 2007). Zählung ist nicht nach Sektor getrennt. Neu angemeldete Fälle zählen erneut. Hinweis: Index könnte die jüngsten Tage nachtragen, darum laufendes Jahr je Lauf neu geholt. K5 letzter Wert 2026-12-26, letzte Anmeldung 2026-12-23. K7 unter 200 KB samt Cache; mit Cache rund 40 s oder weniger, Erstaufbau rund 2 bis 3 Minuten. Prüfung: Summe 10494 an 5475 Tagen, Min 0, Max 10, gleiche Folgewerte 45.3% (über 20%, erklärt durch Nulltage), Jahressummen 1991 62 bis 2018 422.",
+    "reihen": [
+      {
+        "reihe": "anmeldungen",
+        "zeilen": 13246,
+        "erste": "1990-09-21",
+        "letzte": "2026-12-26",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.4529,
+        "min": 0,
+        "max": 10
+      }
+    ],
+    "aufgenommen_utc": "2026-12-27T00:23Z",
+    "geprueft_utc": "2026-12-27T00:23Z",
+    "herkunft": "Eigene Recherche"
+  },
+  {
+    "id": "kolumbien_trm_usd_cop",
+    "name": "Kolumbien: amtlicher Dollarkurs TRM",
+    "url": "https://www.datos.gov.co/d/32sa-8pi3",
+    "domain": "www.datos.gov.co",
+    "bereich": "Währung",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "Der kolumbianische Peso hängt stark am Ölexport; eine rasche Abwertung zeigt fallende Ölerlöse oder Kapitalabzug aus Schwellenländern und könnte Energie (XLE) und Öl (USO) über 1 bis 20 Handelstage gegenüber dem Weltindex anzeigen.",
+    "grund": "Eigene Recherche Lauf 2026-12-27T00:04Z (Zusatz 4, Beginn vor 1995; kein bearbeitbarer Firmenereignis-Kandidat offen). K1 Median 1 Tag, grösste Lücke 6 Tage. K2 8413 Werte ab 1991-12-02. K3 offenes Datenportal, CC BY-SA 4.0 (Quellenangabe und gleiche Lizenz bei Weitergabe; im meta.json genannt), ohne Login/Schlüssel. K4 amtlich zertifizierter Kurs. K5 letzter Wert 2026-12-25 (gültig bis 28.12.). K6 COP fehlt im Spiegel und im Bestand. K7 eine Anfrage, 1 s. Datum = erster Gültigkeitstag, Kurs am Vortag berechnet (Banco de la República, Circular DOAM-146), verfuegbar_nach_tagen 0. Gültigkeit über Wochenenden nicht aufgefüllt. Prüfung: Min 620.62, Max 5061.21, gleiche Folgewerte 0.5%, kein Tagessprung über 8%.",
+    "reihen": [
+      {
+        "reihe": "usdcop",
+        "zeilen": 8413,
+        "erste": "1991-12-02",
+        "letzte": "2026-12-25",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.0049,
+        "min": 620.62,
+        "max": 5061.21
+      }
+    ],
+    "aufgenommen_utc": "2026-12-27T00:23Z",
+    "geprueft_utc": "2026-12-27T00:23Z",
+    "herkunft": "Eigene Recherche"
   }
 ]

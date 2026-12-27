@@ -1,0 +1,11 @@
+{
+  "anmeldungen": {
+    "einheit": "Anzahl je Tag",
+    "beschreibung": "Bekanntmachungen «Prior notification of a concentration» der EU-Fusionskontrolle im Amtsblatt, Reihe C; 0 = keine an diesem Tag. Das Amtsblatt erscheint rund eine Woche nach der Anmeldung bei der Kommission.",
+    "quelle_url": "https://publications.europa.eu/webapi/rdf/sparql",
+    "verdichtung": "Anzahl je Kalendertag",
+    "verfuegbar_nach_tagen": 0,
+    "publikation": "taeglich: datum = Erscheinungstag des Amtsblatts; Art. 4 Abs. 3 der Verordnung 139/2004 (vorher 4064/89) verlangt die Veroeffentlichung der Anmeldung.",
+    "revidiert": false
+  }
+}
