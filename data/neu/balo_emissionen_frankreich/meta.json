@@ -1,0 +1,11 @@
+{
+  "emissionen": {
+    "einheit": "Anzeigen je Tag",
+    "beschreibung": "Anzahl Pflichtanzeigen franzoesischer Emittenten im BALO, Rubrik «Emissions et cotations - Valeurs francaises» (Kapitalerhoehungen, Zulassungen, Bezugsrechte, auch Anteile geschlossener Immobilienfonds); 0 an Tagen ohne Anzeige oder ohne Bulletin. Quelle: DILA, Licence Ouverte 2.0.",
+    "quelle_url": "https://journal-officiel-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/balo/records",
+    "verdichtung": "Summe je Erscheinungstag",
+    "verfuegbar_nach_tagen": 0,
+    "publikation": "taeglich: datum ist der Erscheinungstag des amtlichen Bulletins, das montags, mittwochs und freitags erscheint (seit 1.7.2005 nur elektronisch, maire-info.com vom 27.6.2005; Rhythmus in den Daten nachgeprueft).",
+    "revidiert": false
+  }
+}
