@@ -1,0 +1,11 @@
+{
+  "genehmigungen_unkonventionell": {
+    "einheit": "Genehmigungen je Tag",
+    "beschreibung": "Anzahl neuer Bohrgenehmigungen fuer unkonventionelle Bohrungen (fast nur Schiefergas, Marcellus und Utica) in Pennsylvania nach Genehmigungstag; ohne Verlaengerungen, Aenderungen, Vertiefungen und Umbauten; 0 an Tagen ohne Genehmigung. Quelle: Pennsylvania Department of Environmental Protection, Bericht Permits Issued Detail.",
+    "quelle_url": "https://www.pa.gov/agencies/dep/data-and-tools/reports/oil-and-gas-reports",
+    "verdichtung": "Summe je Genehmigungstag",
+    "verfuegbar_nach_tagen": 3,
+    "publikation": "taeglich: interaktiver Bericht der Behoerde direkt aus deren Datenbank; SkyTruth (frack.skytruth.org) beschreibt die taegliche Uebernahme aus demselben Bericht. Die Behoerde nennt keinen Verzug; 3 Tage sind eine Reserve fuer die Erfassung, keine belegte Frist.",
+    "revidiert": false
+  }
+}
