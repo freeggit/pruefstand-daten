@@ -1,0 +1,11 @@
+{
+  "genehmigungen": {
+    "einheit": "Genehmigungen je Tag",
+    "beschreibung": "Anzahl genehmigter Bohrantraege (APD: Neubohrung, Sidetrack, Bypass; ohne geaenderte Antraege) nach Zeitpunkt der elektronischen Genehmigung in eWell, auf dem US-Festlandsockel, fast nur Golf; 0 an Tagen ohne Genehmigung. Quelle: BSEE Data Center.",
+    "quelle_url": "https://www.data.bsee.gov/Well/Files/APDRawData.zip",
+    "verdichtung": "Summe je Genehmigungstag",
+    "verfuegbar_nach_tagen": 2,
+    "publikation": "taeglich: das BSEE Data Center (Seite Main/RawData.aspx) kennzeichnet die Datei als «Updated Daily», Neuaufbau rund 04:30 Ortszeit; 1 Tag plus 1 Tag Reserve. Beginn 2005, weil eWell-Antraege seit April 2004 online erfasst werden (Datensatzbeschreibung auf catalog.data.gov).",
+    "revidiert": false
+  }
+}
