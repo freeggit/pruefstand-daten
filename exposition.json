@@ -199,6 +199,12 @@
    "erst_zeit": "2026-11-19T16:01Z",
    "beleg": "suche/laeufe/L20261119T140005Z.json"
   },
+  "neu_balo_emissionen_frankreich_emissionen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261227T113749Z",
+   "erst_zeit": "2026-12-27T14:39Z",
+   "beleg": "suche/laeufe/L20261227T113749Z.json"
+  },
   "neu_bis_leitzinsen_schwellenlaender_erhoehungen": {
    "erst_dokument": null,
    "erst_lauf": "L20261226T114218Z",
@@ -336,6 +342,12 @@
    "erst_lauf": null,
    "erst_zeit": "30.9.2026, 20:13 (Europe/Zurich)",
    "beleg": "suche/S0016_alle.csv.gz"
+  },
+  "neu_bsee_offshore_bohrgenehmigungen_genehmigungen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261227T113749Z",
+   "erst_zeit": "2026-12-27T14:39Z",
+   "beleg": "suche/laeufe/L20261227T113749Z.json"
   },
   "neu_bundesbank_umlauf_bund10y": {
    "erst_dokument": "S0009",
@@ -625,6 +637,24 @@
    "erst_zeit": "2026-12-26T14:40Z",
    "beleg": "suche/laeufe/L20261226T114218Z.json"
   },
+  "neu_esma_ratingaktionen_herabstufungen_finanz": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261227T113749Z",
+   "erst_zeit": "2026-12-27T14:39Z",
+   "beleg": "suche/laeufe/L20261227T113749Z.json"
+  },
+  "neu_esma_ratingaktionen_herabstufungen_firmen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261227T113749Z",
+   "erst_zeit": "2026-12-27T14:39Z",
+   "beleg": "suche/laeufe/L20261227T113749Z.json"
+  },
+  "neu_esma_ratingaktionen_heraufstufungen_firmen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261227T113749Z",
+   "erst_zeit": "2026-12-27T14:39Z",
+   "beleg": "suche/laeufe/L20261227T113749Z.json"
+  },
   "neu_eu_beihilfe_entscheide_genehmigungen": {
    "erst_dokument": null,
    "erst_lauf": "L20261119T140005Z",
@@ -642,6 +672,12 @@
    "erst_lauf": null,
    "erst_zeit": "27.9.2026, 07:33 (Europe/Zurich)",
    "beleg": "suche/S0011_alle.csv.gz"
+  },
+  "neu_eu_fusionsanmeldungen_amtsblatt_anmeldungen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261227T113749Z",
+   "erst_zeit": "2026-12-27T14:39Z",
+   "beleg": "suche/laeufe/L20261227T113749Z.json"
   },
   "neu_eu_handelsschutz_antidumping_einleitungen": {
    "erst_dokument": null,
@@ -1470,6 +1506,12 @@
    "erst_lauf": null,
    "erst_zeit": "25.9.2026, 15:23 (Europe/Zurich)",
    "beleg": "suche/S0009_alle.csv.gz"
+  },
+  "neu_kolumbien_trm_usd_cop_usdcop": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261227T113749Z",
+   "erst_zeit": "2026-12-27T14:39Z",
+   "beleg": "suche/laeufe/L20261227T113749Z.json"
   },
   "neu_leitzins_aenderungstage_ezb": {
    "erst_dokument": "S0009",
@@ -3110,8 +3152,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261226T114218Z",
-  "zeit_utc": "2026-12-26T14:40Z",
-  "grundreihen_n": 517
+  "lauf_id": "L20261227T113749Z",
+  "zeit_utc": "2026-12-27T14:39Z",
+  "grundreihen_n": 524
  }
 }

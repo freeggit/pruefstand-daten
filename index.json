@@ -1,5 +1,5 @@
 {
- "kumuliert": 1004275,
+ "kumuliert": 1011954,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -466,6 +466,11 @@
   "neu_b3_ibovespa_rebalancing_termine_erste_vorschau_stand",
   "neu_b3_ibovespa_rebalancing_termine_letzte_vorschau_stand",
   "neu_b3_ibovespa_rebalancing_termine_stichtag_stand",
+  "neu_balo_emissionen_frankreich_emissionen_d1",
+  "neu_balo_emissionen_frankreich_emissionen_d20",
+  "neu_balo_emissionen_frankreich_emissionen_d5",
+  "neu_balo_emissionen_frankreich_emissionen_stand",
+  "neu_balo_emissionen_frankreich_emissionen_z252",
   "neu_bis_leitzinsen_schwellenlaender_erhoehungen_d1",
   "neu_bis_leitzinsen_schwellenlaender_erhoehungen_d20",
   "neu_bis_leitzinsen_schwellenlaender_erhoehungen_d5",
@@ -561,6 +566,11 @@
   "neu_borme_gesellschaftsanzeigen_spaltungen_stand",
   "neu_borme_gesellschaftsanzeigen_spaltungen_z252",
   "neu_brasilien_selic_entscheide_aenderungstage_stand",
+  "neu_bsee_offshore_bohrgenehmigungen_genehmigungen_d1",
+  "neu_bsee_offshore_bohrgenehmigungen_genehmigungen_d20",
+  "neu_bsee_offshore_bohrgenehmigungen_genehmigungen_d5",
+  "neu_bsee_offshore_bohrgenehmigungen_genehmigungen_stand",
+  "neu_bsee_offshore_bohrgenehmigungen_genehmigungen_z252",
   "neu_bundesbank_umlauf_bund10y_d1",
   "neu_bundesbank_umlauf_bund10y_d20",
   "neu_bundesbank_umlauf_bund10y_d5",
@@ -777,6 +787,21 @@
   "neu_esma_aktienprospekte_aktienprospekte_d5",
   "neu_esma_aktienprospekte_aktienprospekte_stand",
   "neu_esma_aktienprospekte_aktienprospekte_z252",
+  "neu_esma_ratingaktionen_herabstufungen_finanz_d1",
+  "neu_esma_ratingaktionen_herabstufungen_finanz_d20",
+  "neu_esma_ratingaktionen_herabstufungen_finanz_d5",
+  "neu_esma_ratingaktionen_herabstufungen_finanz_stand",
+  "neu_esma_ratingaktionen_herabstufungen_finanz_z252",
+  "neu_esma_ratingaktionen_herabstufungen_firmen_d1",
+  "neu_esma_ratingaktionen_herabstufungen_firmen_d20",
+  "neu_esma_ratingaktionen_herabstufungen_firmen_d5",
+  "neu_esma_ratingaktionen_herabstufungen_firmen_stand",
+  "neu_esma_ratingaktionen_herabstufungen_firmen_z252",
+  "neu_esma_ratingaktionen_heraufstufungen_firmen_d1",
+  "neu_esma_ratingaktionen_heraufstufungen_firmen_d20",
+  "neu_esma_ratingaktionen_heraufstufungen_firmen_d5",
+  "neu_esma_ratingaktionen_heraufstufungen_firmen_stand",
+  "neu_esma_ratingaktionen_heraufstufungen_firmen_z252",
   "neu_eu_beihilfe_entscheide_genehmigungen_d1",
   "neu_eu_beihilfe_entscheide_genehmigungen_d20",
   "neu_eu_beihilfe_entscheide_genehmigungen_d5",
@@ -788,6 +813,11 @@
   "neu_eu_beihilfe_entscheide_pruefungen_stand",
   "neu_eu_beihilfe_entscheide_pruefungen_z252",
   "neu_eu_boersenfeiertage_geschlossen_stand",
+  "neu_eu_fusionsanmeldungen_amtsblatt_anmeldungen_d1",
+  "neu_eu_fusionsanmeldungen_amtsblatt_anmeldungen_d20",
+  "neu_eu_fusionsanmeldungen_amtsblatt_anmeldungen_d5",
+  "neu_eu_fusionsanmeldungen_amtsblatt_anmeldungen_stand",
+  "neu_eu_fusionsanmeldungen_amtsblatt_anmeldungen_z252",
   "neu_eu_handelsschutz_antidumping_einleitungen_d1",
   "neu_eu_handelsschutz_antidumping_einleitungen_d20",
   "neu_eu_handelsschutz_antidumping_einleitungen_d5",
@@ -1399,6 +1429,11 @@
   "neu_kalender_ereignisse_fomc_sitzung_stand",
   "neu_kalender_ereignisse_opex_verfall_stand",
   "neu_kalender_ereignisse_ustax_stand",
+  "neu_kolumbien_trm_usd_cop_usdcop_d1",
+  "neu_kolumbien_trm_usd_cop_usdcop_d20",
+  "neu_kolumbien_trm_usd_cop_usdcop_d5",
+  "neu_kolumbien_trm_usd_cop_usdcop_stand",
+  "neu_kolumbien_trm_usd_cop_usdcop_z252",
   "neu_leitzins_aenderungstage_ezb_stand",
   "neu_leitzins_aenderungstage_fomc_stand",
   "neu_lse_kapitalerhoehungen_dichte_anzahl_kapitalaufnahmen_d1",
@@ -3036,9 +3071,15 @@
    "datei": "suche/S0103.json",
    "kandidaten": 662773,
    "in_db": false
+  },
+  {
+   "nr": 104,
+   "datei": "suche/S0104.json",
+   "kandidaten": 670452,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-12-26T14:40Z",
+ "letzter_suchlauf_utc": "2026-12-27T14:39Z",
  "pruefung_lernrunde_utc": "2026-12-27T09:51:00Z",
  "letzter_code_hash": "aaff92f95c2a9671",
  "methode": "M4",
@@ -3818,11 +3859,19 @@
    "ergebnis_hash": "4f2b243dff25e388",
    "gesamt": "vollständig",
    "importierbar": true
+  },
+  {
+   "datei": "suche/laeufe/L20261227T113749Z.json",
+   "lauf_id": "L20261227T113749Z",
+   "s_dokument": "suche/S0104.json",
+   "ergebnis_hash": "af095dd75926184d",
+   "gesamt": "teilweise",
+   "importierbar": false
   }
  ],
- "letzter_lauf_utc": "2026-12-26T14:40Z",
- "letztes_vollarchiv": "suche/S0103_alle.csv.gz",
- "letzter_ergebnis_hash": "4f2b243dff25e388",
+ "letzter_lauf_utc": "2026-12-27T14:39Z",
+ "letztes_vollarchiv": "suche/S0104_alle.csv.gz",
+ "letzter_ergebnis_hash": "af095dd75926184d",
  "konflikte": [
   {
    "wo": "index",
@@ -6057,10 +6106,10 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 517,
-  "neu_in_diesem_lauf": 9
+  "grundreihen_n": 524,
+  "neu_in_diesem_lauf": 7
  },
- "letztes_vollarchiv_ergebnis_hash": "4f2b243dff25e388",
+ "letztes_vollarchiv_ergebnis_hash": "af095dd75926184d",
  "pruefungen_bestanden": {
   "pruef_hash": "da85ea42c729430a",
   "lauf_id": "L20261226T114218Z",
@@ -6080,5 +6129,5 @@
  },
  "letzter_eingabe_hash": "a6b1c9cece36e6b6",
  "letzter_gueltiger_lauf": "L20261226T114218Z",
- "letzter_entscheidung_hash": "add511c74ffd9625"
+ "letzter_entscheidung_hash": "9814780596359da4"
 }
