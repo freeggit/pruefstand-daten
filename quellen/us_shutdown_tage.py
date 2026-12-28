@@ -7,7 +7,7 @@ Episoden fest hinterlegt nach Wikipedia «Government shutdowns in the United Sta
 (Liste «Overview of shutdowns involving furloughs») und den Einzelartikeln je Sperre.
 Jeder Lauf prueft, ob die Liste neue Zeilen hat; wenn ja, Abbruch mit Fehler
 (Nachtrag von Hand, nichts schaetzen)."""
-import datetime, gzip, io, json, os, re, urllib.request
+import datetime, gzip, io, json, os, re, time, urllib.error, urllib.request
 
 ID = "us_shutdown_tage"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "neu", ID)
@@ -34,8 +34,22 @@ EPISODEN = [
 
 def check_list():
     req = urllib.request.Request(LIST_URL, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        txt = r.read().decode("utf-8")
+    for versuch in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                txt = r.read().decode("utf-8")
+            break
+        except urllib.error.HTTPError as e:
+            # Wikipedia drosselt kurz (429, Retry-After 1 s im Test): Wartezeit der Quelle einhalten.
+            if e.code != 429 or versuch == 2:
+                raise
+            try:
+                warte = int(e.headers.get("Retry-After") or 0)
+            except ValueError:
+                warte = 0
+            if warte > 60:
+                raise
+            time.sleep(max(warte, 10 * (versuch + 1)))
     i = txt.find("Overview of shutdowns involving furloughs")
     if i < 0:
         raise RuntimeError("Liste nicht gefunden (Seitenaufbau geaendert)")

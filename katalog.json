@@ -6094,7 +6094,7 @@
     "status": "aktiv",
     "prioritaet": "tief",
     "mechanismus": "Haushaltssperren verzögern Staatsaufträge und Zahlungen; das kann Rüstung und Dienstleister (ITA, XLI) sowie kurze Staatsanleihen gegenüber dem Weltindex bewegen.",
-    "grund": "Lernrunde 2026-11-15: Vorratsauffüllung (Zusatz 1). Seite HTTP 200; Termine auch im CRS-Bericht RS20348. Nur rund 21 Ereignisse, darum tief; Beginn 1976 (Historie vor 1990). | Lauf 2026-11-16T00:09Z: aufgenommen. 13 Episoden mit Beurlaubungen 1980-2026 (Wikipedia-Liste «Overview of shutdowns involving furloughs», Tagesdaten aus den Einzelartikeln/Infoboxen; 1981, 1984, 1986 je ein Beurlaubungstag). Reihen beginn (13 Ereignistage) und aktiv (212 Tage), 0/1 ab 1976-10-01, 18309 Zeilen, Median-Abstand 1. K1-K7 erfuellt: Datum = Tag, an dem die Sperre oeffentlich in Kraft trat (verfuegbar_nach_tagen 0, publikation taeglich). Anteil gleicher Folgewerte ~1.0 ist bei 0/1-Ereignisreihen erwartet. K5: Skript prueft bei jedem Lauf die Zeilenzahl der Wikipedia-Liste und meldet Fehler, wenn eine neue Episode nachzutragen ist (nichts automatisch geschaetzt). 1995-96: 22 Kalendertage inkl. 6.1.1996 (Wikipedia zaehlt 21). Einschluss Teilsperren FTC 1980 und DHS 2026 (14.2.-30.4.2026), im meta.json benannt.",
+    "grund": "Lernrunde 2026-11-15: Vorratsauffüllung (Zusatz 1). Seite HTTP 200; Termine auch im CRS-Bericht RS20348. Nur rund 21 Ereignisse, darum tief; Beginn 1976 (Historie vor 1990). | Lauf 2026-11-16T00:09Z: aufgenommen. 13 Episoden mit Beurlaubungen 1980-2026 (Wikipedia-Liste «Overview of shutdowns involving furloughs», Tagesdaten aus den Einzelartikeln/Infoboxen; 1981, 1984, 1986 je ein Beurlaubungstag). Reihen beginn (13 Ereignistage) und aktiv (212 Tage), 0/1 ab 1976-10-01, 18309 Zeilen, Median-Abstand 1. K1-K7 erfuellt: Datum = Tag, an dem die Sperre oeffentlich in Kraft trat (verfuegbar_nach_tagen 0, publikation taeglich). Anteil gleicher Folgewerte ~1.0 ist bei 0/1-Ereignisreihen erwartet. K5: Skript prueft bei jedem Lauf die Zeilenzahl der Wikipedia-Liste und meldet Fehler, wenn eine neue Episode nachzutragen ist (nichts automatisch geschaetzt). 1995-96: 22 Kalendertage inkl. 6.1.1996 (Wikipedia zaehlt 21). Einschluss Teilsperren FTC 1980 und DHS 2026 (14.2.-30.4.2026), im meta.json benannt. | Lernrunde 2026-12-28: Wikipedia drosselt zeitweise (HTTP 429, Retry-After 1 s im Test); Skript wartet jetzt wie verlangt und versucht es höchstens dreimal. Test: 3 Läufe ohne Fehler, Daten gleich.",
     "reihen": [
       "beginn",
       "aktiv"
@@ -12588,5 +12588,18 @@
     "aufgenommen_utc": "2026-12-28T08:12Z",
     "geprueft_utc": "2026-12-28T08:12Z",
     "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "glerl_eisbedeckung_grosse_seen",
+    "name": "NOAA GLERL: Eisbedeckung der Grossen Seen je Tag (6 Seen, %)",
+    "url": "https://www.glerl.noaa.gov/data/ice/glicd/daily/sup.txt",
+    "domain": "www.glerl.noaa.gov",
+    "bereich": "Eisbedeckung und Schifffahrt",
+    "status": "kandidat",
+    "prioritaet": "tief",
+    "mechanismus": "Rasch wachsendes Eis auf den Grossen Seen bremst die Transporte von Eisenerz und Kohle zu den Stahl- und Kraftwerken; Grundstoffe (XLB) und Industrie (XLI) könnten über 5 bis 20 Handelstage hinter dem Weltindex zurückbleiben.",
+    "grund": "Lernrunde 2026-12-28: neuer Bereich, Historie ab Winter 1973. Geprüft: README und bas.txt (Tagesdateien je See, eine Spalte je Winter 1973 bis 2026, Zeilen Nov-10 bis Jun-05, NA = nicht erhoben, getrennt von 0). Offen: K1 (Abstand der Werte in frühen Wintern und ganzjährige Behandlung des Sommers; nichts schätzen), K4/K5 (Datei nachträglich berechnet; Fortschreibung im laufenden Winter und Verzug belegen, sonst glerlIce auf apps.glerl.noaa.gov/erddap, laut Suche ab 2008), Bedingungen. Doppel zu noaa_cpc_heizgradtage_taeglich prüfen (Eis folgt der Kälte). VORBEHALT: Die GAO (GAO-24-106619) fand weitgehend keinen Zusammenhang zwischen Eisbedeckung und ausgewählten Wirtschaftszahlen, unter anderem Umsätzen von Stahlfirmen; Stahlwerke halten im Mittel 90 bis 100 Tage Erzvorrat. Dagegen steht nur eine Branchenschätzung (Lake Carriers' Association, 705 Mio. USD im Winter 2013/14). Darum tief.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-28T09:40Z"
   }
 ]
