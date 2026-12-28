@@ -1,0 +1,20 @@
+{
+  "fomc_ueberraschung_dovish_stand": {
+    "beschreibung": "1 an FOMC-Entscheidtagen, an denen die Aenderung der 2-jaehrigen Treasury-Rendite (H.15, Schluss gegen Vortag) unter -1 Standardabweichung der Aenderungen an den vorangehenden 24 FOMC-Tagen liegt, sonst 0. Vor dem 4.2.1994 gab die Fed den Entscheid nicht am Sitzungstag bekannt; die Reihe misst dort nur die Marktbewegung am Sitzungstag.",
+    "einheit": "Indikator (0/1)",
+    "publikation": "taeglich (Fed Board H.15 erscheint jeden Geschaeftstag mit den Werten des Vortags, https://www.federalreserve.gov/releases/h15/)",
+    "quelle_url": "https://www.federalreserve.gov/releases/h15/",
+    "revidiert": false,
+    "verdichtung": "keine (Regel auf Tageswerten; Termine aus kalender_ereignisse:fomc_sitzung)",
+    "verfuegbar_nach_tagen": 1
+  },
+  "fomc_ueberraschung_hawkish_stand": {
+    "beschreibung": "1 an FOMC-Entscheidtagen, an denen die Aenderung der 2-jaehrigen Treasury-Rendite (H.15, Schluss gegen Vortag) ueber +1 Standardabweichung der Aenderungen an den vorangehenden 24 FOMC-Tagen liegt, sonst 0. Vor dem 4.2.1994 gab die Fed den Entscheid nicht am Sitzungstag bekannt; die Reihe misst dort nur die Marktbewegung am Sitzungstag.",
+    "einheit": "Indikator (0/1)",
+    "publikation": "taeglich (Fed Board H.15 erscheint jeden Geschaeftstag mit den Werten des Vortags, https://www.federalreserve.gov/releases/h15/)",
+    "quelle_url": "https://www.federalreserve.gov/releases/h15/",
+    "revidiert": false,
+    "verdichtung": "keine (Regel auf Tageswerten; Termine aus kalender_ereignisse:fomc_sitzung)",
+    "verfuegbar_nach_tagen": 1
+  }
+}
