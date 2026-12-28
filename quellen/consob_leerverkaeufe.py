@@ -69,7 +69,8 @@ def gzip_write(path, rows):
 
 def main():
     html, _ = hole(SEITE)
-    m = re.search(rb'href="(/documents/[^"]*PncPubbl\.xlsx[^"]*)"', html)
+    # Seit Ende Dezember 2026 steht der Pfad nicht mehr als href, sondern im Seitenskript in Anfuehrungszeichen.
+    m = re.search(rb"""["'](/documents/[^"'?]*PncPubbl\.xlsx[^"'?]*)""", html)
     if not m:
         raise SystemExit("Link PncPubbl.xlsx auf der Seite nicht gefunden")
     daten, ctype = hole(BASIS + m.group(1).decode())
