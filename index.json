@@ -1,5 +1,5 @@
 {
- "kumuliert": 1011954,
+ "kumuliert": 1021212,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -475,6 +475,11 @@
   "neu_balo_emissionen_frankreich_emissionen_d5",
   "neu_balo_emissionen_frankreich_emissionen_stand",
   "neu_balo_emissionen_frankreich_emissionen_z252",
+  "neu_bcb_focus_inflationserwartung_ipca_12m_median_d1",
+  "neu_bcb_focus_inflationserwartung_ipca_12m_median_d20",
+  "neu_bcb_focus_inflationserwartung_ipca_12m_median_d5",
+  "neu_bcb_focus_inflationserwartung_ipca_12m_median_stand",
+  "neu_bcb_focus_inflationserwartung_ipca_12m_median_z252",
   "neu_bis_leitzinsen_schwellenlaender_erhoehungen_d1",
   "neu_bis_leitzinsen_schwellenlaender_erhoehungen_d20",
   "neu_bis_leitzinsen_schwellenlaender_erhoehungen_d5",
@@ -699,6 +704,11 @@
   "neu_dax_indexaenderungen_anzahl_aenderungen_d5",
   "neu_dax_indexaenderungen_anzahl_aenderungen_stand",
   "neu_dax_indexaenderungen_anzahl_aenderungen_z252",
+  "neu_dep_pennsylvania_gasbohrgenehmigungen_genehmigungen_unkonventionell_d1",
+  "neu_dep_pennsylvania_gasbohrgenehmigungen_genehmigungen_unkonventionell_d20",
+  "neu_dep_pennsylvania_gasbohrgenehmigungen_genehmigungen_unkonventionell_d5",
+  "neu_dep_pennsylvania_gasbohrgenehmigungen_genehmigungen_unkonventionell_stand",
+  "neu_dep_pennsylvania_gasbohrgenehmigungen_genehmigungen_unkonventionell_z252",
   "neu_djia_indexaenderungen_aufnahmen_d1",
   "neu_djia_indexaenderungen_aufnahmen_d20",
   "neu_djia_indexaenderungen_aufnahmen_d5",
@@ -776,6 +786,7 @@
   "neu_eex_eua_auktionsergebnisse_preis_d5",
   "neu_eex_eua_auktionsergebnisse_preis_stand",
   "neu_eex_eua_auktionsergebnisse_preis_z252",
+  "neu_eia_steo_veroeffentlichung_termine_steo_stand",
   "neu_ema_zulassungsentscheide_zulassungen_biosimilar_d1",
   "neu_ema_zulassungsentscheide_zulassungen_biosimilar_d20",
   "neu_ema_zulassungsentscheide_zulassungen_biosimilar_d5",
@@ -1167,6 +1178,8 @@
   "neu_fomc_dissens_historie_gegenstimmen_stand",
   "neu_fomc_dissens_historie_gegenstimmen_z252",
   "neu_fomc_protokolle_veroeffentlichungstage_protokolle_stand",
+  "neu_fomc_ueberraschung_dgs2_fomc_ueberraschung_dovish_stand_stand",
+  "neu_fomc_ueberraschung_dgs2_fomc_ueberraschung_hawkish_stand_stand",
   "neu_fred_aktienvol_vxn_rvx_vxd_rvx_d1",
   "neu_fred_aktienvol_vxn_rvx_vxd_rvx_d20",
   "neu_fred_aktienvol_vxn_rvx_vxd_rvx_d5",
@@ -1796,6 +1809,21 @@
   "neu_swissmedic_dhpc_sicherheitsmitteilungen_mitteilungen_d5",
   "neu_swissmedic_dhpc_sicherheitsmitteilungen_mitteilungen_stand",
   "neu_swissmedic_dhpc_sicherheitsmitteilungen_mitteilungen_z252",
+  "neu_tesouro_direto_kurve_kurz_d1",
+  "neu_tesouro_direto_kurve_kurz_d20",
+  "neu_tesouro_direto_kurve_kurz_d5",
+  "neu_tesouro_direto_kurve_kurz_stand",
+  "neu_tesouro_direto_kurve_kurz_z252",
+  "neu_tesouro_direto_kurve_niveau_d1",
+  "neu_tesouro_direto_kurve_niveau_d20",
+  "neu_tesouro_direto_kurve_niveau_d5",
+  "neu_tesouro_direto_kurve_niveau_stand",
+  "neu_tesouro_direto_kurve_niveau_z252",
+  "neu_tesouro_direto_kurve_steilheit_d1",
+  "neu_tesouro_direto_kurve_steilheit_d20",
+  "neu_tesouro_direto_kurve_steilheit_d5",
+  "neu_tesouro_direto_kurve_steilheit_stand",
+  "neu_tesouro_direto_kurve_steilheit_z252",
   "neu_treasury_auktionen_bid_to_cover_d1",
   "neu_treasury_auktionen_bid_to_cover_d20",
   "neu_treasury_auktionen_bid_to_cover_d5",
@@ -1816,6 +1844,11 @@
   "neu_treasury_debt_penny_oeffentlich_gehalten_d5",
   "neu_treasury_debt_penny_oeffentlich_gehalten_stand",
   "neu_treasury_debt_penny_oeffentlich_gehalten_z252",
+  "neu_treasury_dts_arbeitslosengeld_auszahlungen_d1",
+  "neu_treasury_dts_arbeitslosengeld_auszahlungen_d20",
+  "neu_treasury_dts_arbeitslosengeld_auszahlungen_d5",
+  "neu_treasury_dts_arbeitslosengeld_auszahlungen_stand",
+  "neu_treasury_dts_arbeitslosengeld_auszahlungen_z252",
   "neu_treasury_dts_snap_auszahlungen_d1",
   "neu_treasury_dts_snap_auszahlungen_d20",
   "neu_treasury_dts_snap_auszahlungen_d5",
@@ -3081,9 +3114,15 @@
    "datei": "suche/S0104.json",
    "kandidaten": 670452,
    "in_db": false
+  },
+  {
+   "nr": 105,
+   "datei": "suche/S0105.json",
+   "kandidaten": 679710,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-12-27T14:39Z",
+ "letzter_suchlauf_utc": "2026-12-28T18:49Z",
  "pruefung_lernrunde_utc": "2026-12-28T09:37:00Z",
  "letzter_code_hash": "aaff92f95c2a9671",
  "methode": "M4",
@@ -3871,11 +3910,19 @@
    "ergebnis_hash": "af095dd75926184d",
    "gesamt": "vollständig",
    "importierbar": true
+  },
+  {
+   "datei": "suche/laeufe/L20261228T140734Z.json",
+   "lauf_id": "L20261228T140734Z",
+   "s_dokument": "suche/S0105.json",
+   "ergebnis_hash": "08b6b8efea51ae62",
+   "gesamt": "teilweise",
+   "importierbar": false
   }
  ],
- "letzter_lauf_utc": "2026-12-27T14:39Z",
- "letztes_vollarchiv": "suche/S0104_alle.csv.gz",
- "letzter_ergebnis_hash": "af095dd75926184d",
+ "letzter_lauf_utc": "2026-12-28T18:49Z",
+ "letztes_vollarchiv": "suche/S0105_alle.csv.gz",
+ "letzter_ergebnis_hash": "08b6b8efea51ae62",
  "konflikte": [
   {
    "wo": "index",
@@ -6110,15 +6157,15 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 524,
-  "neu_in_diesem_lauf": 7
+  "grundreihen_n": 533,
+  "neu_in_diesem_lauf": 9
  },
- "letztes_vollarchiv_ergebnis_hash": "af095dd75926184d",
+ "letztes_vollarchiv_ergebnis_hash": "08b6b8efea51ae62",
  "pruefungen_bestanden": {
   "pruef_hash": "da85ea42c729430a",
-  "lauf_id": "L20261226T114218Z",
-  "zeit_utc": "2026-12-26T14:41:08Z",
-  "eingabe_hash": "cb870a4a471d66d3",
+  "lauf_id": "L20261228T140734Z",
+  "zeit_utc": "2026-12-28T18:49:42Z",
+  "eingabe_hash": "b86756c502114004",
   "umgebung": {
    "python": "3.12.15",
    "NPY_DISABLE_CPU_FEATURES": "X86_V4 AVX512_ICL AVX512_SPR",
@@ -6133,5 +6180,5 @@
  },
  "letzter_eingabe_hash": "4060562bff4ce523",
  "letzter_gueltiger_lauf": "L20261227T113749Z",
- "letzter_entscheidung_hash": "9814780596359da4"
+ "letzter_entscheidung_hash": "9afa4f3367fc4afd"
 }

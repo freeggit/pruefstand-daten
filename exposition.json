@@ -205,6 +205,12 @@
    "erst_zeit": "2026-12-27T14:39Z",
    "beleg": "suche/laeufe/L20261227T113749Z.json"
   },
+  "neu_bcb_focus_inflationserwartung_ipca_12m_median": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261228T140734Z",
+   "erst_zeit": "2026-12-28T18:49Z",
+   "beleg": "suche/laeufe/L20261228T140734Z.json"
+  },
   "neu_bis_leitzinsen_schwellenlaender_erhoehungen": {
    "erst_dokument": null,
    "erst_lauf": "L20261226T114218Z",
@@ -517,6 +523,12 @@
    "erst_zeit": "2026-11-16T16:27Z",
    "beleg": "suche/laeufe/L20261116T132647Z.json"
   },
+  "neu_dep_pennsylvania_gasbohrgenehmigungen_genehmigungen_unkonventionell": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261228T140734Z",
+   "erst_zeit": "2026-12-28T18:49Z",
+   "beleg": "suche/laeufe/L20261228T140734Z.json"
+  },
   "neu_djia_indexaenderungen_aufnahmen": {
    "erst_dokument": null,
    "erst_lauf": "L20261118T133228Z",
@@ -618,6 +630,12 @@
    "erst_lauf": "L20261122T125609Z",
    "erst_zeit": "2026-11-22T16:42Z",
    "beleg": "suche/laeufe/L20261122T125609Z.json"
+  },
+  "neu_eia_steo_veroeffentlichung_termine_steo": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261228T140734Z",
+   "erst_zeit": "2026-12-28T18:49Z",
+   "beleg": "suche/laeufe/L20261228T140734Z.json"
   },
   "neu_ema_zulassungsentscheide_zulassungen_biosimilar": {
    "erst_dokument": null,
@@ -1134,6 +1152,18 @@
    "erst_lauf": "L20261004T124314Z",
    "erst_zeit": "4.10.2026, 17:27 (Europe/Zurich)",
    "beleg": "suche/S0022_alle.csv.gz"
+  },
+  "neu_fomc_ueberraschung_dgs2_fomc_ueberraschung_dovish_stand": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261228T140734Z",
+   "erst_zeit": "2026-12-28T18:49Z",
+   "beleg": "suche/laeufe/L20261228T140734Z.json"
+  },
+  "neu_fomc_ueberraschung_dgs2_fomc_ueberraschung_hawkish_stand": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261228T140734Z",
+   "erst_zeit": "2026-12-28T18:49Z",
+   "beleg": "suche/laeufe/L20261228T140734Z.json"
   },
   "neu_fred_aktienvol_vxn_rvx_vxd_rvx": {
    "erst_dokument": null,
@@ -2029,6 +2059,24 @@
    "erst_zeit": "2026-11-29T16:07Z",
    "beleg": "suche/laeufe/L20261129T135227Z.json"
   },
+  "neu_tesouro_direto_kurve_kurz": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261228T140734Z",
+   "erst_zeit": "2026-12-28T18:49Z",
+   "beleg": "suche/laeufe/L20261228T140734Z.json"
+  },
+  "neu_tesouro_direto_kurve_niveau": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261228T140734Z",
+   "erst_zeit": "2026-12-28T18:49Z",
+   "beleg": "suche/laeufe/L20261228T140734Z.json"
+  },
+  "neu_tesouro_direto_kurve_steilheit": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261228T140734Z",
+   "erst_zeit": "2026-12-28T18:49Z",
+   "beleg": "suche/laeufe/L20261228T140734Z.json"
+  },
   "neu_treasury_auktionen_bid_to_cover": {
    "erst_dokument": "S0009",
    "erst_lauf": null,
@@ -2052,6 +2100,12 @@
    "erst_lauf": null,
    "erst_zeit": "25.9.2026, 15:23 (Europe/Zurich)",
    "beleg": "suche/S0009_alle.csv.gz"
+  },
+  "neu_treasury_dts_arbeitslosengeld_auszahlungen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261228T140734Z",
+   "erst_zeit": "2026-12-28T18:49Z",
+   "beleg": "suche/laeufe/L20261228T140734Z.json"
   },
   "neu_treasury_dts_snap_auszahlungen": {
    "erst_dokument": null,
@@ -3152,8 +3206,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261227T113749Z",
-  "zeit_utc": "2026-12-27T14:39Z",
-  "grundreihen_n": 524
+  "lauf_id": "L20261228T140734Z",
+  "zeit_utc": "2026-12-28T18:49Z",
+  "grundreihen_n": 533
  }
 }
