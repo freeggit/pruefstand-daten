@@ -1,0 +1,11 @@
+{
+  "steo": {
+    "beschreibung": "1 am Veroeffentlichungstag des monatlichen Short-Term Energy Outlook der EIA (Prognosen zu Oel, Gas, Strom), sonst 0, je Kalendertag ab 2005-01-01",
+    "einheit": "Indikator (0/1)",
+    "publikation": "taeglich (Terminplan der EIA im Voraus: Dienstag nach dem ersten Donnerstag, Ausgabe 12:00 bis 12:15 Uhr New Yorker Zeit, https://www.eia.gov/outlooks/steo/release_schedule.php)",
+    "quelle_url": "https://www.eia.gov/outlooks/steo/outlook.php und https://www.eia.gov/outlooks/steo/release_schedule.php",
+    "revidiert": false,
+    "verdichtung": "keine (ein Termin je Monat)",
+    "verfuegbar_nach_tagen": 0
+  }
+}
