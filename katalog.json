@@ -12455,5 +12455,86 @@
     "bereich": "Firmenereignisse",
     "mechanismus": "Viele kursrelevante Meldungen an einem Tag erhöhen die Informationsdichte bei europäischen Firmen; verzögerte Verarbeitung könnte über 1 bis 5 Handelstage europäische Aktien gegenüber dem Weltindex bewegen.",
     "grund": "Eigene Recherche Lauf 2026-12-27T20:09Z. Abgelehnt K2: Die Seite nennt Meldungen ab 1.10.2005, das Register und sein CSV-Export (HTTP 200, ohne Login, 22932 Meldungen, 1670 Tage) beginnen aber erst am 2021-01-03 und enden am 2026-12-24. Nichts abgelegt."
+  },
+  {
+    "id": "tesouro_direto_kurve",
+    "name": "Tesouro Nacional Brasilien: Renditen der festverzinslichen Staatspapiere im Tesouro Direto (rund 10 J., 10 minus 2 J., 1 J.)",
+    "url": "https://www.tesourotransparente.gov.br/ckan/dataset/taxas-dos-titulos-ofertados-pelo-tesouro-direto",
+    "domain": "tesourotransparente.gov.br",
+    "bereich": "Zinsen",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "Sprünge der brasilianischen Langfristrenditen zeigen Vertrauensverlust in Staatshaushalt und Währung eines grossen Schwellen- und Rohstofflands; das könnte über 1 bis 20 Handelstage Schwellenländeraktien (EEM) und Rohstoffsektoren (XLB, XLE) gegenüber dem Weltindex bewegen.",
+    "grund": "Eigene Recherche Lauf 2026-12-28T00:25Z (offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren). K1 Median 1 Tag. K2 kurz ab 2004-12-31, niveau und steilheit ab 2007-01-17. K3 offene CSV ohne Login, Lizenz ODbL. K4 VORBEHALT: Marktsätze, laut Metadaten nur bei Fehlern der Rohdaten korrigierbar; durch Vergleich zweier Abrufe noch nicht belegt. K5 letzter Wert 2026-12-23, danach Weihnachten und Wochenende. K6 neu (brasilien_selic_entscheide nur Entscheidtage, bcb_focus_inflationserwartung nur Inflation). K7 eine Anfrage, 14,8 MB, 30 bis 50 s. Zusatz 3: genau 3 Reihen, 3 Monate nicht durchgehend vorhanden, darum kurz = rund 1 Jahr. Je Tag das Papier mit der nächstgelegenen Restlaufzeit, keine Interpolation; darum bei Papierwechseln Sprünge, vor allem in steilheit (bis 1,18 Prozentpunkte, meist Anfang Juli). Lücken: niveau und steilheit 404 Tage ab 2008-12-31 (kein Papier mit 8 bis 12 Jahren), kurz 185 Tage ab 2022-07-01. Sprung 2026-10-26 (niveau +2,52) geprüft: alle Laufzeiten bewegen sich gleich, Kurse passen dazu, also Marktbewegung.",
+    "reihen": [
+      "niveau",
+      "steilheit",
+      "kurz"
+    ],
+    "aufgenommen_utc": "2026-12-28T00:25Z",
+    "geprueft_utc": "2026-12-28T00:25Z",
+    "herkunft": "eigene Recherche",
+    "pruefung": {
+      "niveau": {
+        "zeilen": 4697,
+        "erste": "2007-01-17",
+        "letzte": "2026-12-23",
+        "median_abstand_tage": 1,
+        "anteil_gleich": 0.046,
+        "min": 6.31,
+        "max": 18.76,
+        "luecken_ueber_10_tage": 1
+      },
+      "steilheit": {
+        "zeilen": 4697,
+        "erste": "2007-01-17",
+        "letzte": "2026-12-23",
+        "median_abstand_tage": 1,
+        "anteil_gleich": 0.073,
+        "min": -1.5,
+        "max": 4.85,
+        "luecken_ueber_10_tage": 1
+      },
+      "kurz": {
+        "zeilen": 5359,
+        "erste": "2004-12-31",
+        "letzte": "2026-12-23",
+        "median_abstand_tage": 1,
+        "anteil_gleich": 0.086,
+        "min": 1.97,
+        "max": 19.65,
+        "luecken_ueber_10_tage": 1
+      }
+    }
+  },
+  {
+    "id": "takeovers_panel_australien",
+    "name": "Takeovers Panel Australien: Medienmitteilungen zu Übernahmestreitigkeiten",
+    "url": "https://takeovers.gov.au/media-releases",
+    "domain": "takeovers.gov.au",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "prioritaet": "tief",
+    "mechanismus": "Kein tragfähiger Mechanismus gefunden, siehe Grund.",
+    "grund": "Eigene Recherche Lauf 2026-12-28T00:25Z. Abgelehnt, kein Mechanismus: Liste erreichbar (HTTP 200), aber laufende Nummer TP26/085 zeigt nur rund 85 Mitteilungen im Jahr, mehrere je Streitfall, zu einzelnen australischen Firmen; keine Aussage über einen Sektor oder ein Land. Historie nicht geprüft. Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": null,
+    "geprueft_utc": "2026-12-28T00:25Z",
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "agcm_italien_pressemitteilungen",
+    "name": "AGCM Italien: Pressemitteilungen der Wettbewerbs- und Verbraucherbehörde",
+    "url": "https://en.agcm.it/en/media/press-releases/",
+    "domain": "agcm.it",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "prioritaet": "tief",
+    "mechanismus": "Kein tragfähiger Mechanismus gefunden, siehe Grund.",
+    "grund": "Eigene Recherche Lauf 2026-12-28T00:25Z. Abgelehnt, kein Mechanismus: Liste erreichbar (HTTP 200) mit Tagesdatum, mischt aber Verbraucherschutz (PS, CV), Kartelle (I), Missbrauch (A) und Fusionen (C) einzelner italienischer Firmen; Wettbewerbsentscheide decken bereits EU, Grossbritannien, Deutschland und Frankreich ab. Historie nicht geprüft. Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": null,
+    "geprueft_utc": "2026-12-28T00:25Z",
+    "herkunft": "eigene Recherche"
   }
 ]

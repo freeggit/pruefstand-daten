@@ -1,0 +1,32 @@
+{
+  "niveau": {
+    "einheit": "Prozent",
+    "beschreibung": "Brasilien, Rendite des festverzinslichen Staatspapiers mit Restlaufzeit am naechsten bei 10 Jahren (Fenster 8 bis 12 Jahre). Kaufsatz am Morgen im Tesouro Direto; beim Wechsel des naechstgelegenen Papiers sind Spruenge moeglich (steilheit bis rund 1,2 Prozentpunkte). Quelle: Tesouro Nacional, Tesouro Transparente, Lizenz ODbL.",
+    "quelle_url": "https://www.tesourotransparente.gov.br/ckan/dataset/taxas-dos-titulos-ofertados-pelo-tesouro-direto",
+    "verdichtung": "keine (Tageswert; ein Papier je Tag und Laufzeit, keine Interpolation)",
+    "verfuegbar_nach_tagen": 1,
+    "publikation": "taeglich: laut Metadaten (taxa.pdf, Tempestividade) 'Divulgacao no primeiro dia util apos o fechamento do mercado secundario', also am folgenden Werktag; darum 1 Tag.",
+    "revidiert": false,
+    "status": "aktiv"
+  },
+  "steilheit": {
+    "einheit": "Prozentpunkte",
+    "beschreibung": "Brasilien, Rendite rund 10 Jahre (Fenster 8 bis 12) minus rund 2 Jahre (Fenster 1,25 bis 2,75), gleicher Tag. Kaufsatz am Morgen im Tesouro Direto; beim Wechsel des naechstgelegenen Papiers sind Spruenge moeglich (steilheit bis rund 1,2 Prozentpunkte). Quelle: Tesouro Nacional, Tesouro Transparente, Lizenz ODbL.",
+    "quelle_url": "https://www.tesourotransparente.gov.br/ckan/dataset/taxas-dos-titulos-ofertados-pelo-tesouro-direto",
+    "verdichtung": "keine (Tageswert; ein Papier je Tag und Laufzeit, keine Interpolation)",
+    "verfuegbar_nach_tagen": 1,
+    "publikation": "taeglich: laut Metadaten (taxa.pdf, Tempestividade) 'Divulgacao no primeiro dia util apos o fechamento do mercado secundario', also am folgenden Werktag; darum 1 Tag.",
+    "revidiert": false,
+    "status": "aktiv"
+  },
+  "kurz": {
+    "einheit": "Prozent",
+    "beschreibung": "Brasilien, Rendite des festverzinslichen Staatspapiers mit Restlaufzeit am naechsten bei 1 Jahr (Fenster 0,5 bis 1,5 Jahre; 3 Monate nicht durchgehend vorhanden). Kaufsatz am Morgen im Tesouro Direto; beim Wechsel des naechstgelegenen Papiers sind Spruenge moeglich (steilheit bis rund 1,2 Prozentpunkte). Quelle: Tesouro Nacional, Tesouro Transparente, Lizenz ODbL.",
+    "quelle_url": "https://www.tesourotransparente.gov.br/ckan/dataset/taxas-dos-titulos-ofertados-pelo-tesouro-direto",
+    "verdichtung": "keine (Tageswert; ein Papier je Tag und Laufzeit, keine Interpolation)",
+    "verfuegbar_nach_tagen": 1,
+    "publikation": "taeglich: laut Metadaten (taxa.pdf, Tempestividade) 'Divulgacao no primeiro dia util apos o fechamento do mercado secundario', also am folgenden Werktag; darum 1 Tag.",
+    "revidiert": false,
+    "status": "aktiv"
+  }
+}
