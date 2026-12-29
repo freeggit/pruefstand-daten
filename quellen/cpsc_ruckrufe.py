@@ -21,7 +21,12 @@ def fetch(url, tries=4):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=30) as resp:
-                return json.loads(resp.read().decode("utf-8"))
+                data = json.loads(resp.read().decode("utf-8"))
+            # Der Dienst meldet Stoerungen mit HTTP 200 und einem Fehlersatz
+            # (RecallID 0, Title "Error retrieving Recalls: ...").
+            if any(str(r.get("Title") or "").startswith("Error retrieving") for r in data or []):
+                raise RuntimeError("Fehlersatz statt Daten: %s" % url)
+            return data
         except urllib.error.HTTPError:
             if i == tries - 1:
                 raise
@@ -30,6 +35,23 @@ def fetch(url, tries=4):
             if i == tries - 1:
                 raise
             time.sleep(2 * (i + 1))
+
+
+def fetch_range(start, end, tries=4):
+    return fetch(BASE + "?" + urllib.parse.urlencode(
+        {"format": "json", "RecallDateStart": start.isoformat(), "RecallDateEnd": end.isoformat()}
+    ), tries) or []
+
+
+def fetch_year(start, end):
+    try:
+        return fetch_range(start, end, tries=2)
+    except Exception:
+        # Einzelne Jahresabfragen scheitern dauerhaft, Halbjahre gehen.
+        mid = datetime.date(start.year, 6, 30)
+        if end <= mid:
+            return fetch_range(start, end)
+        return fetch_range(start, mid) + fetch_range(mid + datetime.timedelta(days=1), end)
 
 
 def gzip_write(path, rows):
@@ -49,16 +71,10 @@ def main():
     today = datetime.datetime.now(datetime.timezone.utc).date()
     counts = {}
     for year in range(FIRST_YEAR, today.year + 1):
-        start = "%d-01-01" % year
-        end_date = min(datetime.date(year, 12, 31), today)
-        end = end_date.isoformat()
-        url = BASE + "?" + urllib.parse.urlencode(
-            {"format": "json", "RecallDateStart": start, "RecallDateEnd": end}
-        )
-        try:
-            data = fetch(url)
-        except Exception:
-            continue
+        end = min(datetime.date(year, 12, 31), today)
+        # Scheitert ein Jahr endgueltig, bricht das Skript ab und die alte Datei
+        # bleibt stehen; ein uebersprungenes Jahr ergaebe falsche Nullen.
+        data = fetch_year(datetime.date(year, 1, 1), end)
         for rec in data or []:
             rd = rec.get("RecallDate")
             if not rd or len(rd) < 10:

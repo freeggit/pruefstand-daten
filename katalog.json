@@ -1887,7 +1887,7 @@
     "bereich": "Firmenereignisse",
     "status": "aktiv",
     "mechanismus": "Produktrueckrufe der US-Verbraucherschutzbehoerde CPSC kennzeichnen Sicherheits- oder Qualitaetsprobleme betroffener Hersteller/Haendler und koennen kurzfristig (1 bis 20 Handelstage) Vertrauen, Umsatz und Haftungsrisiko im zyklischen und nichtzyklischen Konsumsektor (XLY, XLP) gegenueber dem Weltindex belasten, insbesondere bei Haeufung mehrerer Ruckrufe in kurzer Zeit.",
-    "grund": "Zusatz 6 (27.9.2026), Prioritaet 2 (Rueckrufe, Ergaenzung zu fda_ruckrufe um CPSC-Produktkategorien). K1 taeglich: nullgefuellte Tagesreihe (RecallDate, taegliches Bekanntgabedatum), Median-Abstand 1 Tag. K2 Historie: erster Wert 1973-06-08 (Gruendungsjahr der CPSC), 19470 Zeilen -- deutlich vor 1990 (Zusatz 4 E11). K3 offen: oeffentliche SaferProducts.gov-RestWebService-API ohne Login/Schluessel, Abruf in 54 Jahresabfragen (1973-2026), Gesamtsumme 10027 Faelle, ca. 31 Sek. K4 punktgenau: RecallDate (Datum der oeffentlichen Bekanntgabe) wird nach Veroeffentlichung nicht rueckwirkend geaendert, nur neue Ruckrufe kommen hinzu. K5 laufend: Zero-Fill bis zum heutigen Tag, juengster Einzelfall 2026-09-24 (3 Tage vor diesem Lauf) -- taegliche Publikation (cpsc.gov/Recalls), verfuegbar_nach_tagen=2. K6 neu: kein CPSC-Rueckruf-Feed im Spiegel (ergaenzt fda_ruckrufe um andere Produktkategorien, keine Redundanz). K7 Umfang: 48 KB komprimiert, Abruf ca. 31 Sek. Plausibilitaet: Anteil gleicher Folgewerte 0.664 (77% Nulltage, erwartungsgemaess bei seltenem Tagesereignis wie bei fda_ruckrufe), Max 27 an einem Tag plausibel (Sammelruckrufe), keine Anomalie. | Lauf 2026-10-29T00:25Z: Abruf gescheitert (Zeitlimit 180 s), alte Dateien bleiben; Status unveraendert, naechster Lauf erneut.",
+    "grund": "Zusatz 6 (27.9.2026), Prioritaet 2 (Rueckrufe, Ergaenzung zu fda_ruckrufe um CPSC-Produktkategorien). K1 taeglich: nullgefuellte Tagesreihe (RecallDate, taegliches Bekanntgabedatum), Median-Abstand 1 Tag. K2 Historie: erster Wert 1973-06-08 (Gruendungsjahr der CPSC), 19470 Zeilen -- deutlich vor 1990 (Zusatz 4 E11). K3 offen: oeffentliche SaferProducts.gov-RestWebService-API ohne Login/Schluessel, Abruf in 54 Jahresabfragen (1973-2026), Gesamtsumme 10027 Faelle, ca. 31 Sek. K4 punktgenau: RecallDate (Datum der oeffentlichen Bekanntgabe) wird nach Veroeffentlichung nicht rueckwirkend geaendert, nur neue Ruckrufe kommen hinzu. K5 laufend: Zero-Fill bis zum heutigen Tag, juengster Einzelfall 2026-09-24 (3 Tage vor diesem Lauf) -- taegliche Publikation (cpsc.gov/Recalls), verfuegbar_nach_tagen=2. K6 neu: kein CPSC-Rueckruf-Feed im Spiegel (ergaenzt fda_ruckrufe um andere Produktkategorien, keine Redundanz). K7 Umfang: 48 KB komprimiert, Abruf ca. 31 Sek. Plausibilitaet: Anteil gleicher Folgewerte 0.664 (77% Nulltage, erwartungsgemaess bei seltenem Tagesereignis wie bei fda_ruckrufe), Max 27 an einem Tag plausibel (Sammelruckrufe), keine Anomalie. | Lauf 2026-10-29T00:25Z: Abruf gescheitert (Zeitlimit 180 s), alte Dateien bleiben; Status unveraendert, naechster Lauf erneut. | Lauf 2026-12-29T00:21Z: Der Dienst lieferte für 1995 und 1997 HTTP 200 mit einem Fehlersatz statt Daten; das Skript hätte 279 Rückrufe durch Nullen ersetzt. Vor der Ablage bemerkt, nichts Falsches gespeichert. Skript erkennt den Fehlersatz jetzt, fragt halbjährlich nach und bricht sonst ab (alte Datei bleibt); Werte bis 28.12.2026 unverändert.",
     "reihen": [
       {
         "reihe": "ruckrufe",
@@ -1901,7 +1901,7 @@
       }
     ],
     "aufgenommen_utc": "2026-09-27T20:16:45Z",
-    "geprueft_utc": "2026-10-29T00:25Z",
+    "geprueft_utc": "2026-12-29T00:21Z",
     "prioritaet": "hoch"
   },
   {
@@ -12725,6 +12725,36 @@
     "reihen": [],
     "aufgenommen_utc": null,
     "geprueft_utc": "2026-12-28T20:07Z",
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "ofr_triparty_repo",
+    "name": "OFR Short-term Funding Monitor: Tri-Party-Repo, Zinssatz und Volumen über Nacht je Tag",
+    "url": "https://data.financialresearch.gov/v1/series/timeseries?mnemonic=REPO-TRI_AR_OO-P",
+    "domain": "financialresearch.gov",
+    "bereich": "Geldmarkt",
+    "status": "abgelehnt",
+    "prioritaet": "normal",
+    "mechanismus": "Steigende Repo-Zinsen oder schrumpfendes Volumen zeigen knappe Finanzierung der Händler; das könnte Banken (XLF) und US-Anleihen (TLT) über 1 bis 20 Handelstage gegenüber dem Weltindex bewegen.",
+    "grund": "Eigene Recherche Lauf 2026-12-29T00:08Z (offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren). Abgelehnt: K2 zusammen mit Zusatz 5 (Publikation statt Beobachtung). Die Werte reichen bis 2014-08-22 zurück, die Datenreihe wurde laut OFR-Pressemitteilung aber erst am 9.9.2020 erstmals veröffentlicht; die Jahre 2014 bis 2020 waren damals nicht öffentlich. Punktgenau nutzbar wäre sie erst ab September 2020. Übrige Prüfung: API ohne Schlüssel, ausdrücklich für öffentliche Nutzung; vorläufige Reihe 3062 Werte bis 2026-12-23, Median-Abstand 1 Tag; Zinssatz 0.02 bis 5.34, gleiche Folgewerte 47%; Volumen 541 bis 3607 Mrd. USD, gleiche Folgewerte 0.1%. K4: vorläufige und endgültige Werte unterscheiden sich an 10 (Zinssatz) bzw. 19 (Volumen) von 2942 Tagen. Zentral abgewickeltes Repo (DVP) erst ab 2018. Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-29T00:08Z",
+    "geprueft_utc": "2026-12-29T00:08Z",
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "osb_kanada_ccaa_verfahren",
+    "name": "Kanada OSB: Gläubigerschutzverfahren grosser Firmen (CCAA, Schulden über 5 Mio. CAD), Anzahl je Tag des Erstbeschlusses",
+    "url": "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/ccaa-records-2021-to-present",
+    "domain": "ised-isde.canada.ca",
+    "bereich": "Firmenereignisse",
+    "status": "fehler",
+    "prioritaet": "normal",
+    "mechanismus": "Häufungen grosser kanadischer Insolvenzen zeigen Kreditstress bei Energie-, Bergbau- und Handelsfirmen und könnten XLE, XLB oder XLY über 1 bis 20 Handelstage gegenüber dem Weltindex belasten.",
+    "grund": "Eigene Recherche Lauf 2026-12-29T00:08Z (Zusatz 6 Punkt 5). Seite 2021 bis heute: dreimal keine Verbindung (Verbindung von der Gegenseite zurückgesetzt), nicht umgangen, nächster Lauf erneut; K5 darum nicht geprüft. Erreichbar waren die Listen 2009 bis 2014 (194 Verfahren ab 2009-10-06) und 2015 bis 2020 (223 Verfahren), also rund 20 bis 60 je Jahr, Datum = Tag des Erstbeschlusses. Meldefrist an die Aufsicht laut Verordnung SOR/2009-219: ein Arbeitstag nach dem Beschluss; wann die Liste im Netz nachgeführt wird, ist nicht belegt (für verfuegbar_nach_tagen klären). OFFEN K3, Entscheid Reto nötig: Die Bedingungen (ised-isde.canada.ca, terms-and-conditions) erlauben die Wiedergabe mit Quellenangabe nur für nicht-kommerzielle Zwecke. Gleiche Frage wie cbr_russland_usd_rub. Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-29T00:08Z",
+    "geprueft_utc": "2026-12-29T00:08Z",
     "herkunft": "eigene Recherche"
   }
 ]
