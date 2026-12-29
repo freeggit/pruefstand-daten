@@ -1,0 +1,11 @@
+{
+  "neue_genehmigungen_nicht_fha": {
+    "beschreibung": "Neu erteilte (auch bedingt erteilte) langfristige Genehmigungen des US-Energieministeriums fuer die Ausfuhr von verfluessigtem oder verdichtetem Erdgas in Laender ohne Freihandelsabkommen; 0 an Tagen ohne Genehmigung. Nicht gezaehlt: kurzfristige Pauschalbewilligungen, Aenderungen, Verlaengerungen, Widerrufe, Ablehnungen und Wiedererwaegungen. Quelle: U.S. Department of Energy.",
+    "einheit": "Anzahl Verfuegungen je Tag",
+    "publikation": "taeglich (Datum = Ausstellungstag der Verfuegung laut Jahresliste des Ministeriums; ein Tag Zuschlag, weil die Uhrzeit der Bekanntgabe nicht belegt ist)",
+    "quelle_url": "https://www.energy.gov/hgeo/articles/listing-doe-authorizationsordersnotices-issued-2026",
+    "revidiert": false,
+    "verdichtung": "Anzahl je Kalendertag (Ausstellungsdatum der Verfuegung)",
+    "verfuegbar_nach_tagen": 1
+  }
+}
