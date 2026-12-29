@@ -30,7 +30,7 @@
  "bausteine": 0,
  "stufen": {
   "suche": "vollständig",
-  "analyse": "ausstehend",
+  "analyse": "vollständig",
   "familie_v": "vollständig",
   "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
   "tests": "vollständig",
@@ -47,5 +47,5 @@
   "neu_tesoro_spanien_auktionen_auktion_lang_stand",
   "neu_tesoro_spanien_auktionen_schwache_auktion_stand"
  ],
- "gesamt": "teilweise"
+ "gesamt": "vollständig"
 }
