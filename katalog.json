@@ -12842,5 +12842,20 @@
     "aufgenommen_utc": "2026-12-29T08:10Z",
     "geprueft_utc": "2026-12-29T08:10Z",
     "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "oecd_exportrestriktionen_getreide",
+    "name": "OECD: Exportbeschränkungen für Weizen, Mais, Reis und Soja, neue Massnahmen je Publikationstag des Rechtsakts, ab 2007",
+    "url": "https://www.oecd.org/en/topics/sub-issues/agro-food-trade/export-restrictions-on-staple-crops.html",
+    "domain": "oecd.org",
+    "bereich": "Exportverbote für Agrargüter",
+    "status": "kandidat",
+    "prioritaet": "tief",
+    "mechanismus": "Exportverbote, Quoten und Ausfuhrsteuern verknappen das Angebot am Weltmarkt; Agrarrohstoffe (DBA) könnten über 1 bis 5 Handelstage gegenüber dem Weltindex steigen und danach teils zurückfallen (Beispiel russisches Weizenverbot vom 5.8.2010).",
+    "grund": "Lernrunde 2026-12-29: neuer Bereich, bisher kein Eintrag. Laut Suchauszügen (Methodikbericht OECD 2024, DOI 10.1787/afad5112-en) führt die Datenbank Beginn, Ende und Publikationsdatum des Rechtsakts getrennt; massgebend wäre das Publikationsdatum. Selbst nicht geprüft: oecd.org und t4.oecd.org antworten hier mit HTTP 403, nicht umgangen. Offen: K3 (Bedingungen, Abruf), K4 (Massnahmen werden rückwirkend erfasst), K5 (Nachführung nur jährlich, darum kaum laufend verwendbar). Darum tief. Möglicher Ersatz: Global Trade Alert (globaltradealert.org/data-center, HTTP 200; laut robots.txt allgemein erlaubt; Bedingungen und Beginn der Daten noch prüfen).",
+    "reihen": [],
+    "aufgenommen_utc": null,
+    "geprueft_utc": "2026-12-29T09:36Z",
+    "herkunft": "Lernrunde"
   }
 ]

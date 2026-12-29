@@ -6,7 +6,7 @@ Todesopfer P1120. Reihen: anzahl_alle (alle Flugunfaelle je Tag) und anzahl_ab_5
 (Unfaelle mit mindestens 50 Todesopfern). Tageszaehlung, 0 an Tagen ohne Eintrag,
 vom ersten Tag bis gestern (UTC). Nichts geschaetzt.
 """
-import datetime, gzip, io, json, os, time, urllib.error, urllib.parse, urllib.request
+import datetime, gzip, io, json, os, tempfile, time, urllib.error, urllib.parse, urllib.request
 
 ID = "wikidata_flugunfaelle"
 UA = "pruefstand-daten/1.2 (public research mirror; github.com/freeggit/pruefstand-daten)"
@@ -20,7 +20,22 @@ Q = """SELECT ?item ?t ?prec ?deaths WHERE {
 START = datetime.date(1920, 1, 1)
 
 
+def abstand_halten():
+    """Der Endpunkt laesst bei Stoerung nur 1 Anfrage je Minute zu; zwei Skripte fragen ihn im selben Lauf ab.
+    Darum mindestens 65 s Abstand zur letzten Anfrage (gemeinsame Zeitmarke im Temp-Ordner)."""
+    marke = os.path.join(tempfile.gettempdir(), "pruefstand_wdqs_letzte_anfrage")
+    try:
+        rest = 65 - (time.time() - os.path.getmtime(marke))
+    except OSError:
+        rest = 0
+    if 0 < rest <= 65:
+        time.sleep(rest)
+    with open(marke, "w"):
+        pass
+
+
 def fetch():
+    abstand_halten()
     u = URL + "?format=json&query=" + urllib.parse.quote(Q)
     for i in range(3):
         try:
