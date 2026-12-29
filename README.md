@@ -19,6 +19,10 @@ Danach läuft die Action täglich um 05:15 UTC von selbst.
 ## Was abgelegt wird
 - `data/stooq/<ticker>_us_d.csv` – Tageskurse, Kopf `Date,Open,High,Low,Close,Volume`, ganze Historie
 - `data/fred/<SERIE>.csv` – FRED-Reihen, Kopf `observation_date,<SERIE>`
+- `data/fed/<SERIE>.csv` – Fed-Block (Vorschlag 36): 37 Reihen des Federal Reserve Board (H.15, H.10, H.4.1, CP,
+  Leitzinsziel) und 3 aus der Par-Zinskurve des US-Treasury gerechnete Reihen (T10Y2Y, T10YIE, T5YIFR), Kopf
+  `observation_date,<SERIE>` wie bei FRED; `data/fed/manifest_fed.json` mit Quelle, Kennung, Fehlern und dem Vergleich
+  mit den FRED-Dateien. Quellen: Board of Governors of the Federal Reserve System; U.S. Department of the Treasury.
 - `data/french/*.csv` – Ken-French-Faktoren und Industrieportfolios (entpackt)
 - `data/manifest.json` – Abrufzeit, Zeilenzahl, erstes und letztes Datum je Reihe, Fehler
 
