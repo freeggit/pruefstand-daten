@@ -1,0 +1,22 @@
+{
+  "niveau": {
+    "beschreibung": "Belgien, Referenzrendite der Staatsanleihen (OLO), 10 Jahre feste Restlaufzeit",
+    "einheit": "Prozent",
+    "publikation": "taeglich: Die belgische Schuldenagentur haelt die Referenzpreise um etwa 14.30 Uhr fest und veroeffentlicht sie um etwa 15 Uhr (debtagency.be, Data & market info); die Nationalbank fuehrte am 29.12.2026 abends bereits den Wert desselben Tages. 1 Tag als Reserve.",
+    "quelle_url": "https://nsidisseminate-stat.nbb.be/rest/data/BE2,DF_IROLOBE2,1.0/D.10Y+2Y.F?detail=full",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (Tageswert)",
+    "verfuegbar_nach_tagen": 1
+  },
+  "steilheit": {
+    "beschreibung": "Belgien, Staatsanleihen (OLO) 10 Jahre minus 2 Jahre feste Restlaufzeit",
+    "einheit": "Prozentpunkte",
+    "publikation": "taeglich: Die belgische Schuldenagentur haelt die Referenzpreise um etwa 14.30 Uhr fest und veroeffentlicht sie um etwa 15 Uhr (debtagency.be, Data & market info); die Nationalbank fuehrte am 29.12.2026 abends bereits den Wert desselben Tages. 1 Tag als Reserve.",
+    "quelle_url": "https://nsidisseminate-stat.nbb.be/rest/data/BE2,DF_IROLOBE2,1.0/D.10Y+2Y.F?detail=full",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (Tageswert, Differenz gleicher Tag)",
+    "verfuegbar_nach_tagen": 1
+  }
+}
