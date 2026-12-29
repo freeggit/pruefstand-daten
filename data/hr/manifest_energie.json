@@ -1,5 +1,5 @@
 {
- "erzeugt_utc": "2026-12-28T02:31:01Z",
+ "erzeugt_utc": "2026-12-29T02:31:05Z",
  "reihen": {
   "energie:preis_ch": {
    "dateien": [
@@ -16,8 +16,8 @@
     "data/hr/energie/preis_ch_2025.csv.gz",
     "data/hr/energie/preis_ch_2026.csv.gz"
    ],
-   "zeilen": 109076,
-   "letzte": "2026-12-28T22:45:00Z",
+   "zeilen": 109172,
+   "letzte": "2026-12-29T22:45:00Z",
    "einheit": "EUR/MWh",
    "aufloesung": "1h",
    "quelle": "energy-charts.info",
@@ -59,8 +59,8 @@
     "data/hr/energie/preis_de_2025.csv.gz",
     "data/hr/energie/preis_de_2026.csv.gz"
    ],
-   "zeilen": 137810,
-   "letzte": "2026-12-28T22:45:00Z",
+   "zeilen": 137906,
+   "letzte": "2026-12-29T22:45:00Z",
    "einheit": "EUR/MWh",
    "aufloesung": "1h",
    "quelle": "energy-charts.info",
