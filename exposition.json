@@ -535,6 +535,12 @@
    "erst_zeit": "2026-11-18T16:01Z",
    "beleg": "suche/laeufe/L20261118T133228Z.json"
   },
+  "neu_doe_lng_exportgenehmigungen_neue_genehmigungen_nicht_fha": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261229T125655Z",
+   "erst_zeit": "2026-12-29T14:53Z",
+   "beleg": "suche/laeufe/L20261229T125655Z.json"
+  },
   "neu_easa_lufttuechtigkeitsanweisungen_anzahl_ads": {
    "erst_dokument": null,
    "erst_lauf": "L20261119T140005Z",
@@ -2059,6 +2065,18 @@
    "erst_zeit": "2026-11-29T16:07Z",
    "beleg": "suche/laeufe/L20261129T135227Z.json"
   },
+  "neu_tesoro_spanien_auktionen_auktion_lang": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261229T125655Z",
+   "erst_zeit": "2026-12-29T14:53Z",
+   "beleg": "suche/laeufe/L20261229T125655Z.json"
+  },
+  "neu_tesoro_spanien_auktionen_schwache_auktion": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261229T125655Z",
+   "erst_zeit": "2026-12-29T14:53Z",
+   "beleg": "suche/laeufe/L20261229T125655Z.json"
+  },
   "neu_tesouro_direto_kurve_kurz": {
    "erst_dokument": null,
    "erst_lauf": "L20261228T140734Z",
@@ -3206,8 +3224,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261228T140734Z",
-  "zeit_utc": "2026-12-28T18:49Z",
-  "grundreihen_n": 533
+  "lauf_id": "L20261229T125655Z",
+  "zeit_utc": "2026-12-29T14:53Z",
+  "grundreihen_n": 536
  }
 }
