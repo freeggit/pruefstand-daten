@@ -12857,5 +12857,31 @@
     "aufgenommen_utc": null,
     "geprueft_utc": "2026-12-29T09:36Z",
     "herkunft": "Lernrunde"
+  },
+  {
+    "id": "treasury_dts_steuerrueckzahlungen",
+    "name": "US-Finanzministerium: Einkommenssteuer-Rückzahlungen an Privatpersonen je Geschäftstag (Daily Treasury Statement, Tabelle II)",
+    "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/deposits_withdrawals_operating_cash",
+    "domain": "fiscaldata.treasury.gov",
+    "bereich": "Staat",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "Haushalte geben einen Teil der Steuerrückzahlung innert zwei Wochen im Detailhandel und in Restaurants aus (Fed-Studie 2018 zum EITC); kommen Rückzahlungen früher, später oder höher als im Vorjahr, könnte zyklischer Konsum (XLY) und Basiskonsum (XLP) über 1 bis 20 Handelstage gegenüber dem Weltindex davon abweichen.",
+    "grund": "Eigene Recherche Lauf 2026-12-29T12:06Z; die offenen Firmenereignis-Kandidaten warten auf Entscheid Reto, die GitHub Action oder den Abbau von Sperren. K1 Median 1 Tag, grösste Lücke 4 Tage. K2 ab 2012-10-01, 3573 Werte. K3 öffentliche API ohne Schlüssel. K4 Kassenbuchung je Tag; Korrekturen und Rückläufer laufen als spätere, teils negative Buchung (belassen); Tageswert und Veränderung der Monatssumme weichen an 275 Tagen um mehr als 1 Mio. USD ab, bei den gesichteten ersten Fällen (2012/13) um höchstens rund 30 Mio. (Ursache nicht geklärt); zwei Abrufe im zeitlichen Abstand wurden nicht verglichen. K5 letzter Wert 2026-12-24. K6 neu; treasury_tga ist der Kassenbestand. K7 zwei Anfragen, 3 s. Beginn bewusst 2012-10-01: Die Zeile gibt es ab 2005-10-07, vorher aber nur an einzelnen Tagen (2006: 51 Tage, 2011: 107), also nicht täglich; nichts aufgefüllt. Name am 2023-02-14 gewechselt, ohne Überschneidung verkettet. VORBEHALTE: sehr starke Saison (Mitte Februar bis April), darum Vergleich mit dem Vorjahr statt Niveau; 2020 und 2021 enthalten Pandemie-Direktzahlungen (2020-04-15: 150060 Mio. USD). 2020-02-26 mit 66683 Mio. ist auffällig hoch, passt aber zur ausgewiesenen Monatssumme. Nicht aufgenommen: Rückzahlungen an Unternehmen (schwächerer Mechanismus). Publikation: DTS am folgenden Geschäftstag, verfuegbar_nach_tagen 1 wie treasury_dts_snap. Beleg Mechanismus: federalreserve.gov, FEDS Notes 21.6.2018. Nicht gegen Kurse geprüft. Aktiv: privatpersonen.",
+    "reihen": [
+      {
+        "reihe": "privatpersonen",
+        "zeilen": 3573,
+        "erste": "2012-10-01",
+        "letzte": "2026-12-24",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.061,
+        "min": -969,
+        "max": 150060
+      }
+    ],
+    "aufgenommen_utc": "2026-12-29T12:06Z",
+    "geprueft_utc": "2026-12-29T12:06Z",
+    "herkunft": "eigene Recherche"
   }
 ]

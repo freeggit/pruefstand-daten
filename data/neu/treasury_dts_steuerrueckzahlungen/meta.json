@@ -1,0 +1,11 @@
+{
+  "privatpersonen": {
+    "beschreibung": "Elektronisch ausbezahlte Einkommenssteuer-Rueckzahlungen des US-Bundes an Privatpersonen je Geschaeftstag (netto, Ruecklaeufer negativ; enthaelt 2020 und 2021 Pandemie-Direktzahlungen), Daily Treasury Statement, Tabelle II",
+    "einheit": "Millionen USD",
+    "publikation": "taeglich (US-Finanzministerium, Cash and Debt Forecasting: DTS bis 16 Uhr ET am folgenden Geschaeftstag; ueber Wochenenden und Feiertage entsprechend spaeter)",
+    "quelle_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/deposits_withdrawals_operating_cash",
+    "revidiert": false,
+    "verdichtung": "keine (bereits taeglich)",
+    "verfuegbar_nach_tagen": 1
+  }
+}
