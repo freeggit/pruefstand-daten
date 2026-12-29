@@ -1,0 +1,878 @@
+{
+"release": "H10",
+"url": "https://www.federalreserve.gov/releases/h10/data/FRB_h10_xml.zip",
+"abruf_utc": "2026-12-29T10:53:15Z",
+"xml_datei": "H10_data.xml",
+"reihen": [
+{
+"kennung": "JRXWTFB_N.A",
+"beschreibung": "Nominal Broad Dollar Index",
+"takt": "203",
+"einheit": "Index:_1997_Jan_100",
+"einheit_mult": "1",
+"anzahl": 20,
+"erste": "2006-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "JRXWTFB_N.B",
+"beschreibung": "Nominal Broad Dollar Index",
+"takt": "9",
+"einheit": "Index:_1997_Jan_100",
+"einheit_mult": "1",
+"anzahl": 5475,
+"erste": "2006-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "JRXWTFB_N.M",
+"beschreibung": "Nominal Broad Dollar Index",
+"takt": "129",
+"einheit": "Index:_1997_Jan_100",
+"einheit_mult": "1",
+"anzahl": 251,
+"erste": "2006-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "JRXWTFN_N.A",
+"beschreibung": "Nominal Advanced Foreign Economies Dollar Index",
+"takt": "203",
+"einheit": "Index:_1997_Jan_100",
+"einheit_mult": "1",
+"anzahl": 20,
+"erste": "2006-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "JRXWTFN_N.B",
+"beschreibung": "Nominal Advanced Foreign Economies Dollar Index",
+"takt": "9",
+"einheit": "Index:_1997_Jan_100",
+"einheit_mult": "1",
+"anzahl": 5475,
+"erste": "2006-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "JRXWTFN_N.M",
+"beschreibung": "Nominal Advanced Foreign Economies Dollar Index",
+"takt": "129",
+"einheit": "Index:_1997_Jan_100",
+"einheit_mult": "1",
+"anzahl": 251,
+"erste": "2006-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "JRXWTFO_N.A",
+"beschreibung": "Nominal Emerging Market Economies Dollar Index",
+"takt": "203",
+"einheit": "Index:_1997_Jan_100",
+"einheit_mult": "1",
+"anzahl": 20,
+"erste": "2006-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "JRXWTFO_N.B",
+"beschreibung": "Nominal Emerging Market Economies Dollar Index",
+"takt": "9",
+"einheit": "Index:_1997_Jan_100",
+"einheit_mult": "1",
+"anzahl": 5475,
+"erste": "2006-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "JRXWTFO_N.M",
+"beschreibung": "Nominal Emerging Market Economies Dollar Index",
+"takt": "129",
+"einheit": "Index:_1997_Jan_100",
+"einheit_mult": "1",
+"anzahl": 251,
+"erste": "2006-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI$US_N.A.AL",
+"beschreibung": "Australia Dollar (USD per AUD)",
+"takt": "203",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 55,
+"erste": "1971-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI$US_N.A.EU",
+"beschreibung": "EMU Members Euro (USD per EUR)",
+"takt": "203",
+"einheit": "Currency:_Per_EUR",
+"einheit_mult": "1",
+"anzahl": 27,
+"erste": "1999-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI$US_N.A.NZ",
+"beschreibung": "New Zealand Dollar (USD per NZD)",
+"takt": "203",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 55,
+"erste": "1971-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI$US_N.A.UK",
+"beschreibung": "United Kingdom Pound (USD per GBP)",
+"takt": "203",
+"einheit": "Currency:_Per_GBP",
+"einheit_mult": "0.00999999978",
+"anzahl": 55,
+"erste": "1971-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI$US_N.B.AL",
+"beschreibung": "Australia Dollar (USD per AUD)",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 14605,
+"erste": "1971-01-04",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI$US_N.B.EU",
+"beschreibung": "EMU Members Euro (USD per EUR)",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 7300,
+"erste": "1999-01-04",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI$US_N.B.NZ",
+"beschreibung": "New Zealand Dollar (USD per NZD)",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 14605,
+"erste": "1971-01-04",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI$US_N.B.UK",
+"beschreibung": "United Kingdom Pound (USD per GBP)",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 14605,
+"erste": "1971-01-04",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI$US_N.M.AL",
+"beschreibung": "Australia Dollar (USD per AUD)",
+"takt": "129",
+"einheit": "Currency:_Per_AUD",
+"einheit_mult": "1",
+"anzahl": 671,
+"erste": "1971-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI$US_N.M.EU",
+"beschreibung": "EMU Members Euro (USD per EUR)",
+"takt": "129",
+"einheit": "Currency:_Per_EUR",
+"einheit_mult": "1",
+"anzahl": 335,
+"erste": "1999-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI$US_N.M.NZ",
+"beschreibung": "New Zealand Dollar (USD per NZD)",
+"takt": "129",
+"einheit": "Currency:_Per_NZD",
+"einheit_mult": "1",
+"anzahl": 671,
+"erste": "1971-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI$US_N.M.UK",
+"beschreibung": "United Kingdom Pound (USD per GBP)",
+"takt": "129",
+"einheit": "Currency:_Per_GBP",
+"einheit_mult": "0.00999999978",
+"anzahl": 671,
+"erste": "1971-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI_N.A.BZ",
+"beschreibung": "Brazil Real",
+"takt": "203",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 31,
+"erste": "1995-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI_N.A.CA",
+"beschreibung": "Canada Dollar",
+"takt": "203",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 55,
+"erste": "1971-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI_N.A.CH",
+"beschreibung": "China, P.R. Yuan",
+"takt": "203",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 45,
+"erste": "1981-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI_N.A.DN",
+"beschreibung": "Denmark Krone",
+"takt": "203",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 55,
+"erste": "1971-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI_N.A.HK",
+"beschreibung": "Hong Kong Dollar",
+"takt": "203",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 45,
+"erste": "1981-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI_N.A.IN",
+"beschreibung": "India Rupee",
+"takt": "203",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 53,
+"erste": "1973-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI_N.A.JA",
+"beschreibung": "Japan Yen",
+"takt": "203",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 55,
+"erste": "1971-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI_N.A.KO",
+"beschreibung": "South Korea Won",
+"takt": "203",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 45,
+"erste": "1981-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI_N.A.MA",
+"beschreibung": "Malaysia Ringgit",
+"takt": "203",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 55,
+"erste": "1971-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI_N.A.MX",
+"beschreibung": "Mexico Peso",
+"takt": "203",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 33,
+"erste": "1993-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI_N.A.NO",
+"beschreibung": "Norway Krone",
+"takt": "203",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 55,
+"erste": "1971-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI_N.A.SD",
+"beschreibung": "Sweden Krona",
+"takt": "203",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 55,
+"erste": "1971-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI_N.A.SF",
+"beschreibung": "South Africa Rand",
+"takt": "203",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 55,
+"erste": "1971-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI_N.A.SI",
+"beschreibung": "Singapore Dollar",
+"takt": "203",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 45,
+"erste": "1981-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI_N.A.SL",
+"beschreibung": "Sri Lanka Rupee",
+"takt": "203",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 53,
+"erste": "1973-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI_N.A.SZ",
+"beschreibung": "Switzerland Franc",
+"takt": "203",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 55,
+"erste": "1971-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI_N.A.TA",
+"beschreibung": "Taiwan Dollar",
+"takt": "203",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 43,
+"erste": "1983-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI_N.A.TH",
+"beschreibung": "Thailand Baht",
+"takt": "203",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 45,
+"erste": "1981-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI_N.A.VE",
+"beschreibung": "Venezuela Bolivar",
+"takt": "203",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 31,
+"erste": "1995-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RXI_N.B.BZ",
+"beschreibung": "Brazil Real",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 8345,
+"erste": "1995-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI_N.B.CA",
+"beschreibung": "Canada Dollar",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 14605,
+"erste": "1971-01-04",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI_N.B.CH",
+"beschreibung": "China, P.R. Yuan",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 11996,
+"erste": "1981-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI_N.B.DN",
+"beschreibung": "Denmark Krone",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 14605,
+"erste": "1971-01-04",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI_N.B.HK",
+"beschreibung": "Hong Kong Dollar",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 11996,
+"erste": "1981-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI_N.B.IN",
+"beschreibung": "India Rupee",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 14084,
+"erste": "1973-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI_N.B.JA",
+"beschreibung": "Japan Yen",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 14605,
+"erste": "1971-01-04",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI_N.B.KO",
+"beschreibung": "South Korea Won",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 11925,
+"erste": "1981-04-13",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI_N.B.MA",
+"beschreibung": "Malaysia Ringgit",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 14605,
+"erste": "1971-01-04",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI_N.B.MX",
+"beschreibung": "Mexico Peso",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 8645,
+"erste": "1993-11-08",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI_N.B.NO",
+"beschreibung": "Norway Krone",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 14605,
+"erste": "1971-01-04",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI_N.B.SD",
+"beschreibung": "Sweden Krona",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 14605,
+"erste": "1971-01-04",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI_N.B.SF",
+"beschreibung": "South Africa Rand",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 12258,
+"erste": "1980-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI_N.B.SI",
+"beschreibung": "Singapore Dollar",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 11996,
+"erste": "1981-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI_N.B.SL",
+"beschreibung": "Sri Lanka Rupee",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 14084,
+"erste": "1973-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI_N.B.SZ",
+"beschreibung": "Switzerland Franc",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 14605,
+"erste": "1971-01-04",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI_N.B.TA",
+"beschreibung": "Taiwan Dollar",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 11280,
+"erste": "1983-10-03",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI_N.B.TH",
+"beschreibung": "Thailand Baht",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 11996,
+"erste": "1981-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI_N.B.VES",
+"beschreibung": "Venezuela Bolivar",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1",
+"anzahl": 8345,
+"erste": "1995-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RXI_N.M.BZ",
+"beschreibung": "Brazil Real",
+"takt": "129",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 383,
+"erste": "1995-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI_N.M.CA",
+"beschreibung": "Canada Dollar",
+"takt": "129",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 671,
+"erste": "1971-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI_N.M.CH",
+"beschreibung": "China, P.R. Yuan",
+"takt": "129",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 551,
+"erste": "1981-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI_N.M.DN",
+"beschreibung": "Denmark Krone",
+"takt": "129",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 671,
+"erste": "1971-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI_N.M.HK",
+"beschreibung": "Hong Kong Dollar",
+"takt": "129",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 551,
+"erste": "1981-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI_N.M.IN",
+"beschreibung": "India Rupee",
+"takt": "129",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 647,
+"erste": "1973-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI_N.M.JA",
+"beschreibung": "Japan Yen",
+"takt": "129",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 671,
+"erste": "1971-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI_N.M.KO",
+"beschreibung": "South Korea Won",
+"takt": "129",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 548,
+"erste": "1981-04-30",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI_N.M.MA",
+"beschreibung": "Malaysia Ringgit",
+"takt": "129",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 671,
+"erste": "1971-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI_N.M.MX",
+"beschreibung": "Mexico Peso",
+"takt": "129",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 397,
+"erste": "1993-11-30",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI_N.M.NO",
+"beschreibung": "Norway Krone",
+"takt": "129",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 671,
+"erste": "1971-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI_N.M.SD",
+"beschreibung": "Sweden Krona",
+"takt": "129",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 671,
+"erste": "1971-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI_N.M.SF",
+"beschreibung": "South Africa Rand",
+"takt": "129",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 671,
+"erste": "1971-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI_N.M.SI",
+"beschreibung": "Singapore Dollar",
+"takt": "129",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 551,
+"erste": "1981-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI_N.M.SL",
+"beschreibung": "Sri Lanka Rupee",
+"takt": "129",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 647,
+"erste": "1973-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI_N.M.SZ",
+"beschreibung": "Switzerland Franc",
+"takt": "129",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 671,
+"erste": "1971-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI_N.M.TA",
+"beschreibung": "Taiwan Dollar",
+"takt": "129",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 518,
+"erste": "1983-10-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI_N.M.TH",
+"beschreibung": "Thailand Baht",
+"takt": "129",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 551,
+"erste": "1981-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RXI_N.M.VE",
+"beschreibung": "Venezuela Bolivar",
+"takt": "129",
+"einheit": "Currency:_Per_USD",
+"einheit_mult": "1",
+"anzahl": 383,
+"erste": "1995-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "V0.JRXWTFB_N.A",
+"beschreibung": "Nominal Broad Dollar Index (Goods Only)",
+"takt": "203",
+"einheit": "Index:_1995_100",
+"einheit_mult": "1",
+"anzahl": 25,
+"erste": "1995-12-31",
+"letzte": "2019-12-31"
+},
+{
+"kennung": "V0.JRXWTFB_N.B",
+"beschreibung": "Nominal Broad Dollar Index (Goods Only)",
+"takt": "9",
+"einheit": "Index:_1997_Jan_100",
+"einheit_mult": "1",
+"anzahl": 6520,
+"erste": "1995-01-04",
+"letzte": "2019-12-31"
+},
+{
+"kennung": "V0.JRXWTFB_N.M",
+"beschreibung": "Nominal Broad Dollar Index (Goods Only)",
+"takt": "129",
+"einheit": "Index:_1997_Jan_100",
+"einheit_mult": "1",
+"anzahl": 564,
+"erste": "1973-01-31",
+"letzte": "2019-12-31"
+},
+{
+"kennung": "V0.JRXWTFN_N.A",
+"beschreibung": "Nominal Major Currencies Dollar Index (Goods Only)",
+"takt": "203",
+"einheit": "Index:_1973_Mar_100",
+"einheit_mult": "1",
+"anzahl": 47,
+"erste": "1973-12-31",
+"letzte": "2019-12-31"
+},
+{
+"kennung": "V0.JRXWTFN_N.B",
+"beschreibung": "Nominal Major Currencies Dollar Index (Goods Only)",
+"takt": "9",
+"einheit": "Index:_1973_Mar_100",
+"einheit_mult": "1",
+"anzahl": 12261,
+"erste": "1973-01-02",
+"letzte": "2019-12-31"
+},
+{
+"kennung": "V0.JRXWTFN_N.M",
+"beschreibung": "Nominal Major Currencies Dollar Index (Goods Only)",
+"takt": "129",
+"einheit": "Index:_1973_Mar_100",
+"einheit_mult": "1",
+"anzahl": 564,
+"erste": "1973-01-31",
+"letzte": "2019-12-31"
+},
+{
+"kennung": "V0.JRXWTFO_N.A",
+"beschreibung": "Nominal Other Important Trading Partners Dollar Index (Goods Only)",
+"takt": "203",
+"einheit": "Index:_1995_100",
+"einheit_mult": "1",
+"anzahl": 25,
+"erste": "1995-12-31",
+"letzte": "2019-12-31"
+},
+{
+"kennung": "V0.JRXWTFO_N.B",
+"beschreibung": "Nominal Other Important Trading Partners Dollar Index (Goods Only)",
+"takt": "9",
+"einheit": "Index:_1997_Jan_100",
+"einheit_mult": "1",
+"anzahl": 6520,
+"erste": "1995-01-04",
+"letzte": "2019-12-31"
+},
+{
+"kennung": "V0.JRXWTFO_N.M",
+"beschreibung": "Nominal Other Important Trading Partners Dollar Index (Goods Only)",
+"takt": "129",
+"einheit": "Index:_1997_Jan_100",
+"einheit_mult": "1",
+"anzahl": 564,
+"erste": "1973-01-31",
+"letzte": "2019-12-31"
+}
+]
+}

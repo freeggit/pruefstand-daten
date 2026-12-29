@@ -1,0 +1,2028 @@
+{
+"release": "CP",
+"url": "https://www.federalreserve.gov/releases/cp/data/FRB_CP_xml.zip",
+"abruf_utc": "2026-12-29T10:53:21Z",
+"xml_datei": "CP_data.xml",
+"reihen": [
+{
+"kennung": "AB.10_20.AA.AMT",
+"beschreibung": "Amount of AA asset-backed commercial paper maturing in 10-20 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "AB.10_20.AA.VOL",
+"beschreibung": "Number of issues of AA asset-backed commercial paper maturing in 10-20 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "AB.1_4.AA.AMT",
+"beschreibung": "Amount of AA asset-backed commercial paper maturing in 1-4 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "AB.1_4.AA.VOL",
+"beschreibung": "Number of issues of AA asset-backed commercial paper maturing in 1-4 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "AB.21_40.AA.AMT",
+"beschreibung": "Amount of AA asset-backed commercial paper maturing in 21-40 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "AB.21_40.AA.VOL",
+"beschreibung": "Number of issues of AA asset-backed commercial paper maturing in 21-40 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "AB.41_80.AA.AMT",
+"beschreibung": "Amount of AA asset-backed commercial paper maturing in 41-80 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "AB.41_80.AA.VOL",
+"beschreibung": "Number of issues of AA asset-backed commercial paper maturing in 41-80 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "AB.5_9.AA.AMT",
+"beschreibung": "Amount of AA asset-backed commercial paper maturing in 5-9 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "AB.5_9.AA.VOL",
+"beschreibung": "Number of issues of AA asset-backed commercial paper maturing in 5-9 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "AB.GT80.AA.AMT",
+"beschreibung": "Amount of AA asset-backed commercial paper maturing in greater than 80 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "AB.GT80.AA.VOL",
+"beschreibung": "Number of issues of AA asset-backed commercial paper maturing in greater than 80 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "DTBSPCK.M",
+"beschreibung": "Total commercial paper outstanding; seasonally adjusted",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCK.WW",
+"beschreibung": "Total commercial paper outstanding; seasonally adjusted",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKA.M",
+"beschreibung": "Asset-backed commercial paper outstanding; seasonally adjusted",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKA.WW",
+"beschreibung": "Asset-backed commercial paper outstanding; seasonally adjusted",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKA_N.M",
+"beschreibung": "Asset-backed commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKA_N.WW",
+"beschreibung": "Asset-backed commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKA_N.YREND.WW",
+"beschreibung": "Asset-backed commercial paper outstanding, maturing after December 31",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1053,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKCLC_N.M",
+"beschreibung": "L.O.C. (letter of credit)-backed commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKCT1_N.M",
+"beschreibung": "SEC rule 2a-7 tier-1 commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKCT1_N.WW",
+"beschreibung": "SEC rule 2a-7 tier-1 commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKCT1_N.YREND.WW",
+"beschreibung": "SEC rule 2a-7 tier-1 commercial paper outstanding, maturing after December 31",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1053,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKCT2_N.M",
+"beschreibung": "SEC rule 2a-7 tier-2 commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKCT2_N.WW",
+"beschreibung": "SEC rule 2a-7 tier-2 commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKCT2_N.YREND.WW",
+"beschreibung": "SEC rule 2a-7 tier-2 commercial paper outstanding, maturing after December 31",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1053,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKF.M",
+"beschreibung": "Financial commercial paper outstanding; seasonally adjusted",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKF.WW",
+"beschreibung": "Financial commercial paper outstanding; seasonally adjusted",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKFD.M",
+"beschreibung": "Financial domestic commercial paper outstanding; seasonally adjusted",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKFD.WW",
+"beschreibung": "Financial domestic commercial paper outstanding; seasonally adjusted",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKFDB_N.M",
+"beschreibung": "Financial domestic commercial paper outstanding, foreign bank parent",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKFDB_N.WW",
+"beschreibung": "Financial domestic commercial paper outstanding, foreign bank parent",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKFDN_N.M",
+"beschreibung": "Financial domestic commercial paper outstanding, foreign nonbank parent",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKFDN_N.WW",
+"beschreibung": "Financial domestic commercial paper outstanding, foreign nonbank parent",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKFDO_N.M",
+"beschreibung": "Financial domestic commercial paper outstanding, other",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKFDO_N.WW",
+"beschreibung": "Financial domestic commercial paper outstanding, other",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKFDU_N.M",
+"beschreibung": "Financial domestic commercial paper outstanding, U.S. owned",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKFDU_N.WW",
+"beschreibung": "Financial domestic commercial paper outstanding, U.S. owned",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKFD_N.M",
+"beschreibung": "Financial domestic commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKFD_N.WW",
+"beschreibung": "Financial domestic commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKFF.M",
+"beschreibung": "Financial foreign commercial paper outstanding; seasonally adjusted",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKFF.WW",
+"beschreibung": "Financial foreign commercial paper outstanding; seasonally adjusted",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKFFB_N.M",
+"beschreibung": "Financial foreign commercial paper outstanding, bank or bank holding company",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKFFB_N.WW",
+"beschreibung": "Financial foreign commercial paper outstanding, bank or bank holding company",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKFFO_N.M",
+"beschreibung": "Financial foreign commercial paper outstanding, other",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKFFO_N.WW",
+"beschreibung": "Financial foreign commercial paper outstanding, other",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKFF_N.M",
+"beschreibung": "Financial foreign commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKFF_N.WW",
+"beschreibung": "Financial foreign commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKFO.M",
+"beschreibung": "Financial other commercial paper outstanding; seasonally adjusted",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKFO.WW",
+"beschreibung": "Financial other commercial paper outstanding; seasonally adjusted",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKFO_N.M",
+"beschreibung": "Financial other commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKFO_N.WW",
+"beschreibung": "Financial other commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKF_N.M",
+"beschreibung": "Financial commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKF_N.WW",
+"beschreibung": "Financial commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKN.M",
+"beschreibung": "Nonfinancial commercial paper outstanding; seasonally adjusted",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKN.WW",
+"beschreibung": "Nonfinancial commercial paper outstanding; seasonally adjusted",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKND.M",
+"beschreibung": "Nonfinancial domestic commercial paper outstanding; seasonally adjusted",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKND.WW",
+"beschreibung": "Nonfinancial domestic commercial paper outstanding; seasonally adjusted",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKND_N.M",
+"beschreibung": "Nonfinancial domestic commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKND_N.WW",
+"beschreibung": "Nonfinancial domestic commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKNF.M",
+"beschreibung": "Nonfinancial foreign commercial paper outstanding; seasonally adjusted",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKNF.WW",
+"beschreibung": "Nonfinancial foreign commercial paper outstanding; seasonally adjusted",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKNF_N.M",
+"beschreibung": "Nonfinancial foreign commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKNF_N.WW",
+"beschreibung": "Nonfinancial foreign commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKNO.M",
+"beschreibung": "Nonfinancial other commercial paper outstanding; seasonally adjusted",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKNO.WW",
+"beschreibung": "Nonfinancial other commercial paper outstanding; seasonally adjusted",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKNO_N.M",
+"beschreibung": "Nonfinancial other commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKNO_N.WW",
+"beschreibung": "Nonfinancial other commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKN_N.M",
+"beschreibung": "Nonfinancial commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKN_N.WW",
+"beschreibung": "Nonfinancial commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKO.M",
+"beschreibung": "Other commercial paper outstanding; seasonally adjusted",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKO.WW",
+"beschreibung": "Other commercial paper outstanding; seasonally adjusted",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKO_N.M",
+"beschreibung": "Other commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKO_N.WW",
+"beschreibung": "Other commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKPLA_N.M",
+"beschreibung": "Dealer placed asset-backed commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKPLA_N.WW",
+"beschreibung": "Dealer placed asset-backed commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKPLF_N.M",
+"beschreibung": "Dealer placed financial commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKPLF_N.WW",
+"beschreibung": "Dealer placed financial commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKPLN_N.M",
+"beschreibung": "Dealer placed nonfinancial commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKPLN_N.WW",
+"beschreibung": "Dealer placed nonfinancial commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKPLO_N.M",
+"beschreibung": "Dealer placed other commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKPLO_N.WW",
+"beschreibung": "Dealer placed other commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKPTA_N.M",
+"beschreibung": "Directly placed asset-backed commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKPTA_N.WW",
+"beschreibung": "Directly placed asset-backed commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKPTF_N.M",
+"beschreibung": "Directly placed financial commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKPTF_N.WW",
+"beschreibung": "Directly placed financial commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKPTN_N.M",
+"beschreibung": "Directly placed nonfinancial commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKPTN_N.WW",
+"beschreibung": "Directly placed nonfinancial commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCKPTO_N.M",
+"beschreibung": "Directly placed other commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCKPTO_N.WW",
+"beschreibung": "Directly placed other commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCK_N.M",
+"beschreibung": "Total commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 311,
+"erste": "2001-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "DTBSPCK_N.WW",
+"beschreibung": "Total commercial paper outstanding",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1356,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "DTBSPCK_N.YREND.WW",
+"beschreibung": "Total commercial paper outstanding, maturing after December 31",
+"takt": "19",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 1053,
+"erste": "2001-01-03",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "FIN.10_20.AA.AMT",
+"beschreibung": "Amount of AA financial commercial paper maturing in 10-20 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "FIN.10_20.AA.VOL",
+"beschreibung": "Number of issues of AA financial commercial paper maturing in 10-20 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "FIN.1_4.AA.AMT",
+"beschreibung": "Amount of AA financial commercial paper maturing in 1-4 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "FIN.1_4.AA.VOL",
+"beschreibung": "Number of issues of AA financial commercial paper maturing in 1-4 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "FIN.21_40.AA.AMT",
+"beschreibung": "Amount of AA financial commercial paper maturing in 21-40 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "FIN.21_40.AA.VOL",
+"beschreibung": "Number of issues of AA financial commercial paper maturing in 21-40 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "FIN.41_80.AA.AMT",
+"beschreibung": "Amount of AA financial commercial paper maturing in 41-80 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "FIN.41_80.AA.VOL",
+"beschreibung": "Number of issues of AA financial commercial paper maturing in 41-80 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "FIN.5_9.AA.AMT",
+"beschreibung": "Amount of AA financial commercial paper maturing in 5-9 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "FIN.5_9.AA.VOL",
+"beschreibung": "Number of issues of AA financial commercial paper maturing in 5-9 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "FIN.GT80.AA.AMT",
+"beschreibung": "Amount of AA financial commercial paper maturing in greater than 80 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "FIN.GT80.AA.VOL",
+"beschreibung": "Number of issues of AA financial commercial paper maturing in greater than 80 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "H0.DTBSPCKBA_N.M",
+"beschreibung": "Asset-backed commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.DTBSPCKBL_N.M",
+"beschreibung": "L.O.C. (letter of credit)-backed commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.DTBSPCKCT1_N.M",
+"beschreibung": "SEC rule 2a-7 tier-1 commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.DTBSPCKCT2_N.M",
+"beschreibung": "SEC rule 2a-7 tier-2 commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.DTBSPCKIF.M",
+"beschreibung": "Financial (including asset-backed) commercial paper outstanding; seasonally adjusted",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.DTBSPCKIFD.M",
+"beschreibung": "Financial (including asset-backed) domestic commercial paper outstanding; seasonally adjusted",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.DTBSPCKIFDDP_N.M",
+"beschreibung": "Financial (including asset-backed) domestic commercial paper outstanding, U.S. owned",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.DTBSPCKIFDFB_N.M",
+"beschreibung": "Financial (including asset-backed) domestic commercial paper outstanding, foreign bank parent",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.DTBSPCKIFDFX_N.M",
+"beschreibung": "Financial (including asset-backed) domestic commercial paper outstanding, foreign nonbank parent",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.DTBSPCKIFD_N.M",
+"beschreibung": "Financial (including asset-backed) domestic commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.DTBSPCKIFF.M",
+"beschreibung": "Financial (including asset-backed) foreign commercial paper outstanding; seasonally adjusted",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.DTBSPCKIFFB_N.M",
+"beschreibung": "Financial (including asset-backed) foreign commercial paper outstanding, bank or bank holding company",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.DTBSPCKIFFO_N.M",
+"beschreibung": "Financial (including asset-backed) foreign commercial paper outstanding, other",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.DTBSPCKIFF_N.M",
+"beschreibung": "Financial (including asset-backed) foreign commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.DTBSPCKIF_N.M",
+"beschreibung": "Financial (including asset-backed) commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.DTBSPCKIND.M",
+"beschreibung": "Nonfinancial domestic commercial paper outstanding; seasonally adjusted",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.DTBSPCKIND_N.M",
+"beschreibung": "Nonfinancial domestic commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.DTBSPCKINF.M",
+"beschreibung": "Nonfinancial foreign commercial paper outstanding; seasonally adjusted",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.DTBSPCKPDPF_N.M",
+"beschreibung": "Directly placed financial commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.DTBSPCKPDPN_N.M",
+"beschreibung": "Directly placed nonfinancial commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.DTBSPCK_N.M",
+"beschreibung": "Total commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H0.RIFSPPCD01_N.B",
+"beschreibung": "Overnight dealer placed AA commercial paper rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 11130,
+"erste": "1954-05-05",
+"letzte": "1996-12-31"
+},
+{
+"kennung": "H0.RIFSPPCD07_N.B",
+"beschreibung": "7-day dealer placed AA commercial paper rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 11130,
+"erste": "1954-05-05",
+"letzte": "1996-12-31"
+},
+{
+"kennung": "H0.RIFSPPCD15_N.B",
+"beschreibung": "15-day dealer placed AA commercial paper rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 11130,
+"erste": "1954-05-05",
+"letzte": "1996-12-31"
+},
+{
+"kennung": "H0.RIFSPPCM01_N.B",
+"beschreibung": "30-day dealer placed AA commercial paper rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 11130,
+"erste": "1954-05-05",
+"letzte": "1996-12-31"
+},
+{
+"kennung": "H0.RIFSPPCM02_N.B",
+"beschreibung": "60-day dealer placed AA commercial paper rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 11130,
+"erste": "1954-05-05",
+"letzte": "1996-12-31"
+},
+{
+"kennung": "H0.RIFSPPCM03_N.B",
+"beschreibung": "90-day dealer placed AA commercial paper rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 11130,
+"erste": "1954-05-05",
+"letzte": "1996-12-31"
+},
+{
+"kennung": "H0.RIFSPPFD01_N.B",
+"beschreibung": "Overnight directly placed financial commercial paper rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 11130,
+"erste": "1954-05-05",
+"letzte": "1996-12-31"
+},
+{
+"kennung": "H0.RIFSPPFD07_N.B",
+"beschreibung": "7-day directly placed financial commercial paper rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 11130,
+"erste": "1954-05-05",
+"letzte": "1996-12-31"
+},
+{
+"kennung": "H0.RIFSPPFD15_N.B",
+"beschreibung": "15-day directly placed financial commercial paper rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 11130,
+"erste": "1954-05-05",
+"letzte": "1996-12-31"
+},
+{
+"kennung": "H0.RIFSPPFM01_N.B",
+"beschreibung": "30-day directly placed financial commercial paper rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 11130,
+"erste": "1954-05-05",
+"letzte": "1996-12-31"
+},
+{
+"kennung": "H0.RIFSPPFM02_N.B",
+"beschreibung": "60-day directly placed financial commercial paper rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 11130,
+"erste": "1954-05-05",
+"letzte": "1996-12-31"
+},
+{
+"kennung": "H0.RIFSPPFM03_N.B",
+"beschreibung": "90-day directly placed financial commercial paper rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 11130,
+"erste": "1954-05-05",
+"letzte": "1996-12-31"
+},
+{
+"kennung": "H1.DTBSPCK.M",
+"beschreibung": "Total commercial paper outstanding; seasonally adjusted",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H1.DTBSPCKIN.M",
+"beschreibung": "Nonfinancial commercial paper outstanding; seasonally adjusted",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H1.DTBSPCKINF_N.M",
+"beschreibung": "Nonfinancial foreign commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "H1.DTBSPCKIN_N.M",
+"beschreibung": "Nonfinancial commercial paper outstanding",
+"takt": "129",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 183,
+"erste": "1991-01-31",
+"letzte": "2006-03-31"
+},
+{
+"kennung": "MKT.10_20.MKT.AMT",
+"beschreibung": "Amount of commercial paper maturing in 10-20 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "MKT.10_20.MKT.VOL",
+"beschreibung": "Number of issues of commercial paper maturing in 10-20 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "MKT.1_4.MKT.AMT",
+"beschreibung": "Amount of commercial paper maturing in 1-4 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "MKT.1_4.MKT.VOL",
+"beschreibung": "Number of issues of commercial paper maturing in 1-4 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "MKT.21_40.MKT.AMT",
+"beschreibung": "Amount of commercial paper maturing in 21-40 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "MKT.21_40.MKT.VOL",
+"beschreibung": "Number of issues of commercial paper maturing in 21-40 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "MKT.41_80.MKT.AMT",
+"beschreibung": "Amount of commercial paper maturing in 41-80 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "MKT.41_80.MKT.VOL",
+"beschreibung": "Number of issues of commercial paper maturing in 41-80 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "MKT.5_9.MKT.AMT",
+"beschreibung": "Amount of commercial paper maturing in 5-9 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "MKT.5_9.MKT.VOL",
+"beschreibung": "Number of issues of commercial paper maturing in 5-9 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "MKT.GT80.MKT.AMT",
+"beschreibung": "Amount of commercial paper maturing in greater than 80 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "MKT.GT80.MKT.VOL",
+"beschreibung": "Number of issues of commercial paper maturing in greater than 80 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.10_20.A2P2.AMT",
+"beschreibung": "Amount of A2/P2 nonfinancial commercial paper maturing in 10-20 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.10_20.A2P2.VOL",
+"beschreibung": "Number of issues of A2/P2 nonfinancial commercial paper maturing in 10-20 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.10_20.AA.AMT",
+"beschreibung": "Amount of AA nonfinancial commercial paper maturing in 10-20 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.10_20.AA.VOL",
+"beschreibung": "Number of issues of AA nonfinancial commercial paper maturing in 10-20 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.1_4.A2P2.AMT",
+"beschreibung": "Amount of A2/P2 nonfinancial commercial paper maturing in 1-4 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.1_4.A2P2.VOL",
+"beschreibung": "Number of issues of A2/P2 nonfinancial commercial paper maturing in 1-4 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.1_4.AA.AMT",
+"beschreibung": "Amount of AA nonfinancial commercial paper maturing in 1-4 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.1_4.AA.VOL",
+"beschreibung": "Number of issues of AA nonfinancial commercial paper maturing in 1-4 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.21_40.A2P2.AMT",
+"beschreibung": "Amount of A2/P2 nonfinancial commercial paper maturing in 21-40 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.21_40.A2P2.VOL",
+"beschreibung": "Number of issues of A2/P2 nonfinancial commercial paper maturing in 21-40 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.21_40.AA.AMT",
+"beschreibung": "Amount of AA nonfinancial commercial paper maturing in 21-40 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.21_40.AA.VOL",
+"beschreibung": "Number of issues of AA nonfinancial commercial paper maturing in 21-40 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.41_80.A2P2.AMT",
+"beschreibung": "Amount of A2/P2 nonfinancial commercial paper maturing in 41-80 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.41_80.A2P2.VOL",
+"beschreibung": "Number of issues of A2/P2 nonfinancial commercial paper maturing in 41-80 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.41_80.AA.AMT",
+"beschreibung": "Amount of AA nonfinancial commercial paper maturing in 41-80 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.41_80.AA.VOL",
+"beschreibung": "Number of issues of AA nonfinancial commercial paper maturing in 41-80 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.5_9.A2P2.AMT",
+"beschreibung": "Amount of A2/P2 nonfinancial commercial paper maturing in 5-9 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.5_9.A2P2.VOL",
+"beschreibung": "Number of issues of A2/P2 nonfinancial commercial paper maturing in 5-9 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.5_9.AA.AMT",
+"beschreibung": "Amount of AA nonfinancial commercial paper maturing in 5-9 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.5_9.AA.VOL",
+"beschreibung": "Number of issues of AA nonfinancial commercial paper maturing in 5-9 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.GT80.A2P2.AMT",
+"beschreibung": "Amount of A2/P2 nonfinancial commercial paper maturing in greater than 80 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.GT80.A2P2.VOL",
+"beschreibung": "Number of issues of A2/P2 nonfinancial commercial paper maturing in greater than 80 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.GT80.AA.AMT",
+"beschreibung": "Amount of AA nonfinancial commercial paper maturing in greater than 80 days",
+"takt": "9",
+"einheit": "Currency",
+"einheit_mult": "1000000",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "NONFIN.GT80.AA.VOL",
+"beschreibung": "Number of issues of AA nonfinancial commercial paper maturing in greater than 80 days",
+"takt": "9",
+"einheit": "Number",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPAAAD01_N.B",
+"beschreibung": "Overnight AA asset-backed commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPAAAD07_N.B",
+"beschreibung": "7-day AA asset-backed commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPAAAD15_N.B",
+"beschreibung": "15-day AA asset-backed commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPAAAD30_N.B",
+"beschreibung": "30-day AA asset-backed commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPAAAD60_N.B",
+"beschreibung": "60-day AA asset-backed commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPAAAD90_N.B",
+"beschreibung": "90-day AA asset-backed commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPFAAD01_N.B",
+"beschreibung": "Overnight AA financial commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPFAAD07_N.B",
+"beschreibung": "7-day AA financial commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPFAAD15_N.B",
+"beschreibung": "15-day AA financial commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPFAAD30_N.B",
+"beschreibung": "30-day AA financial commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPFAAD60_N.B",
+"beschreibung": "60-day AA financial commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPFAAD90_N.B",
+"beschreibung": "90-day AA financial commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPNA2P2D01_N.B",
+"beschreibung": "Overnight A2/P2 nonfinancial commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPNA2P2D07_N.B",
+"beschreibung": "7-day A2/P2 nonfinancial commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPNA2P2D15_N.B",
+"beschreibung": "15-day A2/P2 nonfinancial commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPNA2P2D30_N.B",
+"beschreibung": "30-day A2/P2 nonfinancial commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPNA2P2D60_N.B",
+"beschreibung": "60-day A2/P2 nonfinancial commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPNA2P2D90_N.B",
+"beschreibung": "90-day A2/P2 nonfinancial rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPNAAD01_N.B",
+"beschreibung": "Overnight AA nonfinancial commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPNAAD07_N.B",
+"beschreibung": "7-day AA nonfinancial commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPNAAD15_N.B",
+"beschreibung": "15-day AA nonfinancial commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPNAAD30_N.B",
+"beschreibung": "30-day AA nonfinancial commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPNAAD60_N.B",
+"beschreibung": "60-day AA nonfinancial commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+},
+{
+"kennung": "RIFSPPNAAD90_N.B",
+"beschreibung": "90-day AA nonfinancial commercial paper rate",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 14866,
+"erste": "1970-01-01",
+"letzte": "2026-12-24"
+}
+]
+}

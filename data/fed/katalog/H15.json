@@ -1,0 +1,2638 @@
+{
+"release": "H15",
+"url": "https://www.federalreserve.gov/releases/h15/data/FRB_h15_xml.zip",
+"abruf_utc": "2026-12-29T10:53:12Z",
+"xml_datei": "H15_data.xml",
+"reihen": [
+{
+"kennung": "H0.RIFLGFCY20_N.A",
+"beschreibung": "20-YEAR U.S. GOVERNMENT CONSTANT MATURITY YIELD",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 54,
+"erste": "1962-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "H0.RIFLGFCY20_N.B",
+"beschreibung": "20-YEAR U.S. GOVERNMENT CONSTANT MATURITY YIELD",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 14289,
+"erste": "1962-01-02",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFLGFCY20_N.M",
+"beschreibung": "20 YEAR U.S. GOVT. CONSTANT MATURITY YIELD",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 762,
+"erste": "1953-04-30",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "H0.RIFLGFCY20_N.WF",
+"beschreibung": "20-YEAR U.S. GOVERNMENT CONSTANT MATURITY YIELD",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 2858,
+"erste": "1962-01-05",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFLGFL_N.A",
+"beschreibung": "Treasury long-term average (25 years and above)",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 14,
+"erste": "2002-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "H0.RIFLGFL_N.B",
+"beschreibung": "Treasury long-term average (25 years and above)",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 3819,
+"erste": "2002-02-19",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFLGFL_N.M",
+"beschreibung": "Treasury long-term average (25 years and above)",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 176,
+"erste": "2002-02-28",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "H0.RIFLGFL_N.WF",
+"beschreibung": "Treasury long-term average (25 years and above)",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 764,
+"erste": "2002-02-22",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSGFPAM06_N.B",
+"beschreibung": "6-MONTH TREASURY BILL AUCTION HIGH - DISCOUNT BASIS",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 9470,
+"erste": "1980-06-23",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSGFPAY01_N.B",
+"beschreibung": "12-MONTH TREASURY BILL AUCTION HIGH - DISCOUNT BASIS",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 9593,
+"erste": "1980-01-02",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSGFPIM06_N.A",
+"beschreibung": "6-MONTH AUCTION HIGH BILL RATE BY ISSUE DATE",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 56,
+"erste": "1960-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "H0.RIFSGFPIM06_N.M",
+"beschreibung": "6-MONTH AUCTION HIGH BILL RATE BY ISSUE DATE",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 681,
+"erste": "1960-01-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "H0.RIFSGFPIM06_N.WF",
+"beschreibung": "6-MONTH AUCTION HIGH BILL RATE BY ISSUE DATE",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 2962,
+"erste": "1960-01-08",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSGFPIY01_N.A",
+"beschreibung": "12-MONTH AUCTION HIGH BILL RATE BY ISSUE DATE",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 57,
+"erste": "1959-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "H0.RIFSGFPIY01_N.M",
+"beschreibung": "12-MONTH AUCTION HIGH BILL RATE BY ISSUE DATE",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 690,
+"erste": "1959-04-30",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "H0.RIFSGFPIY01_N.WF",
+"beschreibung": "12-MONTH AUCTION HIGH BILL RATE BY ISSUE DATE",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 3002,
+"erste": "1959-04-03",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSPABM06_N.A",
+"beschreibung": "AVERAGE DEALER OFFERING RATE ON SIX-MONTH DOMESTIC PRIVATE BANKERS' ACCEPTANCES, QUOTED ON A DISCOUNT BASIS",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 40,
+"erste": "1976-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "H0.RIFSPABM06_N.B",
+"beschreibung": "AVERAGE DEALER OFFERING RATE ON SIX-MONTH DOMESTIC",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 10636,
+"erste": "1976-01-02",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSPABM06_N.M",
+"beschreibung": "AVERAGE DEALER OFFERING RATE ON SIX-MONTH DOMESTIC PRIVATE BANKERS' ACCEPTANCES, QUOTED ON A DISCOUNT BASIS",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 489,
+"erste": "1976-01-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "H0.RIFSPABM06_N.WF",
+"beschreibung": "AVERAGE DEALER OFFERING RATE ON SIX-MONTH DOMESTIC PRIVATE BANKERS' ACCEPTANCES, QUOTED ON A DISCOUNT BASIS",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 2128,
+"erste": "1976-01-02",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSPDCNSM01_N.A",
+"beschreibung": "1-month CD",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 51,
+"erste": "1965-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "H0.RIFSPDCNSM01_N.B",
+"beschreibung": "1-month CD",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 13253,
+"erste": "1965-12-22",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSPDCNSM01_N.M",
+"beschreibung": "1-month CD",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 610,
+"erste": "1965-12-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "H0.RIFSPDCNSM01_N.WF",
+"beschreibung": "1-month CD",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 2651,
+"erste": "1965-12-24",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSPDCNSM03_N.A",
+"beschreibung": "3-month CD",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 52,
+"erste": "1964-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "H0.RIFSPDCNSM03_N.B",
+"beschreibung": "3-month CD",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 13652,
+"erste": "1964-06-11",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSPDCNSM03_N.M",
+"beschreibung": "3-month CD",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 628,
+"erste": "1964-06-30",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "H0.RIFSPDCNSM03_N.WF",
+"beschreibung": "3-month CD",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 2731,
+"erste": "1964-06-12",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSPDCNSM06_N.A",
+"beschreibung": "6-month CD",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 52,
+"erste": "1964-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "H0.RIFSPDCNSM06_N.B",
+"beschreibung": "6-month CD",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 13652,
+"erste": "1964-06-11",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSPDCNSM06_N.M",
+"beschreibung": "6-month CD",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 628,
+"erste": "1964-06-30",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "H0.RIFSPDCNSM06_N.WF",
+"beschreibung": "6-month CD",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 2731,
+"erste": "1964-06-12",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSPPCM01_N.A",
+"beschreibung": "1-MONTH PRIME COMMERCIAL PAPER - AVERAGE DEALER OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 45,
+"erste": "1971-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "H0.RIFSPPCM01_N.B",
+"beschreibung": "1-MONTH PRIME COMMERCIAL PAPER - AVERAGE DEALER OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 11872,
+"erste": "1971-04-08",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSPPCM01_N.M",
+"beschreibung": "1-MONTH PRIME COMMERCIAL PAPER - AVERAGE DEALER OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 546,
+"erste": "1971-04-30",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "H0.RIFSPPCM01_N.WF",
+"beschreibung": "1-MONTH PRIME COMMERCIAL PAPER - AVERAGE DEALER OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 2375,
+"erste": "1971-04-09",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSPPCM03_N.A",
+"beschreibung": "3-MONTH PRIME COMMERCIAL PAPER - AVERAGE DEALER OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 45,
+"erste": "1971-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "H0.RIFSPPCM03_N.B",
+"beschreibung": "3-MONTH PRIME COMMERCIAL PAPER - AVERAGE DEALER OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 11872,
+"erste": "1971-04-08",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSPPCM03_N.M",
+"beschreibung": "3-MONTH PRIME COMMERCIAL PAPER - AVERAGE DEALER OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 546,
+"erste": "1971-04-30",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "H0.RIFSPPCM03_N.WF",
+"beschreibung": "3-MONTH PRIME COMMERCIAL PAPER - AVERAGE DEALER OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 2375,
+"erste": "1971-04-09",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSPPCM06_N.A",
+"beschreibung": "6-MONTH PRIME COMMERCIAL PAPER - AVERAGE DEALER OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 46,
+"erste": "1970-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "H0.RIFSPPCM06_N.B",
+"beschreibung": "6-MONTH PRIME COMMERCIAL PAPER - AVERAGE DEALER OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 12201,
+"erste": "1970-01-02",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSPPCM06_N.M",
+"beschreibung": "6-MONTH PRIME COMMERCIAL PAPER - AVERAGE DEALER OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 561,
+"erste": "1970-01-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "H0.RIFSPPCM06_N.WF",
+"beschreibung": "6-MONTH PRIME COMMERCIAL PAPER - AVERAGE DEALER OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 2441,
+"erste": "1970-01-02",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSPPFM01_N.A",
+"beschreibung": "1-MONTH FINANCE PAPER PLACED DIRECTLY AVERAGE OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 60,
+"erste": "1956-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "H0.RIFSPPFM01_N.B",
+"beschreibung": "1-MONTH FINANCE PAPER PLACED DIRECTLY AVERAGE OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 15779,
+"erste": "1956-04-17",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSPPFM01_N.M",
+"beschreibung": "1-MONTH FINANCE PAPER PLACED DIRECTLY AVERAGE OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 726,
+"erste": "1956-04-30",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "H0.RIFSPPFM01_N.WF",
+"beschreibung": "1-MONTH FINANCE PAPER PLACED DIRECTLY AVERAGE OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 3156,
+"erste": "1956-04-20",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSPPFM03_N.A",
+"beschreibung": "3-MONTH FINANCE PAPER PLACED DIRECTLY AVERAGE OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 62,
+"erste": "1954-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "H0.RIFSPPFM03_N.B",
+"beschreibung": "3-MONTH FINANCE PAPER PLACED DIRECTLY AVERAGE OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 16288,
+"erste": "1954-05-05",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSPPFM03_N.M",
+"beschreibung": "3-MONTH FINANCE PAPER PLACED DIRECTLY AVERAGE OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 749,
+"erste": "1954-05-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "H0.RIFSPPFM03_N.WF",
+"beschreibung": "3-MONTH FINANCE PAPER PLACED DIRECTLY AVERAGE OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 3258,
+"erste": "1954-05-07",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSPPFM06_N.A",
+"beschreibung": "6-MONTH FINANCE PAPER PLACED DIRECTLY AVERAGE OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 62,
+"erste": "1954-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "H0.RIFSPPFM06_N.B",
+"beschreibung": "6-MONTH FINANCE PAPER PLACED DIRECTLY AVERAGE OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 16288,
+"erste": "1954-05-05",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSPPFM06_N.M",
+"beschreibung": "6-MONTH FINANCE PAPER PLACED DIRECTLY AVERAGE OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 749,
+"erste": "1954-05-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "H0.RIFSPPFM06_N.WF",
+"beschreibung": "6-MONTH FINANCE PAPER PLACED DIRECTLY AVERAGE OFFERING RATE QUOTED ON DISCOUNT BASIS",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 3258,
+"erste": "1954-05-07",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSRD_F02_N.A",
+"beschreibung": "AVERAGE DISCOUNT RATE ON LOANS TO MEMBER BANKS QUOTED ON INVESTMENT BASIS FEDERAL RESERVE BANK OF NEW YORK",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 60,
+"erste": "1956-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "H0.RIFSRD_F02_N.B",
+"beschreibung": "AVERAGE DISCOUNT RATE ON LOANS TO MEMBER BANKS QUOTED ON INVESTMENT BASIS FEDERAL RESERVE BANK OF NEW YORK",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 16115,
+"erste": "1955-01-03",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSRD_F02_N.D",
+"beschreibung": "AVERAGE DISCOUNT RATE ON LOANS TO MEMBER BANKS QUOTED ON INVESTMENT BASIS FEDERAL RESERVE BANK OF NEW YORK",
+"takt": "8",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 22559,
+"erste": "1955-01-03",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H0.RIFSRD_F02_N.M",
+"beschreibung": "AVERAGE DISCOUNT RATE ON LOANS TO MEMBER BANKS QUOTED ON INVESTMENT BASIS FEDERAL RESERVE BANK OF NEW YORK",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 801,
+"erste": "1950-01-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "H0.RIFSRD_F02_N.WW",
+"beschreibung": "AVERAGE DISCOUNT RATE ON LOANS TO MEMBER BANKS QUOTED ON INVESTMENT BASIS FEDERAL RESERVE BANK OF NEW YORK",
+"takt": "19",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 3222,
+"erste": "1955-01-12",
+"letzte": "2016-10-05"
+},
+{
+"kennung": "H1.RIFLGFY10P_N.A",
+"beschreibung": "COMPOSITE YIELD ON U.S. TREASURY BONDS WITH MATURITY OVER TEN-YEARS",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 35,
+"erste": "1981-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "H1.RIFLGFY10P_N.B",
+"beschreibung": "COMPOSITE YIELD ON U.S. TREASURY BONDS WITH MATURITY OVER TEN-YEARS",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 9203,
+"erste": "1981-07-01",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H1.RIFLGFY10P_N.M",
+"beschreibung": "COMPOSITE YIELD ON U.S. TREASURY BONDS WITH MATURITY OVER TEN-YEARS",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 1101,
+"erste": "1925-01-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "H1.RIFLGFY10P_N.WF",
+"beschreibung": "COMPOSITE YIELD ON U.S. TREASURY BONDS WITH MATURITY OVER TEN-YEARS",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 2702,
+"erste": "1965-01-01",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H1.RIFSGFPAM03_N.B",
+"beschreibung": "3-MONTH TREASURY BILL AUCTION HIGH - DISCOUNT BASIS",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 9470,
+"erste": "1980-06-23",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H1.RIFSGFPIM03_N.A",
+"beschreibung": "3-MONTH AUCTION HIGH BILL RATE BY ISSUE DATE",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 56,
+"erste": "1960-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "H1.RIFSGFPIM03_N.M",
+"beschreibung": "3-MONTH AUCTION HIGH BILL RATE BY ISSUE DATE",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 1029,
+"erste": "1931-01-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "H1.RIFSGFPIM03_N.WF",
+"beschreibung": "3-MONTH AUCTION HIGH BILL RATE BY ISSUE DATE",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 2962,
+"erste": "1960-01-08",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H1.RIFSPABM03_N.A",
+"beschreibung": "AVERAGE DEALER OFFERING RATE ON THREE-MONTH DOMESTIC PRIVATE BANKERS' ACCEPTANCES, QUOTED ON A DISCOUNT BASIS",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 51,
+"erste": "1965-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "H1.RIFSPABM03_N.B",
+"beschreibung": "AVERAGE DEALER OFFERING RATE ON THREE-MONTH DOMESTIC",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 13482,
+"erste": "1965-02-04",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "H1.RIFSPABM03_N.M",
+"beschreibung": "AVERAGE DEALER OFFERING RATE ON THREE-MONTH DOMESTIC PRIVATE BANKERS' ACCEPTANCES, QUOTED ON A DISCOUNT BASIS",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 620,
+"erste": "1965-02-28",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "H1.RIFSPABM03_N.WF",
+"beschreibung": "AVERAGE DEALER OFFERING RATE ON THREE-MONTH DOMESTIC PRIVATE BANKERS' ACCEPTANCES, QUOTED ON A DISCOUNT BASIS",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 3693,
+"erste": "1946-01-04",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "RIBLGNG20_N.M",
+"beschreibung": "State and local bonds",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 765,
+"erste": "1953-01-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "RIBLGNG20_N.WR",
+"beschreibung": "State and local bonds",
+"takt": "20",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 3328,
+"erste": "1953-01-01",
+"letzte": "2016-10-06"
+},
+{
+"kennung": "RIFLDIY01_N.A",
+"beschreibung": "1-year swap rate",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 16,
+"erste": "2000-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "RIFLDIY01_N.B",
+"beschreibung": "1-year swap rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 4260,
+"erste": "2000-07-03",
+"letzte": "2016-10-28"
+},
+{
+"kennung": "RIFLDIY01_N.M",
+"beschreibung": "1-year swap rate",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 195,
+"erste": "2000-07-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "RIFLDIY01_N.WF",
+"beschreibung": "1-year swap rate",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 852,
+"erste": "2000-07-07",
+"letzte": "2016-10-28"
+},
+{
+"kennung": "RIFLDIY02_N.A",
+"beschreibung": "2-year swap rate",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 16,
+"erste": "2000-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "RIFLDIY02_N.B",
+"beschreibung": "2-year swap rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 4260,
+"erste": "2000-07-03",
+"letzte": "2016-10-28"
+},
+{
+"kennung": "RIFLDIY02_N.M",
+"beschreibung": "2-year swap rate",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 195,
+"erste": "2000-07-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "RIFLDIY02_N.WF",
+"beschreibung": "2-year swap rate",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 852,
+"erste": "2000-07-07",
+"letzte": "2016-10-28"
+},
+{
+"kennung": "RIFLDIY03_N.A",
+"beschreibung": "3-year swap rate",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 16,
+"erste": "2000-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "RIFLDIY03_N.B",
+"beschreibung": "3-year swap rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 4260,
+"erste": "2000-07-03",
+"letzte": "2016-10-28"
+},
+{
+"kennung": "RIFLDIY03_N.M",
+"beschreibung": "3-year swap rate",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 195,
+"erste": "2000-07-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "RIFLDIY03_N.WF",
+"beschreibung": "3-year swap rate",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 852,
+"erste": "2000-07-07",
+"letzte": "2016-10-28"
+},
+{
+"kennung": "RIFLDIY04_N.A",
+"beschreibung": "4-year swap rate",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 16,
+"erste": "2000-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "RIFLDIY04_N.B",
+"beschreibung": "4-year swap rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 4260,
+"erste": "2000-07-03",
+"letzte": "2016-10-28"
+},
+{
+"kennung": "RIFLDIY04_N.M",
+"beschreibung": "4-year swap rate",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 195,
+"erste": "2000-07-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "RIFLDIY04_N.WF",
+"beschreibung": "4-year swap rate",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 852,
+"erste": "2000-07-07",
+"letzte": "2016-10-28"
+},
+{
+"kennung": "RIFLDIY05_N.A",
+"beschreibung": "5-year swap rate",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 16,
+"erste": "2000-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "RIFLDIY05_N.B",
+"beschreibung": "5-year swap rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 4260,
+"erste": "2000-07-03",
+"letzte": "2016-10-28"
+},
+{
+"kennung": "RIFLDIY05_N.M",
+"beschreibung": "5-year swap rate",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 195,
+"erste": "2000-07-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "RIFLDIY05_N.WF",
+"beschreibung": "5-year swap rate",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 852,
+"erste": "2000-07-07",
+"letzte": "2016-10-28"
+},
+{
+"kennung": "RIFLDIY07_N.A",
+"beschreibung": "7-year swap rate",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 16,
+"erste": "2000-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "RIFLDIY07_N.B",
+"beschreibung": "7-year swap rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 4260,
+"erste": "2000-07-03",
+"letzte": "2016-10-28"
+},
+{
+"kennung": "RIFLDIY07_N.M",
+"beschreibung": "7-year swap rate",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 195,
+"erste": "2000-07-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "RIFLDIY07_N.WF",
+"beschreibung": "7-year swap rate",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 852,
+"erste": "2000-07-07",
+"letzte": "2016-10-28"
+},
+{
+"kennung": "RIFLDIY10_N.A",
+"beschreibung": "10-year swap rate",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 16,
+"erste": "2000-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "RIFLDIY10_N.B",
+"beschreibung": "10-year swap rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 4260,
+"erste": "2000-07-03",
+"letzte": "2016-10-28"
+},
+{
+"kennung": "RIFLDIY10_N.M",
+"beschreibung": "10-year swap rate",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 195,
+"erste": "2000-07-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "RIFLDIY10_N.WF",
+"beschreibung": "10-year swap rate",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 852,
+"erste": "2000-07-07",
+"letzte": "2016-10-28"
+},
+{
+"kennung": "RIFLDIY30_N.A",
+"beschreibung": "30-year swap rate",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 16,
+"erste": "2000-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "RIFLDIY30_N.B",
+"beschreibung": "30-year swap rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 4260,
+"erste": "2000-07-03",
+"letzte": "2016-10-28"
+},
+{
+"kennung": "RIFLDIY30_N.M",
+"beschreibung": "30-year swap rate",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 195,
+"erste": "2000-07-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "RIFLDIY30_N.WF",
+"beschreibung": "30-year swap rate",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 852,
+"erste": "2000-07-07",
+"letzte": "2016-10-28"
+},
+{
+"kennung": "RIFLGFCM01_N.A",
+"beschreibung": "1-month Treasury constant maturity",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 25,
+"erste": "2001-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFLGFCM01_N.B",
+"beschreibung": "1-month Treasury constant maturity",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 6629,
+"erste": "2001-07-31",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCM01_N.M",
+"beschreibung": "1-month Treasury constant maturity",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 305,
+"erste": "2001-07-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFLGFCM01_N.WF",
+"beschreibung": "1-month Treasury constant maturity",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 1326,
+"erste": "2001-08-03",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCM03_N.A",
+"beschreibung": "3-month Treasury constant maturity",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 45,
+"erste": "1981-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFLGFCM03_N.B",
+"beschreibung": "3-month Treasury constant maturity",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 11824,
+"erste": "1981-09-01",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCM03_N.M",
+"beschreibung": "3-month Treasury constant maturity",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 543,
+"erste": "1981-09-30",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFLGFCM03_N.WF",
+"beschreibung": "3-month Treasury constant maturity",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 2365,
+"erste": "1981-09-04",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCM06_N.A",
+"beschreibung": "6-month Treasury constant maturity",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 45,
+"erste": "1981-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFLGFCM06_N.B",
+"beschreibung": "6-month Treasury constant maturity",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 11824,
+"erste": "1981-09-01",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCM06_N.M",
+"beschreibung": "6-month Treasury constant maturity",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 543,
+"erste": "1981-09-30",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFLGFCM06_N.WF",
+"beschreibung": "6-month Treasury constant maturity",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 2365,
+"erste": "1981-09-04",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY01_N.A",
+"beschreibung": "1-year Treasury constant maturity",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 64,
+"erste": "1962-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFLGFCY01_N.B",
+"beschreibung": "1-year Treasury constant maturity",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 16954,
+"erste": "1962-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY01_N.M",
+"beschreibung": "1-year Treasury constant maturity",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 884,
+"erste": "1953-04-30",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFLGFCY01_N.WF",
+"beschreibung": "1-year Treasury constant maturity",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 3391,
+"erste": "1962-01-05",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY02_N.A",
+"beschreibung": "2-year Treasury constant maturity",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 50,
+"erste": "1976-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFLGFCY02_N.B",
+"beschreibung": "2-year Treasury constant maturity",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 13194,
+"erste": "1976-06-01",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY02_N.M",
+"beschreibung": "2-year Treasury constant maturity",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 606,
+"erste": "1976-06-30",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFLGFCY02_N.WF",
+"beschreibung": "2-year Treasury constant maturity",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 2639,
+"erste": "1976-06-04",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY03_N.A",
+"beschreibung": "3-year Treasury constant maturity",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 64,
+"erste": "1962-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFLGFCY03_N.B",
+"beschreibung": "3-year Treasury constant maturity",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 16954,
+"erste": "1962-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY03_N.M",
+"beschreibung": "3-year Treasury constant maturity",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 884,
+"erste": "1953-04-30",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFLGFCY03_N.WF",
+"beschreibung": "3-year Treasury constant maturity",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 3391,
+"erste": "1962-01-05",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY05_N.A",
+"beschreibung": "5-year Treasury constant maturity",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 64,
+"erste": "1962-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFLGFCY05_N.B",
+"beschreibung": "5-year Treasury constant maturity",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 16954,
+"erste": "1962-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY05_N.M",
+"beschreibung": "5-year Treasury constant maturity",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 884,
+"erste": "1953-04-30",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFLGFCY05_N.WF",
+"beschreibung": "5-year Treasury constant maturity",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 3391,
+"erste": "1962-01-05",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY05_XII_N.A",
+"beschreibung": "5-year inflation indexed Treasury constant maturity",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 23,
+"erste": "2003-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFLGFCY05_XII_N.B",
+"beschreibung": "5-year inflation indexed Treasury constant maturity",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 6257,
+"erste": "2003-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY05_XII_N.M",
+"beschreibung": "5-year inflation indexed Treasury constant maturity",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 287,
+"erste": "2003-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFLGFCY05_XII_N.WF",
+"beschreibung": "5-year inflation indexed Treasury constant maturity",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 1252,
+"erste": "2003-01-03",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY07_N.A",
+"beschreibung": "7-year Treasury constant maturity",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 57,
+"erste": "1969-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFLGFCY07_N.B",
+"beschreibung": "7-year Treasury constant maturity",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 14999,
+"erste": "1969-07-01",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY07_N.M",
+"beschreibung": "7-year Treasury constant maturity",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 689,
+"erste": "1969-07-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFLGFCY07_N.WF",
+"beschreibung": "7-year Treasury constant maturity",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 3000,
+"erste": "1969-07-04",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY07_XII_N.A",
+"beschreibung": "7-year inflation indexed Treasury constant maturity",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 23,
+"erste": "2003-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFLGFCY07_XII_N.B",
+"beschreibung": "7-year inflation indexed Treasury constant maturity",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 6257,
+"erste": "2003-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY07_XII_N.M",
+"beschreibung": "7-year inflation indexed Treasury constant maturity",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 287,
+"erste": "2003-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFLGFCY07_XII_N.WF",
+"beschreibung": "7-year inflation indexed Treasury constant maturity",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 1252,
+"erste": "2003-01-03",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY10_N.A",
+"beschreibung": "10-year Treasury constant maturity",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 64,
+"erste": "1962-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFLGFCY10_N.B",
+"beschreibung": "10-year Treasury constant maturity",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 16954,
+"erste": "1962-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY10_N.M",
+"beschreibung": "10-year Treasury constant maturity",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 884,
+"erste": "1953-04-30",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFLGFCY10_N.WF",
+"beschreibung": "10-year Treasury constant maturity",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 3391,
+"erste": "1962-01-05",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY10_XII_N.A",
+"beschreibung": "10-year inflation indexed Treasury constant maturity",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 23,
+"erste": "2003-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFLGFCY10_XII_N.B",
+"beschreibung": "10-year inflation indexed Treasury constant maturity",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 6257,
+"erste": "2003-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY10_XII_N.M",
+"beschreibung": "10-year inflation indexed Treasury constant maturity",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 287,
+"erste": "2003-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFLGFCY10_XII_N.WF",
+"beschreibung": "10-year inflation indexed Treasury constant maturity",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 1252,
+"erste": "2003-01-03",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY20_N.A",
+"beschreibung": "20-year Treasury constant maturity",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 64,
+"erste": "1962-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFLGFCY20_N.B",
+"beschreibung": "20-year Treasury constant maturity",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 16954,
+"erste": "1962-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY20_N.M",
+"beschreibung": "20-year Treasury constant maturity",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 884,
+"erste": "1953-04-30",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFLGFCY20_N.WF",
+"beschreibung": "20-year Treasury constant maturity",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 3391,
+"erste": "1962-01-05",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY20_XII_N.A",
+"beschreibung": "20-year inflation indexed Treasury constant maturity",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 22,
+"erste": "2004-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFLGFCY20_XII_N.B",
+"beschreibung": "20-year inflation indexed Treasury constant maturity",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 5849,
+"erste": "2004-07-27",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY20_XII_N.M",
+"beschreibung": "20-year inflation indexed Treasury constant maturity",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 269,
+"erste": "2004-07-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFLGFCY20_XII_N.WF",
+"beschreibung": "20-year inflation indexed Treasury constant maturity",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 1170,
+"erste": "2004-07-30",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY30_N.A",
+"beschreibung": "30-year Treasury constant maturity",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 49,
+"erste": "1977-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFLGFCY30_N.B",
+"beschreibung": "30-year Treasury constant maturity",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 13009,
+"erste": "1977-02-15",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY30_N.M",
+"beschreibung": "30-year Treasury constant maturity",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 598,
+"erste": "1977-02-28",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFLGFCY30_N.WF",
+"beschreibung": "30-year Treasury constant maturity",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 2602,
+"erste": "1977-02-18",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY30_XII_N.A",
+"beschreibung": "30-year inflation indexed Treasury constant maturity",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 16,
+"erste": "2010-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFLGFCY30_XII_N.B",
+"beschreibung": "30-year inflation indexed Treasury constant maturity",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 4395,
+"erste": "2010-02-22",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFCY30_XII_N.M",
+"beschreibung": "30-year inflation indexed Treasury constant maturity",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 202,
+"erste": "2010-02-28",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFLGFCY30_XII_N.WF",
+"beschreibung": "30-year inflation indexed Treasury constant maturity",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 879,
+"erste": "2010-02-26",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFL_XII_N.A",
+"beschreibung": "Inflation indexed long-term average",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 26,
+"erste": "2000-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFLGFL_XII_N.B",
+"beschreibung": "Inflation indexed long-term average",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 7040,
+"erste": "2000-01-03",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFLGFL_XII_N.M",
+"beschreibung": "Inflation indexed long-term average",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 323,
+"erste": "2000-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFLGFL_XII_N.WF",
+"beschreibung": "Inflation indexed long-term average",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 1408,
+"erste": "2000-01-07",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSGFSM03_N.A",
+"beschreibung": "3-month Treasury bill",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 72,
+"erste": "1954-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFSGFSM03_N.B",
+"beschreibung": "3-month Treasury bill",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 19040,
+"erste": "1954-01-04",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSGFSM03_N.M",
+"beschreibung": "3-month Treasury bill",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 1115,
+"erste": "1934-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFSGFSM03_N.WF",
+"beschreibung": "3-month Treasury bill",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 3808,
+"erste": "1954-01-08",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSGFSM06_N.A",
+"beschreibung": "6-month Treasury bill",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 68,
+"erste": "1958-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFSGFSM06_N.B",
+"beschreibung": "6-month Treasury bill",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 17754,
+"erste": "1958-12-09",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSGFSM06_N.M",
+"beschreibung": "6-month Treasury bill",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 816,
+"erste": "1958-12-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFSGFSM06_N.WF",
+"beschreibung": "6-month Treasury bill",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 3551,
+"erste": "1958-12-12",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSGFSW04_N.A",
+"beschreibung": "4-week Treasury bill",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 25,
+"erste": "2001-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFSGFSW04_N.B",
+"beschreibung": "4-week Treasury bill",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 6629,
+"erste": "2001-07-31",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSGFSW04_N.M",
+"beschreibung": "4-week Treasury bill",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 305,
+"erste": "2001-07-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFSGFSW04_N.WF",
+"beschreibung": "4-week Treasury bill",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 1326,
+"erste": "2001-08-03",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSGFSY01_N.A",
+"beschreibung": "1-year Treasury bill",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 67,
+"erste": "1959-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFSGFSY01_N.B",
+"beschreibung": "1-year Treasury bill",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 17598,
+"erste": "1959-07-15",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSGFSY01_N.M",
+"beschreibung": "1-year Treasury bill",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 809,
+"erste": "1959-07-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFSGFSY01_N.WF",
+"beschreibung": "1-year Treasury bill",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 3520,
+"erste": "1959-07-17",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSPBLP_N.A",
+"beschreibung": "Prime rate",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 70,
+"erste": "1956-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFSPBLP_N.B",
+"beschreibung": "Prime rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 18627,
+"erste": "1955-08-04",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSPBLP_N.D",
+"beschreibung": "Prime rate",
+"takt": "8",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 26077,
+"erste": "1955-08-04",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSPBLP_N.M",
+"beschreibung": "Prime rate",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 935,
+"erste": "1949-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFSPBLP_N.WW",
+"beschreibung": "Prime rate",
+"takt": "19",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 3725,
+"erste": "1955-08-10",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "RIFSPFF_N.A",
+"beschreibung": "Federal funds",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 71,
+"erste": "1955-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFSPFF_N.B",
+"beschreibung": "Federal funds",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 18912,
+"erste": "1954-07-01",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSPFF_N.BWAW",
+"beschreibung": "Federal funds",
+"takt": "67",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 1891,
+"erste": "1954-07-14",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "RIFSPFF_N.D",
+"beschreibung": "Federal funds",
+"takt": "8",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 26476,
+"erste": "1954-07-01",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSPFF_N.M",
+"beschreibung": "Federal funds",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 869,
+"erste": "1954-07-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFSPFF_N.WW",
+"beschreibung": "Federal funds",
+"takt": "19",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 3782,
+"erste": "1954-07-07",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "RIFSPPCUS_N.A",
+"beschreibung": "Nonfinancial or financial posted by CPFF with unsecured credit surcharge",
+"takt": "203",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 8,
+"erste": "2008-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "RIFSPPCUS_N.B",
+"beschreibung": "Nonfinancial or financial posted by CPFF with unsecured credit surcharge",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 2075,
+"erste": "2008-10-27",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "RIFSPPCUS_N.M",
+"beschreibung": "Nonfinancial or financial posted by CPFF with unsecured credit surcharge",
+"takt": "129",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 96,
+"erste": "2008-10-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "RIFSPPCUS_N.WF",
+"beschreibung": "Nonfinancial or financial posted by CPFF with unsecured credit surcharge",
+"takt": "21",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 415,
+"erste": "2008-10-31",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "RIFSPPCU_N.A",
+"beschreibung": "Nonfinancial or financial posted by CPFF without unsecured credit surcharge",
+"takt": "203",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 8,
+"erste": "2008-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "RIFSPPCU_N.B",
+"beschreibung": "Nonfinancial or financial posted by CPFF without unsecured credit surcharge",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 2075,
+"erste": "2008-10-27",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "RIFSPPCU_N.M",
+"beschreibung": "Nonfinancial or financial posted by CPFF without unsecured credit surcharge",
+"takt": "129",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 96,
+"erste": "2008-10-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "RIFSPPCU_N.WF",
+"beschreibung": "Nonfinancial or financial posted by CPFF without unsecured credit surcharge",
+"takt": "21",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 415,
+"erste": "2008-10-31",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "RIFSPPFAAD30_N.A",
+"beschreibung": "1-month financial commercial paper",
+"takt": "203",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 29,
+"erste": "1997-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFSPPFAAD30_N.B",
+"beschreibung": "1-month financial commercial paper",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 7822,
+"erste": "1997-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSPPFAAD30_N.M",
+"beschreibung": "1-month financial commercial paper",
+"takt": "129",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 359,
+"erste": "1997-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFSPPFAAD30_N.WF",
+"beschreibung": "1-month financial commercial paper",
+"takt": "21",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 1565,
+"erste": "1997-01-03",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSPPFAAD60_N.A",
+"beschreibung": "2-month financial commercial paper",
+"takt": "203",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 29,
+"erste": "1997-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFSPPFAAD60_N.B",
+"beschreibung": "2-month financial commercial paper",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 7822,
+"erste": "1997-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSPPFAAD60_N.M",
+"beschreibung": "2-month financial commercial paper",
+"takt": "129",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 359,
+"erste": "1997-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFSPPFAAD60_N.WF",
+"beschreibung": "2-month financial commercial paper",
+"takt": "21",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 1565,
+"erste": "1997-01-03",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSPPFAAD90_N.A",
+"beschreibung": "3-month financial commercial paper",
+"takt": "203",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 29,
+"erste": "1997-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFSPPFAAD90_N.B",
+"beschreibung": "3-month financial commercial paper",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 7822,
+"erste": "1997-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSPPFAAD90_N.M",
+"beschreibung": "3-month financial commercial paper",
+"takt": "129",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 359,
+"erste": "1997-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFSPPFAAD90_N.WF",
+"beschreibung": "3-month financial commercial paper",
+"takt": "21",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 1565,
+"erste": "1997-01-03",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSPPNAAD30_N.A",
+"beschreibung": "1-month nonfinancial commercial paper",
+"takt": "203",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 29,
+"erste": "1997-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFSPPNAAD30_N.B",
+"beschreibung": "1-month nonfinancial commercial paper",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 7822,
+"erste": "1997-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSPPNAAD30_N.M",
+"beschreibung": "1-month nonfinancial commercial paper",
+"takt": "129",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 359,
+"erste": "1997-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFSPPNAAD30_N.WF",
+"beschreibung": "1-month nonfinancial commercial paper",
+"takt": "21",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 1565,
+"erste": "1997-01-03",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSPPNAAD60_N.A",
+"beschreibung": "2-month nonfinancial commercial paper",
+"takt": "203",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 29,
+"erste": "1997-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFSPPNAAD60_N.B",
+"beschreibung": "2-month nonfinancial commercial paper",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 7822,
+"erste": "1997-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSPPNAAD60_N.M",
+"beschreibung": "2-month nonfinancial commercial paper",
+"takt": "129",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 359,
+"erste": "1997-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFSPPNAAD60_N.WF",
+"beschreibung": "2-month nonfinancial commercial paper",
+"takt": "21",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 1565,
+"erste": "1997-01-03",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSPPNAAD90_N.A",
+"beschreibung": "3-month nonfinancial commercial paper",
+"takt": "203",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 29,
+"erste": "1997-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFSPPNAAD90_N.B",
+"beschreibung": "3-month nonfinancial commercial paper",
+"takt": "9",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 7822,
+"erste": "1997-01-02",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSPPNAAD90_N.M",
+"beschreibung": "3-month nonfinancial commercial paper",
+"takt": "129",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 359,
+"erste": "1997-01-31",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFSPPNAAD90_N.WF",
+"beschreibung": "3-month nonfinancial commercial paper",
+"takt": "21",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 1565,
+"erste": "1997-01-03",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSRP_F02_N.A",
+"beschreibung": "Discount rate",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 22,
+"erste": "2004-12-31",
+"letzte": "2025-12-31"
+},
+{
+"kennung": "RIFSRP_F02_N.B",
+"beschreibung": "Discount rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 6252,
+"erste": "2003-01-09",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSRP_F02_N.D",
+"beschreibung": "Discount rate",
+"takt": "8",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 8752,
+"erste": "2003-01-09",
+"letzte": "2026-12-25"
+},
+{
+"kennung": "RIFSRP_F02_N.M",
+"beschreibung": "Discount rate",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 286,
+"erste": "2003-02-28",
+"letzte": "2026-11-30"
+},
+{
+"kennung": "RIFSRP_F02_N.WW",
+"beschreibung": "Discount rate",
+"takt": "19",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 1250,
+"erste": "2003-01-15",
+"letzte": "2026-12-23"
+},
+{
+"kennung": "RILSPDEPM01_N.A",
+"beschreibung": "1-month eurodollar deposit rate",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 45,
+"erste": "1971-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "RILSPDEPM01_N.B",
+"beschreibung": "1-month eurodollar deposit rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 11940,
+"erste": "1971-01-04",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "RILSPDEPM01_N.M",
+"beschreibung": "1-month eurodollar deposit rate",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 549,
+"erste": "1971-01-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "RILSPDEPM01_N.WF",
+"beschreibung": "1-month eurodollar deposit rate",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 2388,
+"erste": "1971-01-08",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "RILSPDEPM03_N.A",
+"beschreibung": "3-month eurodollar deposit rate",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 45,
+"erste": "1971-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "RILSPDEPM03_N.B",
+"beschreibung": "3-month eurodollar deposit rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 11940,
+"erste": "1971-01-04",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "RILSPDEPM03_N.M",
+"beschreibung": "3-month eurodollar deposit rate",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 549,
+"erste": "1971-01-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "RILSPDEPM03_N.WF",
+"beschreibung": "3-month eurodollar deposit rate",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 2388,
+"erste": "1971-01-08",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "RILSPDEPM06_N.A",
+"beschreibung": "6-month eurodollar deposit rate",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 45,
+"erste": "1971-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "RILSPDEPM06_N.B",
+"beschreibung": "6-month eurodollar deposit rate",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 11940,
+"erste": "1971-01-04",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "RILSPDEPM06_N.M",
+"beschreibung": "6-month eurodollar deposit rate",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 549,
+"erste": "1971-01-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "RILSPDEPM06_N.WF",
+"beschreibung": "6-month eurodollar deposit rate",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 2388,
+"erste": "1971-01-08",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "RIMLPAAAR_N.A",
+"beschreibung": "Moody's Aaa",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 40,
+"erste": "1976-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "RIMLPAAAR_N.B",
+"beschreibung": "Moody's Aaa",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 8810,
+"erste": "1983-01-03",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "RIMLPAAAR_N.M",
+"beschreibung": "Moody's Aaa",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 1173,
+"erste": "1919-01-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "RIMLPAAAR_N.WF",
+"beschreibung": "Moody's Aaa",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 2858,
+"erste": "1962-01-05",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "RIMLPBAAR_N.A",
+"beschreibung": "Moody's Baa",
+"takt": "203",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 40,
+"erste": "1976-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "RIMLPBAAR_N.B",
+"beschreibung": "Moody's Baa",
+"takt": "9",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 8027,
+"erste": "1986-01-02",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "RIMLPBAAR_N.M",
+"beschreibung": "Moody's Baa",
+"takt": "129",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 1173,
+"erste": "1919-01-31",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "RIMLPBAAR_N.WF",
+"beschreibung": "Moody's Baa",
+"takt": "21",
+"einheit": "Percent:_Per_Year",
+"einheit_mult": "1",
+"anzahl": 2858,
+"erste": "1962-01-05",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "RMMPCCFC_N.A",
+"beschreibung": "Conventional mortgages",
+"takt": "203",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 44,
+"erste": "1972-12-31",
+"letzte": "2015-12-31"
+},
+{
+"kennung": "RMMPCCFC_N.M",
+"beschreibung": "Conventional mortgages",
+"takt": "129",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 546,
+"erste": "1971-04-30",
+"letzte": "2016-09-30"
+},
+{
+"kennung": "RMMPCCFC_N.WF",
+"beschreibung": "Conventional mortgages",
+"takt": "21",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 2376,
+"erste": "1971-04-02",
+"letzte": "2016-10-07"
+},
+{
+"kennung": "RMMPCCFC_N.WR",
+"beschreibung": "Conventional mortgages",
+"takt": "20",
+"einheit": "Percent",
+"einheit_mult": "1",
+"anzahl": 2376,
+"erste": "1971-04-01",
+"letzte": "2016-10-06"
+}
+]
+}
