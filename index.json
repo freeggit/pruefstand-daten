@@ -1,5 +1,5 @@
 {
- "kumuliert": 1022854,
+ "kumuliert": 1023747,
  "lernberichte": [
   {
    "datum": "2026-09-25",
@@ -1865,6 +1865,11 @@
   "neu_treasury_dts_snap_auszahlungen_d5",
   "neu_treasury_dts_snap_auszahlungen_stand",
   "neu_treasury_dts_snap_auszahlungen_z252",
+  "neu_treasury_dts_steuerrueckzahlungen_privatpersonen_d1",
+  "neu_treasury_dts_steuerrueckzahlungen_privatpersonen_d20",
+  "neu_treasury_dts_steuerrueckzahlungen_privatpersonen_d5",
+  "neu_treasury_dts_steuerrueckzahlungen_privatpersonen_stand",
+  "neu_treasury_dts_steuerrueckzahlungen_privatpersonen_z252",
   "neu_treasury_tga_tga_d1",
   "neu_treasury_tga_tga_d20",
   "neu_treasury_tga_tga_d5",
@@ -3137,9 +3142,15 @@
    "datei": "suche/S0106.json",
    "kandidaten": 681352,
    "in_db": false
+  },
+  {
+   "nr": 107,
+   "datei": "suche/S0107.json",
+   "kandidaten": 682245,
+   "in_db": false
   }
  ],
- "letzter_suchlauf_utc": "2026-12-29T14:53Z",
+ "letzter_suchlauf_utc": "2026-12-29T18:54Z",
  "pruefung_lernrunde_utc": "2026-12-29T09:40:00Z",
  "letzter_code_hash": "890145870a88eea0",
  "methode": "M4",
@@ -3943,11 +3954,19 @@
    "ergebnis_hash": "bc2d1a1fec81966c",
    "gesamt": "vollständig",
    "importierbar": true
+  },
+  {
+   "datei": "suche/laeufe/L20261229T161545Z.json",
+   "lauf_id": "L20261229T161545Z",
+   "s_dokument": "suche/S0107.json",
+   "ergebnis_hash": "bc155d964fb2d47d",
+   "gesamt": "teilweise",
+   "importierbar": false
   }
  ],
- "letzter_lauf_utc": "2026-12-29T14:53Z",
- "letztes_vollarchiv": "suche/S0106_alle.csv.gz",
- "letzter_ergebnis_hash": "bc2d1a1fec81966c",
+ "letzter_lauf_utc": "2026-12-29T18:54Z",
+ "letztes_vollarchiv": "suche/S0107_alle.csv.gz",
+ "letzter_ergebnis_hash": "bc155d964fb2d47d",
  "konflikte": [
   {
    "wo": "index",
@@ -6182,10 +6201,10 @@
  ],
  "exposition": {
   "datei": "exposition.json",
-  "grundreihen_n": 536,
-  "neu_in_diesem_lauf": 3
+  "grundreihen_n": 537,
+  "neu_in_diesem_lauf": 1
  },
- "letztes_vollarchiv_ergebnis_hash": "bc2d1a1fec81966c",
+ "letztes_vollarchiv_ergebnis_hash": "bc155d964fb2d47d",
  "pruefungen_bestanden": {
   "pruef_hash": "8e50a0c43ca3c151",
   "lauf_id": "L20261229T125655Z",
@@ -6205,5 +6224,5 @@
  },
  "letzter_eingabe_hash": "32657eb6807a36a4",
  "letzter_gueltiger_lauf": "L20261229T125655Z",
- "letzter_entscheidung_hash": "67db4c6e73a954a7"
+ "letzter_entscheidung_hash": "a0d53c3e5b45d858"
 }

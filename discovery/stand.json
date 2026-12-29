@@ -6539,7 +6539,7 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-12-29T12:57:47Z",
+ "stand_utc": "2026-12-29T16:16:34Z",
  "dateien_n": 723,
  "vorgemerkt": {
   "n__neu__bcb_focus_inflationserwartung__ipca_12m_median.csv.gz": {
@@ -6770,6 +6770,20 @@
      "werte": 3832,
      "erste": "2005-10-03",
      "sha_inhalt": "c0fc9bfa516ebcf432be14b8a91e76610eb6144fed7598f3999fd1aa6f764251"
+    }
+   ]
+  },
+  "n__neu__treasury_dts_steuerrueckzahlungen__privatpersonen.csv.gz": {
+   "erstmals_utc": "2026-12-29T16:16:27Z",
+   "beste_werte": 1913,
+   "frueheste_erste": "2012-10-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-29T16:16:27Z",
+     "lauf_id": "L20261229T161545Z",
+     "werte": 1913,
+     "erste": "2012-10-01",
+     "sha_inhalt": "2babfe158b194c3b4f5c9c4aa78a9e4f65276707dc7315345f5d0ed53868b481"
     }
    ]
   }

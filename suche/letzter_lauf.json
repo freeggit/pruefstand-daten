@@ -1,18 +1,18 @@
 {
- "zeit_utc": "2026-12-29T14:53Z",
- "lauf_id": "L20261229T125655Z",
+ "zeit_utc": "2026-12-29T18:54Z",
+ "lauf_id": "L20261229T161545Z",
  "verfassung": "V3.18",
  "commit_main": "c4329299557c1de44c733d24ad09b18b58674b70",
  "commit_energie": "f7881d0ea97392283ba0d9e1e0121c88e8bb0805",
- "commit_neu": "13518a077096b1c9c1ab9d4e45c77b6cc096ba6b",
- "commit_lernen_vorher": "0f3459b0e01def10bb037e17abb50972e41ed4ba",
+ "commit_neu": "2f0fa99e3e2235752761d8625bea3572f95d9b51",
+ "commit_lernen_vorher": "789e64b3bd01844deae46ee17a139d72e88d500a",
  "code_hash": "890145870a88eea0",
  "sha_suchmaschine": "705e392ce7c37e9e",
  "sha_paare": "faf4e4d850ca9a00",
  "sha_mechanismen": "4bd02c9ab975654f",
- "sha_register_vorher": "7f720e8c17ba16ea",
+ "sha_register_vorher": "d6561d04ae9f0e39",
  "sha_manifest_main": "e05e71e6e8fd8b0b",
- "sha_manifest_neu": "22198ecaf5c31bb4",
+ "sha_manifest_neu": "008e2e04e3be9cf2",
  "placebo_laeufe": 200,
  "umgebung": {
   "numpy": "2.5.4",
@@ -20,9 +20,9 @@
   "python": "3.12.15",
   "btc_sha": "8c16152e4bd556aa"
  },
- "ergebnis_hash": "bc2d1a1fec81966c",
- "kandidaten": 681352,
- "kandidaten_neu": 1642,
+ "ergebnis_hash": "bc155d964fb2d47d",
+ "kandidaten": 682245,
+ "kandidaten_neu": 893,
  "huerde_t": 4.57,
  "fund": false,
  "kandidaten_stufe_d": 0,
@@ -30,22 +30,20 @@
  "bausteine": 0,
  "stufen": {
   "suche": "vollständig",
-  "analyse": "vollständig",
+  "analyse": "ausstehend",
   "familie_v": "vollständig",
   "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
-  "tests": "vollständig",
-  "siegeltest": "vollständig"
+  "tests": "übersprungen",
+  "siegeltest": "übersprungen"
  },
- "laufeintrag": "suche/laeufe/L20261229T125655Z.json",
+ "laufeintrag": "suche/laeufe/L20261229T161545Z.json",
  "reihen_entfallen_gegen_vorlauf": [],
  "reihen_neu_gegen_vorlauf": [
-  "neu_doe_lng_exportgenehmigungen_neue_genehmigungen_nicht_fha_d1",
-  "neu_doe_lng_exportgenehmigungen_neue_genehmigungen_nicht_fha_d20",
-  "neu_doe_lng_exportgenehmigungen_neue_genehmigungen_nicht_fha_d5",
-  "neu_doe_lng_exportgenehmigungen_neue_genehmigungen_nicht_fha_stand",
-  "neu_doe_lng_exportgenehmigungen_neue_genehmigungen_nicht_fha_z252",
-  "neu_tesoro_spanien_auktionen_auktion_lang_stand",
-  "neu_tesoro_spanien_auktionen_schwache_auktion_stand"
+  "neu_treasury_dts_steuerrueckzahlungen_privatpersonen_d1",
+  "neu_treasury_dts_steuerrueckzahlungen_privatpersonen_d20",
+  "neu_treasury_dts_steuerrueckzahlungen_privatpersonen_d5",
+  "neu_treasury_dts_steuerrueckzahlungen_privatpersonen_stand",
+  "neu_treasury_dts_steuerrueckzahlungen_privatpersonen_z252"
  ],
- "gesamt": "vollständig"
+ "gesamt": "teilweise"
 }

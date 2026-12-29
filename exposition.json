@@ -2131,6 +2131,12 @@
    "erst_zeit": "2026-12-24T15:38Z",
    "beleg": "suche/laeufe/L20261224T120913Z.json"
   },
+  "neu_treasury_dts_steuerrueckzahlungen_privatpersonen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261229T161545Z",
+   "erst_zeit": "2026-12-29T18:54Z",
+   "beleg": "suche/laeufe/L20261229T161545Z.json"
+  },
   "neu_treasury_tga_tga": {
    "erst_dokument": "S0009",
    "erst_lauf": null,
@@ -3224,8 +3230,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261229T125655Z",
-  "zeit_utc": "2026-12-29T14:53Z",
-  "grundreihen_n": 536
+  "lauf_id": "L20261229T161545Z",
+  "zeit_utc": "2026-12-29T18:54Z",
+  "grundreihen_n": 537
  }
 }
