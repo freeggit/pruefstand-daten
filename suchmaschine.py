@@ -3,6 +3,7 @@
 Aufruf: python3 suchmaschine.py <basis main/data> [<basis claude/daten-energie/data>] [<basis claude/daten-neu/data>]
 Umgebung: PS_CACHE, PS_KUM_VORHER, PS_REGISTER, PS_PLACEBO (Standard 20), PS_LANGZEIT, PS_PAARE, PS_MECHANISMEN,
           PS_BASIS_ENERGIE, PS_BASIS_NEU, PS_KALIBRIERUNG (1 = Trefferchance mit eingepflanztem Effekt messen, Standard 1),
+          PS_PROZESSE (Vorschlag 37: Prozesse für die Placebo-Suchläufe; Standard die Kerne, höchstens 4; 1 = nacheinander),
           V3.18 (Entwurf): PS_DISCOVERY_STAND (Ordner des eingefrorenen Stands), PS_DISCOVERY_EINFRIEREN (1 = neue Dateien
           aufnehmen), PS_DISCOVERY_BERICHT (1 = Revisionsbericht), PS_DISCOVERY_NACHFUEHRUNG (nachfuehrung.json), PS_LAUF_ID.
 
@@ -954,6 +955,123 @@ def eingaben_schreiben():
     return gesamt
 
 
+def _speicher_kb(feld, datei="/proc/self/status"):
+    """Vorschlag 37: Speicherangabe in KB aus /proc (z. B. MemAvailable); None, wenn nicht lesbar."""
+    try:
+        with open(datei) as f:
+            for z in f:
+                if z.startswith(feld + ":"):
+                    return int(z.split()[1])
+    except (OSError, ValueError, IndexError):
+        pass
+    return None
+
+
+def prozesse():
+    """Vorschlag 37 (29.12.2026): Höchstzahl der Prozesse für die Placebo-Suchläufe. PS_PROZESSE, sonst die verfügbaren
+    Kerne (GitHub, öffentliches Repo: 4), höchstens 4; 1 = nacheinander wie bisher. Den Speicher prüft
+    placebo_ergebnisse nach dem ersten Placebo. Die Zahl ändert nur die Rechenzeit, nie ein Ergebnis."""
+    v = os.environ.get("PS_PROZESSE", "").strip()
+    if v:
+        return max(1, min(int(v), N_PLACEBO))
+    try:
+        kerne = len(os.sched_getaffinity(0))
+    except AttributeError:
+        kerne = os.cpu_count() or 1
+    return max(1, min(4, kerne, N_PLACEBO))
+
+
+def _gb(kb):
+    return "?" if kb is None else f"{kb / 1048576:.1f}"
+
+
+def _kind_start():
+    """Vorschlag 37: Bei Speichermangel soll das Betriebssystem zuerst einen Placebo-Prozess beenden, nicht den
+    Hauptprozess; dieser rechnet dann die fehlenden Placebos selbst (placebo_ergebnisse)."""
+    try:
+        with open("/proc/self/oom_score_adj", "w") as f:
+            f.write("500")
+    except OSError:
+        pass
+
+
+def _privat_kb():
+    """Vorschlag 37: privater Speicher dieses Prozesses in KB (eigene und beim Schreiben kopierte Seiten)."""
+    try:
+        with open("/proc/self/smaps_rollup") as f:
+            return sum(int(z.split()[1]) for z in f if z.startswith(("Private_Clean:", "Private_Dirty:")))
+    except (OSError, ValueError, IndexError):
+        return None
+
+
+def _gemessen(rechnen, s):
+    """Vorschlag 37: rechnen(s) in einer Kopie, dazu ihr höchster privater Speicher in KB (jede Sekunde gemessen)."""
+    import threading
+    spitze = [_privat_kb()]
+    halt = threading.Event()
+
+    def messen():
+        while not halt.wait(1.0):
+            v = _privat_kb()
+            if v is not None and (spitze[0] is None or v > spitze[0]):
+                spitze[0] = v
+    t = threading.Thread(target=messen, daemon=True)
+    t.start()
+    try:
+        r = rechnen(s)
+    finally:
+        halt.set()
+        t.join()
+    return r, spitze[0]
+
+
+def placebo_ergebnisse(n, prozesse_n, rechnen):
+    """Vorschlag 37: Ergebnisse von rechnen(s) für s = 1 … n in fester Reihenfolge. Mit prozesse_n > 1 rechnet zuerst
+    eine Kopie dieses Prozesses (fork) s = 1 und misst dabei ihren höchsten privaten Speicher; die übrigen rechnen so viele
+    Kopien, wie der freie Speicher trägt (85% davon, je Kopie der gemessene Bedarf mit 25% Reserve), höchstens prozesse_n. Bricht eine
+    Kopie ab (z. B. Speicher), rechnet der Hauptprozess die übrigen nacheinander. Die Zahl der Kopien ändert nur die
+    Rechenzeit, nie ein Ergebnis."""
+    fertig = 0
+    if prozesse_n > 1 and n > 1:
+        import gc, multiprocessing
+        from concurrent.futures import ProcessPoolExecutor
+        from concurrent.futures.process import BrokenProcessPool
+        kontext = multiprocessing.get_context("fork")
+        gc.freeze()   # gemeinsame Daten in den Kopien nicht anfassen (spart Speicher); ohne Wirkung auf Ergebnisse
+        try:
+            with ProcessPoolExecutor(1, mp_context=kontext, initializer=_kind_start) as ex:
+                r, kb = ex.submit(_gemessen, rechnen, 1).result()
+            fertig = 1
+            yield r
+            frei = _speicher_kb("MemAvailable", "/proc/meminfo")
+            k = prozesse_n if not (kb and frei) else max(1, min(prozesse_n, int(0.85 * frei / (1.25 * kb))))
+            log(f"Vorschlag 37: ein Placebo braucht in einer Kopie {_gb(kb)} GB, frei {_gb(frei)} GB: "
+                f"{k} Prozess(e) für die übrigen {n - 1}")
+            if k > 1:
+                with ProcessPoolExecutor(k, mp_context=kontext, initializer=_kind_start) as ex:
+                    for r in ex.map(rechnen, range(2, n + 1)):
+                        fertig += 1
+                        yield r
+        except BrokenProcessPool as e:
+            log(f"Vorschlag 37: ein Placebo-Prozess brach nach {fertig} von {n} Placebos ab ({e}); der Rest folgt nacheinander")
+        finally:
+            gc.unfreeze()
+    for s in range(fertig + 1, n + 1):
+        yield rechnen(s)
+
+
+def _placebo(s):
+    """Ein Placebo-Suchlauf (Vorschlag 37). Zufall nur aus dem eigenen Start 1000 + s, die Daten werden nur gelesen:
+    darum gleich, ob nacheinander oder in einem eigenen Prozess gerechnet. Schritte in derselben Reihenfolge wie bisher."""
+    prng = np.random.default_rng(1000 + s)
+    mrs = {fam: rotiert(fam, prng)[:2] for fam in FAM}
+    d = suchlauf(tab, mrs)
+    m_a = max_t_a(d)
+    m_b = max_t_a(d[d.indikator.map(_BF)])   # V3.12 (E27b): Familie der bestätigungsfähigen Kandidaten
+    c_p, _ = route_c(d, mrs, prng)
+    return m_a, m_b, c_p, sichern(d), int(((d.t >= T_VOR) & vorfilter_a(d)).sum())
+
+
 if __name__ == "__main__":
     t0 = time.time()
     eingaben_schreiben()
@@ -975,16 +1093,15 @@ if __name__ == "__main__":
     # Placebos: bestes t (Hürde A), Route C vollständig, Kandidaten für die spätere Route-A-Auswahl sichern
     plac_max, plac_c, plac_sicher, plac_vor, plac_max_b = [], [], [], [], []
     _BF = {i: bestaetigungsfaehig(i) for i in ind}
-    for s in range(1, N_PLACEBO + 1):
-        prng = np.random.default_rng(1000 + s)
-        mrs = {fam: rotiert(fam, prng)[:2] for fam in FAM}
-        d = suchlauf(tab, mrs)
-        plac_max.append(max_t_a(d))
-        plac_max_b.append(max_t_a(d[d.indikator.map(_BF)]))   # V3.12 (E27b): Familie der bestätigungsfähigen Kandidaten
-        c_p, _ = route_c(d, mrs, prng)
+    PROZESSE = prozesse()
+    log(f"Placebo-Suchläufe: {N_PLACEBO}, bis zu {PROZESSE} Prozess(e) (Vorschlag 37)")
+    ergebnisse = placebo_ergebnisse(N_PLACEBO, PROZESSE, _placebo)
+    for s, (m_a, m_b, c_p, sicher, vor) in enumerate(ergebnisse, start=1):
+        plac_max.append(m_a)
+        plac_max_b.append(m_b)
         plac_c.append(c_p)
-        plac_sicher.append(sichern(d))
-        plac_vor.append(int(((d.t >= T_VOR) & vorfilter_a(d)).sum()))
+        plac_sicher.append(sicher)
+        plac_vor.append(vor)
         if s % 10 == 0 or s == N_PLACEBO:
             log(f"Placebo {s}/{N_PLACEBO}: bestes t Median {np.median(plac_max):.2f}, Maximum {max(plac_max):.2f}, Route C {sum(len(x) for x in plac_c)}")
     T_A = max(T_BODEN, float(np.quantile(plac_max, 1 - ALPHA_A))) if N_PLACEBO >= 40 else max(T_BODEN, T_BONF)
