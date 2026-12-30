@@ -1,5 +1,5 @@
 {
- "erzeugt_utc": "2026-12-29T02:31:05Z",
+ "erzeugt_utc": "2026-12-30T02:31:09Z",
  "reihen": {
   "energie:preis_ch": {
    "dateien": [
@@ -17,11 +17,9 @@
     "data/hr/energie/preis_ch_2026.csv.gz"
    ],
    "zeilen": 109172,
-   "letzte": "2026-12-29T22:45:00Z",
-   "einheit": "EUR/MWh",
-   "aufloesung": "1h",
-   "quelle": "energy-charts.info",
-   "erste": "2015-01-01T00:00:00Z"
+   "fehler": "2026: <urlopen error [Errno 104] Connection reset by peer>",
+   "erste": "2015-01-01T00:00:00Z",
+   "letzte": "2026-12-29T22:45:00Z"
   },
   "energie:erzeugung_ch": {
    "dateien": [
@@ -39,10 +37,9 @@
     "data/hr/energie/erzeugung_ch_2026.csv.gz"
    ],
    "zeilen": 105091,
-   "letzte": "2026-12-27T18:00:00Z",
-   "einheit": "MW",
-   "quelle": "energy-charts.info",
-   "erste": "2015-01-01T00:00:00Z"
+   "fehler": "2026: <urlopen error [Errno 104] Connection reset by peer>",
+   "erste": "2015-01-01T00:00:00Z",
+   "letzte": "2026-12-27T18:00:00Z"
   },
   "energie:preis_de": {
    "dateien": [
@@ -60,11 +57,9 @@
     "data/hr/energie/preis_de_2026.csv.gz"
    ],
    "zeilen": 137906,
-   "letzte": "2026-12-29T22:45:00Z",
-   "einheit": "EUR/MWh",
-   "aufloesung": "1h",
-   "quelle": "energy-charts.info",
-   "erste": "2015-01-01T00:00:00Z"
+   "fehler": "2026: <urlopen error [Errno 104] Connection reset by peer>",
+   "erste": "2015-01-01T00:00:00Z",
+   "letzte": "2026-12-29T22:45:00Z"
   },
   "energie:erzeugung_de": {
    "dateien": [
@@ -82,10 +77,9 @@
     "data/hr/energie/erzeugung_de_2026.csv.gz"
    ],
    "zeilen": 420375,
-   "letzte": "2026-12-27T21:30:00Z",
-   "einheit": "MW",
-   "quelle": "energy-charts.info",
-   "erste": "2015-01-01T00:00:00Z"
+   "fehler": "2026: <urlopen error [Errno 104] Connection reset by peer>",
+   "erste": "2015-01-01T00:00:00Z",
+   "letzte": "2026-12-27T21:30:00Z"
   }
  },
  "teile": [
