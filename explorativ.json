@@ -1,6 +1,6 @@
 {
  "titel": "Explorative Grundreihen (Verfassung V3.11/V3.12, E30)",
- "stand": "2026-12-26",
+ "stand": "2026-12-30",
  "grundsatz": "Bestätigungsfähig ist eine Reihe nur mit Beleg, dass der Wert damals öffentlich war. Die hier genannten Grundreihen bleiben im Suchraum, sind gekennzeichnet und können kein Finalist werden. Das gilt auch für Paare und Indizes, die aus ihnen gebildet sind.",
  "freigabe": "Reto, 6.10.2026: «gerne weiter gem deinen empfehlungen» (Empfehlung im Zwischenbericht vom 5.10.2026: Liste freigeben)",
  "schluessel": {
@@ -16,7 +16,10 @@
   "neu:wikidata_flugunfaelle:anzahl_alle": "Wikidata-Flugunfälle, alle Unfälle: kleinere Unfälle werden teils Jahre später nachgetragen; Wert am Einstiegstag nicht als öffentlich belegt (Gegenprüfung gp_2026-12-04_1)",
   "neu:cboe_korrelation_dispersion:": "Cboe-Korrelations- und Dispersionsindizes (COR1M, COR3M, DSPX): erst 2021 bzw. 2023 eingeführt, Werte davor von Cboe rückgerechnet; kein Wert der Discovery war am Einstiegstag öffentlich (Gegenprüfung gp_2026-12-08_1)",
   "neu:gpr_geopolitisches_risiko_taeglich:": "Täglicher Geopolitical Risk Index (Caldara/Iacoviello): Suchbegriffe 2021 geändert, Reihe ab 1985 mit der neuen Methode geführt und rückwirkend revidiert; kein Wert der Discovery war in dieser Form am Einstiegstag öffentlich (Vorschlag 33, Gegenprüfung gp_2026-12-11_1)",
-  "neu:eurofound_restrukturierungen:": "Eurofound-Restrukturierungen (Abbau, Aufbau): Fälle stehen mit dem Tag der ersten Medienmeldung, werden aber Monate bis Jahre später nachgetragen oder angepasst; nach 35 Tagen sind s.W. 5 bis 15% der Fälle noch nicht erfasst; Wert am Einstiegstag nicht als öffentlich belegt (Gegenprüfung gp_2026-12-25_1)"
+  "neu:eurofound_restrukturierungen:": "Eurofound-Restrukturierungen (Abbau, Aufbau): Fälle stehen mit dem Tag der ersten Medienmeldung, werden aber Monate bis Jahre später nachgetragen oder angepasst; nach 35 Tagen sind s.W. 5 bis 15% der Fälle noch nicht erfasst; Wert am Einstiegstag nicht als öffentlich belegt (Gegenprüfung gp_2026-12-25_1)",
+  "neu:esma_ratingaktionen:": "ESMA-Ratingregister (Herab- und Heraufstufungen): Register erst seit Dezember 2016 öffentlich, Reihe ab 1.7.2015; Einträge werden nachträglich ergänzt, der Verzug ist für die Zeit bis 2020 nicht messbar; Wert am Einstiegstag nicht als öffentlich belegt (Gegenprüfung gp_2026-12-29_1)",
+  "neu:esma_aktienprospekte:": "ESMA-Prospektregister (Aktien): Einträge werden nachträglich ergänzt, der Verzug ist für 2014 bis 2019 nicht messbar; Wert am Einstiegstag nicht als öffentlich belegt (Gegenprüfung gp_2026-12-29_1)",
+  "neu:noaa_cpc_zirkulation:": "NOAA CPC Zirkulationsindizes AO und PNA: Muster und Standardabweichung aus 1979–2000 (AO) bzw. 1950–2000 (PNA), Werte vor 2001 also nachträglich berechnet; Beginn der täglichen Veröffentlichung in dieser Form nicht belegt (Gegenprüfung gp_2026-12-29_1)"
  },
  "muster": {
   "^sec:[^:]+:(?!markt_)": "SEC-Sektorreihen: Zuordnung der Firma zum Sektor zum Meldezeitpunkt steht noch aus (Paket 3)"
@@ -57,6 +60,24 @@
    "eintrag": "praefixe: neu:eurofound_restrukturierungen:",
    "grund": "Gegenprüfung 25.12.2026, Befund gp_2026-12-25_1 (Klasse B), Vorschlag 1; Manifest (claude/daten-neu): «Die Korrespondenten erfassen den Fall spaeter; aus der Reihenfolge der Fallnummern geschaetzt sind nach 35 Tagen je nach Jahr rund 80 bis 95% der Faelle eingetragen.»; Katalog: «Liste wird nachträglich ergänzt und Fälle werden bei neuen Tatsachen angepasst (revidiert = true)»",
    "freigabe": "Reto, 26.12.2026: «freigeben» (Vorschlag meta/vorschlag_explorativ_eurofound_2026-12-26 zu Gegenprüfung gp_2026-12-25_1; Vorbereitung im Update vom 26.12.2026)"
+  },
+  {
+   "datum": "2026-12-30",
+   "eintrag": "praefixe: neu:esma_ratingaktionen:",
+   "grund": "Gegenprüfung 29.12.2026, Befund gp_2026-12-29_1 (Klasse B); Katalog (claude/daten-neu): «Das Register ist erst seit Dezember 2016 öffentlich», «Verzug vor November 2025 nicht messbar, weil das Register damals neu geladen wurde»",
+   "freigabe": "Reto, Freigabe von Vorschlag 38 (Wortlaut und Zeit in meta/vorschlag_38_2026-12-30)"
+  },
+  {
+   "datum": "2026-12-30",
+   "eintrag": "praefixe: neu:esma_aktienprospekte:",
+   "grund": "Gegenprüfung 29.12.2026, Befund gp_2026-12-29_1 (Klasse B); Katalog (claude/daten-neu): «Zählung wird nachträglich ergänzt», «Für 2014 bis 2019 ist der Verzug nicht messbar»",
+   "freigabe": "Reto, Freigabe von Vorschlag 38 (Wortlaut und Zeit in meta/vorschlag_38_2026-12-30)"
+  },
+  {
+   "datum": "2026-12-30",
+   "eintrag": "praefixe: neu:noaa_cpc_zirkulation:",
+   "grund": "Gegenprüfung 29.12.2026, Befund gp_2026-12-29_1 (Klasse B); Katalog (claude/daten-neu): «Werte vor 2001 sind also nachträglich berechnet und standen damals so nicht öffentlich bereit.» Mit belegtem Beginn der Veröffentlichung wäre stattdessen ein Schnitt (erst_ab) möglich",
+   "freigabe": "Reto, Freigabe von Vorschlag 38 (Wortlaut und Zeit in meta/vorschlag_38_2026-12-30)"
   }
  ]
 }
