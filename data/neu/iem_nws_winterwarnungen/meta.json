@@ -1,0 +1,12 @@
+{
+  "winterwarnungen_zonen": {
+    "beschreibung": "Anzahl Vorhersagezonen/Bezirke der USA (ohne Alaska, Hawaii) mit neu ausgegebener Winterwarnung des NWS (Wintersturm, Blizzard, Eissturm, Schnee) am UTC-Tag; 0 ohne Warnung",
+    "einheit": "Anzahl Zonen",
+    "publikation": "taeglich: NWS verbreitet Warnungen im Moment der Ausgabe, das Archiv nennt diesen Zeitpunkt (utc_prodissue); der UTC-Tag endet nach US-Boersenschluss, darum 1 Tag.",
+    "quelle_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/watchwarn.py",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "Anzahl verschiedener Zonen je UTC-Tag der Ausgabe",
+    "verfuegbar_nach_tagen": 1
+  }
+}

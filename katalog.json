@@ -12751,10 +12751,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Häufungen grosser kanadischer Insolvenzen zeigen Kreditstress bei Energie-, Bergbau- und Handelsfirmen und könnten XLE, XLB oder XLY über 1 bis 20 Handelstage gegenüber dem Weltindex belasten.",
-    "grund": "Eigene Recherche Lauf 2026-12-29T00:08Z (Zusatz 6 Punkt 5). Seite 2021 bis heute: dreimal keine Verbindung (Verbindung von der Gegenseite zurückgesetzt), nicht umgangen, nächster Lauf erneut; K5 darum nicht geprüft. Erreichbar waren die Listen 2009 bis 2014 (194 Verfahren ab 2009-10-06) und 2015 bis 2020 (223 Verfahren), also rund 20 bis 60 je Jahr, Datum = Tag des Erstbeschlusses. Meldefrist an die Aufsicht laut Verordnung SOR/2009-219: ein Arbeitstag nach dem Beschluss; wann die Liste im Netz nachgeführt wird, ist nicht belegt (für verfuegbar_nach_tagen klären). OFFEN K3, Entscheid Reto nötig: Die Bedingungen (ised-isde.canada.ca, terms-and-conditions) erlauben die Wiedergabe mit Quellenangabe nur für nicht-kommerzielle Zwecke. Gleiche Frage wie cbr_russland_usd_rub. Nichts abgelegt.",
+    "grund": "Eigene Recherche Lauf 2026-12-29T00:08Z (Zusatz 6 Punkt 5). Seite 2021 bis heute: dreimal keine Verbindung (Verbindung von der Gegenseite zurückgesetzt), nicht umgangen, nächster Lauf erneut; K5 darum nicht geprüft. Erreichbar waren die Listen 2009 bis 2014 (194 Verfahren ab 2009-10-06) und 2015 bis 2020 (223 Verfahren), also rund 20 bis 60 je Jahr, Datum = Tag des Erstbeschlusses. Meldefrist an die Aufsicht laut Verordnung SOR/2009-219: ein Arbeitstag nach dem Beschluss; wann die Liste im Netz nachgeführt wird, ist nicht belegt (für verfuegbar_nach_tagen klären). OFFEN K3, Entscheid Reto nötig: Die Bedingungen (ised-isde.canada.ca, terms-and-conditions) erlauben die Wiedergabe mit Quellenangabe nur für nicht-kommerzielle Zwecke. Gleiche Frage wie cbr_russland_usd_rub. Nichts abgelegt. | Erneut 2026-12-30T00:09Z: keine Verbindung; nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-12-29T00:08Z",
-    "geprueft_utc": "2026-12-29T00:08Z",
+    "geprueft_utc": "2026-12-30T00:09Z",
     "herkunft": "eigene Recherche"
   },
   {
@@ -13004,6 +13004,46 @@
     "reihen": [],
     "aufgenommen_utc": null,
     "geprueft_utc": "2026-12-29T20:10Z",
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "iem_nws_winterwarnungen",
+    "name": "US-Wetterdienst: neu ausgegebene Winterwarnungen je Tag (VTEC-Archiv, Iowa Environmental Mesonet)",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/watchwarn.py",
+    "domain": "mesonet.agron.iastate.edu",
+    "bereich": "Natur",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "Grossflächige Winterstürme legen Flug-, Bahn- und Lkw-Verkehr sowie Läden lahm und treiben den Heizbedarf; das könnte Industrie (XLI), zyklischen Konsum (XLY), Versorger (XLU) und Erdgas (UNG) über 1 bis 10 Handelstage gegenüber dem Weltindex bewegen.",
+    "grund": "Eigene Recherche Lauf 2026-12-30T00:09Z (kein baubarer Firmenereignis-Kandidat offen: alle warten auf Entscheid Reto oder die GitHub Action; eine WebSearch nach neuen Firmenereignis-Listen ergab nichts Passendes). K1 täglich, 0 an Tagen ohne Warnung. K2 ab 2006-01-01. Beginn so gewählt, weil das Archiv für 2004 leer ist und die Winterwarnungen erst im November 2005 anlaufen; im Januar 2006 meldeten 44 Wetterämter, im Januar 2007 73, Zählung 2006 darum eher zu tief. K3 IEM-Seite disclaimer.php: Material gemeinfrei, freie Nutzung für jeden rechtmässigen Zweck, Quellenangabe erwünscht; robots.txt sperrt den Pfad nicht. K4 gezählt wird der ursprüngliche Ausgabezeitpunkt (utc_prodissue); zwei Abrufe im zeitlichen Abstand wurden nicht verglichen, das Archiv kann nachträglich bereinigt werden (vorfassung.py, Art ereignis, wacht bis 2020). K5 letzter Wert 2026-12-29. K6 neu; verwandt mit noaa_cpc_heizgradtage_taeglich (Kälte) und spc_unwetter_meldungen (Tornado, Wind, Hagel). K7 eine Anfrage je Jahr, rund 50 s. Arten WS, BZ, IS, HS, IP, LE zusammen, damit Umbenennungen zwischen den Warnarten die Zählung nicht verschieben; ohne Alaska und Hawaii. 75 Zeilen mit Sturmbeginn über 10 Tage nach Ausgabe als Datumsfehler verworfen. Gleiche Folgewerte 51%, fast nur Nullen im Sommer (ohne 0-0: 1,0%). Spitzentage 2026-01-23, 2011-01-31, 2021-02-14 passen zu bekannten Stürmen. Einschränkung: Zahl und Zuschnitt der Zonen ändern sich über die Jahre; starker Jahresgang. Literatur: eine Bloomberg-Arbeit zu Schneefall und Einzelhandelsaktien (evtl. abgeschwächt); für XLI, XLU und UNG eigene Überlegung. Nicht gegen Kurse geprüft.",
+    "reihen": [
+      {
+        "reihe": "winterwarnungen_zonen",
+        "zeilen": 7668,
+        "erste": "2006-01-01",
+        "letzte": "2026-12-29",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.511,
+        "min": 0,
+        "max": 944
+      }
+    ],
+    "aufgenommen_utc": "2026-12-30T00:09Z",
+    "geprueft_utc": "2026-12-30T00:09Z",
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "hhs_oig_vollzugsfaelle",
+    "name": "HHS Office of Inspector General: Vollzugsmeldungen im Gesundheitswesen",
+    "url": "https://oig.hhs.gov/fraud/enforcement/",
+    "domain": "oig.hhs.gov",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "prioritaet": "normal",
+    "mechanismus": "Kein belastbarer: Die Liste besteht überwiegend aus Strafverfahren gegen einzelne Ärzte, Pflegeheime und Privatpersonen; ein Einfluss auf Gesundheitsaktien (XLV) ist nicht zu erwarten.",
+    "grund": "Kein Mechanismus (Zusatz 2). Eigene Recherche Lauf 2026-12-30T00:19Z: ohne Login HTTP 200, 11467 Meldungen auf 574 Seiten, laufende Liste ab 2013-01 (eine ältere Zeile vom 2012-06-20), ältere Fälle in einem getrennten Archiv. Stichprobe Seiten 1, 200, 400, 574. Zusätzlich: K7 mit 574 Seiten zu je rund 0,5 s plus Pausen nicht sicher unter 3 Minuten; K4 offen, ob das genannte Datum der Tag der Aufnahme in die Liste ist (es sind meist Meldungen anderer Behörden). Nichts abgelegt.",
+    "reihen": [],
+    "geprueft_utc": "2026-12-30T00:19Z",
     "herkunft": "eigene Recherche"
   }
 ]
