@@ -1,8 +1,10 @@
 """Tests zu Vorschlag 34 (Wiederholbarkeit, Kontrolllauf 14.12.2026): Die Reihenfolge der Kandidaten darf nicht von der
 Ladefolge der Manifeste abhängen. Aufruf: python test_reihenfolge.py (im Stammverzeichnis neben suchmaschine.py).
 Ohne Netz und ohne Marktdaten. Die Funktion ereignis_tabelle wird aus suchmaschine.py gelesen (ast), damit der Test genau
-den Code prüft, der läuft."""
-import ast, os
+den Code prüft, der läuft.
+Dazu Vorschlag 38 (Gegenprüfung gp_2026-12-29_3): Der parallele Placebo-Weg (Vorschlag 37) gibt mit 1 und 2 Prozessen und
+nach dem Abbruch einer Kopie dieselben Ergebnisse in derselben Reihenfolge."""
+import ast, os, sys
 import numpy as np
 import pandas as pd
 
@@ -63,4 +65,38 @@ c = tabelle(namen[2:] + namen[:2])
 ok(len(a) == len(namen) * 4 * 2, f"alle Indikatoren, Arten und Familien in der Tabelle ({len(a)} Einträge)")
 ok(a == b == c, "drei Ladefolgen ergeben dieselbe Tabelle in derselben Reihenfolge")
 ok([t[0] for t in a] == sorted(t[0] for t in a), "Reihenfolge nach Namen der Indikatoren")
+
+# 3 Vorschlag 38: paralleler Placebo-Weg. Die Funktionen kommen wie oben aus suchmaschine.py; gerechnet wird ein Stellvertreter.
+HILFEN = ("log", "_speicher_kb", "_gb", "_kind_start", "_privat_kb", "_gemessen", "placebo_ergebnisse")
+hf = [n for n in baum.body if isinstance(n, ast.FunctionDef) and n.name in HILFEN]
+ok(sorted(n.name for n in hf) == sorted(HILFEN), "suchmaschine.py definiert die Funktionen des Placebo-Wegs genau einmal")
+exec(compile(ast.Module(body=hf, type_ignores=[]), "placebo_weg", "exec"), globals())
+HAUPT, ABBRUCH = os.getpid(), None
+
+
+def stellvertreter(s):
+    """Wie _placebo: Zufall nur aus dem eigenen Start 1000 + s. In einer Kopie bei s = ABBRUCH: Prozess endet sofort."""
+    if s == ABBRUCH and os.getpid() != HAUPT:
+        os._exit(1)
+    d = pd.DataFrame({"t": np.random.default_rng(1000 + s).normal(size=500)})
+    return float(d.t.max()), d[d.t > 2].copy(), os.getpid() != HAUPT
+
+
+def gleich(x, y):
+    return len(x) == len(y) and all(p[0] == q[0] and p[1].equals(q[1]) for p, q in zip(x, y))
+
+
+N = 9
+allein = list(placebo_ergebnisse(N, 1, stellvertreter))
+ok(not any(r[2] for r in allein), "1 Prozess: alles im Hauptprozess, nacheinander")
+ablauf = {}
+zwei = list(placebo_ergebnisse(N, 2, stellvertreter, ablauf))
+ok(gleich(allein, zwei), "2 Prozesse: gleiche Ergebnisse in derselben Reihenfolge")
+ok(all(r[2] for r in zwei) and ablauf["prozesse"] == 2 and ablauf["abbruch_nach"] is None, "2 Prozesse: alle Placebos in Kopien gerechnet")
+for ABBRUCH in (1, 4, N):
+    ablauf = {}
+    r = list(placebo_ergebnisse(N, 2, stellvertreter, ablauf))
+    ok(gleich(allein, r) and ablauf["abbruch_nach"] is not None and ablauf["abbruch_nach"] < ABBRUCH,
+       f"Abbruch einer Kopie bei Placebo {ABBRUCH}: gleiche Ergebnisse, der Rest im Hauptprozess")
+ok("ergebnisse = placebo_ergebnisse(N_PLACEBO, PROZESSE, _placebo, PLACEBO_ABLAUF)" in QUELLE, "die Suche nutzt genau diesen Weg")
 print("alle Tests bestanden")
