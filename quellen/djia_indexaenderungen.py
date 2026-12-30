@@ -28,8 +28,8 @@ MONTHS = {m: i + 1 for i, m in enumerate(
 HEAD = re.compile(r"^==\s*(%s)\s+(\d{1,2}),\s*(\d{4})\s*==\s*$" % "|".join(MONTHS), re.M)
 
 
-def _hole(req, timeout=30, versuche=3):
-    """Abruf mit bis zu 3 Versuchen (Verbindungsabbruch, Zeitueberschreitung, HTTP 429/5xx)."""
+def _hole(req, timeout=30, versuche=5):
+    """Abruf mit bis zu 5 Versuchen (Verbindungsabbruch, Zeitueberschreitung, HTTP 429/5xx)."""
     import time, urllib.error
     for i in range(versuche):
         try:
