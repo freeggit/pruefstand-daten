@@ -1025,13 +1025,27 @@ def _gemessen(rechnen, s):
     return r, spitze[0]
 
 
-def placebo_ergebnisse(n, prozesse_n, rechnen):
+def _rechner():
+    """Vorschlag 38: Bezeichnung des Prozessors (nur Auskunft zur Laufzeit); None, wenn nicht lesbar."""
+    try:
+        with open("/proc/cpuinfo") as f:
+            for z in f:
+                if z.startswith("model name"):
+                    return z.split(":", 1)[1].strip()
+    except OSError:
+        pass
+    return None
+
+
+def placebo_ergebnisse(n, prozesse_n, rechnen, ablauf=None):
     """Vorschlag 37: Ergebnisse von rechnen(s) für s = 1 … n in fester Reihenfolge. Mit prozesse_n > 1 rechnet zuerst
     eine Kopie dieses Prozesses (fork) s = 1 und misst dabei ihren höchsten privaten Speicher; die übrigen rechnen so viele
     Kopien, wie der freie Speicher trägt (85% davon, je Kopie der gemessene Bedarf mit 25% Reserve), höchstens prozesse_n. Bricht eine
     Kopie ab (z. B. Speicher), rechnet der Hauptprozess die übrigen nacheinander. Die Zahl der Kopien ändert nur die
-    Rechenzeit, nie ein Ergebnis."""
+    Rechenzeit, nie ein Ergebnis. ablauf (Vorschlag 38): Wörterbuch für die Auskunft, was tatsächlich gerechnet hat."""
     fertig = 0
+    ablauf = {} if ablauf is None else ablauf
+    ablauf.update(hoechstens=prozesse_n, prozesse=1, kopie_gb=None, frei_gb=None, abbruch_nach=None)
     if prozesse_n > 1 and n > 1:
         import gc, multiprocessing
         from concurrent.futures import ProcessPoolExecutor
@@ -1045,6 +1059,8 @@ def placebo_ergebnisse(n, prozesse_n, rechnen):
             yield r
             frei = _speicher_kb("MemAvailable", "/proc/meminfo")
             k = prozesse_n if not (kb and frei) else max(1, min(prozesse_n, int(0.85 * frei / (1.25 * kb))))
+            ablauf.update(prozesse=k, kopie_gb=None if kb is None else round(kb / 1048576, 2),
+                          frei_gb=None if frei is None else round(frei / 1048576, 2))
             log(f"Vorschlag 37: ein Placebo braucht in einer Kopie {_gb(kb)} GB, frei {_gb(frei)} GB: "
                 f"{k} Prozess(e) für die übrigen {n - 1}")
             if k > 1:
@@ -1053,6 +1069,7 @@ def placebo_ergebnisse(n, prozesse_n, rechnen):
                         fertig += 1
                         yield r
         except BrokenProcessPool as e:
+            ablauf["abbruch_nach"] = fertig
             log(f"Vorschlag 37: ein Placebo-Prozess brach nach {fertig} von {n} Placebos ab ({e}); der Rest folgt nacheinander")
         finally:
             gc.unfreeze()
@@ -1080,7 +1097,9 @@ if __name__ == "__main__":
     tab = ereignis_tabelle()
     echte = {fam: (f["mr"], praefix(f["mr"])) for fam, f in FAM.items()}
     log(f"Methode {METHODE} | Familien {', '.join(FAM)} | Ziele S {len(ZIELE)} | Indikatoren {len(ind)} | Ereignisreihen {len(tab)} | Placebo {N_PLACEBO}")
+    t_echt = time.time()
     roh = suchlauf(tab, echte)
+    PLACEBO_ABLAUF = {"dauer_echt_min": round((time.time() - t_echt) / 60, 2)}   # Vorschlag 38: Auskunft zur Laufzeit
     REG = register_laden()
     kern = (roh.indikator + "|" + roh.art + "|" + roh.ziel + "|" + roh.h.astype(str))
     schluessel = (METHODE + "|" + kern).tolist()
@@ -1095,7 +1114,8 @@ if __name__ == "__main__":
     _BF = {i: bestaetigungsfaehig(i) for i in ind}
     PROZESSE = prozesse()
     log(f"Placebo-Suchläufe: {N_PLACEBO}, bis zu {PROZESSE} Prozess(e) (Vorschlag 37)")
-    ergebnisse = placebo_ergebnisse(N_PLACEBO, PROZESSE, _placebo)
+    t_plac = time.time()
+    ergebnisse = placebo_ergebnisse(N_PLACEBO, PROZESSE, _placebo, PLACEBO_ABLAUF)
     for s, (m_a, m_b, c_p, sicher, vor) in enumerate(ergebnisse, start=1):
         plac_max.append(m_a)
         plac_max_b.append(m_b)
@@ -1104,6 +1124,8 @@ if __name__ == "__main__":
         plac_vor.append(vor)
         if s % 10 == 0 or s == N_PLACEBO:
             log(f"Placebo {s}/{N_PLACEBO}: bestes t Median {np.median(plac_max):.2f}, Maximum {max(plac_max):.2f}, Route C {sum(len(x) for x in plac_c)}")
+    PLACEBO_ABLAUF.update(dauer_placebos_min=round((time.time() - t_plac) / 60, 1), kerne=os.cpu_count(), rechner=_rechner())
+    log(f"Placebo-Ablauf (Vorschlag 38): {json.dumps(PLACEBO_ABLAUF, ensure_ascii=False)}")
     T_A = max(T_BODEN, float(np.quantile(plac_max, 1 - ALPHA_A))) if N_PLACEBO >= 40 else max(T_BODEN, T_BONF)
     T_MIN = T_A
     log(f"Hürde A (Placebo-Quantil {1 - ALPHA_A:.1%}, Boden {T_BODEN}): t >= {T_A:.2f}")
@@ -1222,6 +1244,7 @@ if __name__ == "__main__":
         "luecken_reihen_n": len(LUECKEN), "luecken_gesperrte_werte": dict(sorted(LUECKEN.items()))}
     zus["umgebung"] = {"numpy": np.__version__, "pandas": pd.__version__, "python": sys.version.split()[0], "btc_sha": BTC_SHA}
     zus["code_sha256"] = hashlib.sha256(open(os.path.abspath(__file__), "rb").read()).hexdigest()[:16]
+    zus["placebo_ablauf"] = PLACEBO_ABLAUF   # Vorschlag 38: nur Auskunft, in keiner Prüfsumme
     zus["dauer_min"] = round((time.time() - t0) / 60, 1)
     json.dump(zus, open("suchlauf_zusammenfassung.json", "w"), indent=1)
     ue = ueber.copy()
