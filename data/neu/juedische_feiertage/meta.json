@@ -1,0 +1,22 @@
+{
+  "jom_kippur": {
+    "beschreibung": "1 an Jom Kippur (10. Tischri), sonst 0; Tageszeit-Datum, Beginn am Vorabend; auch an Wochenenden",
+    "einheit": "Indikator (0/1)",
+    "publikation": "taeglich: der juedische Kalender folgt einer festen Rechenregel, alle Termine sind Jahre im Voraus bekannt.",
+    "quelle_url": "https://www.hebcal.com/holidays/",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (berechnet nach dem festen juedischen Kalender)",
+    "verfuegbar_nach_tagen": 0
+  },
+  "rosch_haschana": {
+    "beschreibung": "1 am ersten Tag von Rosch Haschana (1. Tischri), sonst 0; Tageszeit-Datum, Beginn am Vorabend; auch an Wochenenden",
+    "einheit": "Indikator (0/1)",
+    "publikation": "taeglich: der juedische Kalender folgt einer festen Rechenregel, alle Termine sind Jahre im Voraus bekannt.",
+    "quelle_url": "https://www.hebcal.com/holidays/",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "keine (berechnet nach dem festen juedischen Kalender)",
+    "verfuegbar_nach_tagen": 0
+  }
+}

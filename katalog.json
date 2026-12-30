@@ -13146,5 +13146,43 @@
     "aufgenommen_utc": null,
     "geprueft_utc": "2026-12-30T09:35Z",
     "herkunft": "Lernrunde"
+  },
+  {
+    "id": "juedische_feiertage",
+    "name": "Jüdische Hohe Feiertage: Rosch Haschana und Jom Kippur (berechnet)",
+    "url": "https://www.hebcal.com/holidays/",
+    "domain": "hebcal.com",
+    "bereich": "Kalender-Ereignisse",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "An den Hohen Feiertagen fehlen Marktteilnehmer, der Umsatz in den USA sinkt; danach kehren sie zurück und Stimmungseffekte können sich lösen, was US-Aktien und ihre Sektoren über 1 bis 5 Handelstage gegenüber dem Weltindex bewegen könnte (Frieder und Subrahmanyam 2004, Financial Analysts Journal 60(4)).",
+    "grund": "Eigene Recherche Lauf 2026-12-30T12:07Z (kein baubarer Firmenereignis-Kandidat offen: alle warten auf Entscheid Reto oder die GitHub Action oder sind gesperrt; eine WebSearch nach neuen Firmenereignis-Listen ergab nur Bezahldienste; Zusatz 4: Beginn 1926, für Familie «Langzeit» nutzbar). Literatur nur über Suchauszüge gelesen, nicht das Paper selbst: weniger Umsatz an beiden Tagen, höhere S&P-500-Renditen vor Rosch Haschana, negative nach Jom Kippur (signifikant in der zweiten Stichprobenhälfte). EINSCHRÄNKUNGEN: Der Rosch-Haschana-Befund betrifft vor allem die zwei Tage VOR dem Fest, die Reihe markiert den Feiertag selbst; veröffentlichte Anomalie, danach oft schwächer; belegt ist der Gesamtmarkt, die Übertragung auf Sektoren ist eigene Überlegung; beide Termine liegen immer 9 Tage auseinander und im September/Oktober, der Saisoneffekt ist also nicht getrennt; Feiertage an Samstagen bleiben am Samstag. K1 täglich. K2 ab 1926-01-01, 101 Ereignisse je Reihe. K3 keine Abfrage, reine Rechnung. K4 fest. K5 bis heute. K6 neu. K7 unter 1 s. Prüfung: Rechnung gegen Hebcal für 34 Jahre (1926 bis 2025, jedes dritte) ohne Abweichung; dazu acht Termine als Selbstprüfung im Skript. Datum = Tageszeit, Beginn am Vorabend. Beide Reihen aktiv: verschiedene Ereignisse mit in der Literatur entgegengesetztem Vorzeichen (Zusatz 3). Nicht gegen Kurse geprüft.",
+    "reihen": [
+      {
+        "reihe": "rosch_haschana",
+        "zeilen": 36889,
+        "erste": "1926-01-01",
+        "letzte": "2026-12-30",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.9945,
+        "min": 0,
+        "max": 1,
+        "ereignistage": 101
+      },
+      {
+        "reihe": "jom_kippur",
+        "zeilen": 36889,
+        "erste": "1926-01-01",
+        "letzte": "2026-12-30",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.9945,
+        "min": 0,
+        "max": 1,
+        "ereignistage": 101
+      }
+    ],
+    "aufgenommen_utc": "2026-12-30T12:07Z",
+    "geprueft_utc": "2026-12-30T12:07Z",
+    "herkunft": "eigene Recherche"
   }
 ]
