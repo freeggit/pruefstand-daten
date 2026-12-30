@@ -1,7 +1,7 @@
 {
 "release": "H15",
 "url": "https://www.federalreserve.gov/releases/h15/data/FRB_h15_xml.zip",
-"abruf_utc": "2026-12-29T10:53:12Z",
+"abruf_utc": "2026-12-30T10:41:14Z",
 "xml_datei": "H15_data.xml",
 "reihen": [
 {
@@ -1090,9 +1090,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 6629,
+"anzahl": 6630,
 "erste": "2001-07-31",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFLGFCM01_N.M",
@@ -1130,9 +1130,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 11824,
+"anzahl": 11825,
 "erste": "1981-09-01",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFLGFCM03_N.M",
@@ -1170,9 +1170,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 11824,
+"anzahl": 11825,
 "erste": "1981-09-01",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFLGFCM06_N.M",
@@ -1210,9 +1210,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 16954,
+"anzahl": 16955,
 "erste": "1962-01-02",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFLGFCY01_N.M",
@@ -1250,9 +1250,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 13194,
+"anzahl": 13195,
 "erste": "1976-06-01",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFLGFCY02_N.M",
@@ -1290,9 +1290,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 16954,
+"anzahl": 16955,
 "erste": "1962-01-02",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFLGFCY03_N.M",
@@ -1330,9 +1330,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 16954,
+"anzahl": 16955,
 "erste": "1962-01-02",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFLGFCY05_N.M",
@@ -1370,9 +1370,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 6257,
+"anzahl": 6258,
 "erste": "2003-01-02",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFLGFCY05_XII_N.M",
@@ -1410,9 +1410,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 14999,
+"anzahl": 15000,
 "erste": "1969-07-01",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFLGFCY07_N.M",
@@ -1450,9 +1450,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 6257,
+"anzahl": 6258,
 "erste": "2003-01-02",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFLGFCY07_XII_N.M",
@@ -1490,9 +1490,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 16954,
+"anzahl": 16955,
 "erste": "1962-01-02",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFLGFCY10_N.M",
@@ -1530,9 +1530,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 6257,
+"anzahl": 6258,
 "erste": "2003-01-02",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFLGFCY10_XII_N.M",
@@ -1570,9 +1570,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 16954,
+"anzahl": 16955,
 "erste": "1962-01-02",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFLGFCY20_N.M",
@@ -1610,9 +1610,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 5849,
+"anzahl": 5850,
 "erste": "2004-07-27",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFLGFCY20_XII_N.M",
@@ -1650,9 +1650,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 13009,
+"anzahl": 13010,
 "erste": "1977-02-15",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFLGFCY30_N.M",
@@ -1690,9 +1690,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 4395,
+"anzahl": 4396,
 "erste": "2010-02-22",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFLGFCY30_XII_N.M",
@@ -1730,9 +1730,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 7040,
+"anzahl": 7041,
 "erste": "2000-01-03",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFLGFL_XII_N.M",
@@ -1770,9 +1770,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 19040,
+"anzahl": 19041,
 "erste": "1954-01-04",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFSGFSM03_N.M",
@@ -1810,9 +1810,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 17754,
+"anzahl": 17755,
 "erste": "1958-12-09",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFSGFSM06_N.M",
@@ -1850,9 +1850,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 6629,
+"anzahl": 6630,
 "erste": "2001-07-31",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFSGFSW04_N.M",
@@ -1890,9 +1890,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 17598,
+"anzahl": 17599,
 "erste": "1959-07-15",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFSGFSY01_N.M",
@@ -1930,9 +1930,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 18627,
+"anzahl": 18628,
 "erste": "1955-08-04",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFSPBLP_N.D",
@@ -1940,9 +1940,9 @@
 "takt": "8",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 26077,
+"anzahl": 26080,
 "erste": "1955-08-04",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFSPBLP_N.M",
@@ -1980,9 +1980,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 18912,
+"anzahl": 18913,
 "erste": "1954-07-01",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFSPFF_N.BWAW",
@@ -2000,9 +2000,9 @@
 "takt": "8",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 26476,
+"anzahl": 26479,
 "erste": "1954-07-01",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFSPFF_N.M",
@@ -2120,9 +2120,9 @@
 "takt": "9",
 "einheit": "Percent",
 "einheit_mult": "1",
-"anzahl": 7822,
+"anzahl": 7823,
 "erste": "1997-01-02",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFSPPFAAD30_N.M",
@@ -2160,9 +2160,9 @@
 "takt": "9",
 "einheit": "Percent",
 "einheit_mult": "1",
-"anzahl": 7822,
+"anzahl": 7823,
 "erste": "1997-01-02",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFSPPFAAD60_N.M",
@@ -2200,9 +2200,9 @@
 "takt": "9",
 "einheit": "Percent",
 "einheit_mult": "1",
-"anzahl": 7822,
+"anzahl": 7823,
 "erste": "1997-01-02",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFSPPFAAD90_N.M",
@@ -2240,9 +2240,9 @@
 "takt": "9",
 "einheit": "Percent",
 "einheit_mult": "1",
-"anzahl": 7822,
+"anzahl": 7823,
 "erste": "1997-01-02",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFSPPNAAD30_N.M",
@@ -2280,9 +2280,9 @@
 "takt": "9",
 "einheit": "Percent",
 "einheit_mult": "1",
-"anzahl": 7822,
+"anzahl": 7823,
 "erste": "1997-01-02",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFSPPNAAD60_N.M",
@@ -2320,9 +2320,9 @@
 "takt": "9",
 "einheit": "Percent",
 "einheit_mult": "1",
-"anzahl": 7822,
+"anzahl": 7823,
 "erste": "1997-01-02",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFSPPNAAD90_N.M",
@@ -2360,9 +2360,9 @@
 "takt": "9",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 6252,
+"anzahl": 6253,
 "erste": "2003-01-09",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFSRP_F02_N.D",
@@ -2370,9 +2370,9 @@
 "takt": "8",
 "einheit": "Percent:_Per_Year",
 "einheit_mult": "1",
-"anzahl": 8752,
+"anzahl": 8755,
 "erste": "2003-01-09",
-"letzte": "2026-12-25"
+"letzte": "2026-12-28"
 },
 {
 "kennung": "RIFSRP_F02_N.M",

@@ -1,48 +1,44 @@
 {
- "erzeugt_utc": "2026-12-29T10:53:12Z",
+ "erzeugt_utc": "2026-12-30T10:41:14Z",
  "vorschlag": "36 (Fed-Block)",
  "quellen": {
   "H15": {
    "url": "https://www.federalreserve.gov/releases/h15/data/FRB_h15_xml.zip",
-   "abruf_utc": "2026-12-29T10:53:12Z",
+   "abruf_utc": "2026-12-30T10:41:14Z",
    "status": 200,
-   "last_modified": "Mon, 28 Dec 2026 21:15:09 GMT",
-   "etag": "\"b9c5dd841097dd1:0\"",
-   "bytes": 4257033,
-   "sha256": "5359b57d0a6920a2",
+   "last_modified": "Tue, 29 Dec 2026 21:15:06 GMT",
+   "etag": "\"3cea0add997dd1:0\"",
+   "bytes": 4257013,
+   "sha256": "24ec8249ba41a888",
    "xml_datei": "H15_data.xml",
    "reihen_in_datei": 263
   },
   "H10": {
    "url": "https://www.federalreserve.gov/releases/h10/data/FRB_h10_xml.zip",
-   "abruf_utc": "2026-12-29T10:53:15Z",
-   "status": 200,
+   "abruf_utc": "2026-12-30T10:41:17Z",
+   "status": 304,
    "last_modified": "Mon, 28 Dec 2026 21:15:10 GMT",
    "etag": "\"db5c61851097dd1:0\"",
-   "bytes": 2085411,
-   "sha256": "4aac6bb6fa327db5",
-   "xml_datei": "H10_data.xml",
-   "reihen_in_datei": 87
+   "unveraendert": true,
+   "sha256": "4aac6bb6fa327db5"
   },
   "H41": {
    "url": "https://www.federalreserve.gov/releases/h41/data/FRB_h41_xml.zip",
-   "abruf_utc": "2026-12-29T10:53:17Z",
-   "status": 200,
+   "abruf_utc": "2026-12-30T10:41:17Z",
+   "status": 304,
    "last_modified": "Mon, 28 Dec 2026 21:30:04 GMT",
    "etag": "\"9653279a1297dd1:0\"",
-   "bytes": 9095879,
-   "sha256": "fffbe1d7e39832f5",
-   "xml_datei": "H41_data.xml",
-   "reihen_in_datei": 1332
+   "unveraendert": true,
+   "sha256": "fffbe1d7e39832f5"
   },
   "CP": {
    "url": "https://www.federalreserve.gov/releases/cp/data/FRB_CP_xml.zip",
-   "abruf_utc": "2026-12-29T10:53:21Z",
+   "abruf_utc": "2026-12-30T10:41:18Z",
    "status": 200,
-   "last_modified": "Mon, 28 Dec 2026 18:00:09 GMT",
-   "etag": "\"aba34347f596dd1:0\"",
-   "bytes": 6227674,
-   "sha256": "97d70c3c40d48941",
+   "last_modified": "Tue, 29 Dec 2026 18:00:03 GMT",
+   "etag": "\"ac246ebe97dd1:0\"",
+   "bytes": 6228227,
+   "sha256": "ac0198e1533cd563",
    "xml_datei": "CP_data.xml",
    "reihen_in_datei": 202
   },
@@ -51,7 +47,7 @@
     "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
     "https://www.federalreserve.gov/monetarypolicy/openmarket_archive.htm"
    ],
-   "abruf_utc": "2026-12-29T10:53:25Z",
+   "abruf_utc": "2026-12-30T10:41:22Z",
    "bytes": [
     106624,
     96478
@@ -63,11 +59,11 @@
   },
   "Treasury": {
    "url_muster": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data={data}&field_tdr_date_value={jahr}&page={seite}",
-   "abruf_utc": "2026-12-29T10:53:26Z",
-   "tage_nominal": 9253,
-   "tage_real": 6000,
-   "letzte_nominal": "2026-12-28",
-   "letzte_real": "2026-12-28",
+   "abruf_utc": "2026-12-30T10:41:22Z",
+   "tage_nominal": 9254,
+   "tage_real": 6001,
+   "letzte_nominal": "2026-12-29",
+   "letzte_real": "2026-12-29",
    "dateien": [
     "data/fed/treasury_nominal.csv",
     "data/fed/treasury_real.csv"
@@ -76,7 +72,7 @@
  },
  "reihen": {
   "fed:DCPF3M": {
-   "abruf_utc": "2026-12-29T10:53:25Z",
+   "abruf_utc": "2026-12-30T10:41:22Z",
    "quelle": "Fed Board CP",
    "url": "https://www.federalreserve.gov/releases/cp/data/FRB_CP_xml.zip",
    "beschreibung": "Commercial Paper AA Finanz, 90 Tage (%)",
@@ -103,7 +99,9 @@
    "zeilen": 8344,
    "erste": "1995-01-02",
    "letzte": "2026-12-24",
-   "ohne_wert": 324
+   "ohne_wert": 324,
+   "geprueft_utc": "2026-12-30T10:41:17Z",
+   "quelle_unveraendert": true
   },
   "fed:DEXCAUS": {
    "abruf_utc": "2026-12-29T10:53:16Z",
@@ -118,7 +116,9 @@
    "zeilen": 14604,
    "erste": "1971-01-04",
    "letzte": "2026-12-24",
-   "ohne_wert": 561
+   "ohne_wert": 561,
+   "geprueft_utc": "2026-12-30T10:41:17Z",
+   "quelle_unveraendert": true
   },
   "fed:DEXCHUS": {
    "abruf_utc": "2026-12-29T10:53:16Z",
@@ -133,7 +133,9 @@
    "zeilen": 11995,
    "erste": "1981-01-02",
    "letzte": "2026-12-24",
-   "ohne_wert": 518
+   "ohne_wert": 518,
+   "geprueft_utc": "2026-12-30T10:41:17Z",
+   "quelle_unveraendert": true
   },
   "fed:DEXINUS": {
    "abruf_utc": "2026-12-29T10:53:17Z",
@@ -148,7 +150,9 @@
    "zeilen": 14083,
    "erste": "1973-01-02",
    "letzte": "2026-12-24",
-   "ohne_wert": 554
+   "ohne_wert": 554,
+   "geprueft_utc": "2026-12-30T10:41:17Z",
+   "quelle_unveraendert": true
   },
   "fed:DEXJPUS": {
    "abruf_utc": "2026-12-29T10:53:16Z",
@@ -163,7 +167,9 @@
    "zeilen": 14604,
    "erste": "1971-01-04",
    "letzte": "2026-12-24",
-   "ohne_wert": 573
+   "ohne_wert": 573,
+   "geprueft_utc": "2026-12-30T10:41:17Z",
+   "quelle_unveraendert": true
   },
   "fed:DEXKOUS": {
    "abruf_utc": "2026-12-29T10:53:17Z",
@@ -178,7 +184,9 @@
    "zeilen": 11924,
    "erste": "1981-04-13",
    "letzte": "2026-12-24",
-   "ohne_wert": 501
+   "ohne_wert": 501,
+   "geprueft_utc": "2026-12-30T10:41:17Z",
+   "quelle_unveraendert": true
   },
   "fed:DEXMAUS": {
    "abruf_utc": "2026-12-29T10:53:17Z",
@@ -193,7 +201,9 @@
    "zeilen": 14604,
    "erste": "1971-01-04",
    "letzte": "2026-12-24",
-   "ohne_wert": 589
+   "ohne_wert": 589,
+   "geprueft_utc": "2026-12-30T10:41:17Z",
+   "quelle_unveraendert": true
   },
   "fed:DEXMXUS": {
    "abruf_utc": "2026-12-29T10:53:17Z",
@@ -208,7 +218,9 @@
    "zeilen": 8644,
    "erste": "1993-11-08",
    "letzte": "2026-12-24",
-   "ohne_wert": 339
+   "ohne_wert": 339,
+   "geprueft_utc": "2026-12-30T10:41:17Z",
+   "quelle_unveraendert": true
   },
   "fed:DEXNOUS": {
    "abruf_utc": "2026-12-29T10:53:16Z",
@@ -223,7 +235,9 @@
    "zeilen": 14604,
    "erste": "1971-01-04",
    "letzte": "2026-12-24",
-   "ohne_wert": 568
+   "ohne_wert": 568,
+   "geprueft_utc": "2026-12-30T10:41:17Z",
+   "quelle_unveraendert": true
   },
   "fed:DEXSDUS": {
    "abruf_utc": "2026-12-29T10:53:17Z",
@@ -238,7 +252,9 @@
    "zeilen": 14604,
    "erste": "1971-01-04",
    "letzte": "2026-12-24",
-   "ohne_wert": 568
+   "ohne_wert": 568,
+   "geprueft_utc": "2026-12-30T10:41:17Z",
+   "quelle_unveraendert": true
   },
   "fed:DEXSFUS": {
    "abruf_utc": "2026-12-29T10:53:17Z",
@@ -253,7 +269,9 @@
    "zeilen": 12257,
    "erste": "1980-01-02",
    "letzte": "2026-12-24",
-   "ohne_wert": 477
+   "ohne_wert": 477,
+   "geprueft_utc": "2026-12-30T10:41:17Z",
+   "quelle_unveraendert": true
   },
   "fed:DEXSIUS": {
    "abruf_utc": "2026-12-29T10:53:16Z",
@@ -268,7 +286,9 @@
    "zeilen": 11995,
    "erste": "1981-01-02",
    "letzte": "2026-12-24",
-   "ohne_wert": 459
+   "ohne_wert": 459,
+   "geprueft_utc": "2026-12-30T10:41:17Z",
+   "quelle_unveraendert": true
   },
   "fed:DEXSZUS": {
    "abruf_utc": "2026-12-29T10:53:16Z",
@@ -300,7 +320,9 @@
     "erste_fred": "1971-01-04",
     "letzte_fed": "2026-12-24",
     "letzte_fred": "2026-12-24"
-   }
+   },
+   "geprueft_utc": "2026-12-30T10:41:17Z",
+   "quelle_unveraendert": true
   },
   "fed:DEXTAUS": {
    "abruf_utc": "2026-12-29T10:53:17Z",
@@ -315,7 +337,9 @@
    "zeilen": 11279,
    "erste": "1983-10-03",
    "letzte": "2026-12-24",
-   "ohne_wert": 729
+   "ohne_wert": 729,
+   "geprueft_utc": "2026-12-30T10:41:17Z",
+   "quelle_unveraendert": true
   },
   "fed:DEXTHUS": {
    "abruf_utc": "2026-12-29T10:53:16Z",
@@ -330,7 +354,9 @@
    "zeilen": 11995,
    "erste": "1981-01-02",
    "letzte": "2026-12-24",
-   "ohne_wert": 539
+   "ohne_wert": 539,
+   "geprueft_utc": "2026-12-30T10:41:17Z",
+   "quelle_unveraendert": true
   },
   "fed:DEXUSAL": {
    "abruf_utc": "2026-12-29T10:53:16Z",
@@ -345,7 +371,9 @@
    "zeilen": 14604,
    "erste": "1971-01-04",
    "letzte": "2026-12-24",
-   "ohne_wert": 574
+   "ohne_wert": 574,
+   "geprueft_utc": "2026-12-30T10:41:17Z",
+   "quelle_unveraendert": true
   },
   "fed:DEXUSNZ": {
    "abruf_utc": "2026-12-29T10:53:16Z",
@@ -360,7 +388,9 @@
    "zeilen": 14604,
    "erste": "1971-01-04",
    "letzte": "2026-12-24",
-   "ohne_wert": 583
+   "ohne_wert": 583,
+   "geprueft_utc": "2026-12-30T10:41:17Z",
+   "quelle_unveraendert": true
   },
   "fed:DEXUSUK": {
    "abruf_utc": "2026-12-29T10:53:16Z",
@@ -375,10 +405,12 @@
    "zeilen": 14604,
    "erste": "1971-01-04",
    "letzte": "2026-12-24",
-   "ohne_wert": 567
+   "ohne_wert": 567,
+   "geprueft_utc": "2026-12-30T10:41:17Z",
+   "quelle_unveraendert": true
   },
   "fed:DFEDTAR": {
-   "abruf_utc": "2026-12-29T10:53:26Z",
+   "abruf_utc": "2026-12-30T10:41:22Z",
    "quelle": "Fed Board, Open Market Operations (Tabelle der Zieländerungen)",
    "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
    "beschreibung": "Leitzinsziel (Einzelziel), Tagesreihe bis 15.12.2008 (%)",
@@ -390,19 +422,19 @@
    "ohne_wert": 0
   },
   "fed:DFEDTARU": {
-   "abruf_utc": "2026-12-29T10:53:26Z",
+   "abruf_utc": "2026-12-30T10:41:22Z",
    "quelle": "Fed Board, Open Market Operations (Tabelle der Zieländerungen)",
    "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
    "beschreibung": "Leitzinsziel, Obergrenze des Zielbands, Tagesreihe ab 16.12.2008 (%)",
    "hinweis": "Stufenreihe an allen Kalendertagen (wie FRED); Datum der Seite (s.W. Tag der Wirksamkeit); fortgeschrieben bis zum Abruftag",
    "datei": "data/fed/DFEDTARU.csv",
-   "zeilen": 6588,
+   "zeilen": 6589,
    "erste": "2008-12-16",
-   "letzte": "2026-12-29",
+   "letzte": "2026-12-30",
    "ohne_wert": 0
   },
   "fed:DFII10": {
-   "abruf_utc": "2026-12-29T10:53:15Z",
+   "abruf_utc": "2026-12-30T10:41:17Z",
    "quelle": "Fed Board H.15",
    "url": "https://www.federalreserve.gov/releases/h15/data/FRB_h15_xml.zip",
    "beschreibung": "Realrendite inflationsgeschützter Staatsanleihen, 10 Jahre (%)",
@@ -411,13 +443,13 @@
    "einheit_fed": "Percent:_Per_Year",
    "einheit_mult_fed": "1",
    "datei": "data/fed/DFII10.csv",
-   "zeilen": 6256,
+   "zeilen": 6258,
    "erste": "2003-01-02",
-   "letzte": "2026-12-24",
-   "ohne_wert": 257
+   "letzte": "2026-12-28",
+   "ohne_wert": 258
   },
   "fed:DGS1": {
-   "abruf_utc": "2026-12-29T10:53:15Z",
+   "abruf_utc": "2026-12-30T10:41:17Z",
    "quelle": "Fed Board H.15",
    "url": "https://www.federalreserve.gov/releases/h15/data/FRB_h15_xml.zip",
    "beschreibung": "dito 1 Jahr (%)",
@@ -426,13 +458,13 @@
    "einheit_fed": "Percent:_Per_Year",
    "einheit_mult_fed": "1",
    "datei": "data/fed/DGS1.csv",
-   "zeilen": 16953,
+   "zeilen": 16955,
    "erste": "1962-01-02",
-   "letzte": "2026-12-24",
-   "ohne_wert": 723
+   "letzte": "2026-12-28",
+   "ohne_wert": 724
   },
   "fed:DGS10": {
-   "abruf_utc": "2026-12-29T10:53:15Z",
+   "abruf_utc": "2026-12-30T10:41:17Z",
    "quelle": "Fed Board H.15",
    "url": "https://www.federalreserve.gov/releases/h15/data/FRB_h15_xml.zip",
    "beschreibung": "dito 10 Jahre (%)",
@@ -441,15 +473,15 @@
    "einheit_fed": "Percent:_Per_Year",
    "einheit_mult_fed": "1",
    "datei": "data/fed/DGS10.csv",
-   "zeilen": 16953,
+   "zeilen": 16955,
    "erste": "1962-01-02",
-   "letzte": "2026-12-24",
-   "ohne_wert": 723,
+   "letzte": "2026-12-28",
+   "ohne_wert": 724,
    "uebergang_fred": {
     "vergleich_von": "1962-01-02",
-    "vergleich_bis": "2026-12-24",
-    "gemeinsame_werte": 16230,
-    "gleich": 16230,
+    "vergleich_bis": "2026-12-28",
+    "gemeinsame_werte": 16231,
+    "gleich": 16231,
     "abweichend": 0,
     "groesste_abweichung": 0.0,
     "beispiele": [],
@@ -459,12 +491,12 @@
     "beispiele_nur_fred": [],
     "erste_fed": "1962-01-02",
     "erste_fred": "1962-01-02",
-    "letzte_fed": "2026-12-24",
-    "letzte_fred": "2026-12-24"
+    "letzte_fed": "2026-12-28",
+    "letzte_fred": "2026-12-28"
    }
   },
   "fed:DGS1MO": {
-   "abruf_utc": "2026-12-29T10:53:15Z",
+   "abruf_utc": "2026-12-30T10:41:17Z",
    "quelle": "Fed Board H.15",
    "url": "https://www.federalreserve.gov/releases/h15/data/FRB_h15_xml.zip",
    "beschreibung": "Rendite US-Staatsanleihen, konstante Laufzeit 1 Monat (%)",
@@ -473,13 +505,13 @@
    "einheit_fed": "Percent:_Per_Year",
    "einheit_mult_fed": "1",
    "datei": "data/fed/DGS1MO.csv",
-   "zeilen": 6628,
+   "zeilen": 6630,
    "erste": "2001-07-31",
-   "letzte": "2026-12-24",
-   "ohne_wert": 276
+   "letzte": "2026-12-28",
+   "ohne_wert": 277
   },
   "fed:DGS2": {
-   "abruf_utc": "2026-12-29T10:53:15Z",
+   "abruf_utc": "2026-12-30T10:41:17Z",
    "quelle": "Fed Board H.15",
    "url": "https://www.federalreserve.gov/releases/h15/data/FRB_h15_xml.zip",
    "beschreibung": "dito 2 Jahre (%)",
@@ -488,13 +520,13 @@
    "einheit_fed": "Percent:_Per_Year",
    "einheit_mult_fed": "1",
    "datei": "data/fed/DGS2.csv",
-   "zeilen": 13193,
+   "zeilen": 13195,
    "erste": "1976-06-01",
-   "letzte": "2026-12-24",
-   "ohne_wert": 555
+   "letzte": "2026-12-28",
+   "ohne_wert": 556
   },
   "fed:DGS20": {
-   "abruf_utc": "2026-12-29T10:53:15Z",
+   "abruf_utc": "2026-12-30T10:41:17Z",
    "quelle": "Fed Board H.15",
    "url": "https://www.federalreserve.gov/releases/h15/data/FRB_h15_xml.zip",
    "beschreibung": "dito 20 Jahre (%)",
@@ -503,13 +535,13 @@
    "einheit_fed": "Percent:_Per_Year",
    "einheit_mult_fed": "1",
    "datei": "data/fed/DGS20.csv",
-   "zeilen": 16953,
+   "zeilen": 16955,
    "erste": "1962-01-02",
-   "letzte": "2026-12-24",
-   "ohne_wert": 2412
+   "letzte": "2026-12-28",
+   "ohne_wert": 2413
   },
   "fed:DGS3": {
-   "abruf_utc": "2026-12-29T10:53:15Z",
+   "abruf_utc": "2026-12-30T10:41:17Z",
    "quelle": "Fed Board H.15",
    "url": "https://www.federalreserve.gov/releases/h15/data/FRB_h15_xml.zip",
    "beschreibung": "dito 3 Jahre (%)",
@@ -518,13 +550,13 @@
    "einheit_fed": "Percent:_Per_Year",
    "einheit_mult_fed": "1",
    "datei": "data/fed/DGS3.csv",
-   "zeilen": 16953,
+   "zeilen": 16955,
    "erste": "1962-01-02",
-   "letzte": "2026-12-24",
-   "ohne_wert": 723
+   "letzte": "2026-12-28",
+   "ohne_wert": 724
   },
   "fed:DGS30": {
-   "abruf_utc": "2026-12-29T10:53:15Z",
+   "abruf_utc": "2026-12-30T10:41:17Z",
    "quelle": "Fed Board H.15",
    "url": "https://www.federalreserve.gov/releases/h15/data/FRB_h15_xml.zip",
    "beschreibung": "dito 30 Jahre (%)",
@@ -533,13 +565,13 @@
    "einheit_fed": "Percent:_Per_Year",
    "einheit_mult_fed": "1",
    "datei": "data/fed/DGS30.csv",
-   "zeilen": 13008,
+   "zeilen": 13010,
    "erste": "1977-02-15",
-   "letzte": "2026-12-24",
-   "ohne_wert": 548
+   "letzte": "2026-12-28",
+   "ohne_wert": 549
   },
   "fed:DGS3MO": {
-   "abruf_utc": "2026-12-29T10:53:15Z",
+   "abruf_utc": "2026-12-30T10:41:17Z",
    "quelle": "Fed Board H.15",
    "url": "https://www.federalreserve.gov/releases/h15/data/FRB_h15_xml.zip",
    "beschreibung": "dito 3 Monate (%)",
@@ -548,13 +580,13 @@
    "einheit_fed": "Percent:_Per_Year",
    "einheit_mult_fed": "1",
    "datei": "data/fed/DGS3MO.csv",
-   "zeilen": 11823,
+   "zeilen": 11825,
    "erste": "1981-09-01",
-   "letzte": "2026-12-24",
-   "ohne_wert": 495
+   "letzte": "2026-12-28",
+   "ohne_wert": 496
   },
   "fed:DGS5": {
-   "abruf_utc": "2026-12-29T10:53:15Z",
+   "abruf_utc": "2026-12-30T10:41:17Z",
    "quelle": "Fed Board H.15",
    "url": "https://www.federalreserve.gov/releases/h15/data/FRB_h15_xml.zip",
    "beschreibung": "dito 5 Jahre (%)",
@@ -563,13 +595,13 @@
    "einheit_fed": "Percent:_Per_Year",
    "einheit_mult_fed": "1",
    "datei": "data/fed/DGS5.csv",
-   "zeilen": 16953,
+   "zeilen": 16955,
    "erste": "1962-01-02",
-   "letzte": "2026-12-24",
-   "ohne_wert": 723
+   "letzte": "2026-12-28",
+   "ohne_wert": 724
   },
   "fed:DGS6MO": {
-   "abruf_utc": "2026-12-29T10:53:15Z",
+   "abruf_utc": "2026-12-30T10:41:17Z",
    "quelle": "Fed Board H.15",
    "url": "https://www.federalreserve.gov/releases/h15/data/FRB_h15_xml.zip",
    "beschreibung": "dito 6 Monate (%)",
@@ -578,13 +610,13 @@
    "einheit_fed": "Percent:_Per_Year",
    "einheit_mult_fed": "1",
    "datei": "data/fed/DGS6MO.csv",
-   "zeilen": 11823,
+   "zeilen": 11825,
    "erste": "1981-09-01",
-   "letzte": "2026-12-24",
-   "ohne_wert": 495
+   "letzte": "2026-12-28",
+   "ohne_wert": 496
   },
   "fed:DGS7": {
-   "abruf_utc": "2026-12-29T10:53:15Z",
+   "abruf_utc": "2026-12-30T10:41:17Z",
    "quelle": "Fed Board H.15",
    "url": "https://www.federalreserve.gov/releases/h15/data/FRB_h15_xml.zip",
    "beschreibung": "dito 7 Jahre (%)",
@@ -593,13 +625,13 @@
    "einheit_fed": "Percent:_Per_Year",
    "einheit_mult_fed": "1",
    "datei": "data/fed/DGS7.csv",
-   "zeilen": 14998,
+   "zeilen": 15000,
    "erste": "1969-07-01",
-   "letzte": "2026-12-24",
-   "ohne_wert": 638
+   "letzte": "2026-12-28",
+   "ohne_wert": 639
   },
   "fed:DPRIME": {
-   "abruf_utc": "2026-12-29T10:53:15Z",
+   "abruf_utc": "2026-12-30T10:41:17Z",
    "quelle": "Fed Board H.15",
    "url": "https://www.federalreserve.gov/releases/h15/data/FRB_h15_xml.zip",
    "beschreibung": "Prime Rate der Banken (%)",
@@ -614,7 +646,7 @@
    "ohne_wert": 428
   },
   "fed:DTB3": {
-   "abruf_utc": "2026-12-29T10:53:15Z",
+   "abruf_utc": "2026-12-30T10:41:17Z",
    "quelle": "Fed Board H.15",
    "url": "https://www.federalreserve.gov/releases/h15/data/FRB_h15_xml.zip",
    "beschreibung": "Treasury Bill 3 Monate, Sekundärmarkt, Diskontbasis (%)",
@@ -623,10 +655,10 @@
    "einheit_fed": "Percent:_Per_Year",
    "einheit_mult_fed": "1",
    "datei": "data/fed/DTB3.csv",
-   "zeilen": 19039,
+   "zeilen": 19041,
    "erste": "1954-01-04",
-   "letzte": "2026-12-24",
-   "ohne_wert": 803
+   "letzte": "2026-12-28",
+   "ohne_wert": 804
   },
   "fed:DTWEXBGS": {
    "abruf_utc": "2026-12-29T10:53:17Z",
@@ -658,10 +690,12 @@
     "erste_fred": "2006-01-02",
     "letzte_fed": "2026-12-24",
     "letzte_fred": "2026-12-24"
-   }
+   },
+   "geprueft_utc": "2026-12-30T10:41:17Z",
+   "quelle_unveraendert": true
   },
   "fed:FOMC_ZIELE": {
-   "abruf_utc": "2026-12-29T10:53:26Z",
+   "abruf_utc": "2026-12-30T10:41:22Z",
    "quelle": "Fed Board, Open Market Operations (Tabelle der Zieländerungen)",
    "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
    "datei": "data/fed/FOMC_ZIELE.csv",
@@ -671,21 +705,21 @@
    "beschreibung": "Änderungen des Leitzinsziels laut Fed-Tabelle (Datum wie auf der Seite)"
   },
   "fed:T10Y2Y": {
-   "abruf_utc": "2026-12-29T10:54:50Z",
+   "abruf_utc": "2026-12-30T10:42:46Z",
    "quelle": "U.S. Department of the Treasury, Daily Treasury Par Yield Curve Rates (nominal und real)",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml",
    "beschreibung": "10 Jahre minus 2 Jahre, Par-Zinskurve Treasury (Prozentpunkte)",
    "rechnung": "BC_10YEAR - BC_2YEAR, auf 2 Stellen gerundet (kaufmännisch)",
    "datei": "data/fed/T10Y2Y.csv",
-   "zeilen": 9650,
+   "zeilen": 9651,
    "erste": "1990-01-02",
-   "letzte": "2026-12-28",
+   "letzte": "2026-12-29",
    "ohne_wert": 398,
    "uebergang_fred": {
     "vergleich_von": "1990-01-02",
-    "vergleich_bis": "2026-12-28",
-    "gemeinsame_werte": 9252,
-    "gleich": 9249,
+    "vergleich_bis": "2026-12-29",
+    "gemeinsame_werte": 9253,
+    "gleich": 9250,
     "abweichend": 3,
     "groesste_abweichung": 0.02,
     "beispiele": [
@@ -711,26 +745,26 @@
     "beispiele_nur_fred": [],
     "erste_fed": "1990-01-02",
     "erste_fred": "1976-06-01",
-    "letzte_fed": "2026-12-28",
-    "letzte_fred": "2026-12-28"
+    "letzte_fed": "2026-12-29",
+    "letzte_fred": "2026-12-29"
    }
   },
   "fed:T10YIE": {
-   "abruf_utc": "2026-12-29T10:54:50Z",
+   "abruf_utc": "2026-12-30T10:42:46Z",
    "quelle": "U.S. Department of the Treasury, Daily Treasury Par Yield Curve Rates (nominal und real)",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml",
    "beschreibung": "Breakeven-Inflation 10 Jahre: nominal minus real, Par-Zinskurven Treasury (%)",
    "rechnung": "BC_10YEAR - TC_10YEAR, auf 2 Stellen gerundet (kaufmännisch)",
    "datei": "data/fed/T10YIE.csv",
-   "zeilen": 6258,
+   "zeilen": 6259,
    "erste": "2003-01-02",
-   "letzte": "2026-12-28",
+   "letzte": "2026-12-29",
    "ohne_wert": 258,
    "uebergang_fred": {
     "vergleich_von": "2003-01-02",
-    "vergleich_bis": "2026-12-28",
-    "gemeinsame_werte": 6000,
-    "gleich": 6000,
+    "vergleich_bis": "2026-12-29",
+    "gemeinsame_werte": 6001,
+    "gleich": 6001,
     "abweichend": 0,
     "groesste_abweichung": 0.0,
     "beispiele": [],
@@ -740,20 +774,20 @@
     "beispiele_nur_fred": [],
     "erste_fed": "2003-01-02",
     "erste_fred": "2003-01-02",
-    "letzte_fed": "2026-12-28",
-    "letzte_fred": "2026-12-28"
+    "letzte_fed": "2026-12-29",
+    "letzte_fred": "2026-12-29"
    }
   },
   "fed:T5YIFR": {
-   "abruf_utc": "2026-12-29T10:54:50Z",
+   "abruf_utc": "2026-12-30T10:42:46Z",
    "quelle": "U.S. Department of the Treasury, Daily Treasury Par Yield Curve Rates (nominal und real)",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml",
    "beschreibung": "Erwartete Inflation 5 Jahre in 5 Jahren (5y5y), Par-Zinskurven Treasury (%)",
    "rechnung": "((((1+(BC_10YEAR-TC_10YEAR)/100)^10)/((1+(BC_5YEAR-TC_5YEAR)/100)^5))^0.2-1)*100, auf 2 Stellen gerundet (kaufmännisch)",
    "datei": "data/fed/T5YIFR.csv",
-   "zeilen": 6258,
+   "zeilen": 6259,
    "erste": "2003-01-02",
-   "letzte": "2026-12-28",
+   "letzte": "2026-12-29",
    "ohne_wert": 258
   },
   "fed:WALCL": {
@@ -787,7 +821,9 @@
     "erste_fred": "2002-12-18",
     "letzte_fed": "2026-12-23",
     "letzte_fred": "2026-12-23"
-   }
+   },
+   "geprueft_utc": "2026-12-30T10:41:18Z",
+   "quelle_unveraendert": true
   }
  },
  "hinweis_quellen": "Board of Governors of the Federal Reserve System; U.S. Department of the Treasury. Gemeinfrei; Quelle genannt. Kein Ersatz der FRED-Reihen unter data/fred/.",
