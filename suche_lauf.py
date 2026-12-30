@@ -531,6 +531,7 @@ eintrag = laufeintrag({
                bedeutung={"eingabe_hash_lauf": "tatsächliche Eingabe dieser Rechnung, in der Vorprüfung vor der Rechnung gesichert; massgeblich für E38 und Finalisten",
                           "eingabe_hash_nach_eintragung": "nur Vergleichsstand für den Auslöser (§4): Ausgangszustand plus eigene Register- und Zählstandsänderungen; nicht für E38 oder Finalisten"}),
     "entscheidung_hash": entscheidung_hash, "wiederholbarkeit": wiederholbarkeit, "wiederholbarkeit_detail": wiederholbarkeit_detail,
+    "placebo_ablauf": zus.get("placebo_ablauf"),   # Vorschlag 38: Zahl der Kopien, Speicher und Rechner (nur Auskunft)
     "anlass_s": ("neue Hypothesen" if zus["kandidaten_neu"] > 0 else "geänderter Code" if code_neu else
                  "geänderte Ergebnisse (Datenstand)" if ergebnis_neu else "keiner"),
 })
@@ -624,7 +625,7 @@ S = {
     "staerkste_positive": zus["staerkste_positive"],
     "je_quelle": zus.get("je_quelle", {}),
     "urteil": urteil,
-    "dauer_min": zus.get("dauer_min"),
+    "dauer_min": zus.get("dauer_min"), "placebo_ablauf": zus.get("placebo_ablauf"),   # Vorschlag 38: Zahl der Kopien
 }
 name = f"S{nr:04d}"
 schreibe_json(S, os.path.join(LERNEN, "suche", f"{name}.json"))
