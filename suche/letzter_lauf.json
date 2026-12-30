@@ -30,7 +30,7 @@
  "bausteine": 0,
  "stufen": {
   "suche": "vollständig",
-  "analyse": "ausstehend",
+  "analyse": "vollständig",
   "familie_v": "vollständig",
   "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
   "tests": "vollständig",
@@ -67,5 +67,5 @@
   "neu_treasury_dts_zolleinnahmen_zolleinnahmen_stand",
   "neu_treasury_dts_zolleinnahmen_zolleinnahmen_z252"
  ],
- "gesamt": "teilweise"
+ "gesamt": "vollständig"
 }
