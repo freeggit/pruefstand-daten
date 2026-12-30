@@ -1507,6 +1507,18 @@
    "erst_zeit": "2026-12-04T08:18Z",
    "beleg": "suche/laeufe/L20261204T053942Z.json"
   },
+  "neu_iem_nws_brandwetterwarnungen_brandwetterwarnungen_zonen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261230T124732Z",
+   "erst_zeit": "2026-12-30T14:10Z",
+   "beleg": "suche/laeufe/L20261230T124732Z.json"
+  },
+  "neu_iem_nws_winterwarnungen_winterwarnungen_zonen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261230T124732Z",
+   "erst_zeit": "2026-12-30T14:10Z",
+   "beleg": "suche/laeufe/L20261230T124732Z.json"
+  },
   "neu_indien_rbi_repo_entscheide_erklaerung": {
    "erst_dokument": null,
    "erst_lauf": "L20261117T135650Z",
@@ -1524,6 +1536,18 @@
    "erst_lauf": null,
    "erst_zeit": "27.9.2026, 07:33 (Europe/Zurich)",
    "beleg": "suche/S0011_alle.csv.gz"
+  },
+  "neu_juedische_feiertage_jom_kippur": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261230T124732Z",
+   "erst_zeit": "2026-12-30T14:10Z",
+   "beleg": "suche/laeufe/L20261230T124732Z.json"
+  },
+  "neu_juedische_feiertage_rosch_haschana": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261230T124732Z",
+   "erst_zeit": "2026-12-30T14:10Z",
+   "beleg": "suche/laeufe/L20261230T124732Z.json"
   },
   "neu_kalender_ereignisse_fomc_sitzung": {
    "erst_dokument": "S0009",
@@ -1686,6 +1710,18 @@
    "erst_lauf": "L20261205T135508Z",
    "erst_zeit": "2026-12-05T16:35Z",
    "beleg": "suche/laeufe/L20261205T135508Z.json"
+  },
+  "neu_nbb_belgien_kurve_niveau": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261230T124732Z",
+   "erst_zeit": "2026-12-30T14:10Z",
+   "beleg": "suche/laeufe/L20261230T124732Z.json"
+  },
+  "neu_nbb_belgien_kurve_steilheit": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261230T124732Z",
+   "erst_zeit": "2026-12-30T14:10Z",
+   "beleg": "suche/laeufe/L20261230T124732Z.json"
   },
   "neu_ncua_kreditgenossenschaften_liquidationen_schliessungen": {
    "erst_dokument": null,
@@ -2136,6 +2172,12 @@
    "erst_lauf": "L20261229T161545Z",
    "erst_zeit": "2026-12-29T18:54Z",
    "beleg": "suche/laeufe/L20261229T161545Z.json"
+  },
+  "neu_treasury_dts_zolleinnahmen_zolleinnahmen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261230T124732Z",
+   "erst_zeit": "2026-12-30T14:10Z",
+   "beleg": "suche/laeufe/L20261230T124732Z.json"
   },
   "neu_treasury_tga_tga": {
    "erst_dokument": "S0009",
@@ -3230,8 +3272,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261229T161545Z",
-  "zeit_utc": "2026-12-29T18:54Z",
-  "grundreihen_n": 537
+  "lauf_id": "L20261230T124732Z",
+  "zeit_utc": "2026-12-30T14:10Z",
+  "grundreihen_n": 544
  }
 }
