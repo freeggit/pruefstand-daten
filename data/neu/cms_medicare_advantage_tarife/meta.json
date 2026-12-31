@@ -1,0 +1,12 @@
+{
+  "tarif_termin": {
+    "beschreibung": "1 am Tag, an dem die CMS die Vorankuendigung (Advance Notice, auch Teil I und II) oder die endgueltigen Verguetungssaetze (Announcement) fuer Medicare Advantage veroeffentlicht, sonst 0",
+    "einheit": "Indikator (0/1)",
+    "publikation": "taeglich: Datum = Tag der Veroeffentlichung laut CMS-Liste und Dokument; teils erst nach Boersenschluss, darum 1 Tag.",
+    "quelle_url": "https://www.cms.gov/medicare/payment/medicare-advantage-rates-statistics/announcements-and-documents",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "Termine je Kalendertag",
+    "verfuegbar_nach_tagen": 1
+  }
+}

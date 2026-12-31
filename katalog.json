@@ -13381,16 +13381,28 @@
   {
     "id": "cms_medicare_advantage_tarife",
     "name": "CMS: Medicare Advantage, Vorankündigung und endgültige Vergütungssätze je Jahr",
-    "url": "https://www.cms.gov/Medicare/Health-Plans/MedicareAdvtgSpecRateStats/announcements-and-Documents",
+    "url": "https://www.cms.gov/medicare/payment/medicare-advantage-rates-statistics/announcements-and-documents",
     "domain": "cms.gov",
     "bereich": "Staatliche Vergütungssätze Krankenversicherer",
-    "status": "kandidat",
+    "status": "aktiv",
     "prioritaet": "hoch",
     "mechanismus": "CMS legt zweimal im Jahr die Zahlungen an private Medicare-Versicherer fest; Abweichungen von der Erwartung bewegen Krankenversicherer stark und könnten den Gesundheitssektor (XLV) über 1 bis 20 Handelstage vom Weltindex abweichen lassen.",
-    "grund": "Lernrunde 2026-12-31: neuer Bereich. fedregister_cms_medicare zählt alle CMS-Dokumente im Federal Register, nicht diese zwei Termine. Seite HTTP 200 ohne Login, Tabelle mit Datum: 57 Termine 1999-01-15 bis 2026-04-06, davon 46 bis 2020-12-31 und 40 ab 2001-08-27 (Beginn des Kurskalenders); über 30, aber knapp. Beleg Mechanismus: nur Presseberichte (Januar und April 2026), keine begutachtete Ereignisstudie gefunden. VORBEHALTE: (1) Veröffentlichung teils nach Börsenschluss (2026-01-26), darum Vorschlag verfuegbar_nach_tagen 1. (2) Mehrere frühe Daten wirken wie Solldaten (2000-01-15 war ein Samstag): Termine 1999 bis 2003 vor dem Bau einzeln belegen. (3) Nur ein Teil von XLV sind Krankenversicherer. (4) Die Richtung der Überraschung fehlt; ein reiner Terminzähler misst nur den Ankündigungseffekt. (5) Nutzungsbedingungen (K3) prüfen. Nicht gegen Kurse geprüft.",
-    "reihen": [],
-    "aufgenommen_utc": null,
-    "geprueft_utc": "2026-12-31T09:45Z",
+    "grund": "Lernrunde 2026-12-31: neuer Bereich. fedregister_cms_medicare zählt alle CMS-Dokumente im Federal Register, nicht diese zwei Termine. Seite HTTP 200 ohne Login, Tabelle mit Datum: 57 Termine 1999-01-15 bis 2026-04-06, davon 46 bis 2020-12-31 und 40 ab 2001-08-27 (Beginn des Kurskalenders); über 30, aber knapp. Beleg Mechanismus: nur Presseberichte (Januar und April 2026), keine begutachtete Ereignisstudie gefunden. VORBEHALTE: (1) Veröffentlichung teils nach Börsenschluss (2026-01-26), darum Vorschlag verfuegbar_nach_tagen 1. (2) Mehrere frühe Daten wirken wie Solldaten (2000-01-15 war ein Samstag): Termine 1999 bis 2003 vor dem Bau einzeln belegen. (3) Nur ein Teil von XLV sind Krankenversicherer. (4) Die Richtung der Überraschung fehlt; ein reiner Terminzähler misst nur den Ankündigungseffekt. (5) Nutzungsbedingungen (K3) prüfen. Nicht gegen Kurse geprüft. | Lauf 2026-12-31T12:05Z: aufgenommen, K1 bis K7 erfüllt. 0/1-Reihe je Kalendertag ab 2004-01-01; Termine vor 2004 weggelassen, weil sie nicht belegt sind (Solldaten, 2000-01-15 ein Samstag). 51 Termine, davon 40 bis 2020-12-31, keiner am Wochenende. Listendaten ab 2004 mit den Dokumenten der CMS verglichen: das Datum auf dem Dokument stimmt überein; bei der Vorankündigung 2006 (2005-02-18) steht keines auf der ersten Seite, der Tag ist aber im Dokument der endgültigen Sätze 2006 genannt. FEHLER DER LISTE, behoben: bei zweiteiligen Vorankündigungen nennt sie nur einen Tag. Der andere Teil ist im Skript fest ergänzt: 2018-02-01, 2019-01-30, 2020-02-05 (Teil II, CMS-Merkblätter) und 2020-09-14 (Teil I, genannt in den Dokumenten zu 2022). Erscheint künftig eine zweiteilige Vorankündigung, bricht das Skript ab, bis der zweite Tag belegt ist. Nicht gezählt: Early Preview (nur Wachstumsraten) und Merkblätter. K3: Werk der US-Bundesbehörde, laut data.cms.gov/about gemeinfrei; robots.txt erlaubt die Seite. K4: Termine vergangener Dokumente ändern sich nicht. verfuegbar_nach_tagen 1. Vorbehalte (3) und (4) gelten weiter. Nicht gegen Kurse geprüft.",
+    "reihen": [
+      {
+        "reihe": "tarif_termin",
+        "zeilen": 8401,
+        "erste": "2004-01-01",
+        "letzte": "2026-12-31",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.9879,
+        "min": 0.0,
+        "max": 1.0,
+        "ereignistage": 51
+      }
+    ],
+    "aufgenommen_utc": "2026-12-31T12:20Z",
+    "geprueft_utc": "2026-12-31T12:20Z",
     "herkunft": "Lernrunde"
   }
 ]
