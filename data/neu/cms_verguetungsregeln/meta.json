@@ -1,0 +1,11 @@
+{
+  "regeln_ausgelegt": {
+    "beschreibung": "Zahl der Medicare-Verguetungsregeln (Entwurf oder Endfassung; Spital stationaer und ambulant, Aerzte, Heimpflege, Pflegeheime, Reha, Psychiatrie, Langzeitpflege, Dialyse), die an diesem Tag beim Office of the Federal Register oeffentlich ausgelegt wurden; 0 an allen anderen Kalendertagen. Ohne Berichtigungen, Fristverlaengerungen und Dokumente unter 10 Seiten.",
+    "einheit": "Anzahl Regeln je Tag",
+    "publikation": "taeglich (44 U.S.C. 1503: Dokumente werden mit Tag und Stunde der Einreichung sofort oeffentlich ausgelegt; in einer Stichprobe von 60 Regeln 43-mal ab 16 Uhr Ostkueste, darum 1 Tag)",
+    "quelle_url": "https://www.federalregister.gov/agencies/centers-for-medicare-medicaid-services",
+    "revidiert": false,
+    "verdichtung": "Anzahl je Auslegungstag («Filed» im Dokument), nicht je Drucktag",
+    "verfuegbar_nach_tagen": 1
+  }
+}
