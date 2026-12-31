@@ -12,7 +12,7 @@ import vorfassung  # noqa: E402  (Vorschlaege 17/20 (Reto, 7.11.2026): Vorfassun
 ID = "treasury_auktionen"
 UA = "pruefstand-daten/1.2 (public research mirror; github.com/freeggit/pruefstand-daten)"
 OUT_DIR = os.path.join(os.path.dirname(__file__), "..", "data", "neu", ID)
-BASE = "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query"
+BASE = "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/treasury_securities_auctions_v2"  # Nachfolger von auctions_query (dort seit 19.10.2026 keine Quoten mehr)
 
 
 def fetch_all():
@@ -23,9 +23,9 @@ def fetch_all():
     while True:
         url = (
             BASE
-            + "?fields=auction_date,bid_to_cover_ratio"
+            + "?fields=comp_auction_close_date,bid_to_cover_ratio"
             + "&filter=bid_to_cover_ratio:gt:0"
-            + "&sort=auction_date"
+            + "&sort=comp_auction_close_date,bid_to_cover_ratio"
             + "&page[number]=%d&page[size]=%d" % (page, size)
         )
         req = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -50,7 +50,7 @@ def fetch_all():
 def aggregate(rows):
     by_day = {}
     for row in rows:
-        d = row["auction_date"]
+        d = row["comp_auction_close_date"]
         try:
             v = float(row["bid_to_cover_ratio"])
         except (TypeError, ValueError):
@@ -87,7 +87,7 @@ def main():
         "bid_to_cover": {
             "einheit": "Verhaeltnis (Gebote/Zuteilung)",
             "beschreibung": "Mittleres Bid-to-Cover-Verhaeltnis aller an diesem Tag abgeschlossenen US-Treasury-Auktionen (Bills, Notes, Bonds); Mass fuer die Nachfrage nach neu emittierten US-Staatsanleihen",
-            "quelle_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query",
+            "quelle_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/treasury_securities_auctions_v2",
             "verdichtung": "Mittelwert ueber alle an diesem Kalendertag abgeschlossenen Auktionen (mehrere Wertpapiere/Tag moeglich)",
             "publikation": 'taeglich (TreasuryDirect/Fiscal Data veroeffentlicht Bid-to-Cover unmittelbar nach Auktionsergebnis)',
             "verfuegbar_nach_tagen": 1,

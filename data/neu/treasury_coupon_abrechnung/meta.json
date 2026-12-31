@@ -1,0 +1,12 @@
+{
+  "coupon_abrechnung_mrd": {
+    "beschreibung": "Zugeteilter Betrag neuer US-Treasury-Coupons (Notes, Bonds, inkl. TIPS und FRN, ohne Bills), die an diesem Tag ausgegeben und bezahlt werden; 0 ohne Ausgabe. Brutto, Rueckzahlungen faelliger Papiere sind nicht abgezogen",
+    "einheit": "Mrd. USD",
+    "publikation": "taeglich: Betrag und Ausgabetag nennt das Auktionsergebnis am Auktionstag; im Datensatz liegt jede Auktion vor dem Ausgabetag (Skript prueft das), der Wert ist am Ausgabetag also bekannt.",
+    "quelle_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/treasury_securities_auctions_v2",
+    "revidiert": false,
+    "status": "aktiv",
+    "verdichtung": "Summe je Ausgabetag (issue_date)",
+    "verfuegbar_nach_tagen": 0
+  }
+}
