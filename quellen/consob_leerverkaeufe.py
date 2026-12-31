@@ -37,6 +37,9 @@ EXCEL_NULL = datetime.date(1899, 12, 30)
 def hole(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=30) as r:
+        if not r.geturl().startswith(BASIS + "/"):
+            # Umleitung auf eine Bot-Pruefung (validate.perfdrive.com): Befund, nicht umgehen.
+            raise SystemExit("Bot-Sperre: Umleitung auf %s" % r.geturl().split("/")[2])
         return r.read(), r.headers.get("Content-Type", "")
 
 

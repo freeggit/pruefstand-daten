@@ -35,13 +35,37 @@ def write(path, rows):
         g.write(("datum,wert\n" + "".join("%s,%s\n" % x for x in rows)).encode())
     open(path, "wb").write(b.getvalue())
 
+def lies(name):
+    """Bisherige Reihe als {Datum: Kontrakte}; leer, wenn die Datei fehlt."""
+    pfad = os.path.join(OUT, name + ".csv.gz")
+    if not os.path.isfile(pfad):
+        return {}
+    with gzip.open(pfad, "rt", encoding="utf-8") as f:
+        next(f)
+        return {d: int(v) for d, v in (z.strip().split(",") for z in f if z.strip())}
+
+# Lernrunde 31.12.2026: Der Server braucht rund 6 s je Monatsdatei; alle Monate ab 2008 sprengten wiederholt das
+# Zeitlimit von 180 s. Darum aus dem Bestand uebernehmen und nur die letzten 3 Monate sowie reihum ein
+# frueheres Jahr neu holen. Weicht ein frueherer Wert vom Bestand ab, bricht das Skript ab (Befund, nichts ueberschreiben).
 today = datetime.date.today()
 months = [(y, m) for y in range(2008, today.year + 1) for m in range(1, 13) if (y, m) <= (today.year, today.month)]
+alt_e, alt_i = lies("equity"), lies("index_sonstige")
+bestand = {d: (alt_e[d], alt_i[d]) for d in alt_e if d in alt_i}
+monate_da = {d[:7] for d in bestand}
+pruefjahr = 2008 + today.toordinal() % (today.year - 2008 + 1)
+holen = [ym for ym in months if ym in months[-3:] or ym[0] == pruefjahr or "%04d-%02d" % ym not in monate_da]
 with ThreadPoolExecutor(4) as ex:
-    texts = list(ex.map(lambda ym: month_text(*ym), months))
-data = {}
-for t in texts:
-    data.update(parse(t))
+    texts = list(ex.map(lambda ym: month_text(*ym), holen))
+data = dict(bestand)
+for (y, m), t in zip(holen, texts):
+    monat = "%04d-%02d" % (y, m)
+    frisch = parse(t)
+    if (y, m) not in months[-2:]:
+        neu = {d: v for d, v in frisch.items() if v[0] > 0}
+        alt = {d: v for d, v in bestand.items() if d[:7] == monat}
+        if not neu or (alt and neu != alt):
+            raise RuntimeError("Monat %s weicht vom Bestand ab (%d statt %d Tage oder andere Werte)" % (monat, len(neu), len(alt)))
+    data.update(frisch)
 days = sorted(d for d in data if data[d][0] > 0)  # Boersenschliessungen (Sandy 2012, Trauertage 2018/2025) mit 0 Kontrakten entfallen
 write(os.path.join(OUT, "equity.csv.gz"), [(d, data[d][0]) for d in days])
 write(os.path.join(OUT, "index_sonstige.csv.gz"), [(d, data[d][1]) for d in days])
