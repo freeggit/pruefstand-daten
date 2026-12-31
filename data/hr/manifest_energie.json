@@ -1,5 +1,5 @@
 {
- "erzeugt_utc": "2026-12-30T02:34:47Z",
+ "erzeugt_utc": "2026-12-31T02:31:05Z",
  "reihen": {
   "energie:preis_ch": {
    "dateien": [
@@ -17,7 +17,7 @@
     "data/hr/energie/preis_ch_2026.csv.gz"
    ],
    "zeilen": 109172,
-   "fehler": "2026: <urlopen error [Errno 104] Connection reset by peer>",
+   "fehler": "2026: The read operation timed out",
    "erste": "2015-01-01T00:00:00Z",
    "letzte": "2026-12-29T22:45:00Z"
   },
@@ -37,7 +37,7 @@
     "data/hr/energie/erzeugung_ch_2026.csv.gz"
    ],
    "zeilen": 105091,
-   "fehler": "2026: <urlopen error [Errno 104] Connection reset by peer>",
+   "fehler": "2026: The read operation timed out",
    "erste": "2015-01-01T00:00:00Z",
    "letzte": "2026-12-27T18:00:00Z"
   },
@@ -57,7 +57,7 @@
     "data/hr/energie/preis_de_2026.csv.gz"
    ],
    "zeilen": 137906,
-   "fehler": "2026: <urlopen error [Errno 104] Connection reset by peer>",
+   "fehler": "2026: The read operation timed out",
    "erste": "2015-01-01T00:00:00Z",
    "letzte": "2026-12-29T22:45:00Z"
   },
@@ -77,7 +77,7 @@
     "data/hr/energie/erzeugung_de_2026.csv.gz"
    ],
    "zeilen": 420375,
-   "fehler": "2026: <urlopen error [Errno 104] Connection reset by peer>",
+   "fehler": "2026: The read operation timed out",
    "erste": "2015-01-01T00:00:00Z",
    "letzte": "2026-12-27T21:30:00Z"
   }
