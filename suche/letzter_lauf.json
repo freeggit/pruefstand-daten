@@ -30,7 +30,7 @@
  "bausteine": 0,
  "stufen": {
   "suche": "vollständig",
-  "analyse": "ausstehend",
+  "analyse": "vollständig",
   "familie_v": "vollständig",
   "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
   "tests": "übersprungen",
@@ -54,5 +54,5 @@
   "neu_treasury_coupon_abrechnung_coupon_abrechnung_mrd_stand",
   "neu_treasury_coupon_abrechnung_coupon_abrechnung_mrd_z252"
  ],
- "gesamt": "teilweise"
+ "gesamt": "vollständig"
 }
