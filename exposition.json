@@ -469,6 +469,12 @@
    "erst_zeit": "2026-11-20T16:52Z",
    "beleg": "suche/laeufe/L20261120T134206Z.json"
   },
+  "neu_cms_medicare_advantage_tarife_tarif_termin": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261231T125334Z",
+   "erst_zeit": "2026-12-31T14:59Z",
+   "beleg": "suche/laeufe/L20261231T125334Z.json"
+  },
   "neu_consob_leerverkaeufe_meldungen": {
    "erst_dokument": null,
    "erst_lauf": "L20261118T133228Z",
@@ -1513,6 +1519,12 @@
    "erst_zeit": "2026-12-30T14:10Z",
    "beleg": "suche/laeufe/L20261230T124732Z.json"
   },
+  "neu_iem_nws_frostwarnungen_frostwarnungen_zonen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261231T125334Z",
+   "erst_zeit": "2026-12-31T14:59Z",
+   "beleg": "suche/laeufe/L20261231T125334Z.json"
+  },
   "neu_iem_nws_winterwarnungen_winterwarnungen_zonen": {
    "erst_dokument": null,
    "erst_lauf": "L20261230T124732Z",
@@ -1524,6 +1536,24 @@
    "erst_lauf": "L20261117T135650Z",
    "erst_zeit": "2026-11-17T15:55Z",
    "beleg": "suche/laeufe/L20261117T135650Z.json"
+  },
+  "neu_indische_goldfeiertage_akshaya_tritiya": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261231T125334Z",
+   "erst_zeit": "2026-12-31T14:59Z",
+   "beleg": "suche/laeufe/L20261231T125334Z.json"
+  },
+  "neu_indische_goldfeiertage_dhanteras": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261231T125334Z",
+   "erst_zeit": "2026-12-31T14:59Z",
+   "beleg": "suche/laeufe/L20261231T125334Z.json"
+  },
+  "neu_japan_boersenfeiertage_schliesstage": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261231T125334Z",
+   "erst_zeit": "2026-12-31T14:59Z",
+   "beleg": "suche/laeufe/L20261231T125334Z.json"
   },
   "neu_japan_mlit_fahrzeugrueckrufe_rueckruf_meldungen": {
    "erst_dokument": null,
@@ -2136,6 +2166,12 @@
    "erst_lauf": null,
    "erst_zeit": "25.9.2026, 15:23 (Europe/Zurich)",
    "beleg": "suche/S0009_alle.csv.gz"
+  },
+  "neu_treasury_coupon_abrechnung_coupon_abrechnung_mrd": {
+   "erst_dokument": null,
+   "erst_lauf": "L20261231T125334Z",
+   "erst_zeit": "2026-12-31T14:59Z",
+   "beleg": "suche/laeufe/L20261231T125334Z.json"
   },
   "neu_treasury_debt_penny_gesamt": {
    "erst_dokument": "S0009",
@@ -3272,8 +3308,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261230T124732Z",
-  "zeit_utc": "2026-12-30T14:10Z",
-  "grundreihen_n": 544
+  "lauf_id": "L20261231T125334Z",
+  "zeit_utc": "2026-12-31T14:59Z",
+  "grundreihen_n": 550
  }
 }

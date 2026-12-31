@@ -3152,6 +3152,15 @@
    "aufgenommen_utc": "2026-11-20T13:42:32Z",
    "lauf_id": "L20261120T134206Z"
   },
+  "n__neu__doe_lng_exportgenehmigungen__neue_genehmigungen_nicht_fha.csv.gz": {
+   "datei": "n__neu__doe_lng_exportgenehmigungen__neue_genehmigungen_nicht_fha.csv.gz@67708ad6faae4c81",
+   "sha": "67708ad6faae4c8120d4acd81e0ad50caf41df6d4f41bdd567ed8a42bbdd5884",
+   "sha_inhalt": "f8e9ff5b9eb145a18fdd35ff0d22240d34bec9726c38f2c4ab1979934755d044",
+   "zeilen": 4018,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-31T12:54:04Z",
+   "lauf_id": "L20261231T125334Z"
+  },
   "n__neu__easa_lufttuechtigkeitsanweisungen__anzahl_ads.csv.gz": {
    "datei": "n__neu__easa_lufttuechtigkeitsanweisungen__anzahl_ads.csv.gz@db7b668c305538de",
    "sha": "db7b668c305538de2143fabaa92397ec1b4dd19d3a891de7d3fbcda37d76378d",
@@ -5420,6 +5429,24 @@
    "aufgenommen_utc": "2026-12-01T23:19:24Z",
    "lauf_id": "L20261201T231854Z"
   },
+  "n__neu__tesoro_spanien_auktionen__auktion_lang.csv.gz": {
+   "datei": "n__neu__tesoro_spanien_auktionen__auktion_lang.csv.gz@59bedd5dc7771c22",
+   "sha": "59bedd5dc7771c228441eb348613a8e19efb8cd991d62ba7abbe26d084b232fd",
+   "sha_inhalt": "ae7a51441e9d58da8e622d7663513a6be7851cb26aa10fcbfbcef197f417ba13",
+   "zeilen": 7305,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-31T12:54:19Z",
+   "lauf_id": "L20261231T125334Z"
+  },
+  "n__neu__tesoro_spanien_auktionen__schwache_auktion.csv.gz": {
+   "datei": "n__neu__tesoro_spanien_auktionen__schwache_auktion.csv.gz@fff76f0c7bfae6f0",
+   "sha": "fff76f0c7bfae6f09167a7553d0e603003d2e41db9168b0627a1eb257bd72ed2",
+   "sha_inhalt": "a18411a0ce19428b6e3665526602f4262b90a1a28dc9ab047674f9f4b0ef52c4",
+   "zeilen": 7305,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-31T12:54:19Z",
+   "lauf_id": "L20261231T125334Z"
+  },
   "n__neu__tesouro_direto_kurve__kurz.csv.gz": {
    "datei": "n__neu__tesouro_direto_kurve__kurz.csv.gz@14a84bd2e4632365",
    "sha": "14a84bd2e463236598a362bace536a152ab411a7c06f6362069963c29b2bff61",
@@ -5500,6 +5527,15 @@
    "datum": "iso:datum",
    "aufgenommen_utc": "2026-12-26T11:42:52Z",
    "lauf_id": "L20261226T114218Z"
+  },
+  "n__neu__treasury_dts_steuerrueckzahlungen__privatpersonen.csv.gz": {
+   "datei": "n__neu__treasury_dts_steuerrueckzahlungen__privatpersonen.csv.gz@bcbf391f360b403b",
+   "sha": "bcbf391f360b403bcf58afbd6ee8961c4af9692d0c8bf12e6132a13333654b84",
+   "sha_inhalt": "2babfe158b194c3b4f5c9c4aa78a9e4f65276707dc7315345f5d0ed53868b481",
+   "zeilen": 2073,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2026-12-31T12:54:19Z",
+   "lauf_id": "L20261231T125334Z"
   },
   "n__neu__treasury_tga__tga.csv.gz": {
    "datei": "n__neu__treasury_tga__tga.csv.gz@ba5aa5c1d3311126",
@@ -6620,27 +6656,20 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2026-12-30T12:48:12Z",
- "dateien_n": 732,
+ "stand_utc": "2026-12-31T12:54:26Z",
+ "dateien_n": 736,
  "vorgemerkt": {
-  "n__neu__doe_lng_exportgenehmigungen__neue_genehmigungen_nicht_fha.csv.gz": {
-   "erstmals_utc": "2026-12-29T12:57:25Z",
-   "beste_werte": 43,
-   "frueheste_erste": "2010-01-01",
+  "n__neu__cms_medicare_advantage_tarife__tarif_termin.csv.gz": {
+   "erstmals_utc": "2026-12-31T12:54:03Z",
+   "beste_werte": 40,
+   "frueheste_erste": "2004-01-01",
    "sichtungen": [
     {
-     "utc": "2026-12-29T12:57:25Z",
-     "lauf_id": "L20261229T125655Z",
-     "werte": 43,
-     "erste": "2010-01-01",
-     "sha_inhalt": "f8e9ff5b9eb145a18fdd35ff0d22240d34bec9726c38f2c4ab1979934755d044"
-    },
-    {
-     "utc": "2026-12-30T12:47:56Z",
-     "lauf_id": "L20261230T124732Z",
-     "werte": 43,
-     "erste": "2010-01-01",
-     "sha_inhalt": "f8e9ff5b9eb145a18fdd35ff0d22240d34bec9726c38f2c4ab1979934755d044"
+     "utc": "2026-12-31T12:54:03Z",
+     "lauf_id": "L20261231T125334Z",
+     "werte": 40,
+     "erste": "2004-01-01",
+     "sha_inhalt": "b5e89f1bb08af6df092ee419d18d066b5577bbdd02dd221948054ccb81743130"
     }
    ]
   },
@@ -6655,6 +6684,27 @@
      "werte": 3604,
      "erste": "2007-01-01",
      "sha_inhalt": "96d10db85b1f7ca0b3afa0026cf0823096951381a5efe5a77b202af14cf6efd6"
+    },
+    {
+     "utc": "2026-12-31T12:54:12Z",
+     "lauf_id": "L20261231T125334Z",
+     "werte": 3604,
+     "erste": "2007-01-01",
+     "sha_inhalt": "96d10db85b1f7ca0b3afa0026cf0823096951381a5efe5a77b202af14cf6efd6"
+    }
+   ]
+  },
+  "n__neu__iem_nws_frostwarnungen__frostwarnungen_zonen.csv.gz": {
+   "erstmals_utc": "2026-12-31T12:54:12Z",
+   "beste_werte": 1945,
+   "frueheste_erste": "2007-01-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-31T12:54:12Z",
+     "lauf_id": "L20261231T125334Z",
+     "werte": 1945,
+     "erste": "2007-01-01",
+     "sha_inhalt": "ecdc6f440b0ea348a03ed2029b42c387b64a5c2ffdd55779eb023180482ecae5"
     }
    ]
   },
@@ -6669,6 +6719,55 @@
      "werte": 2423,
      "erste": "2006-01-01",
      "sha_inhalt": "b001a623f51a0e4c2294ed29d3ddf7ebea4d8bf56d4a27ea615886b2031e4b0a"
+    },
+    {
+     "utc": "2026-12-31T12:54:12Z",
+     "lauf_id": "L20261231T125334Z",
+     "werte": 2423,
+     "erste": "2006-01-01",
+     "sha_inhalt": "b001a623f51a0e4c2294ed29d3ddf7ebea4d8bf56d4a27ea615886b2031e4b0a"
+    }
+   ]
+  },
+  "n__neu__indische_goldfeiertage__akshaya_tritiya.csv.gz": {
+   "erstmals_utc": "2026-12-31T12:54:13Z",
+   "beste_werte": 95,
+   "frueheste_erste": "1926-01-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-31T12:54:13Z",
+     "lauf_id": "L20261231T125334Z",
+     "werte": 95,
+     "erste": "1926-01-01",
+     "sha_inhalt": "f7f23bf1dfad2a1cf8bed44a7588107af9a34125a55bfd087045ade074ce2101"
+    }
+   ]
+  },
+  "n__neu__indische_goldfeiertage__dhanteras.csv.gz": {
+   "erstmals_utc": "2026-12-31T12:54:13Z",
+   "beste_werte": 95,
+   "frueheste_erste": "1926-01-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-31T12:54:13Z",
+     "lauf_id": "L20261231T125334Z",
+     "werte": 95,
+     "erste": "1926-01-01",
+     "sha_inhalt": "487a97046068a61b8566f5365ae4abad105234546ef64c98843e11866c8b7615"
+    }
+   ]
+  },
+  "n__neu__japan_boersenfeiertage__schliesstage.csv.gz": {
+   "erstmals_utc": "2026-12-31T12:54:13Z",
+   "beste_werte": 475,
+   "frueheste_erste": "1990-01-01",
+   "sichtungen": [
+    {
+     "utc": "2026-12-31T12:54:13Z",
+     "lauf_id": "L20261231T125334Z",
+     "werte": 475,
+     "erste": "1990-01-01",
+     "sha_inhalt": "3fee4b246c16f7a1d7cab960eb019e0d0b98d85ac8001a630dcb14c285aa38b2"
     }
    ]
   },
@@ -6680,6 +6779,13 @@
     {
      "utc": "2026-12-30T12:48:02Z",
      "lauf_id": "L20261230T124732Z",
+     "werte": 95,
+     "erste": "1926-01-01",
+     "sha_inhalt": "f70f6d2c80aecb3718187bd523ef02a81850c31f0d6b40aa53b0884fb7b8f061"
+    },
+    {
+     "utc": "2026-12-31T12:54:13Z",
+     "lauf_id": "L20261231T125334Z",
      "werte": 95,
      "erste": "1926-01-01",
      "sha_inhalt": "f70f6d2c80aecb3718187bd523ef02a81850c31f0d6b40aa53b0884fb7b8f061"
@@ -6697,6 +6803,13 @@
      "werte": 95,
      "erste": "1926-01-01",
      "sha_inhalt": "c696b89b7a8e7c92710a4211aaea68e76ad759a379ee38c59dc3c77abf8da5af"
+    },
+    {
+     "utc": "2026-12-31T12:54:13Z",
+     "lauf_id": "L20261231T125334Z",
+     "werte": 95,
+     "erste": "1926-01-01",
+     "sha_inhalt": "c696b89b7a8e7c92710a4211aaea68e76ad759a379ee38c59dc3c77abf8da5af"
     }
    ]
   },
@@ -6708,6 +6821,13 @@
     {
      "utc": "2026-12-30T12:48:04Z",
      "lauf_id": "L20261230T124732Z",
+     "werte": 6751,
+     "erste": "1993-12-01",
+     "sha_inhalt": "8b826e93fd11f7b4ccbdbcaff128cd1b78f5f983b75a3db9d6b5b1c570258a71"
+    },
+    {
+     "utc": "2026-12-31T12:54:15Z",
+     "lauf_id": "L20261231T125334Z",
      "werte": 6751,
      "erste": "1993-12-01",
      "sha_inhalt": "8b826e93fd11f7b4ccbdbcaff128cd1b78f5f983b75a3db9d6b5b1c570258a71"
@@ -6725,69 +6845,27 @@
      "werte": 6761,
      "erste": "1993-12-01",
      "sha_inhalt": "533a8899e3a1568ae175e0fbfa4f386d6453e453436ea15254b9ab8a8a99cd54"
+    },
+    {
+     "utc": "2026-12-31T12:54:15Z",
+     "lauf_id": "L20261231T125334Z",
+     "werte": 6761,
+     "erste": "1993-12-01",
+     "sha_inhalt": "533a8899e3a1568ae175e0fbfa4f386d6453e453436ea15254b9ab8a8a99cd54"
     }
    ]
   },
-  "n__neu__tesoro_spanien_auktionen__auktion_lang.csv.gz": {
-   "erstmals_utc": "2026-12-29T12:57:39Z",
-   "beste_werte": 287,
-   "frueheste_erste": "2001-01-01",
+  "n__neu__treasury_coupon_abrechnung__coupon_abrechnung_mrd.csv.gz": {
+   "erstmals_utc": "2026-12-31T12:54:19Z",
+   "beste_werte": 1012,
+   "frueheste_erste": "1980-01-01",
    "sichtungen": [
     {
-     "utc": "2026-12-29T12:57:39Z",
-     "lauf_id": "L20261229T125655Z",
-     "werte": 287,
-     "erste": "2001-01-01",
-     "sha_inhalt": "ae7a51441e9d58da8e622d7663513a6be7851cb26aa10fcbfbcef197f417ba13"
-    },
-    {
-     "utc": "2026-12-30T12:48:07Z",
-     "lauf_id": "L20261230T124732Z",
-     "werte": 287,
-     "erste": "2001-01-01",
-     "sha_inhalt": "ae7a51441e9d58da8e622d7663513a6be7851cb26aa10fcbfbcef197f417ba13"
-    }
-   ]
-  },
-  "n__neu__tesoro_spanien_auktionen__schwache_auktion.csv.gz": {
-   "erstmals_utc": "2026-12-29T12:57:39Z",
-   "beste_werte": 40,
-   "frueheste_erste": "2001-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-29T12:57:39Z",
-     "lauf_id": "L20261229T125655Z",
-     "werte": 40,
-     "erste": "2001-01-01",
-     "sha_inhalt": "a18411a0ce19428b6e3665526602f4262b90a1a28dc9ab047674f9f4b0ef52c4"
-    },
-    {
-     "utc": "2026-12-30T12:48:07Z",
-     "lauf_id": "L20261230T124732Z",
-     "werte": 40,
-     "erste": "2001-01-01",
-     "sha_inhalt": "a18411a0ce19428b6e3665526602f4262b90a1a28dc9ab047674f9f4b0ef52c4"
-    }
-   ]
-  },
-  "n__neu__treasury_dts_steuerrueckzahlungen__privatpersonen.csv.gz": {
-   "erstmals_utc": "2026-12-29T16:16:27Z",
-   "beste_werte": 1913,
-   "frueheste_erste": "2012-10-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-29T16:16:27Z",
-     "lauf_id": "L20261229T161545Z",
-     "werte": 1913,
-     "erste": "2012-10-01",
-     "sha_inhalt": "2babfe158b194c3b4f5c9c4aa78a9e4f65276707dc7315345f5d0ed53868b481"
-    },
-    {
-     "utc": "2026-12-30T12:48:07Z",
-     "lauf_id": "L20261230T124732Z",
-     "werte": 1913,
-     "erste": "2012-10-01",
-     "sha_inhalt": "2babfe158b194c3b4f5c9c4aa78a9e4f65276707dc7315345f5d0ed53868b481"
+     "utc": "2026-12-31T12:54:19Z",
+     "lauf_id": "L20261231T125334Z",
+     "werte": 1012,
+     "erste": "1980-01-01",
+     "sha_inhalt": "d1963f93d0c9eba88cf50f579e021ea495a513c7a551a4f457357e520f40bbaa"
     }
    ]
   },
@@ -6799,6 +6877,13 @@
     {
      "utc": "2026-12-30T12:48:07Z",
      "lauf_id": "L20261230T124732Z",
+     "werte": 3832,
+     "erste": "2005-10-03",
+     "sha_inhalt": "404b0c51ae9ff104079eac33dce20efa132c60e446c339142db288996cc47dd4"
+    },
+    {
+     "utc": "2026-12-31T12:54:19Z",
+     "lauf_id": "L20261231T125334Z",
      "werte": 3832,
      "erste": "2005-10-03",
      "sha_inhalt": "404b0c51ae9ff104079eac33dce20efa132c60e446c339142db288996cc47dd4"
