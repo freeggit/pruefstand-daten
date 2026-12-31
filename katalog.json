@@ -12748,13 +12748,13 @@
     "url": "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/ccaa-records-2021-to-present",
     "domain": "ised-isde.canada.ca",
     "bereich": "Firmenereignisse",
-    "status": "fehler",
+    "status": "kandidat",
     "prioritaet": "normal",
     "mechanismus": "Häufungen grosser kanadischer Insolvenzen zeigen Kreditstress bei Energie-, Bergbau- und Handelsfirmen und könnten XLE, XLB oder XLY über 1 bis 20 Handelstage gegenüber dem Weltindex belasten.",
-    "grund": "Eigene Recherche Lauf 2026-12-29T00:08Z (Zusatz 6 Punkt 5). Seite 2021 bis heute: dreimal keine Verbindung (Verbindung von der Gegenseite zurückgesetzt), nicht umgangen, nächster Lauf erneut; K5 darum nicht geprüft. Erreichbar waren die Listen 2009 bis 2014 (194 Verfahren ab 2009-10-06) und 2015 bis 2020 (223 Verfahren), also rund 20 bis 60 je Jahr, Datum = Tag des Erstbeschlusses. Meldefrist an die Aufsicht laut Verordnung SOR/2009-219: ein Arbeitstag nach dem Beschluss; wann die Liste im Netz nachgeführt wird, ist nicht belegt (für verfuegbar_nach_tagen klären). OFFEN K3, Entscheid Reto nötig: Die Bedingungen (ised-isde.canada.ca, terms-and-conditions) erlauben die Wiedergabe mit Quellenangabe nur für nicht-kommerzielle Zwecke. Gleiche Frage wie cbr_russland_usd_rub. Nichts abgelegt. | Erneut 2026-12-30T00:09Z: keine Verbindung; nächster Lauf erneut.",
+    "grund": "Eigene Recherche Lauf 2026-12-29T00:08Z (Zusatz 6 Punkt 5). Seite 2021 bis heute: dreimal keine Verbindung (Verbindung von der Gegenseite zurückgesetzt), nicht umgangen, nächster Lauf erneut; K5 darum nicht geprüft. Erreichbar waren die Listen 2009 bis 2014 (194 Verfahren ab 2009-10-06) und 2015 bis 2020 (223 Verfahren), also rund 20 bis 60 je Jahr, Datum = Tag des Erstbeschlusses. Meldefrist an die Aufsicht laut Verordnung SOR/2009-219: ein Arbeitstag nach dem Beschluss; wann die Liste im Netz nachgeführt wird, ist nicht belegt (für verfuegbar_nach_tagen klären). OFFEN K3, Entscheid Reto nötig: Die Bedingungen (ised-isde.canada.ca, terms-and-conditions) erlauben die Wiedergabe mit Quellenangabe nur für nicht-kommerzielle Zwecke. Gleiche Frage wie cbr_russland_usd_rub. Nichts abgelegt. | Erneut 2026-12-30T00:09Z: keine Verbindung; nächster Lauf erneut. | Lauf 2026-12-31T00:07Z: Seite 2021 bis heute jetzt meist erreichbar (HTTP 200, einer von drei Abrufen ohne Verbindung); jüngstes Datum auf der Seite 2026-12-10, sie wird also fortgeschrieben (Ereignisreihe, seither kein Eintrag). Offen bleiben K3 (nur nicht-kommerziell, Entscheid Reto) und der Tag der Veröffentlichung. Nichts abgelegt.",
     "reihen": [],
     "aufgenommen_utc": "2026-12-29T00:08Z",
-    "geprueft_utc": "2026-12-30T00:09Z",
+    "geprueft_utc": "2026-12-31T00:07Z",
     "herkunft": "eigene Recherche"
   },
   {
@@ -13251,6 +13251,51 @@
     ],
     "aufgenommen_utc": "2026-12-30T20:06Z",
     "geprueft_utc": "2026-12-30T20:06Z",
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "boe_gold_london_usd",
+    "name": "Bank of England: Goldpreis London in USD je Unze, täglich ab 1979 (IADB XUDLGPD)",
+    "url": "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=01/Jan/1963&Dateto=now&SeriesCodes=XUDLGPD&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N",
+    "domain": "bankofengland.co.uk",
+    "bereich": "Rohstoffe",
+    "status": "abgelehnt",
+    "prioritaet": "hoch",
+    "mechanismus": "Starke Goldbewegungen zeigen Krisen- und Inflationsangst; das könnte Rohstoffsektoren und Anleihen über 1 bis 20 Handelstage gegenüber dem Weltindex bewegen.",
+    "grund": "Lauf 2026-12-31T00:07Z, Zusatz 4 Punkt 2 (Gold, falls freie Tagesreihe). K5 verletzt: die Reihe endet am 2017-05-26; die Bank bestätigt das Ende im Mai 2017 (Seite «Further details about Gold prices against US$ data»). Sonst: Abruf ohne Schlüssel, 9707 Werte ab 1979-01-02. K3 nicht abschliessend geklärt: die Datenbank steht unter der Open Government Licence, der Goldpreis stammt seit 2015 aber von ICE/LBMA. HINWEIS AN RETO: Für die Familie «Langzeit» wäre die abgeschlossene Historie 1979 bis 2017 als Ausnahme von K5 denkbar; Entscheid Reto. Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-31T00:07Z",
+    "geprueft_utc": "2026-12-31T00:07Z",
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "fda_paragraph_iv_patentanfechtungen",
+    "name": "FDA: Liste der Paragraph-IV-Patentanfechtungen durch Generikahersteller",
+    "url": "https://www.fda.gov/drugs/abbreviated-new-drug-application-anda/patent-certifications-and-suitability-petitions",
+    "domain": "fda.gov",
+    "bereich": "Firmenereignisse",
+    "status": "abgelehnt",
+    "prioritaet": "normal",
+    "mechanismus": "Die Anfechtung eines Patents kündigt früheren Generikawettbewerb an und könnte den Gesundheitssektor (XLV) über 1 bis 20 Handelstage gegenüber dem Weltindex belasten.",
+    "grund": "Lauf 2026-12-31T00:07Z, nur über Suchauszüge geprüft, Liste nicht heruntergeladen. K4 verletzt: Die Liste nennt den Tag, an dem der erste Generikaantrag bei der FDA einging, nicht den Tag der Veröffentlichung; dieses Datum wäre eine Rückdatierung (Zusatz 6). Sie erscheint nur als laufend ersetztes PDF; ein amtliches Archiv der alten Fassungen wurde nicht gefunden, nur einzelne Kopien Dritter. Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-31T00:07Z",
+    "geprueft_utc": "2026-12-31T00:07Z",
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "fsis_fleischrueckrufe",
+    "name": "USDA FSIS: Rückrufe und Warnungen zu Fleisch und Geflügel je Tag",
+    "url": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
+    "domain": "fsis.usda.gov",
+    "bereich": "Firmenereignisse",
+    "status": "fehler",
+    "prioritaet": "normal",
+    "mechanismus": "Häufungen von Fleischrückrufen treffen Verarbeiter und Handel und könnten den Basiskonsum (XLP) über 1 bis 10 Handelstage gegenüber dem Weltindex belasten.",
+    "grund": "Eigene Recherche Lauf 2026-12-31T00:07Z (Zusatz 6 Punkt 2; ergänzt fda_ruckrufe, die FDA ist für Fleisch nicht zuständig). Schnittstelle ohne Schlüssel, aber HTTP 403, auch für robots.txt; nicht umgangen, nächster Lauf nach 24 h erneut. K2, K4 und K5 darum nicht geprüft.",
+    "reihen": [],
+    "aufgenommen_utc": "2026-12-31T00:07Z",
+    "geprueft_utc": "2026-12-31T00:07Z",
     "herkunft": "eigene Recherche"
   }
 ]
