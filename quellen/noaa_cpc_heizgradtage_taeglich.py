@@ -4,7 +4,11 @@ import gzip
 import io
 import json
 import os
+import sys
 import urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import jahreswechsel  # noqa: E402
 
 ID = "noaa_cpc_heizgradtage_taeglich"
 UA = "pruefstand-daten/1.2 (public research mirror; github.com/freeggit/pruefstand-daten)"
@@ -61,7 +65,14 @@ def main():
     for name, prod in PRODUKTE.items():
         d = {}
         for jahr in range(1981, heute.year + 1):
-            for d_, v in parse(fetch(BASE % (jahr, prod))):
+            try:
+                text = fetch(BASE % (jahr, prod))
+            except Exception as e:
+                if not jahreswechsel.fehlt_noch(e, jahr, heute):
+                    raise
+                print("Jahresdatei %d noch nicht erschienen: %s" % (jahr, prod))
+                continue
+            for d_, v in parse(text):
                 if d_ <= heute.isoformat():
                     d[d_] = v
         ergebnis[name] = sorted(d.items())

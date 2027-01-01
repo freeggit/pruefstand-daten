@@ -73,8 +73,18 @@ def main():
     tags = [str(y) for y in range(START.year, heute.year)] + ["YTD", "30_DAYS"]
     seen = set()
     rundates = []
+    vorjahr_fehlt = False
     for t in tags:
-        rundate, rows = parse(fetch(t))
+        raw = fetch(t)
+        if t == str(heute.year - 1) and not raw.lstrip().startswith(b"<?xml"):
+            # Jahresbericht des Vorjahrs noch nicht erschienen (HTML statt XML): YTD muss das Jahr abdecken
+            vorjahr_fehlt = True
+            continue
+        rundate, rows = parse(raw)
+        if t == "YTD" and vorjahr_fehlt:
+            monate = {r[2][:7] for r in rows if r[2].startswith(str(heute.year - 1))}
+            if len(monate) < 12:
+                raise RuntimeError("Vorjahr %d fehlt: kein Jahresbericht, YTD nur %d Monate" % (heute.year - 1, len(monate)))
         if t in ("YTD", "30_DAYS") and re.match(r"^\d{4}-\d{2}-\d{2}$", rundate):
             rundates.append(datetime.date.fromisoformat(rundate))
         for r in rows:

@@ -11,12 +11,16 @@ import gzip
 import io
 import json
 import os
+import sys
 import tempfile
 import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 import zipfile
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import jahreswechsel  # noqa: E402
 
 ID = "uscg_nrc_meldungen_oel_chemie"
 UA = "pruefstand-daten/1.2 (public research mirror; github.com/freeggit/pruefstand-daten)"
@@ -71,6 +75,8 @@ def zaehle(pfad, jahr):
             rid = s.get("{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id")
             blatt = "xl/" + ziele[rid].lstrip("/").replace("xl/", "", 1)
     if blatt is None:
+        if jahreswechsel.in_frist(jahr, dt.datetime.now(dt.timezone.utc).date()):
+            return None, 0  # leere Vorlage ohne Blatt CALLS zum Jahresbeginn
         raise SystemExit("Blatt CALLS fehlt %d" % jahr)
     strs = []
     if "xl/sharedStrings.xml" in z.namelist():
@@ -145,6 +151,9 @@ def main():
             p = os.path.join(td, "x.xlsx")
             lade(url, p)
             n, weg = zaehle(p, jahr)
+        if n is None:
+            print("Jahresdatei %d noch leer" % jahr)
+            continue
         if sum(n.values()) < 1000 and jahr < heute.year:
             raise SystemExit("zu wenige Meldungen %d" % jahr)
         with open(cp, "w", encoding="utf-8") as fh:

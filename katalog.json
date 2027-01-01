@@ -13599,5 +13599,20 @@
     "aufgenommen_utc": "2027-01-01T08:12Z",
     "geprueft_utc": "2027-01-01T08:12Z",
     "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "cpuc_tarifentscheide_versorger",
+    "name": "Kalifornien CPUC: Entscheide zu Tarifen von Strom- und Gasversorgern je Entscheid- und Publikationstag",
+    "url": "https://docs.cpuc.ca.gov/DecisionsSearchForm.aspx",
+    "domain": "docs.cpuc.ca.gov",
+    "bereich": "Staatliche Tarifentscheide Versorger",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Tarifentscheide setzen die erlaubte Rendite und die Erträge regulierter Versorger; Häufungen könnten den Sektor Versorger (XLU, mit den Müttern von PG&E, SCE und SDG&E) über 1 bis 20 Handelstage vom Weltindex abweichen lassen.",
+    "grund": "Lernrunde 2027-01-01: neuer Bereich, bisher nur Bundesbehörden (ferc_elibrary_verfuegungen), kein Regulator eines Bundesstaats. Literatur: Davidson 1984 und Ferris/Johnson/Shome 1986 (Journal of Financial Research) untersuchen die Reaktion von Versorgeraktien auf Tarifentscheide; gelesen wurden nur die bibliografischen Angaben, die Ergebnisse sind nicht geprüft. Veröffentlichte Effekte werden oft schwächer (L3). Geprüft: Suchseite ohne Login HTTP 200; robots.txt fehlt (404); Nutzungsbedingungen nicht gefunden, K3 offen. NÄCHSTER SCHRITT: Bedingungen suchen, Beginn der Liste und Publikationstag klären, Ereignistage bis 2020 zählen (nötig 30). Vorbehalte: nur ein Bundesstaat, kleiner Teil von XLU; Entscheidentwürfe liegen meist vorher auf, die Überraschung ist klein. Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": "2027-01-01T09:40Z",
+    "geprueft_utc": "2027-01-01T09:40Z",
+    "herkunft": "Lernrunde"
   }
 ]

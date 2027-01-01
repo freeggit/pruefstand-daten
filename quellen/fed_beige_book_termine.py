@@ -3,7 +3,7 @@
 heute. Quelle: Jahresseiten beigebook<JJJJ>.htm des Federal Reserve Board (Zeilen 'Monat Tag:').
 Die Veroeffentlichungstermine stehen im Voraus im Fed-Kalender; Termine in der Zukunft werden nicht
 geschrieben. Vor dem 30.10.1996 fuehrt das Archiv keine Termine -> kein Beginn davor."""
-import datetime, gzip, io, json, os, re, urllib.request
+import datetime, gzip, io, json, os, re, urllib.error, urllib.request
 
 ID = "fed_beige_book_termine"
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "neu", ID)
@@ -21,19 +21,32 @@ def main():
     today = datetime.datetime.now(datetime.timezone.utc).date()
     ev = set()
     for y in range(1996, today.year + 1):
-        if y == today.year:
-            # Jahresseite des laufenden Jahres fehlt (404): Einzelseiten beigebook<JJJJ><MM>.htm,
+        html = None
+        if y < today.year:
+            try:
+                html = get(BASE % y)
+            except urllib.error.HTTPError as e:
+                # Jahresseite des Vorjahrs erscheint erst nach dem Jahreswechsel
+                if e.code != 404 or y != today.year - 1:
+                    raise
+        if html is None:
+            # Jahresseite fehlt (404): Einzelseiten beigebook<JJJJ><MM>.htm,
             # erstes Datum 'Monat Tag, JJJJ' der Seite = Veroeffentlichungstag
+            n = 0
             for mm in range(1, 13):
                 try:
                     h = get("https://www.federalreserve.gov/monetarypolicy/beigebook%d%02d.htm" % (y, mm))
-                except Exception:
+                except urllib.error.HTTPError as e:
+                    if e.code != 404:
+                        raise  # nur «Seite fehlt» heisst: in diesem Monat kein Bericht
                     continue
                 mo = re.search(r"([A-Z][a-z]+) (\d{1,2}), %d" % y, h)
                 if mo:
+                    n += 1
                     ev.add(datetime.datetime.strptime("%s %s %d" % (mo.group(1)[:3], mo.group(2), y), "%b %d %Y").date())
+            if y < today.year and n < 6:
+                raise SystemExit("Einzelseiten %d liefern nur %d Termine" % (y, n))
             continue
-        html = get(BASE % y)
         s = set()
         for m, d in PAT.findall(html):
             s.add(datetime.datetime.strptime("%s %s %d" % (m[:3], d, y), "%b %d %Y").date())

@@ -17,8 +17,12 @@ import io
 import json
 import os
 import re
+import sys
 import time
 import urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import jahreswechsel  # noqa: E402
 
 ID = "ecb_ratssitzungen_termine"
 UA = "pruefstand-daten/1.2 (public research mirror; github.com/freeggit/pruefstand-daten)"
@@ -34,8 +38,8 @@ def fetch(url, tries=3):
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=30) as r:
                 return r.read().decode("utf-8", "replace")
-        except Exception:
-            if i == tries - 1:
+        except Exception as e:
+            if i == tries - 1 or getattr(e, "code", None) == 404:
                 raise
             time.sleep(2 * (i + 1))
 
@@ -50,9 +54,17 @@ def gzip_write(path, rows):
 
 def main():
     heute = datetime.datetime.utcnow().date()
+    ende = heute
     tage = set()
     for jahr in range(1999, heute.year + 1):
-        s = fetch(URL % jahr)
+        try:
+            s = fetch(URL % jahr)
+        except Exception as e:
+            if not jahreswechsel.fehlt_noch(e, jahr, heute):
+                raise
+            ende = datetime.date(jahr - 1, 12, 31)  # Liste noch nicht erschienen: keine Nullen schreiben
+            print("Jahresliste %d noch nicht erschienen" % jahr)
+            continue
         for d, t in RE_ITEM.findall(s):
             t = t.strip().lower()
             if t.startswith("monetary policy decisions") or t.startswith("combined monetary policy decisions"):
@@ -64,7 +76,7 @@ def main():
     start = datetime.date.fromisoformat(min(tage))
     rows = []
     d = start
-    while d <= heute:
+    while d <= ende:
         rows.append((d.isoformat(), 1 if d.isoformat() in tage else 0))
         d += datetime.timedelta(days=1)
     os.makedirs(OUT_DIR, exist_ok=True)

@@ -8,8 +8,12 @@ import gzip
 import io
 import json
 import os
+import sys
 import urllib.request
 import zipfile
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import jahreswechsel  # noqa: E402
 
 ID = "house_ptr_meldungen"
 URL = "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/{jahr}FD.zip"
@@ -36,7 +40,14 @@ def main():
     today = datetime.datetime.now(datetime.timezone.utc).date()
     docs = {}  # DocID -> (datum, mitglied)
     for jahr in range(ERSTES_JAHR, today.year + 1):
-        z = zipfile.ZipFile(io.BytesIO(fetch(URL.format(jahr=jahr))))
+        try:
+            raw = fetch(URL.format(jahr=jahr))
+        except Exception as e:
+            if not jahreswechsel.fehlt_noch(e, jahr, today):
+                raise
+            print("Jahresindex %d noch nicht erschienen" % jahr)
+            continue
+        z = zipfile.ZipFile(io.BytesIO(raw))
         name = "%dFD.txt" % jahr
         text = z.read(name).decode("utf-8", errors="replace").splitlines()
         h = [c.strip() for c in text[0].split("\t")]

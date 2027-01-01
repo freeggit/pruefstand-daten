@@ -20,7 +20,10 @@ def req(data=None):
         h["Content-Type"] = "application/x-www-form-urlencoded"
     r = urllib.request.Request(URL, data=data, headers=h)
     with urllib.request.urlopen(r, timeout=30) as f:
-        return f.read().decode("utf-8", "ignore")
+        seite = f.read().decode("utf-8", "ignore")
+    if "Request Rejected" in seite:
+        raise SystemExit("Abfrage von der Quelle abgewiesen (Request Rejected)")
+    return seite
 
 
 def teile(page):

@@ -8,6 +8,9 @@ Minimalleser aus census_einzelhandelsumsaetze_termine.py (OLE2+BIFF8) gelesen; n
 import datetime, gzip, io, json, os, re, sys, urllib.request, zipfile
 import xml.etree.ElementTree as ET
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import jahreswechsel  # noqa: E402
+
 ID = "eex_eua_auktionsergebnisse"
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "data", "neu", ID)
@@ -197,7 +200,14 @@ def main():
         jahre.add(int(m.group(1)))
     heute = datetime.datetime.now(datetime.timezone.utc).date()
     for j in range(max(jahre) + 1, heute.year + 1):
-        auswerten(zeilen_xlsx(hole(LAUFEND % j)), tage)
+        try:
+            raw = hole(LAUFEND % j)
+        except Exception as e:
+            if not jahreswechsel.fehlt_noch(e, j, heute):
+                raise
+            print("Jahresdatei %d noch nicht erschienen" % j)
+            continue
+        auswerten(zeilen_xlsx(raw), tage)
     tage = {d: t for d, t in tage.items() if d <= heute}
     if len(tage) < 500:
         raise RuntimeError("zu wenige Auktionstage: %d" % len(tage))
