@@ -181,6 +181,12 @@
    "erst_zeit": "2026-11-20T16:52Z",
    "beleg": "suche/laeufe/L20261120T134206Z.json"
   },
+  "neu_austin_baugenehmigungen_neubau_neubau_wohnen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20270101T132606Z",
+   "erst_zeit": "2027-01-01T15:00Z",
+   "beleg": "suche/laeufe/L20270101T132606Z.json"
+  },
   "neu_b3_ibovespa_rebalancing_termine_erste_vorschau": {
    "erst_dokument": null,
    "erst_lauf": "L20261119T140005Z",
@@ -474,6 +480,12 @@
    "erst_lauf": "L20261231T125334Z",
    "erst_zeit": "2026-12-31T14:59Z",
    "beleg": "suche/laeufe/L20261231T125334Z.json"
+  },
+  "neu_cms_verguetungsregeln_regeln_ausgelegt": {
+   "erst_dokument": null,
+   "erst_lauf": "L20270101T132606Z",
+   "erst_zeit": "2027-01-01T15:00Z",
+   "beleg": "suche/laeufe/L20270101T132606Z.json"
   },
   "neu_consob_leerverkaeufe_meldungen": {
    "erst_dokument": null,
@@ -1525,6 +1537,12 @@
    "erst_zeit": "2026-12-31T14:59Z",
    "beleg": "suche/laeufe/L20261231T125334Z.json"
   },
+  "neu_iem_nws_hitzewarnungen_hitzewarnungen_zonen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20270101T132606Z",
+   "erst_zeit": "2027-01-01T15:00Z",
+   "beleg": "suche/laeufe/L20270101T132606Z.json"
+  },
   "neu_iem_nws_winterwarnungen_winterwarnungen_zonen": {
    "erst_dokument": null,
    "erst_lauf": "L20261230T124732Z",
@@ -2334,6 +2352,18 @@
    "erst_lauf": "L20261017T051354Z",
    "erst_zeit": "2026-10-17T08:06Z",
    "beleg": "suche/laeufe/L20261017T051354Z.json"
+  },
+  "neu_usda_ams_fleischpreise_taeglich_rind_cutout_choice": {
+   "erst_dokument": null,
+   "erst_lauf": "L20270101T132606Z",
+   "erst_zeit": "2027-01-01T15:00Z",
+   "beleg": "suche/laeufe/L20270101T132606Z.json"
+  },
+  "neu_usda_ams_fleischpreise_taeglich_schwein_cutout": {
+   "erst_dokument": null,
+   "erst_lauf": "L20270101T132606Z",
+   "erst_zeit": "2027-01-01T15:00Z",
+   "beleg": "suche/laeufe/L20270101T132606Z.json"
   },
   "neu_usda_ams_schlachtzahlen_taeglich_rinder_geliefert": {
    "erst_dokument": null,
@@ -3308,8 +3338,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20261231T125334Z",
-  "zeit_utc": "2026-12-31T14:59Z",
-  "grundreihen_n": 550
+  "lauf_id": "L20270101T132606Z",
+  "zeit_utc": "2027-01-01T15:00Z",
+  "grundreihen_n": 555
  }
 }
