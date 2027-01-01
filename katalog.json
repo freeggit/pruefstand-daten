@@ -13628,5 +13628,78 @@
     "reihen": [],
     "aufgenommen_utc": "2027-01-01T12:09Z",
     "geprueft_utc": "2027-01-01T12:09Z"
+  },
+  {
+    "id": "fmcsa_speditionslizenzen",
+    "name": "FMCSA: neu erteilte Betriebsbewilligungen für Strassengüterverkehr in den USA je Tag, ab 2000",
+    "url": "https://data.transportation.gov/d/yu5v-wbh6",
+    "domain": "data.transportation.gov",
+    "bereich": "Firmenereignisse",
+    "status": "aktiv",
+    "prioritaet": "normal",
+    "mechanismus": "Viele neue Speditionen folgen auf hohe Frachtraten und erhöhen das Angebot an Lastwagen; das könnte die Margen der Transportfirmen (XLI) drücken und die Frachtkosten von Detailhandel und Konsumgüterherstellern (XLP, XLY) innert 5 bis 20 Handelstagen gegenüber dem Weltindex entlasten.",
+    "grund": "Eigene Recherche Lauf 2027-01-01T16:04Z (offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren). K1 Kalendertage, Median 1 Tag. K2 ab 2000-01-01 (Gründung der FMCSA); der Datensatz reicht weiter zurück, vor 1996 aber von der Vorgängerbehörde ICC, die tägliche Bekanntgabe ist dafür nicht belegt (Zusatz 5), darum keine Langzeit-Reihe. K3 offene Schnittstelle ohne Login und Schlüssel, in den Metadaten «Rights: public», Herausgeber US-Bundesbehörde; eine ausdrückliche Lizenz ist nicht hinterlegt, fmcsa.dot.gov und transportation.gov antworten mit HTTP 403 (nicht umgangen). K4 Altsystem eingefroren, darum keine Änderung bis 2026-05-15; für Motus sind Nachträge nicht geprüft (nur Abrufe desselben Tages verglichen), in einigen Wochen gegen diesen Stand vergleichen. K5 letzter Wert 2026-12-31. K6 neu. K7 zwei Anfragen, rund 9 s. Publikation: Datensatz täglich erneuert, verfuegbar_nach_tagen 1. VORBEHALTE: (1) Strukturbruch 2026-05-18 durch das neue System Motus: Mai bis August 2026 Stau, Nachholtage 2026-08-22, 2026-10-02 und 2026-10-09, seither auch Wochenendwerte; ab Oktober 2026 rund 5000 bis 6400 je Monat gegen 3800 bis 5500 im Jahr 2025. Für den Vorwärtstest ist 2026 darum nur beschränkt brauchbar. (2) Starker Wochentagseffekt (2010 bis 2020 im Mittel freitags 233, dienstags 93). (3) Mechanismus ist eine eigene Überlegung, keine Fachliteratur zu Aktienkursen gefunden; Branchenberichte nennen Bewilligungszahlen ein ungenaues Mass der Kapazität. (4) Gleiche Folgewerte 15,9% (vor allem Wochenenden mit 0). Widerrufe NICHT abgelegt: Im Altsystem stehen nur vollzogene Widerrufe (Rückschaufehler beim Ankündigungstag), und Motus zählt stattdessen Sistierungen. Nicht gegen Kurse geprüft.",
+    "reihen": [
+      "neue_lizenzen"
+    ],
+    "pruefung": {
+      "neue_lizenzen": {
+        "zeilen": 9862,
+        "erste": "2000-01-01",
+        "letzte": "2026-12-31",
+        "median_abstand_tage": 1,
+        "anteil_gleicher_folgewerte": 0.1586,
+        "min": 0,
+        "max": 1161
+      }
+    },
+    "aufgenommen_utc": "2027-01-01T16:12Z",
+    "geprueft_utc": "2027-01-01T16:12Z",
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "dsta_niederlande_auktionen",
+    "name": "DSTA Niederlande: Auktionen von Staatsanleihen und Schatzpapieren ab 1999",
+    "url": "https://www.dsta.nl/actueel/statistieken/veilingresultaten",
+    "domain": "dsta.nl",
+    "bereich": "Staat und Geldmarkt",
+    "status": "abgelehnt",
+    "prioritaet": "tief",
+    "mechanismus": "Auktionstage langer Laufzeiten: zusätzliches Zinsrisiko der Händler, wie bei finanzagentur_bund_auktionen.",
+    "grund": "Eigene Recherche Lauf 2027-01-01T16:04Z (offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren). Technisch baubar (zwei ODS-Dateien, CC0, ohne Login). Abgelehnt wegen Redundanz (Qualität vor Menge, Zusatz 2): Die Dateien enthalten keine Gebote, nur Menge, Preis und Rendite; eine schwache Auktion lässt sich also nicht erkennen. Übrig blieben reine Auktionstage, die finanzagentur_bund_auktionen und tesoro_spanien_auktionen für grössere Euro-Märkte schon abdecken.",
+    "reihen": [],
+    "geprueft_utc": "2027-01-01T16:12Z",
+    "herkunft": "eigene Recherche",
+    "aufgenommen_utc": null
+  },
+  {
+    "id": "neso_stromnachfrage_gb",
+    "name": "NESO: Stromnachfrage Grossbritannien ab 2001",
+    "url": "https://api.neso.energy/api/3/action/package_show?id=historic-demand-data",
+    "domain": "api.neso.energy",
+    "bereich": "Energie",
+    "status": "abgelehnt",
+    "prioritaet": "tief",
+    "mechanismus": "Stromnachfrage als Mass für Wetter und Industrieaktivität in Grossbritannien.",
+    "grund": "Eigene Recherche Lauf 2027-01-01T16:04Z (offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren). K4 nicht erfüllt: Laut Beschreibung des Datensatzes werden Nachfrage und Solarwerte nachträglich geändert, teils Monate später, und die Daten erscheinen mit 21 Tagen Verzug (damit auch K5 fraglich).",
+    "reihen": [],
+    "geprueft_utc": "2027-01-01T16:12Z",
+    "herkunft": "eigene Recherche",
+    "aufgenommen_utc": null
+  },
+  {
+    "id": "aofm_australien_auktionen",
+    "name": "AOFM Australien: Ergebnisse der Staatsanleihe-Auktionen ab 1982",
+    "url": "https://www.aofm.gov.au/data-hub",
+    "domain": "aofm.gov.au",
+    "bereich": "Staat und Geldmarkt",
+    "status": "fehler",
+    "prioritaet": "normal",
+    "mechanismus": "Schwache Nachfrage an einer Auktion könnte australische Zinsen und über sie rohstoffnahe Währungen und Anleihen einige Tage bewegen.",
+    "grund": "Eigene Recherche Lauf 2027-01-01T16:04Z (offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren). Seite liefert keine Antwort (Verbindung abgebrochen, zweiter Versuch Zeitüberschreitung); data.gov.au antwortet mit HTTP 503. Nicht umgangen, nächster Lauf erneut. Offen: K3 und ob die Datei Gebote enthält.",
+    "reihen": [],
+    "geprueft_utc": "2027-01-01T16:12Z",
+    "herkunft": "eigene Recherche",
+    "aufgenommen_utc": null
   }
 ]
