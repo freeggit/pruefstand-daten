@@ -1,0 +1,12 @@
+{
+  "neubau_wohnen": {
+    "einheit": "Anzahl Genehmigungen",
+    "beschreibung": "Erteilte Baugenehmigungen fuer neue Wohngebaeude in Austin, Texas, je Tag der Erteilung (Building Permit, Residential, New); 0 an Tagen ohne Genehmigung. Quelle: City of Austin, Austin Development Services, Open Data Portal",
+    "quelle_url": "https://data.austintexas.gov/Building-and-Development/Issued-Construction-Permits/3syk-w9eu",
+    "verdichtung": "Anzahl je Kalendertag (Ortsdatum Austin)",
+    "verfuegbar_nach_tagen": 2,
+    "publikation": "taeglich: Das Portal laedt den Datensatz morgens neu; der Stand vom 30.12.2026, 12:22 UTC, enthielt die Genehmigungen bis 29.12. (Feld :created_at). 2 Tage als Reserve, weil am 1.1.2027 die Ladung vom 31.12. noch fehlte. Gilt fuer das heutige Portal; fuer fruehere Jahrzehnte ist die Abrufbarkeit am Folgetag nicht belegt.",
+    "revidiert": "Register wird laufend gepflegt; einzelne Eintraege koennen sich nachtraeglich aendern",
+    "status": "aktiv"
+  }
+}
