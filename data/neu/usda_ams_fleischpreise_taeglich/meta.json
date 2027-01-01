@@ -1,0 +1,24 @@
+{
+  "rind_cutout_choice": {
+    "beschreibung": "Grosshandelswert eines Rinderschlachtkoerpers (Boxed Beef Cutout, Choice 600-900 Pfund, ausgehandelte Verkaeufe), USA national, LM_XB403 PM",
+    "einheit": "USD je 100 Pfund",
+    "lizenz": "US-Bundesbehoerde, gemeinfrei",
+    "publikation": "taeglich: der Bericht erscheint am Berichtstag gegen 15 Uhr Central Time (Feld published_date im Datamart, z.B. 31.12.2026 14:43 und 14:54); Berichte von Januar bis etwa Juni 2004 tragen das spaetere Ladedatum 2004; Berichte 2001 bis 2003 sind im Datamart ohne Wert.",
+    "quelle_url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2453/Current%20Cutout%20Values",
+    "revidiert": "selten: einzelne Berichte tragen ein spaeteres published_date (Korrektur oder Nachladung); der Datamart zeigt nur die letzte Fassung.",
+    "status": "aktiv",
+    "verdichtung": "keine; ein Nachmittagsbericht je Handelstag",
+    "verfuegbar_nach_tagen": 0
+  },
+  "schwein_cutout": {
+    "beschreibung": "Grosshandelswert eines Schweineschlachtkoerpers (Pork Carcass Cutout, FOB Plant, ausgehandelte Verkaeufe), USA national, LM_PK602 Nachmittag",
+    "einheit": "USD je 100 Pfund",
+    "lizenz": "US-Bundesbehoerde, gemeinfrei",
+    "publikation": "taeglich: der Bericht erscheint am Berichtstag gegen 15 Uhr Central Time (Feld published_date im Datamart, z.B. 31.12.2026 14:43 und 14:54); Berichte von Januar bis etwa Juni 2004 tragen das spaetere Ladedatum 2004; Berichte 2001 bis 2003 sind im Datamart ohne Wert.",
+    "quelle_url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2498/Cutout%20and%20Primal%20Values",
+    "revidiert": "selten: einzelne Berichte tragen ein spaeteres published_date (Korrektur oder Nachladung); der Datamart zeigt nur die letzte Fassung.",
+    "status": "aktiv",
+    "verdichtung": "keine; ein Nachmittagsbericht je Handelstag",
+    "verfuegbar_nach_tagen": 0
+  }
+}
