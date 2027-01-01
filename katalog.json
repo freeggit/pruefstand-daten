@@ -210,7 +210,7 @@
     "domain": "bankofengland.co.uk",
     "bereich": "Geldmarkt",
     "status": "aktiv",
-    "grund": "Alle Kriterien erfuellt. K1 taeglich (Bankarbeitstage, Median-Abstand 1 Tag). K2 Historie ab 1997-01-02 (7509 Werte), weit vor 31.12.2015. K3 offen, BoE IADB CSV-Export ohne Login/Schluessel. K4 punktgenau: administrierter Referenzsatz, nach Veroeffentlichung nicht revidiert. K5 laufend: letzter Wert 2026-09-21 (3 Tage alt). K6 neu: kein GBP-Geldmarktsatz im Spiegel vorhanden. K7 Umfang: 190 KB unkomprimiert, Abruf unter 2s. Pruefung: Min 0.0394 / Max 8.6068 Prozent (plausibel fuer Zeitraum 1997-2026, inkl. Nullzinsphase und Zinserhoehungszyklus ab 2022), Anteil gleicher Folgewerte 5.1% (unauffaellig). | Zusatz 5 (25.9.2026): Publikationsregel geprueft, Feld publikation ('taeglich', mit Beleg) im Manifest ergaenzt; verfuegbar_nach_tagen unveraendert korrekt (keine Wochenbuendelung festgestellt). | Abruffehler 2026-10-28T08Z: Parse-Fehler (HTML statt CSV), alte Datei bleibt; naechster Lauf erneut. | Lauf 2026-10-29T00:25Z: Abruf gescheitert (HTML statt CSV (moegliche Sperre BoE)), alte Dateien bleiben; Status unveraendert, naechster Lauf erneut.",
+    "grund": "Alle Kriterien erfuellt. K1 taeglich (Bankarbeitstage, Median-Abstand 1 Tag). K2 Historie ab 1997-01-02 (7509 Werte), weit vor 31.12.2015. K3 offen, BoE IADB CSV-Export ohne Login/Schluessel. K4 punktgenau: administrierter Referenzsatz, nach Veroeffentlichung nicht revidiert. K5 laufend: letzter Wert 2026-09-21 (3 Tage alt). K6 neu: kein GBP-Geldmarktsatz im Spiegel vorhanden. K7 Umfang: 190 KB unkomprimiert, Abruf unter 2s. Pruefung: Min 0.0394 / Max 8.6068 Prozent (plausibel fuer Zeitraum 1997-2026, inkl. Nullzinsphase und Zinserhoehungszyklus ab 2022), Anteil gleicher Folgewerte 5.1% (unauffaellig). | Zusatz 5 (25.9.2026): Publikationsregel geprueft, Feld publikation ('taeglich', mit Beleg) im Manifest ergaenzt; verfuegbar_nach_tagen unveraendert korrekt (keine Wochenbuendelung festgestellt). | Abruffehler 2026-10-28T08Z: Parse-Fehler (HTML statt CSV), alte Datei bleibt; naechster Lauf erneut. | Lauf 2026-10-29T00:25Z: Abruf gescheitert (HTML statt CSV (moegliche Sperre BoE)), alte Dateien bleiben; Status unveraendert, naechster Lauf erneut. | Lauf 2027-01-01T12Z: erster Abruf HTML statt CSV, zweiter im selben Lauf erfolgreich (letzte 2026-12-29). BEFUND: robots.txt der Bank of England sperrt /boeapps/iadb, und genau diesen Pfad nutzt das Skript. Entscheid Reto nötig: weiter abrufen, andere erlaubte Quelle suchen oder Quelle stilllegen.",
     "reihen": [
       "sonia"
     ],
@@ -13606,13 +13606,27 @@
     "url": "https://docs.cpuc.ca.gov/DecisionsSearchForm.aspx",
     "domain": "docs.cpuc.ca.gov",
     "bereich": "Staatliche Tarifentscheide Versorger",
-    "status": "kandidat",
+    "status": "abgelehnt",
     "prioritaet": "normal",
     "mechanismus": "Tarifentscheide setzen die erlaubte Rendite und die Erträge regulierter Versorger; Häufungen könnten den Sektor Versorger (XLU, mit den Müttern von PG&E, SCE und SDG&E) über 1 bis 20 Handelstage vom Weltindex abweichen lassen.",
-    "grund": "Lernrunde 2027-01-01: neuer Bereich, bisher nur Bundesbehörden (ferc_elibrary_verfuegungen), kein Regulator eines Bundesstaats. Literatur: Davidson 1984 und Ferris/Johnson/Shome 1986 (Journal of Financial Research) untersuchen die Reaktion von Versorgeraktien auf Tarifentscheide; gelesen wurden nur die bibliografischen Angaben, die Ergebnisse sind nicht geprüft. Veröffentlichte Effekte werden oft schwächer (L3). Geprüft: Suchseite ohne Login HTTP 200; robots.txt fehlt (404); Nutzungsbedingungen nicht gefunden, K3 offen. NÄCHSTER SCHRITT: Bedingungen suchen, Beginn der Liste und Publikationstag klären, Ereignistage bis 2020 zählen (nötig 30). Vorbehalte: nur ein Bundesstaat, kleiner Teil von XLU; Entscheidentwürfe liegen meist vorher auf, die Überraschung ist klein. Nichts abgelegt.",
+    "grund": "Lernrunde 2027-01-01: neuer Bereich, bisher nur Bundesbehörden (ferc_elibrary_verfuegungen), kein Regulator eines Bundesstaats. Literatur: Davidson 1984 und Ferris/Johnson/Shome 1986 (Journal of Financial Research) untersuchen die Reaktion von Versorgeraktien auf Tarifentscheide; gelesen wurden nur die bibliografischen Angaben, die Ergebnisse sind nicht geprüft. Veröffentlichte Effekte werden oft schwächer (L3). Geprüft: Suchseite ohne Login HTTP 200; robots.txt fehlt (404); Nutzungsbedingungen nicht gefunden, K3 offen. NÄCHSTER SCHRITT: Bedingungen suchen, Beginn der Liste und Publikationstag klären, Ereignistage bis 2020 zählen (nötig 30). Vorbehalte: nur ein Bundesstaat, kleiner Teil von XLU; Entscheidentwürfe liegen meist vorher auf, die Überraschung ist klein. Nichts abgelegt. | Geprüft Lauf 2027-01-01T12:09Z: ABGELEHNT. K3 wäre erfüllt (Conditions of Use: «considered in the public domain», Verbreitung im Rahmen des Gesetzes). Liste beginnt laut Suchseite erst mit Entscheiden ab Juli 2000; Trefferseiten nur zu 20 Zeilen, über Datumsfenster abrufbar (17 Anfragen, 20 s). Titelsuche «rate case», «GRC», «cost of capital», «revenue requirement», «rate increase»: 209 Dokumente; davon 51 Tage zu PG&E, SCE, SDG&E oder SoCalGas, 38 bis 2020. Ein grosser Teil davon sind Prognosen der Strombeschaffungskosten (ERRA, reine Durchreichung ohne Rendite) oder Verfahrensfragen; nach Abzug bleiben deutlich unter 30 echte Tarif- und Renditeentscheide bis 2020. Für 2014 bis 2016 findet die Titelsuche keinen einzigen Treffer zu diesen Versorgern, die Zählung ist also lückenhaft (uneinheitliche Dokumenttitel). Nicht gegen Kurse geprüft, nichts abgelegt.",
     "reihen": [],
     "aufgenommen_utc": "2027-01-01T09:40Z",
-    "geprueft_utc": "2027-01-01T09:40Z",
+    "geprueft_utc": "2027-01-01T12:09Z",
     "herkunft": "Lernrunde"
+  },
+  {
+    "id": "entsog_gasfluesse",
+    "name": "ENTSOG physische Gasflüsse nach Deutschland (Norwegen, Russland)",
+    "url": "https://transparency.entsog.eu/api/v1/operationalData",
+    "domain": "transparency.entsog.eu",
+    "bereich": "Rohstoffe und Logistik",
+    "status": "abgelehnt",
+    "prioritaet": "normal",
+    "mechanismus": "Ausfälle der Gaslieferungen aus Norwegen oder Russland verteuern Gas in Europa und könnten deutsche Aktien und die Chemie (EWG, BAS.DE) über 1 bis 20 Handelstage gegenüber dem Weltindex belasten.",
+    "grund": "Eigene Recherche Lauf 2027-01-01T12:09Z (Zusatz 2 Punkt 3; offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder sind gesperrt). Schnittstelle ohne Schlüssel erreichbar (HTTP 200), robots.txt erlaubt alles, Messpunkte Emden, Dornum, Greifswald und Velké Kapušany vorhanden. ABGELEHNT: K2, die Plattform hält nur ein rollendes Fenster von 5 Jahren (Befund aus entsog_gas_umm, 2026-12-10), das dort gefundene Archiv PhysicalFlow deckt 2016 bis 2020 ab, also Beginn nach dem 31.12.2015; zudem K3 nicht belegt: Die Nutzungsbedingungen behalten laut Suchauszug alle Rechte vor, eine Erlaubnis zur Weitergabe wurde nicht gefunden. Flussdaten selbst nicht abgerufen, nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": "2027-01-01T12:09Z",
+    "geprueft_utc": "2027-01-01T12:09Z"
   }
 ]
