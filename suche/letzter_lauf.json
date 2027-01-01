@@ -30,7 +30,7 @@
  "bausteine": 1,
  "stufen": {
   "suche": "vollständig",
-  "analyse": "ausstehend",
+  "analyse": "vollständig",
   "familie_v": "vollständig",
   "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
   "tests": "übersprungen",
@@ -191,5 +191,5 @@
   "neu_usda_ams_fleischpreise_taeglich_schwein_cutout_stand",
   "neu_usda_ams_fleischpreise_taeglich_schwein_cutout_z252"
  ],
- "gesamt": "teilweise"
+ "gesamt": "vollständig"
 }
