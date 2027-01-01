@@ -1,5 +1,5 @@
 {
- "erzeugt_utc": "2027-01-01T02:56:35Z",
+ "erzeugt_utc": "2027-01-01T03:04:47Z",
  "reihen": {
   "energie:preis_ch": {
    "dateien": [
@@ -59,12 +59,10 @@
     "data/hr/energie/preis_de_2027.csv.gz"
    ],
    "zeilen": 138002,
-   "letzte": "2027-01-01T22:45:00Z",
-   "einheit": "EUR/MWh",
-   "aufloesung": "1h",
-   "quelle": "energy-charts.info",
+   "fehler": "2027: The read operation timed out",
    "hinweis": "Zeitbudget 8 min erschöpft, fehlende Jahre folgen im nächsten Lauf",
-   "erste": "2015-01-01T00:00:00Z"
+   "erste": "2015-01-01T00:00:00Z",
+   "letzte": "2027-01-01T22:45:00Z"
   },
   "energie:erzeugung_de": {
    "dateien": [
