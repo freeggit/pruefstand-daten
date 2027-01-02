@@ -1,13 +1,13 @@
 {
- "status": "gesperrt",
+ "status": "ok",
  "revision_monat": "2027-01",
- "letzter_erfolg_utc": "2027-01-01T10:58:51Z",
+ "letzter_erfolg_utc": "2027-01-02T10:16:47Z",
  "kontakt_aus_secret": true,
  "kontakt_kennung": "7ec24a7d1e",
- "anzahl_403": 1,
- "erster_403_utc": "2027-01-01T10:59:03Z",
- "letzter_403_utc": "2027-01-01T10:59:03Z",
- "letzte_antwort": "https://www.sec.gov/Archives/edgar/full-index/2027/QTR1/master.gz | Antwort SEC: AccessDenied Access Denied FQFBP3PC4FRAHZZF kA3xZy9/GEUiF5YLM/hl35e631uv9KgXs/xId6J4e+Al3IzxCSCv0uFaHEcnTvEn5DkDCaPlQVbWrdeR5KlBZHvTbQ4KzZzV",
- "retry_after": null,
- "runner_ip": "20.169.124.49"
+ "runner_ip": "20.169.124.49",
+ "letzte_sperre": {
+  "erster_403_utc": "2027-01-01T10:59:03Z",
+  "letzter_403_utc": "2027-01-01T10:59:03Z",
+  "anzahl_403": 1
+ }
 }

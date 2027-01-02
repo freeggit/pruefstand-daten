@@ -1722,5 +1722,12 @@
   "meldungen": 16345,
   "sha256": "efb5103efd07a402d493585352cea539e62bcac19c7a2dbfac7c0fe8dcf2c533",
   "url": "https://www.sec.gov/Archives/edgar/full-index/2026/QTR4/master.gz"
+ },
+ "edgar_2027q1": {
+  "abruf_utc": "2027-01-02T10:16:53Z",
+  "bytes": 377,
+  "meldungen": 0,
+  "sha256": "b5d85a8526666c6b0b12b7767674f26993efcff2fd057a955cbe0e571a658c7a",
+  "url": "https://www.sec.gov/Archives/edgar/full-index/2027/QTR1/master.gz"
  }
 }
