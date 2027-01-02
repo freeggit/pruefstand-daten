@@ -5476,10 +5476,10 @@
     "bereich": "Firmenereignisse",
     "status": "fehler",
     "mechanismus": "Haeufungen von Orphan-Designationen und -Zulassungen veraendern kurzfristig die Erwartungen an Biotech-Pipelines und koennen IBB/XLV gegenueber dem Weltindex bewegen.",
-    "grund": "Lauf 2026-11-13T12:30Z: accessdata.fda.gov leitet die Abfrage auf /apology_objects/abuse-detection-apology.html um (HTTP 404, Missbrauchserkennung der FDA) = Sperre wie 403; nicht umgangen, naechster Lauf erneut. Vorher: Historie ab 1983, Datum der Designation je Eintrag. | Vorher: Lernrunde 2026-11-13: Firmenereignisse erste Prioritaet (Zusatz 8); Historie ab 1983 (vor 1990, zweite Prioritaet); Datum der Designation je Eintrag, Export als Tabelle; HTTP 302 auf Suchmaske, aus dieser Umgebung erreichbar. Unabhaengig von fda_zulassungen (eigene Datenbank). | Erneut 2026-11-14T04:20Z: weiterhin Umleitung auf abuse-detection-apology (Sperre), nicht umgangen. | Test 2026-11-15T00:10Z: accessdata.fda.gov leitet weiterhin um (HTTP 302, Missbrauchserkennung); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-16T04:20Z: accessdata.fda.gov leitet weiterhin auf abuse-detection-apology um (HTTP 302); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-17T08:17Z: accessdata.fda.gov weiterhin Umleitung auf abuse-detection-apology (404); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-18T08:15Z: accessdata.fda.gov weiterhin Umleitung auf abuse-detection-apology (HTTP 302); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-19T08:20Z: weiterhin Umleitung auf abuse-detection-apology (Sperre); nicht umgangen, naechster Lauf erneut. | Test 2026-11-20T16:10Z: weiterhin HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, naechster Lauf erneut. | Erneut 2026-11-22T04:25Z: weiter Umleitung auf abuse-detection-apology (Sperre), nicht umgangen. | Erneut 2026-11-23T08:15Z: weiter Umleitung (302) auf abuse-detection-apology (Sperre), nicht umgangen. | Erneut 2026-11-24T20:30Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-26T00:15Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T08:10Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T16:08Z: HTTP 302 auf abuse-detection-apology; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T04:30Z: HTTP 302 (Umleitung Missbrauchserkennung); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-01T08:35Z: HTTP 302 (Weiterleitung wie zuvor auf Missbrauchsseite); nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-02T12:15Z: HTTP 302 auf FDA-Missbrauchserkennung; nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-03T12:15Z: HTTP 302 auf abuse-detection-apology (Missbrauchserkennung); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-04T16:15Z: HTTP 302 auf abuse-detection-apology (Missbrauchserkennung); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-05T16:10Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-06T16:15Z: HTTP 404 (Missbrauchserkennung); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-07T16:08Z: HTTP 302 auf abuse-detection-apology (Missbrauchserkennung); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-09T00:10Z: HTTP 302 auf abuse-detection-apology (Missbrauchserkennung); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-10T04:10Z: HTTP 302 auf abuse-detection-apology; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-11T04:08Z: HTTP 302 auf abuse-detection-apology; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-12T04:10Z: Umleitung auf FDA-Missbrauchserkennung (abuse-detection-apology, HTTP 404); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-13T08:30Z: HTTP 302 auf abuse-detection-apology (FDA-Missbrauchserkennung); nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-14T16:30Z: weiterhin Umleitung auf Missbrauchserkennung (HTTP 404 apology); unverändert, nicht umgangen; nächster Lauf erneut. | Nachtest 2026-12-16T00:10Z: weiter Umleitung auf abuse-detection-apology (HTTP 404); unverändert, nicht umgangen; nächster Lauf erneut. | Nachtest 2026-12-17T00:07Z: weiter Umleitung auf abuse-detection-apology (HTTP 404); unverändert, nicht umgangen; nächster Lauf erneut. | Nachtest 2026-12-18T00:20Z: HTTP 404; unverändert, nicht umgangen; nächster Lauf erneut. | Nachtest 2026-12-19T04:20Z: HTTP 302 auf abuse-detection-apology (Missbrauchserkennung); unverändert, nicht umgangen; nächster Lauf erneut. | Lauf 2026-12-20T04:30Z: Erreichbarkeit nachgetestet, Befund unveraendert (Sperre/Hindernis nicht umgangen). | Nachtest 2026-12-21T20:13Z: HTTP 404 auf der Katalog-URL (nur Erreichbarkeit geprüft, bisheriges Hindernis nicht als behoben belegt); nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-22T20:06Z: HTTP 302 (Weiterleitung, nicht verfolgt); nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-23T08:04Z: HTTP 302 (Weiterleitung, nicht verfolgt); nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-24T08:28Z: HTTP 302 auf die Missbrauchs-Hinweisseite der FDA; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-25T08:08Z: HTTP 302 auf die Missbrauchs-Hinweisseite der FDA; nicht umgangen, nächster Lauf erneut. | Test 2026-12-26T08:08Z: HTTP 404 (Missbrauchserkennung der FDA); nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-27T04:08Z: HTTP 404; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-28T04:17Z: HTTP 302 auf die Missbrauchs-Hinweisseite der FDA; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-29T04:08Z: HTTP 302 auf die Missbrauchs-Hinweisseite der FDA; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-30T04:08Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-31T04:10Z: Umleitung auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2027-01-01T04:08Z: Umleitung auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut.",
+    "grund": "Lauf 2026-11-13T12:30Z: accessdata.fda.gov leitet die Abfrage auf /apology_objects/abuse-detection-apology.html um (HTTP 404, Missbrauchserkennung der FDA) = Sperre wie 403; nicht umgangen, naechster Lauf erneut. Vorher: Historie ab 1983, Datum der Designation je Eintrag. | Vorher: Lernrunde 2026-11-13: Firmenereignisse erste Prioritaet (Zusatz 8); Historie ab 1983 (vor 1990, zweite Prioritaet); Datum der Designation je Eintrag, Export als Tabelle; HTTP 302 auf Suchmaske, aus dieser Umgebung erreichbar. Unabhaengig von fda_zulassungen (eigene Datenbank). | Erneut 2026-11-14T04:20Z: weiterhin Umleitung auf abuse-detection-apology (Sperre), nicht umgangen. | Test 2026-11-15T00:10Z: accessdata.fda.gov leitet weiterhin um (HTTP 302, Missbrauchserkennung); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-16T04:20Z: accessdata.fda.gov leitet weiterhin auf abuse-detection-apology um (HTTP 302); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-17T08:17Z: accessdata.fda.gov weiterhin Umleitung auf abuse-detection-apology (404); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-18T08:15Z: accessdata.fda.gov weiterhin Umleitung auf abuse-detection-apology (HTTP 302); Sperre nicht umgangen, naechster Lauf erneut. | Test 2026-11-19T08:20Z: weiterhin Umleitung auf abuse-detection-apology (Sperre); nicht umgangen, naechster Lauf erneut. | Test 2026-11-20T16:10Z: weiterhin HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, naechster Lauf erneut. | Erneut 2026-11-22T04:25Z: weiter Umleitung auf abuse-detection-apology (Sperre), nicht umgangen. | Erneut 2026-11-23T08:15Z: weiter Umleitung (302) auf abuse-detection-apology (Sperre), nicht umgangen. | Erneut 2026-11-24T20:30Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-26T00:15Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-27T08:10Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-28T16:08Z: HTTP 302 auf abuse-detection-apology; nicht umgangen, nächster Lauf erneut. | Erneut 2026-11-30T04:30Z: HTTP 302 (Umleitung Missbrauchserkennung); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-01T08:35Z: HTTP 302 (Weiterleitung wie zuvor auf Missbrauchsseite); nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-02T12:15Z: HTTP 302 auf FDA-Missbrauchserkennung; nicht umgangen, naechster Lauf erneut. | Erneut 2026-12-03T12:15Z: HTTP 302 auf abuse-detection-apology (Missbrauchserkennung); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-04T16:15Z: HTTP 302 auf abuse-detection-apology (Missbrauchserkennung); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-05T16:10Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-06T16:15Z: HTTP 404 (Missbrauchserkennung); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-07T16:08Z: HTTP 302 auf abuse-detection-apology (Missbrauchserkennung); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-09T00:10Z: HTTP 302 auf abuse-detection-apology (Missbrauchserkennung); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-10T04:10Z: HTTP 302 auf abuse-detection-apology; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-11T04:08Z: HTTP 302 auf abuse-detection-apology; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-12T04:10Z: Umleitung auf FDA-Missbrauchserkennung (abuse-detection-apology, HTTP 404); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-13T08:30Z: HTTP 302 auf abuse-detection-apology (FDA-Missbrauchserkennung); nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-14T16:30Z: weiterhin Umleitung auf Missbrauchserkennung (HTTP 404 apology); unverändert, nicht umgangen; nächster Lauf erneut. | Nachtest 2026-12-16T00:10Z: weiter Umleitung auf abuse-detection-apology (HTTP 404); unverändert, nicht umgangen; nächster Lauf erneut. | Nachtest 2026-12-17T00:07Z: weiter Umleitung auf abuse-detection-apology (HTTP 404); unverändert, nicht umgangen; nächster Lauf erneut. | Nachtest 2026-12-18T00:20Z: HTTP 404; unverändert, nicht umgangen; nächster Lauf erneut. | Nachtest 2026-12-19T04:20Z: HTTP 302 auf abuse-detection-apology (Missbrauchserkennung); unverändert, nicht umgangen; nächster Lauf erneut. | Lauf 2026-12-20T04:30Z: Erreichbarkeit nachgetestet, Befund unveraendert (Sperre/Hindernis nicht umgangen). | Nachtest 2026-12-21T20:13Z: HTTP 404 auf der Katalog-URL (nur Erreichbarkeit geprüft, bisheriges Hindernis nicht als behoben belegt); nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-22T20:06Z: HTTP 302 (Weiterleitung, nicht verfolgt); nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-23T08:04Z: HTTP 302 (Weiterleitung, nicht verfolgt); nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-24T08:28Z: HTTP 302 auf die Missbrauchs-Hinweisseite der FDA; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-25T08:08Z: HTTP 302 auf die Missbrauchs-Hinweisseite der FDA; nicht umgangen, nächster Lauf erneut. | Test 2026-12-26T08:08Z: HTTP 404 (Missbrauchserkennung der FDA); nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-27T04:08Z: HTTP 404; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-28T04:17Z: HTTP 302 auf die Missbrauchs-Hinweisseite der FDA; nicht umgangen, nächster Lauf erneut. | Nachtest 2026-12-29T04:08Z: HTTP 302 auf die Missbrauchs-Hinweisseite der FDA; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-30T04:08Z: HTTP 302 auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-31T04:10Z: Umleitung auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2027-01-01T04:08Z: Umleitung auf abuse-detection-apology (Sperre); nicht umgangen, nächster Lauf erneut. | Erneut 2027-01-02T04:12Z: HTTP 404; nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-11-13T09:50Z",
-    "geprueft_utc": "2027-01-01T04:08Z",
+    "geprueft_utc": "2027-01-02T04:12Z",
     "prioritaet": "hoch"
   },
   {
@@ -12796,10 +12796,10 @@
     "status": "fehler",
     "prioritaet": "tief",
     "mechanismus": "Schwache Nachfrage an einer französischen Staatsauktion zeigt Misstrauen gegenüber Frankreichs Finanzen und könnte Renditen im Euroraum treiben und europäische Aktien (EWG) einige Tage gegenüber dem Weltindex belasten.",
-    "grund": "Eigene Recherche Lauf 2026-12-29T04:08Z (offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren). HTTP 403 mit Bot-Schutz auf allen vier geprüften Adressen (auch robots.txt); nicht umgangen, nächster Lauf erneut. Eine Zusammenstellung Dritter (fgeerolf.com) wird nicht verwendet. Tief: Auktionen USA, Deutschland, Spanien und Japan sind schon aktiv. Nichts abgelegt. | Erneut 2026-12-30T04:08Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-31T04:10Z: HTTP 403 (auch robots.txt); nicht umgangen, nächster Lauf erneut. | Erneut 2027-01-01T04:08Z: HTTP 403 (robots.txt); nicht umgangen, nächster Lauf erneut.",
+    "grund": "Eigene Recherche Lauf 2026-12-29T04:08Z (offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren). HTTP 403 mit Bot-Schutz auf allen vier geprüften Adressen (auch robots.txt); nicht umgangen, nächster Lauf erneut. Eine Zusammenstellung Dritter (fgeerolf.com) wird nicht verwendet. Tief: Auktionen USA, Deutschland, Spanien und Japan sind schon aktiv. Nichts abgelegt. | Erneut 2026-12-30T04:08Z: HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-31T04:10Z: HTTP 403 (auch robots.txt); nicht umgangen, nächster Lauf erneut. | Erneut 2027-01-01T04:08Z: HTTP 403 (robots.txt); nicht umgangen, nächster Lauf erneut. | Erneut 2027-01-02T04:12Z: HTTP 403; nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-12-29T04:08Z",
-    "geprueft_utc": "2027-01-01T04:08Z",
+    "geprueft_utc": "2027-01-02T04:12Z",
     "herkunft": "eigene Recherche"
   },
   {
@@ -12811,10 +12811,10 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Schwache Nachfrage an einer italienischen Staatsauktion war in der Eurokrise ein direktes Stresszeichen; sie könnte europäische Aktien (EWG) und Banken (XLF) einige Tage gegenüber dem Weltindex belasten.",
-    "grund": "Eigene Recherche Lauf 2026-12-29T04:08Z (offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren). dt.mef.gov.it antwortet schon bei robots.txt mit HTTP 403 (Access Denied); nicht umgangen, nächster Lauf erneut. Die Banca d'Italia (bancaditalia.it, Risultati aste) ist erreichbar; auf der Übersichtsseite war keine Datei mit der Historie zu finden, eine weitere Suche dort steht aus. Nichts abgelegt. | Erneut 2026-12-30T04:08Z: robots.txt HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-31T04:10Z: robots.txt HTTP 403, die Seite zu den Emissionen antwortete dagegen einmal mit HTTP 200; wegen der gesperrten robots.txt nichts weiter abgerufen; nicht umgangen, nächster Lauf erneut. | Erneut 2027-01-01T04:08Z: robots.txt HTTP 403; nicht umgangen, nächster Lauf erneut.",
+    "grund": "Eigene Recherche Lauf 2026-12-29T04:08Z (offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren). dt.mef.gov.it antwortet schon bei robots.txt mit HTTP 403 (Access Denied); nicht umgangen, nächster Lauf erneut. Die Banca d'Italia (bancaditalia.it, Risultati aste) ist erreichbar; auf der Übersichtsseite war keine Datei mit der Historie zu finden, eine weitere Suche dort steht aus. Nichts abgelegt. | Erneut 2026-12-30T04:08Z: robots.txt HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2026-12-31T04:10Z: robots.txt HTTP 403, die Seite zu den Emissionen antwortete dagegen einmal mit HTTP 200; wegen der gesperrten robots.txt nichts weiter abgerufen; nicht umgangen, nächster Lauf erneut. | Erneut 2027-01-01T04:08Z: robots.txt HTTP 403; nicht umgangen, nächster Lauf erneut. | Erneut 2027-01-02T04:12Z: robots.txt HTTP 403; nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2026-12-29T04:08Z",
-    "geprueft_utc": "2027-01-01T04:08Z",
+    "geprueft_utc": "2027-01-02T04:12Z",
     "herkunft": "eigene Recherche"
   },
   {
@@ -13776,6 +13776,69 @@
     ],
     "aufgenommen_utc": "2027-01-02T00:28Z",
     "geprueft_utc": "2027-01-02T00:28Z",
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "usda_fgis_getreideexporte",
+    "name": "USDA FGIS: zur Ausfuhr geprüfter Mais, Sojabohnen und Weizen, Tonnen je Tag, ab 1983",
+    "url": "https://fgisonline.ams.usda.gov/ExportGrainReport/default.aspx",
+    "domain": "fgisonline.ams.usda.gov",
+    "bereich": "Rohstoffe und Logistik",
+    "status": "aktiv",
+    "prioritaet": "hoch",
+    "mechanismus": "Die Verladungen zeigen die tatsächliche Auslandsnachfrage nach US-Getreide; überraschend hohe oder tiefe Wochen könnten Agrarrohstoffe (DBA) und über Erlöse und Fracht Rohstoff- und Transportwerte (XLB, XLI) einige Tage gegenüber dem Weltindex bewegen.",
+    "grund": "Eigene Recherche Lauf 2027-01-02T04:04Z (offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren; Zusatz 4: Beginn vor 1990, brauchbar für die Familie Langzeit). K1 Median 1 Tag, keine Lücke. K2 ab 1983-01-01. K3 offene CSV-Dateien ohne Login, US-Bundesbehörde, laut USDA-Richtlinie gelten die meisten Inhalte als gemeinfrei (nur über Suchauszüge gelesen, usda.gov antwortet mit HTTP 403); keine robots.txt (404). K5 letzter Wert 2026-12-24, 9 Tage alt; wegen der Wochenpublikation kann der letzte Wert kurz vor dem Montagsbericht 11 Tage alt sein. K6 neu. K7 erster Abruf 44 Dateien in 35 s, danach nur geänderte Jahresdateien (If-Modified-Since, 4 s). Gegenprobe: Wochensummen bis 2026-12-24, 2026-12-17 und 2025-12-25 stimmen für alle drei Reihen auf die Tonne mit dem amtlichen Wochenbericht WA_GR101 vom 28.12.2026 überein. Publikation wöchentlich montags für die Woche bis Donnerstag, verfuegbar_nach_tagen 11. Gezählt sind nur Scheine aus der laufenden Berichtswoche, damit nichts Nachgereichtes einfliesst. Ausgeschlossen sind dadurch 8,2% der Tonnen 1983, 3,7% 1984, 0,6 bis 1,6% 1985 bis 1989, danach höchstens 0,11%. VORBEHALTE: (1) K4 eingeschränkt: USDA berichtigt einzelne Scheine nachträglich, abgeschlossene Jahresdateien wurden noch Monate später erneuert (2025 am 2026-06-08, 2022 am 2025-08-04); Umfang nicht beobachtet, in einigen Wochen gegen diesen Stand vergleichen. (2) Ob die Tageswerte selbst schon in den 1980er Jahren öffentlich waren, ist nicht belegt; belegt ist ein Wochenbericht für 1988 bis 1991 durch die Studie von Colling, Irwin und Zulauf (1996). (3) Diese Studie findet an Terminkursen nur für Sojabohnen durchgehend eine Reaktion, und sie ist klein (unter 2% der Kursänderung); veröffentlicht, evtl. abgeschwächt (L3). (4) Starke Ernte-Saison, Veränderung gegenüber Vorjahr sinnvoll. Drei Reihen, weil drei verschiedene Rohstoffe. Nicht gegen Kurse geprüft.",
+    "reihen": [
+      "mais",
+      "sojabohnen",
+      "weizen"
+    ],
+    "pruefung": {
+      "mais": {
+        "zeilen": 16064,
+        "erste": "1983-01-01",
+        "letzte": "2026-12-24",
+        "median_abstand_tage": 1,
+        "anteil_gleicher_folgewerte": 0.0006,
+        "min": 0,
+        "max": 690716
+      },
+      "sojabohnen": {
+        "zeilen": 16064,
+        "erste": "1983-01-01",
+        "letzte": "2026-12-24",
+        "median_abstand_tage": 1,
+        "anteil_gleicher_folgewerte": 0.011,
+        "min": 0,
+        "max": 783941
+      },
+      "weizen": {
+        "zeilen": 16064,
+        "erste": "1983-01-01",
+        "letzte": "2026-12-24",
+        "median_abstand_tage": 1,
+        "anteil_gleicher_folgewerte": 0.0012,
+        "min": 0,
+        "max": 407025
+      }
+    },
+    "aufgenommen_utc": "2027-01-02T04:12Z",
+    "geprueft_utc": "2027-01-02T04:12Z",
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "smard_prognose_wind_pv",
+    "name": "SMARD (Bundesnetzagentur): Day-Ahead-Prognose Wind und Photovoltaik Deutschland, ab 2015",
+    "url": "https://www.smard.de/app/chart_data/5097/DE/index_day.json",
+    "domain": "smard.de",
+    "bereich": "Rohstoffe",
+    "status": "abgelehnt",
+    "prioritaet": "normal",
+    "mechanismus": "Wenig Wind und Sonne erhöhen den Gasbedarf und die Strompreise und könnten die deutsche Industrie (EWG) einige Tage belasten.",
+    "grund": "Eigene Recherche Lauf 2027-01-02T04:04Z. K6/Redundanz (Zusatz 2 und 3): Der Spiegel main holt bereits die tatsächliche Stromerzeugung nach Energieträger für Deutschland (energy-charts public_power) und den Strompreis DE-LU; die Prognose desselben Tages misst im Kern dasselbe. Technisch abrufbar (HTTP 200, Tageswerte ab 2015-01-01, Lizenz der Marktdaten laut Suchauszug CC BY 4.0). Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": "2027-01-02T04:12Z",
+    "geprueft_utc": "2027-01-02T04:12Z",
     "herkunft": "eigene Recherche"
   }
 ]

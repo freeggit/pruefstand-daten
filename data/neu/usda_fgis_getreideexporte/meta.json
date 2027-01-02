@@ -1,0 +1,29 @@
+{
+  "mais": {
+    "beschreibung": "Mais: in den USA zur Ausfuhr geprueftes und gewogenes Getreide, Tonnen nach Tag des Pruefscheins, 0 an Tagen ohne Schein. Nur Scheine aus der laufenden Berichtswoche (Freitag bis Donnerstag); spaeter gemeldete Scheine fehlen.",
+    "einheit": "Tonnen je Tag",
+    "publikation": "woechentlich (USDA-Bericht WA_GR101 «Grains Inspected and/or Weighed for Export» jeweils montags fuer die Woche bis Donnerstag; Freitagswert also nach 10 Tagen, bei Feiertag am Montag nach 11)",
+    "quelle_url": "https://fgisonline.ams.usda.gov/ExportGrainReport/default.aspx",
+    "revidiert": false,
+    "verdichtung": "Summe je Tag",
+    "verfuegbar_nach_tagen": 11
+  },
+  "sojabohnen": {
+    "beschreibung": "Sojabohnen: in den USA zur Ausfuhr geprueftes und gewogenes Getreide, Tonnen nach Tag des Pruefscheins, 0 an Tagen ohne Schein. Nur Scheine aus der laufenden Berichtswoche (Freitag bis Donnerstag); spaeter gemeldete Scheine fehlen.",
+    "einheit": "Tonnen je Tag",
+    "publikation": "woechentlich (USDA-Bericht WA_GR101 «Grains Inspected and/or Weighed for Export» jeweils montags fuer die Woche bis Donnerstag; Freitagswert also nach 10 Tagen, bei Feiertag am Montag nach 11)",
+    "quelle_url": "https://fgisonline.ams.usda.gov/ExportGrainReport/default.aspx",
+    "revidiert": false,
+    "verdichtung": "Summe je Tag",
+    "verfuegbar_nach_tagen": 11
+  },
+  "weizen": {
+    "beschreibung": "Weizen: in den USA zur Ausfuhr geprueftes und gewogenes Getreide, Tonnen nach Tag des Pruefscheins, 0 an Tagen ohne Schein. Nur Scheine aus der laufenden Berichtswoche (Freitag bis Donnerstag); spaeter gemeldete Scheine fehlen.",
+    "einheit": "Tonnen je Tag",
+    "publikation": "woechentlich (USDA-Bericht WA_GR101 «Grains Inspected and/or Weighed for Export» jeweils montags fuer die Woche bis Donnerstag; Freitagswert also nach 10 Tagen, bei Feiertag am Montag nach 11)",
+    "quelle_url": "https://fgisonline.ams.usda.gov/ExportGrainReport/default.aspx",
+    "revidiert": false,
+    "verdichtung": "Summe je Tag",
+    "verfuegbar_nach_tagen": 11
+  }
+}
