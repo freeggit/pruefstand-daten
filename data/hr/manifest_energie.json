@@ -1,5 +1,5 @@
 {
- "erzeugt_utc": "2027-01-01T03:21:53Z",
+ "erzeugt_utc": "2027-01-02T02:31:05Z",
  "reihen": {
   "energie:preis_ch": {
    "dateien": [
@@ -18,7 +18,7 @@
     "data/hr/energie/preis_ch_2027.csv.gz"
    ],
    "zeilen": 109268,
-   "fehler": "2026: The read operation timed out",
+   "fehler": "2026: HTTP Error 503: Service Unavailable",
    "erste": "2015-01-01T00:00:00Z",
    "letzte": "2027-01-01T22:45:00Z"
   },
@@ -35,12 +35,15 @@
     "data/hr/energie/erzeugung_ch_2023.csv.gz",
     "data/hr/energie/erzeugung_ch_2024.csv.gz",
     "data/hr/energie/erzeugung_ch_2025.csv.gz",
-    "data/hr/energie/erzeugung_ch_2026.csv.gz"
+    "data/hr/energie/erzeugung_ch_2026.csv.gz",
+    "data/hr/energie/erzeugung_ch_2027.csv.gz"
    ],
-   "zeilen": 105091,
+   "zeilen": 105115,
+   "letzte": "2027-01-01T22:00:00Z",
+   "einheit": "MW",
+   "quelle": "energy-charts.info",
    "fehler": "2026: The read operation timed out",
-   "erste": "2015-01-01T00:00:00Z",
-   "letzte": "2026-12-27T18:00:00Z"
+   "erste": "2015-01-01T00:00:00Z"
   },
   "energie:preis_de": {
    "dateien": [
@@ -58,8 +61,8 @@
     "data/hr/energie/preis_de_2026.csv.gz",
     "data/hr/energie/preis_de_2027.csv.gz"
    ],
-   "zeilen": 138002,
-   "letzte": "2027-01-01T22:45:00Z",
+   "zeilen": 138098,
+   "letzte": "2027-01-02T22:45:00Z",
    "einheit": "EUR/MWh",
    "aufloesung": "1h",
    "quelle": "energy-charts.info",
@@ -79,12 +82,15 @@
     "data/hr/energie/erzeugung_de_2023.csv.gz",
     "data/hr/energie/erzeugung_de_2024.csv.gz",
     "data/hr/energie/erzeugung_de_2025.csv.gz",
-    "data/hr/energie/erzeugung_de_2026.csv.gz"
+    "data/hr/energie/erzeugung_de_2026.csv.gz",
+    "data/hr/energie/erzeugung_de_2027.csv.gz"
    ],
-   "zeilen": 420375,
+   "zeilen": 420478,
+   "letzte": "2027-01-02T00:30:00Z",
+   "einheit": "MW",
+   "quelle": "energy-charts.info",
    "hinweis": "Zeitbudget 8 min erschöpft, fehlende Jahre folgen im nächsten Lauf",
-   "erste": "2015-01-01T00:00:00Z",
-   "letzte": "2026-12-27T21:30:00Z"
+   "erste": "2015-01-01T00:00:00Z"
   }
  },
  "teile": [
