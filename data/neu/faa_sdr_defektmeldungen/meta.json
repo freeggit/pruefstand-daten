@@ -1,0 +1,22 @@
+{
+ "meldungen": {
+  "einheit": "Meldungen je Tag",
+  "quelle_url": "https://www.faa.gov/av-info/download_SDR",
+  "verdichtung": "Anzahl je Eingangstag (US-Ostkueste); nur Meldungen mit Eingang 0 bis 30 Tage nach dem Vorfall; 0 an Tagen ohne Eingang; Ausfallstrecken ab 4 Tagen ohne Zeile",
+  "verfuegbar_nach_tagen": 2,
+  "revidiert": false,
+  "publikation": "taeglich (beobachtet am 2027-01-02: Jahresdatei enthaelt Eingaenge bis 2026-12-31 20:35 Uhr Ostkueste; die FAA nennt keine Frist. Ob die Meldungen frueher ebenso schnell oeffentlich abrufbar waren, ist nicht belegt)",
+  "vollabruf_utc": "2027-01-02T16:09:48+00:00",
+  "beschreibung": "Bei der FAA eingegangene Defektmeldungen zu Flugzeugen (Service Difficulty Reports), alle Melder"
+ },
+ "ungeplante_landungen": {
+  "einheit": "Meldungen je Tag",
+  "quelle_url": "https://www.faa.gov/av-info/download_SDR",
+  "verdichtung": "Anzahl je Eingangstag (US-Ostkueste); nur Meldungen mit Eingang 0 bis 30 Tage nach dem Vorfall; 0 an Tagen ohne Eingang; Ausfallstrecken ab 4 Tagen ohne Zeile",
+  "verfuegbar_nach_tagen": 2,
+  "revidiert": false,
+  "publikation": "taeglich (beobachtet am 2027-01-02: Jahresdatei enthaelt Eingaenge bis 2026-12-31 20:35 Uhr Ostkueste; die FAA nennt keine Frist. Ob die Meldungen frueher ebenso schnell oeffentlich abrufbar waren, ist nicht belegt)",
+  "vollabruf_utc": "2027-01-02T16:09:48+00:00",
+  "beschreibung": "Davon Meldungen mit ungeplanter Landung (PrecautionaryProcedure A bis D enthaelt Code A, unscheduled landing, laut SDRS Field Instructions)"
+ }
+}

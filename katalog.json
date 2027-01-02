@@ -210,7 +210,7 @@
     "domain": "bankofengland.co.uk",
     "bereich": "Geldmarkt",
     "status": "aktiv",
-    "grund": "Alle Kriterien erfuellt. K1 taeglich (Bankarbeitstage, Median-Abstand 1 Tag). K2 Historie ab 1997-01-02 (7509 Werte), weit vor 31.12.2015. K3 offen, BoE IADB CSV-Export ohne Login/Schluessel. K4 punktgenau: administrierter Referenzsatz, nach Veroeffentlichung nicht revidiert. K5 laufend: letzter Wert 2026-09-21 (3 Tage alt). K6 neu: kein GBP-Geldmarktsatz im Spiegel vorhanden. K7 Umfang: 190 KB unkomprimiert, Abruf unter 2s. Pruefung: Min 0.0394 / Max 8.6068 Prozent (plausibel fuer Zeitraum 1997-2026, inkl. Nullzinsphase und Zinserhoehungszyklus ab 2022), Anteil gleicher Folgewerte 5.1% (unauffaellig). | Zusatz 5 (25.9.2026): Publikationsregel geprueft, Feld publikation ('taeglich', mit Beleg) im Manifest ergaenzt; verfuegbar_nach_tagen unveraendert korrekt (keine Wochenbuendelung festgestellt). | Abruffehler 2026-10-28T08Z: Parse-Fehler (HTML statt CSV), alte Datei bleibt; naechster Lauf erneut. | Lauf 2026-10-29T00:25Z: Abruf gescheitert (HTML statt CSV (moegliche Sperre BoE)), alte Dateien bleiben; Status unveraendert, naechster Lauf erneut. | Lauf 2027-01-01T12Z: erster Abruf HTML statt CSV, zweiter im selben Lauf erfolgreich (letzte 2026-12-29). BEFUND: robots.txt der Bank of England sperrt /boeapps/iadb, und genau diesen Pfad nutzt das Skript. Entscheid Reto nötig: weiter abrufen, andere erlaubte Quelle suchen oder Quelle stilllegen.",
+    "grund": "Alle Kriterien erfuellt. K1 taeglich (Bankarbeitstage, Median-Abstand 1 Tag). K2 Historie ab 1997-01-02 (7509 Werte), weit vor 31.12.2015. K3 offen, BoE IADB CSV-Export ohne Login/Schluessel. K4 punktgenau: administrierter Referenzsatz, nach Veroeffentlichung nicht revidiert. K5 laufend: letzter Wert 2026-09-21 (3 Tage alt). K6 neu: kein GBP-Geldmarktsatz im Spiegel vorhanden. K7 Umfang: 190 KB unkomprimiert, Abruf unter 2s. Pruefung: Min 0.0394 / Max 8.6068 Prozent (plausibel fuer Zeitraum 1997-2026, inkl. Nullzinsphase und Zinserhoehungszyklus ab 2022), Anteil gleicher Folgewerte 5.1% (unauffaellig). | Zusatz 5 (25.9.2026): Publikationsregel geprueft, Feld publikation ('taeglich', mit Beleg) im Manifest ergaenzt; verfuegbar_nach_tagen unveraendert korrekt (keine Wochenbuendelung festgestellt). | Abruffehler 2026-10-28T08Z: Parse-Fehler (HTML statt CSV), alte Datei bleibt; naechster Lauf erneut. | Lauf 2026-10-29T00:25Z: Abruf gescheitert (HTML statt CSV (moegliche Sperre BoE)), alte Dateien bleiben; Status unveraendert, naechster Lauf erneut. | Lauf 2027-01-01T12Z: erster Abruf HTML statt CSV, zweiter im selben Lauf erfolgreich (letzte 2026-12-29). BEFUND: robots.txt der Bank of England sperrt /boeapps/iadb, und genau diesen Pfad nutzt das Skript. Entscheid Reto nötig: weiter abrufen, andere erlaubte Quelle suchen oder Quelle stilllegen. | Abruf 2027-01-02T16:13Z gescheitert: Die Datenbank der Bank of England leitet auf eine Fehlerseite «Access denied» (HTTP 200) um; nicht umgangen, alte Dateien bleiben, nächster Lauf erneut.",
     "reihen": [
       "sonia"
     ],
@@ -1351,7 +1351,7 @@
     "status": "aktiv",
     "prioritaet": "hoch",
     "mechanismus": "BoE-Zinsentscheide sind ein eigenstaendiges geldpolitisches Ereignis wie FOMC/EZB (bereits in leitzins_aenderungstage); testet kurzfristige Reaktion GBP-naher Ziele (EWU, GBP-Paare) auf eine dritte grosse Notenbank mit sehr langer Reihe.",
-    "grund": "Oeffentliche Statistical-Interactive-Database ohne Login, taegliche Bank-Rate-Reihe seit 1975 dokumentiert (Aenderungstage weit vor 1990, Zusatz 4 Schwerpunkt). | Geprueft 2026-09-26T12:14:28Z: oeffentlicher CSV-Export der BoE Interactive Statistical Database (Serie IUDBEDR) ohne Login/Schluessel funktioniert; 13077 Zeilen, erste 1975-01-02, letzte 2026-09-24, Median-Abstand 1.0 Kalendertag(e), Anteil gleicher Folgewerte 96.4% (plausibel: Bank Rate aendert sich selten), Wertebereich 0.0-1.0% (plausibel). Alle Kriterien K1-K7 erfuellt. Aktiv als eigenstaendige dritte Notenbank neben FOMC/EZB (leitzins_aenderungstage). | Abruffehler 2026-10-28T08Z: zu wenige Daten, alte Datei bleibt. | Lauf 2026-10-29T00:25Z: Abruf gescheitert (keine/zu wenige Daten), alte Dateien bleiben; Status unveraendert, naechster Lauf erneut. | Lauf 2026-11-12T08:24Z: Abruf lieferte 'keine/zu wenige Daten' (auch bei Wiederholung); alte Datei bleibt stehen (letzte 2026-11-10), nächster Lauf erneut.",
+    "grund": "Oeffentliche Statistical-Interactive-Database ohne Login, taegliche Bank-Rate-Reihe seit 1975 dokumentiert (Aenderungstage weit vor 1990, Zusatz 4 Schwerpunkt). | Geprueft 2026-09-26T12:14:28Z: oeffentlicher CSV-Export der BoE Interactive Statistical Database (Serie IUDBEDR) ohne Login/Schluessel funktioniert; 13077 Zeilen, erste 1975-01-02, letzte 2026-09-24, Median-Abstand 1.0 Kalendertag(e), Anteil gleicher Folgewerte 96.4% (plausibel: Bank Rate aendert sich selten), Wertebereich 0.0-1.0% (plausibel). Alle Kriterien K1-K7 erfuellt. Aktiv als eigenstaendige dritte Notenbank neben FOMC/EZB (leitzins_aenderungstage). | Abruffehler 2026-10-28T08Z: zu wenige Daten, alte Datei bleibt. | Lauf 2026-10-29T00:25Z: Abruf gescheitert (keine/zu wenige Daten), alte Dateien bleiben; Status unveraendert, naechster Lauf erneut. | Lauf 2026-11-12T08:24Z: Abruf lieferte 'keine/zu wenige Daten' (auch bei Wiederholung); alte Datei bleibt stehen (letzte 2026-11-10), nächster Lauf erneut. | Abruf 2027-01-02T16:13Z gescheitert: Die Datenbank der Bank of England leitet auf eine Fehlerseite «Access denied» (HTTP 200) um; nicht umgangen, alte Dateien bleiben, nächster Lauf erneut. Zweiter Abruf 2027-01-02T16:20Z desselben Laufs gelang.",
     "aufgenommen_utc": "2026-09-26T09:40:47Z",
     "reihen": [
       "aenderungstage"
@@ -13696,9 +13696,9 @@
     "status": "fehler",
     "prioritaet": "normal",
     "mechanismus": "Schwache Nachfrage an einer Auktion könnte australische Zinsen und über sie rohstoffnahe Währungen und Anleihen einige Tage bewegen.",
-    "grund": "Eigene Recherche Lauf 2027-01-01T16:04Z (offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren). Seite liefert keine Antwort (Verbindung abgebrochen, zweiter Versuch Zeitüberschreitung); data.gov.au antwortet mit HTTP 503. Nicht umgangen, nächster Lauf erneut. Offen: K3 und ob die Datei Gebote enthält.",
+    "grund": "Eigene Recherche Lauf 2027-01-01T16:04Z (offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren). Seite liefert keine Antwort (Verbindung abgebrochen, zweiter Versuch Zeitüberschreitung); data.gov.au antwortet mit HTTP 503. Nicht umgangen, nächster Lauf erneut. Offen: K3 und ob die Datei Gebote enthält. | Erneut 2027-01-02T16:10Z: aofm.gov.au ohne Verbindung, data.gov.au HTTP 503; nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
-    "geprueft_utc": "2027-01-01T16:12Z",
+    "geprueft_utc": "2027-01-02T16:10Z",
     "herkunft": "eigene Recherche",
     "aufgenommen_utc": null
   },
@@ -13726,7 +13726,7 @@
     "status": "aktiv",
     "prioritaet": "normal",
     "mechanismus": "Viele Firmengründungen zeigen Risikobereitschaft und künftige Nachfrage kleiner Unternehmen, gehäufte Auflösungen zeigen Stress; das könnte zyklischen Konsum (XLY) und Finanzwerte (XLF) über 5 bis 20 Handelstage gegenüber dem Weltindex stützen oder belasten.",
-    "grund": "Eigene Recherche Lauf 2027-01-02T00:04Z (Zusatz 6 Punkt 5; offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren). Gezählt nach Eingangsdatum (receiveddate), nicht nach entityformdate: dieses ist ein Wirksamkeitsdatum mit Häufung am 1. Januar. K1 Median 1 Tag. K2 ab 2005-01-01; das Register reicht bis 1864 zurück, die heutigen Vorgangsarten gelten aber erst seit 2004, darum keine Langzeit-Reihe. K3 offene Schnittstelle ohne Schlüssel, Metadaten «Public Domain»; die Nutzungsbedingungen verlangen einen Hinweistext (wörtlich im meta.json, Feld hinweis, und im README) und behalten dem Staat vor, die Nutzung zu beenden; anders als bei chicago_baugenehmigungen keine Freistellung von Ansprüchen. K4 Vorgangsregister; das Portal behält sich Änderungen vor, nicht beobachtet, in einigen Wochen gegen diesen Stand vergleichen. K5 letzter Wert 2026-12-31. K6 neu. K7 sieben Abfragen, rund 55 s. Doppelt geführte Vorgänge sind über transactionid entfernt. LÜCKEN: 21 Tage ohne jede gezählte Einreichung (2005-05-08, 2005-06-18, 2005-06-19, 2005-11-12, 2006-05-27, 2006-05-28, 2006-05-29, 2006-09-02, 2006-09-03, 2006-09-04, 2007-11-04, 2008-03-09, 2010-05-08, 2010-06-20, 2010-08-01, 2013-11-23, 2014-11-23, 2014-12-31, 2016-03-12, 2020-12-05, 2023-03-11) gelten als Lücke der Quelle und haben keine Zeile. VORBEHALTE: (1) Mechanismus ist eine eigene Überlegung, keine Fachliteratur zu Aktienkursen geprüft; nur ein Bundesstaat. (2) Starker Trend (Gründungen 2005 rund 66000, 2026 rund 178000) und Sprünge an Einzeltagen, z.B. 2022-12-27 und 2023-05-10, Ursache nicht geprüft. (3) Wochentags- und Jahresendeffekt (Auflösungen gehäuft Ende Dezember). (4) Ob die Tageszahl früher schon am Folgetag abrufbar war, ist nicht belegt. Nicht gegen Kurse geprüft.",
+    "grund": "Eigene Recherche Lauf 2027-01-02T00:04Z (Zusatz 6 Punkt 5; offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren). Gezählt nach Eingangsdatum (receiveddate), nicht nach entityformdate: dieses ist ein Wirksamkeitsdatum mit Häufung am 1. Januar. K1 Median 1 Tag. K2 ab 2005-01-01; das Register reicht bis 1864 zurück, die heutigen Vorgangsarten gelten aber erst seit 2004, darum keine Langzeit-Reihe. K3 offene Schnittstelle ohne Schlüssel, Metadaten «Public Domain»; die Nutzungsbedingungen verlangen einen Hinweistext (wörtlich im meta.json, Feld hinweis, und im README) und behalten dem Staat vor, die Nutzung zu beenden; anders als bei chicago_baugenehmigungen keine Freistellung von Ansprüchen. K4 Vorgangsregister; das Portal behält sich Änderungen vor, nicht beobachtet, in einigen Wochen gegen diesen Stand vergleichen. K5 letzter Wert 2026-12-31. K6 neu. K7 sieben Abfragen, rund 55 s. Doppelt geführte Vorgänge sind über transactionid entfernt. LÜCKEN: 21 Tage ohne jede gezählte Einreichung (2005-05-08, 2005-06-18, 2005-06-19, 2005-11-12, 2006-05-27, 2006-05-28, 2006-05-29, 2006-09-02, 2006-09-03, 2006-09-04, 2007-11-04, 2008-03-09, 2010-05-08, 2010-06-20, 2010-08-01, 2013-11-23, 2014-11-23, 2014-12-31, 2016-03-12, 2020-12-05, 2023-03-11) gelten als Lücke der Quelle und haben keine Zeile. VORBEHALTE: (1) Mechanismus ist eine eigene Überlegung, keine Fachliteratur zu Aktienkursen geprüft; nur ein Bundesstaat. (2) Starker Trend (Gründungen 2005 rund 66000, 2026 rund 178000) und Sprünge an Einzeltagen, z.B. 2022-12-27 und 2023-05-10, Ursache nicht geprüft. (3) Wochentags- und Jahresendeffekt (Auflösungen gehäuft Ende Dezember). (4) Ob die Tageszahl früher schon am Folgetag abrufbar war, ist nicht belegt. Nicht gegen Kurse geprüft. | Beobachtung 2027-01-02T16:30Z zu K4: Gegenüber dem letzten abgelegten Stand haben sich schon veröffentlichte Tageswerte geändert (gruendungen 85 Tage zwischen 2026-08-21 und 2026-12-31, grösste Änderung 53; aufloesungen 83 Tage zwischen 2026-10-03 und 2026-12-31, grösste Änderung 77). K4 ist damit nicht streng erfüllt; weiter beobachten, Entscheid Reto.",
     "reihen": [
       "gruendungen",
       "aufloesungen"
@@ -14029,10 +14029,10 @@
     "status": "fehler",
     "prioritaet": "hoch",
     "mechanismus": "EU-Gipfel können die Wirtschaftspolitik ändern; die Unsicherheit davor ist in Optionen eingepreist und löst sich danach auf. Das könnte Deutschland (EWG), Banken (XLF) und lange Anleihen (TLT) einige Tage gegenüber dem Weltindex bewegen.",
-    "grund": "Eigene Recherche Lauf 2027-01-02T12:10Z (offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren; Zusatz 4: Beginn vor 1995). Status «fehler»: Die erste Anfrage an die Wikipedia-API lieferte HTTP 200, die zweite wenige Minuten später HTTP 429; nicht umgangen, keine weitere Anfrage. NÄCHSTER SCHRITT: quellen/eu_gipfeltage.py liegt bereit, im nächsten Lauf einmal ausführen; läuft es durch, auf «aktiv» setzen (Reihe ordentliche_gipfel). Das Skript wurde an der regulär erhaltenen Antwort der ersten Anfrage geprüft, seine Ausgabe NICHT abgelegt: 322 Einträge gelesen, davon 172 ordentliche Sitzungen, 149 bis Ende 2020; 18995 Zeilen 1975-01-01 bis 2027-01-02, Median 1 Tag, 319 Ereignistage, Min 0, Max 1, gleiche Folgewerte 98,2% (über 20%, erklärbar: Ereignisreihe), letzte Sitzung 2026-12-16. K3 CC BY-SA. K6 neu (g7_g20_gipfeltage enthält nur G7 und G20). K7 eine Anfrage. LITERATUR: Kelly, Pastor und Veronesi (Journal of Finance 2016; gelesen als NBER w19812) messen höhere Optionspreise vor Wahlen und Gipfeln, ausdrücklich auch vor Gipfeln des Europäischen Rats, und einen Übergriff auf US-Optionen; sie verwenden aber nur 2007 bis 2011 und wählen nach Wirtschaftsbezug aus, etwa zwei Drittel der EU-Gipfel. Gemessen sind Optionen, nicht Aktienrenditen; veröffentlicht, evtl. abgeschwächt. VORBEHALTE: (1) Zusatz 5: nur ordentliche Sitzungen («Scheduled», bis 2009 ohne Typvermerk), ausserordentliche und informelle Treffen sowie Euro-Gipfel ausgeschlossen, also auch wichtige Krisentreffen; einzelne Sitzungen ohne Typvermerk vor 2010 können Sondertreffen gewesen sein (zu prüfen: 1992-10-16, 1993-10-29, 1996-03-29). (2) Die vorzeitige Ansetzung ist auf der Seite für 2011 bis 2020 belegt, davor nur der Takt von drei Treffen je Jahr seit dem Pariser Gipfel 1974; Reto kann den Beginn später setzen. (3) Zwei Drittel der Tage sind Donnerstag oder Freitag (Wochentagseffekt möglich). (4) Wikipedia ist änderbar; das Skript bricht ab, wenn sich gespeicherte alte Termine ändern. Die amtliche Seite consilium.europa.eu antwortet mit HTTP 403. Nicht gegen Kurse geprüft.",
+    "grund": "Eigene Recherche Lauf 2027-01-02T12:10Z (offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren; Zusatz 4: Beginn vor 1995). Status «fehler»: Die erste Anfrage an die Wikipedia-API lieferte HTTP 200, die zweite wenige Minuten später HTTP 429; nicht umgangen, keine weitere Anfrage. NÄCHSTER SCHRITT: quellen/eu_gipfeltage.py liegt bereit, im nächsten Lauf einmal ausführen; läuft es durch, auf «aktiv» setzen (Reihe ordentliche_gipfel). Das Skript wurde an der regulär erhaltenen Antwort der ersten Anfrage geprüft, seine Ausgabe NICHT abgelegt: 322 Einträge gelesen, davon 172 ordentliche Sitzungen, 149 bis Ende 2020; 18995 Zeilen 1975-01-01 bis 2027-01-02, Median 1 Tag, 319 Ereignistage, Min 0, Max 1, gleiche Folgewerte 98,2% (über 20%, erklärbar: Ereignisreihe), letzte Sitzung 2026-12-16. K3 CC BY-SA. K6 neu (g7_g20_gipfeltage enthält nur G7 und G20). K7 eine Anfrage. LITERATUR: Kelly, Pastor und Veronesi (Journal of Finance 2016; gelesen als NBER w19812) messen höhere Optionspreise vor Wahlen und Gipfeln, ausdrücklich auch vor Gipfeln des Europäischen Rats, und einen Übergriff auf US-Optionen; sie verwenden aber nur 2007 bis 2011 und wählen nach Wirtschaftsbezug aus, etwa zwei Drittel der EU-Gipfel. Gemessen sind Optionen, nicht Aktienrenditen; veröffentlicht, evtl. abgeschwächt. VORBEHALTE: (1) Zusatz 5: nur ordentliche Sitzungen («Scheduled», bis 2009 ohne Typvermerk), ausserordentliche und informelle Treffen sowie Euro-Gipfel ausgeschlossen, also auch wichtige Krisentreffen; einzelne Sitzungen ohne Typvermerk vor 2010 können Sondertreffen gewesen sein (zu prüfen: 1992-10-16, 1993-10-29, 1996-03-29). (2) Die vorzeitige Ansetzung ist auf der Seite für 2011 bis 2020 belegt, davor nur der Takt von drei Treffen je Jahr seit dem Pariser Gipfel 1974; Reto kann den Beginn später setzen. (3) Zwei Drittel der Tage sind Donnerstag oder Freitag (Wochentagseffekt möglich). (4) Wikipedia ist änderbar; das Skript bricht ab, wenn sich gespeicherte alte Termine ändern. Die amtliche Seite consilium.europa.eu antwortet mit HTTP 403. Nicht gegen Kurse geprüft. | Erneut 2027-01-02T16:10Z: HTTP 429 bei einer einzigen Anfrage; nicht umgangen, nächster Lauf erneut.",
     "reihen": [],
     "aufgenommen_utc": "2027-01-02T12:10Z",
-    "geprueft_utc": "2027-01-02T12:10Z",
+    "geprueft_utc": "2027-01-02T16:10Z",
     "herkunft": "eigene Recherche"
   },
   {
@@ -14063,6 +14063,59 @@
     "reihen": [],
     "aufgenommen_utc": "2027-01-02T12:10Z",
     "geprueft_utc": "2027-01-02T12:10Z",
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "faa_sdr_defektmeldungen",
+    "name": "FAA: Defektmeldungen zu Flugzeugen (Service Difficulty Reports) je Eingangstag ab 2001",
+    "url": "https://www.faa.gov/av-info/download_SDR",
+    "domain": "external.apic4e.faa.gov",
+    "bereich": "Firmenereignisse",
+    "status": "aktiv",
+    "prioritaet": "hoch",
+    "mechanismus": "Häufen sich gemeldete Defekte und ungeplante Landungen, steigen Wartungskosten, Ausfälle und der Druck der Aufsicht auf Fluggesellschaften und Flugzeugbauer; das könnte den Industriesektor (XLI) über 5 bis 20 Handelstage gegenüber dem Weltindex belasten.",
+    "grund": "Eigene Recherche Lauf 2027-01-02T16:04Z (Zusatz 6 Punkt 5; offene Firmenereignis-Kandidaten warten auf Entscheid Reto, die Action oder den Abbau von Sperren). Gezählt nach Eingangstag (SubmissionDate), nicht nach Vorfalltag. K1 Median 1 Tag. K2 ab 2001-01-01: Meldungen ab 1995 sind vorhanden, tragen aber fast alle das Datum der Datenübernahme 2000-03-26 (219259 Meldungen an einem Tag), der Eingangstag ist davor also nicht bekannt; darum keine Langzeit-Reihe. K3 offene Jahresdateien einer US-Bundesbehörde, ohne Login und Schlüssel; eine ausdrückliche Lizenz auf der Seite wurde nicht gefunden (Werke des Bundes sind in den USA gemeinfrei). K4 Meldungsregister, Festigkeit des Eingangstags nicht belegt: das Skript meldet bei jedem Vollabruf geänderte Tage, die älter als 45 Tage sind; nach einigen Wochen auswerten. K5 letzter Wert 2026-12-31. K6 neu (fedregister_faa_ad zählt Anweisungen der FAA, ntsb_luftfahrtunfaelle Unfälle). K7 27 Dateien, rund 46 s, 64 kB abgelegt; höchstens ein Vollabruf je 20 Stunden, um die Quelle zu schonen. FESTLEGUNGEN vor jeder Auswertung: (1) nur Meldungen mit Eingang 0 bis 30 Tage nach dem Vorfall, weil grosse Nachreichungen den Eingangstag verfälschen (z.B. Kennung SWAA 2022, rund 11000 über ein Jahr alte Meldungen); rund 10 bis 30% je Jahr fallen dadurch weg. (2) Strecken ab 4 Tagen ohne jeden Eingang ohne Zeile: 2008-06-04 bis 2008-06-29, 2008-07-04 bis 2008-07-07 (kann auch das Feiertagswochenende sein), 2018-05-03 bis 2018-05-13. VORBEHALTE: (a) Mechanismus ist eine eigene Überlegung, keine Fachliteratur zu Aktienkursen gefunden. (b) Ob die Meldungen früher ebenso schnell öffentlich waren, ist nicht belegt; verfuegbar_nach_tagen 2 gilt für heute. (c) Wochentags- und Feiertagsmuster; Höchstwert 2008-07-01 (1181) ist Nachholung nach dem Ausfall. (d) Die Zahl hängt von Flotte und Meldedisziplin ab, nicht nur von der Technik. (e) Nur Code A (ungeplante Landung) ist in den FAA-Unterlagen nachgelesen; weitere Codes nicht verwendet. Nicht gegen Kurse geprüft.",
+    "reihen": [
+      "meldungen",
+      "ungeplante_landungen"
+    ],
+    "pruefung": {
+      "meldungen": {
+        "zeilen": 9455,
+        "erste": "2001-01-01",
+        "letzte": "2026-12-31",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.0189,
+        "min": 0,
+        "max": 1181
+      },
+      "ungeplante_landungen": {
+        "zeilen": 9455,
+        "erste": "2001-01-01",
+        "letzte": "2026-12-31",
+        "median_abstand_tage": 1,
+        "anteil_gleiche_folgewerte": 0.1178,
+        "min": 0,
+        "max": 51
+      }
+    },
+    "aufgenommen_utc": "2027-01-02T16:10Z",
+    "geprueft_utc": "2027-01-02T16:10Z",
+    "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "us_lotterie_jackpots",
+    "name": "US-Lotterien Powerball und Mega Millions: angekündigter Jackpot je Ziehung",
+    "url": "https://www.texaslottery.com/export/sites/lottery/Games/Powerball/Estimated_Jackpot.html",
+    "domain": "www.texaslottery.com",
+    "bereich": "Aufmerksamkeit",
+    "status": "kandidat",
+    "prioritaet": "normal",
+    "mechanismus": "Sehr grosse Jackpots lenken Privatanleger vom Aktienhandel ab; das könnte Sektoren mit vielen Privatanlegern (XLY, XLK) einige Tage gegenüber dem Weltindex bewegen.",
+    "grund": "Eigene Recherche Lauf 2027-01-02T16:04Z. LITERATUR (nur über Suchauszüge gelesen): Gao und Lin (Review of Financial Studies 2015) messen in Taiwan an Tagen mit Jackpots über 500 Mio. TWD 5 bis 9% weniger Handelsvolumen bei Aktien der Privatanleger; gemessen ist Volumen, nicht Rendite, und für die USA ist die Richtung uneinheitlich. OFFEN K3, Entscheid Reto nötig: (1) powerball.com verbietet in den Nutzungsbedingungen Kopie und Weitergabe ohne schriftliche Zustimmung von MUSL; (2) texaslottery.com liefert je Ziehung den angekündigten Jackpot (beide Spiele, Tabellen ab September 2014, damit K2 erfüllt), antwortet aber auf robots.txt mit HTTP 403 und trägt einen Copyright-Vermerk; drei Seiten wurden gleichzeitig mit der robots.txt geholt, danach nur noch die Datenschutzseite, keine Daten abgelegt; (3) megamillions.com nennt in der Ziehungsliste keinen Jackpot; data.ny.gov führt keinen Datensatz mit Jackpot. K1 nur mit beiden Spielen zusammen sicher erfüllt. Nichts abgelegt. Nicht gegen Kurse geprüft.",
+    "reihen": [],
+    "aufgenommen_utc": null,
+    "geprueft_utc": "2027-01-02T16:10Z",
     "herkunft": "eigene Recherche"
   }
 ]
