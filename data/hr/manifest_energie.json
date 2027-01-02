@@ -1,5 +1,5 @@
 {
- "erzeugt_utc": "2027-01-02T02:31:05Z",
+ "erzeugt_utc": "2027-01-02T02:39:28Z",
  "reihen": {
   "energie:preis_ch": {
    "dateien": [
@@ -18,7 +18,7 @@
     "data/hr/energie/preis_ch_2027.csv.gz"
    ],
    "zeilen": 109268,
-   "fehler": "2026: HTTP Error 503: Service Unavailable",
+   "fehler": "2026: The read operation timed out",
    "erste": "2015-01-01T00:00:00Z",
    "letzte": "2027-01-01T22:45:00Z"
   },
