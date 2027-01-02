@@ -14004,5 +14004,20 @@
     "aufgenommen_utc": null,
     "geprueft_utc": "2027-01-02T08:15Z",
     "herkunft": "eigene Recherche"
+  },
+  {
+    "id": "reisewarnungen_regierungen",
+    "name": "Reisewarnungen von Regierungen: neue oder verschärfte Warnungen je Land und Publikationstag",
+    "url": "https://www.gov.uk/api/content/foreign-travel-advice/{land}",
+    "domain": "gov.uk",
+    "bereich": "Reisewarnungen",
+    "status": "kandidat",
+    "prioritaet": "tief",
+    "mechanismus": "Eine verschärfte Reisewarnung senkt Buchungen und zeigt ein erhöhtes Länderrisiko; Aktien des Landes (EWZ, FXI, EEM) könnten über 1 bis 20 Handelstage hinter dem Weltindex zurückbleiben.",
+    "grund": "Lernrunde 2027-01-02: neuer Bereich, bisher kein Eintrag. Geprüft an 4 von 226 Ländern (Ägypten, Türkei, China, Brasilien): Schnittstelle ohne Login HTTP 200, robots.txt sperrt den Pfad nicht, Änderungen mit Zeitstempel. HINDERNIS K2: Die Änderungsliste beginnt bei allen vier erst im November oder Dezember 2018, also nach dem 31.12.2015; so nicht baubar. NÄCHSTER SCHRITT: eine Quelle mit Beginn vor 2016 suchen, z.B. das Archiv der Travel Warnings des US-Aussenministeriums (ungeprüft); dann Nutzungsbedingungen und Ereignistage bis 2020 zählen (nötig 30). Findet sich keine, «abgelehnt» wegen K2. Literatur (L3): eine Suche fand keine Studie, die Reisewarnungen allein misst; der Mechanismus ist eine Annahme. Vorbehalt: Die Warnung folgt meist einem schon bekannten Ereignis. Nichts abgelegt.",
+    "reihen": [],
+    "aufgenommen_utc": "2027-01-02T09:50Z",
+    "geprueft_utc": "2027-01-02T09:50Z",
+    "herkunft": "Lernrunde"
   }
 ]

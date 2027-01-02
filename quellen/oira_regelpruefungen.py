@@ -68,12 +68,23 @@ def write_series(name, counts, ende):
         f.write(buf.getvalue())
 
 
+def lies_bestand(name):
+    """Bisher abgelegte Reihe (datum -> Anzahl), leer wenn nicht vorhanden."""
+    pfad = os.path.join(OUT_DIR, name + ".csv.gz")
+    if not os.path.exists(pfad):
+        return {}
+    with gzip.open(pfad, "rt") as f:
+        next(f)
+        return {d: int(w) for d, w in (z.strip().split(",") for z in f if z.strip())}
+
+
 def main():
     heute = datetime.datetime.utcnow().date()
     tags = [str(y) for y in range(START.year, heute.year)] + ["YTD", "30_DAYS"]
     seen = set()
     rundates = []
     vorjahr_fehlt = False
+    ytd_monate, fenster = set(), ""
     for t in tags:
         raw = fetch(t)
         if t == str(heute.year - 1) and not raw.lstrip().startswith(b"<?xml"):
@@ -81,10 +92,10 @@ def main():
             vorjahr_fehlt = True
             continue
         rundate, rows = parse(raw)
-        if t == "YTD" and vorjahr_fehlt:
-            monate = {r[2][:7] for r in rows if r[2].startswith(str(heute.year - 1))}
-            if len(monate) < 12:
-                raise RuntimeError("Vorjahr %d fehlt: kein Jahresbericht, YTD nur %d Monate" % (heute.year - 1, len(monate)))
+        if t == "YTD":
+            ytd_monate = {r[2][:7] for r in rows if r[2].startswith(str(heute.year - 1))}
+        if t == "30_DAYS":
+            fenster = rundate
         if t in ("YTD", "30_DAYS") and re.match(r"^\d{4}-\d{2}-\d{2}$", rundate):
             rundates.append(datetime.date.fromisoformat(rundate))
         for r in rows:
@@ -103,6 +114,24 @@ def main():
         gr = gruppe(code or rin[:4])
         if gr:
             reihen[gr][dc] = reihen[gr].get(dc, 0) + 1
+    if vorjahr_fehlt and len(ytd_monate) < 12:
+        # Jahreswechsel: Der YTD-Bericht ist schon geleert, der Jahresbericht des Vorjahrs fehlt noch.
+        # Vorjahrstage vor dem 30-Tage-Bericht kommen aus der bisher abgelegten Reihe (gleiche Zaehlung),
+        # bis der Jahresbericht erscheint; danach wird wieder alles neu gerechnet. Eine Luecke bleibt ein Fehler.
+        if not re.match(r"^\d{4}-\d{2}-\d{2}$", fenster):
+            raise RuntimeError("Vorjahr %d fehlt: kein RUNDATE im 30-Tage-Bericht" % (heute.year - 1))
+        ab = datetime.date.fromisoformat(fenster) - datetime.timedelta(days=28)
+        tage, d = [], datetime.date(heute.year - 1, 1, 1)
+        while d < min(ab, datetime.date(heute.year, 1, 1)):
+            tage.append(d.isoformat())
+            d += datetime.timedelta(days=1)
+        for n in reihen:
+            alt = lies_bestand(n)
+            fehlend = [x for x in tage if x not in alt]
+            if fehlend:
+                raise RuntimeError("Vorjahr %d fehlt: Bestand %s ohne %s" % (heute.year - 1, n, fehlend[0]))
+            for x in tage:
+                reihen[n][x] = alt[x]
     os.makedirs(OUT_DIR, exist_ok=True)
     for n, c in reihen.items():
         write_series(n, c, ende)
