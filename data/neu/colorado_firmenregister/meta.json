@@ -1,0 +1,24 @@
+{
+  "gruendungen": {
+    "einheit": "Anzahl Einreichungen",
+    "beschreibung": "Neu eingereichte Gruendungen von LLC und gewinnorientierten Aktiengesellschaften in Colorado, je Tag des Eingangs; 0 an Tagen ohne Einreichung, keine Zeile an Tagen, an denen weder Gruendungen noch Aufloesungen verzeichnet sind (Luecke der Quelle). Quelle: Colorado Department of State, Colorado Information Marketplace",
+    "quelle_url": "https://data.colorado.gov/d/casm-dbbj",
+    "verdichtung": "Anzahl je Kalendertag (Ortsdatum Colorado)",
+    "verfuegbar_nach_tagen": 1,
+    "publikation": "taeglich: Laut Metadaten des Portals wird der Datensatz jeden Tag nach Mitternacht erneuert; der Stand vom 2.1.2027, 0:30 UTC, enthielt Eingaenge bis 31.12.2026, 23:31 Uhr Ortszeit. Gilt fuer das heutige Portal; fuer fruehere Jahre ist die Abrufbarkeit der Tageszahl am Folgetag nicht belegt.",
+    "revidiert": "Vorgangsregister; nachtraegliche Aenderungen laut Portal moeglich, nicht beobachtet",
+    "hinweis": "The data made available here has been modified for use from its original source, which is the State of Colorado. THE STATE OF COLORADO MAKES NO REPRESENTATIONS OR WARRANTY AS TO THE COMPLETENESS, ACCURACY, TIMELINESS, OR CONTENT OF ANY DATA MADE AVAILABLE THROUGH THIS SITE. THE STATE OF COLORADO EXPRESSLY DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE. The data is subject to change as modifications and updates are complete. It is understood that the information contained in the Web feed is being used at one's own risk.",
+    "status": "aktiv"
+  },
+  "aufloesungen": {
+    "einheit": "Anzahl Einreichungen",
+    "beschreibung": "Eingereichte freiwillige Aufloesungen von LLC und gewinnorientierten Aktiengesellschaften in Colorado (ohne Verzug oder Loeschung von Amtes wegen), je Tag des Eingangs; 0 an Tagen ohne Einreichung, keine Zeile an Tagen, an denen weder Gruendungen noch Aufloesungen verzeichnet sind (Luecke der Quelle). Quelle: Colorado Department of State, Colorado Information Marketplace",
+    "quelle_url": "https://data.colorado.gov/d/casm-dbbj",
+    "verdichtung": "Anzahl je Kalendertag (Ortsdatum Colorado)",
+    "verfuegbar_nach_tagen": 1,
+    "publikation": "taeglich: Laut Metadaten des Portals wird der Datensatz jeden Tag nach Mitternacht erneuert; der Stand vom 2.1.2027, 0:30 UTC, enthielt Eingaenge bis 31.12.2026, 23:31 Uhr Ortszeit. Gilt fuer das heutige Portal; fuer fruehere Jahre ist die Abrufbarkeit der Tageszahl am Folgetag nicht belegt.",
+    "revidiert": "Vorgangsregister; nachtraegliche Aenderungen laut Portal moeglich, nicht beobachtet",
+    "hinweis": "The data made available here has been modified for use from its original source, which is the State of Colorado. THE STATE OF COLORADO MAKES NO REPRESENTATIONS OR WARRANTY AS TO THE COMPLETENESS, ACCURACY, TIMELINESS, OR CONTENT OF ANY DATA MADE AVAILABLE THROUGH THIS SITE. THE STATE OF COLORADO EXPRESSLY DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE. The data is subject to change as modifications and updates are complete. It is understood that the information contained in the Web feed is being used at one's own risk.",
+    "status": "aktiv"
+  }
+}

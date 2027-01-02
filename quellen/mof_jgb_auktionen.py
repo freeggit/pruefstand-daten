@@ -141,7 +141,7 @@ def aus_kalender(jahr, monat, gestern):
     erg, n = {}, 0
     for zeile in re.findall(r"<tr.*?</tr>", seite, re.S):
         t = text(zeile)
-        m = re.match(r"(\d+)月(\d+)日（.）(\d+)年利付国債\(第\d+回\)", t)
+        m = re.match(r"(\d+)月(\d+)日（.）(\d+)年利付国債(?:\(第\d+回\)|(?=詳細))", t)  # kuenftige Auktionen noch ohne Nummer
         if not m:
             continue
         if int(m.group(1)) != monat:
