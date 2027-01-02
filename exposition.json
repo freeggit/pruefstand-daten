@@ -487,6 +487,18 @@
    "erst_zeit": "2027-01-01T15:00Z",
    "beleg": "suche/laeufe/L20270101T132606Z.json"
   },
+  "neu_colorado_firmenregister_aufloesungen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20270102T115830Z",
+   "erst_zeit": "2027-01-02T14:38Z",
+   "beleg": "suche/laeufe/L20270102T115830Z.json"
+  },
+  "neu_colorado_firmenregister_gruendungen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20270102T115830Z",
+   "erst_zeit": "2027-01-02T14:38Z",
+   "beleg": "suche/laeufe/L20270102T115830Z.json"
+  },
   "neu_consob_leerverkaeufe_meldungen": {
    "erst_dokument": null,
    "erst_lauf": "L20261118T133228Z",
@@ -1164,6 +1176,12 @@
    "erst_lauf": "L20261201T231854Z",
    "erst_zeit": "2026-12-02T01:45Z",
    "beleg": "suche/laeufe/L20261201T231854Z.json"
+  },
+  "neu_fmcsa_speditionslizenzen_neue_lizenzen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20270102T115830Z",
+   "erst_zeit": "2027-01-02T14:38Z",
+   "beleg": "suche/laeufe/L20270102T115830Z.json"
   },
   "neu_fomc_dissens_historie_gegenstimmen": {
    "erst_dokument": null,
@@ -2377,6 +2395,24 @@
    "erst_zeit": "2026-11-29T16:07Z",
    "beleg": "suche/laeufe/L20261129T135227Z.json"
   },
+  "neu_usda_fgis_getreideexporte_mais": {
+   "erst_dokument": null,
+   "erst_lauf": "L20270102T115830Z",
+   "erst_zeit": "2027-01-02T14:38Z",
+   "beleg": "suche/laeufe/L20270102T115830Z.json"
+  },
+  "neu_usda_fgis_getreideexporte_sojabohnen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20270102T115830Z",
+   "erst_zeit": "2027-01-02T14:38Z",
+   "beleg": "suche/laeufe/L20270102T115830Z.json"
+  },
+  "neu_usda_fgis_getreideexporte_weizen": {
+   "erst_dokument": null,
+   "erst_lauf": "L20270102T115830Z",
+   "erst_zeit": "2027-01-02T14:38Z",
+   "beleg": "suche/laeufe/L20270102T115830Z.json"
+  },
   "neu_usda_hogs_pigs_termine_hogs_pigs": {
    "erst_dokument": null,
    "erst_lauf": "L20261028T105311Z",
@@ -3338,8 +3374,8 @@
   "hinweis": "einmalig aus den vorhandenen Vollarchiven aufgebaut; frühere Läufe ohne Vollarchiv sind nicht belegt"
  },
  "stand": {
-  "lauf_id": "L20270101T132606Z",
-  "zeit_utc": "2027-01-01T15:00Z",
-  "grundreihen_n": 555
+  "lauf_id": "L20270102T115830Z",
+  "zeit_utc": "2027-01-02T14:38Z",
+  "grundreihen_n": 561
  }
 }

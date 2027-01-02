@@ -3053,6 +3053,15 @@
    "aufgenommen_utc": "2026-11-22T12:56:33Z",
    "lauf_id": "L20261122T125609Z"
   },
+  "n__neu__cms_medicare_advantage_tarife__tarif_termin.csv.gz": {
+   "datei": "n__neu__cms_medicare_advantage_tarife__tarif_termin.csv.gz@d049defb25e1b78b",
+   "sha": "d049defb25e1b78b9fce78095ad6f142630e8d8dacd9b94a5352162d72c68555",
+   "sha_inhalt": "b5e89f1bb08af6df092ee419d18d066b5577bbdd02dd221948054ccb81743130",
+   "zeilen": 6210,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2027-01-02T11:58:56Z",
+   "lauf_id": "L20270102T115830Z"
+  },
   "n__neu__consob_leerverkaeufe__meldungen.csv.gz": {
    "datei": "n__neu__consob_leerverkaeufe__meldungen.csv.gz@d95857dcd8dfb5b4",
    "sha": "d95857dcd8dfb5b4830bdf1a6fb4401d8ab87b0736b409bc7894b4fc18216088",
@@ -4601,6 +4610,15 @@
    "aufgenommen_utc": "2027-01-01T13:26:38Z",
    "lauf_id": "L20270101T132606Z"
   },
+  "n__neu__iem_nws_frostwarnungen__frostwarnungen_zonen.csv.gz": {
+   "datei": "n__neu__iem_nws_frostwarnungen__frostwarnungen_zonen.csv.gz@c791c23f30dcfa02",
+   "sha": "c791c23f30dcfa027bf3595abdd5ad066b9b9dd4f6219a670a54706ac457fbc8",
+   "sha_inhalt": "ecdc6f440b0ea348a03ed2029b42c387b64a5c2ffdd55779eb023180482ecae5",
+   "zeilen": 5114,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2027-01-02T11:59:05Z",
+   "lauf_id": "L20270102T115830Z"
+  },
   "n__neu__iem_nws_winterwarnungen__winterwarnungen_zonen.csv.gz": {
    "datei": "n__neu__iem_nws_winterwarnungen__winterwarnungen_zonen.csv.gz@86866fc36d35864b",
    "sha": "86866fc36d35864b17f92fa8f997fd12474003a1178952edcdacae4097939869",
@@ -4618,6 +4636,33 @@
    "datum": "iso:datum",
    "aufgenommen_utc": "2026-11-19T14:00:30Z",
    "lauf_id": "L20261119T140005Z"
+  },
+  "n__neu__indische_goldfeiertage__akshaya_tritiya.csv.gz": {
+   "datei": "n__neu__indische_goldfeiertage__akshaya_tritiya.csv.gz@648759deb3db9af2",
+   "sha": "648759deb3db9af24a7fed833d06a912cf8738f7daffcb7cc0cff6646b050a20",
+   "sha_inhalt": "f7f23bf1dfad2a1cf8bed44a7588107af9a34125a55bfd087045ade074ce2101",
+   "zeilen": 34699,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2027-01-02T11:59:05Z",
+   "lauf_id": "L20270102T115830Z"
+  },
+  "n__neu__indische_goldfeiertage__dhanteras.csv.gz": {
+   "datei": "n__neu__indische_goldfeiertage__dhanteras.csv.gz@f999c66fac5f1d26",
+   "sha": "f999c66fac5f1d268b84ba6bb2d908a0cf183be033154318e159bd40ad4e8e38",
+   "sha_inhalt": "487a97046068a61b8566f5365ae4abad105234546ef64c98843e11866c8b7615",
+   "zeilen": 34699,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2027-01-02T11:59:05Z",
+   "lauf_id": "L20270102T115830Z"
+  },
+  "n__neu__japan_boersenfeiertage__schliesstage.csv.gz": {
+   "datei": "n__neu__japan_boersenfeiertage__schliesstage.csv.gz@c55c25c93163a8a7",
+   "sha": "c55c25c93163a8a7a240875b1a7536b51bb1495f0568bf41e20795d75acc53e4",
+   "sha_inhalt": "3fee4b246c16f7a1d7cab960eb019e0d0b98d85ac8001a630dcb14c285aa38b2",
+   "zeilen": 11323,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2027-01-02T11:59:06Z",
+   "lauf_id": "L20270102T115830Z"
   },
   "n__neu__japan_mlit_fahrzeugrueckrufe__rueckruf_meldungen.csv.gz": {
    "datei": "n__neu__japan_mlit_fahrzeugrueckrufe__rueckruf_meldungen.csv.gz@26c49d7990d0b8dd",
@@ -5536,6 +5581,15 @@
    "datum": "iso:datum",
    "aufgenommen_utc": "2026-10-28T10:53:39Z",
    "lauf_id": "L20261028T105311Z"
+  },
+  "n__neu__treasury_coupon_abrechnung__coupon_abrechnung_mrd.csv.gz": {
+   "datei": "n__neu__treasury_coupon_abrechnung__coupon_abrechnung_mrd.csv.gz@1949382e0c2e633f",
+   "sha": "1949382e0c2e633f4ba3d41302cf8b385da612a548dba00e69d2404f8c817486",
+   "sha_inhalt": "d1963f93d0c9eba88cf50f579e021ea495a513c7a551a4f457357e520f40bbaa",
+   "zeilen": 14976,
+   "datum": "iso:datum",
+   "aufgenommen_utc": "2027-01-02T11:59:12Z",
+   "lauf_id": "L20270102T115830Z"
   },
   "n__neu__treasury_debt_penny__gesamt.csv.gz": {
    "datei": "n__neu__treasury_debt_penny__gesamt.csv.gz@3de685940a0aab97",
@@ -6719,9 +6773,37 @@
    "lauf_id": "L20261029T074958Z"
   }
  },
- "stand_utc": "2027-01-01T13:26:49Z",
- "dateien_n": 743,
+ "stand_utc": "2027-01-02T11:59:20Z",
+ "dateien_n": 749,
  "vorgemerkt": {
+  "e__hr__energie__erzeugung_ch_2027.csv.gz": {
+   "erstmals_utc": "2027-01-02T11:58:45Z",
+   "beste_werte": 0,
+   "frueheste_erste": null,
+   "sichtungen": [
+    {
+     "utc": "2027-01-02T11:58:45Z",
+     "lauf_id": "L20270102T115830Z",
+     "werte": 0,
+     "erste": null,
+     "sha_inhalt": "c3f5e1574c0c5fe6116be830934b28431eb821af1bbd791114b0a0c7b2f4bf3f"
+    }
+   ]
+  },
+  "e__hr__energie__erzeugung_de_2027.csv.gz": {
+   "erstmals_utc": "2027-01-02T11:58:52Z",
+   "beste_werte": 0,
+   "frueheste_erste": null,
+   "sichtungen": [
+    {
+     "utc": "2027-01-02T11:58:52Z",
+     "lauf_id": "L20270102T115830Z",
+     "werte": 0,
+     "erste": null,
+     "sha_inhalt": "1dd2ca92d165cefe41de890c904dc394d42fde08c234907d3a833bef661ee1dc"
+    }
+   ]
+  },
   "e__hr__energie__preis_ch_2027.csv.gz": {
    "erstmals_utc": "2027-01-01T13:26:29Z",
    "beste_werte": 0,
@@ -6730,6 +6812,13 @@
     {
      "utc": "2027-01-01T13:26:29Z",
      "lauf_id": "L20270101T132606Z",
+     "werte": 0,
+     "erste": null,
+     "sha_inhalt": "f79d5ffc8add99a8bbdcdb8e6692c107f80444f9b85d0d03e8bb75c1754793bc"
+    },
+    {
+     "utc": "2027-01-02T11:58:53Z",
+     "lauf_id": "L20270102T115830Z",
      "werte": 0,
      "erste": null,
      "sha_inhalt": "f79d5ffc8add99a8bbdcdb8e6692c107f80444f9b85d0d03e8bb75c1754793bc"
@@ -6747,6 +6836,13 @@
      "werte": 0,
      "erste": null,
      "sha_inhalt": "f79d5ffc8add99a8bbdcdb8e6692c107f80444f9b85d0d03e8bb75c1754793bc"
+    },
+    {
+     "utc": "2027-01-02T11:58:54Z",
+     "lauf_id": "L20270102T115830Z",
+     "werte": 0,
+     "erste": null,
+     "sha_inhalt": "f79d5ffc8add99a8bbdcdb8e6692c107f80444f9b85d0d03e8bb75c1754793bc"
     }
    ]
   },
@@ -6758,6 +6854,13 @@
     {
      "utc": "2027-01-01T13:26:09Z",
      "lauf_id": "L20270101T132606Z",
+     "werte": 0,
+     "erste": null,
+     "sha_inhalt": "d1b85a2b1589454a0820916edafc85125d899a71b8afd579abb5293f11be6890"
+    },
+    {
+     "utc": "2027-01-02T11:58:34Z",
+     "lauf_id": "L20270102T115830Z",
      "werte": 0,
      "erste": null,
      "sha_inhalt": "d1b85a2b1589454a0820916edafc85125d899a71b8afd579abb5293f11be6890"
@@ -6775,6 +6878,13 @@
      "werte": 0,
      "erste": null,
      "sha_inhalt": "d1b85a2b1589454a0820916edafc85125d899a71b8afd579abb5293f11be6890"
+    },
+    {
+     "utc": "2027-01-02T11:58:33Z",
+     "lauf_id": "L20270102T115830Z",
+     "werte": 0,
+     "erste": null,
+     "sha_inhalt": "d1b85a2b1589454a0820916edafc85125d899a71b8afd579abb5293f11be6890"
     }
    ]
   },
@@ -6786,6 +6896,13 @@
     {
      "utc": "2027-01-01T13:26:09Z",
      "lauf_id": "L20270101T132606Z",
+     "werte": 0,
+     "erste": null,
+     "sha_inhalt": "d1b85a2b1589454a0820916edafc85125d899a71b8afd579abb5293f11be6890"
+    },
+    {
+     "utc": "2027-01-02T11:58:33Z",
+     "lauf_id": "L20270102T115830Z",
      "werte": 0,
      "erste": null,
      "sha_inhalt": "d1b85a2b1589454a0820916edafc85125d899a71b8afd579abb5293f11be6890"
@@ -6803,6 +6920,13 @@
      "werte": 0,
      "erste": null,
      "sha_inhalt": "d1b85a2b1589454a0820916edafc85125d899a71b8afd579abb5293f11be6890"
+    },
+    {
+     "utc": "2027-01-02T11:58:33Z",
+     "lauf_id": "L20270102T115830Z",
+     "werte": 0,
+     "erste": null,
+     "sha_inhalt": "d1b85a2b1589454a0820916edafc85125d899a71b8afd579abb5293f11be6890"
     }
    ]
   },
@@ -6817,27 +6941,13 @@
      "werte": 9897,
      "erste": "1981-01-01",
      "sha_inhalt": "946eb8d4bf95448f8b784a27d7ed9979d821a98a4b09e2eb20790ff87efc74dc"
-    }
-   ]
-  },
-  "n__neu__cms_medicare_advantage_tarife__tarif_termin.csv.gz": {
-   "erstmals_utc": "2026-12-31T12:54:03Z",
-   "beste_werte": 40,
-   "frueheste_erste": "2004-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-31T12:54:03Z",
-     "lauf_id": "L20261231T125334Z",
-     "werte": 40,
-     "erste": "2004-01-01",
-     "sha_inhalt": "b5e89f1bb08af6df092ee419d18d066b5577bbdd02dd221948054ccb81743130"
     },
     {
-     "utc": "2027-01-01T13:26:31Z",
-     "lauf_id": "L20270101T132606Z",
-     "werte": 40,
-     "erste": "2004-01-01",
-     "sha_inhalt": "b5e89f1bb08af6df092ee419d18d066b5577bbdd02dd221948054ccb81743130"
+     "utc": "2027-01-02T11:58:54Z",
+     "lauf_id": "L20270102T115830Z",
+     "werte": 9897,
+     "erste": "1981-01-01",
+     "sha_inhalt": "946eb8d4bf95448f8b784a27d7ed9979d821a98a4b09e2eb20790ff87efc74dc"
     }
    ]
   },
@@ -6852,27 +6962,55 @@
      "werte": 235,
      "erste": "1996-01-01",
      "sha_inhalt": "3ead06dd897c65d8c2aa4a7b4139fba4675627d32044b565f573fd022864efe4"
+    },
+    {
+     "utc": "2027-01-02T11:58:56Z",
+     "lauf_id": "L20270102T115830Z",
+     "werte": 235,
+     "erste": "1996-01-01",
+     "sha_inhalt": "3ead06dd897c65d8c2aa4a7b4139fba4675627d32044b565f573fd022864efe4"
     }
    ]
   },
-  "n__neu__iem_nws_frostwarnungen__frostwarnungen_zonen.csv.gz": {
-   "erstmals_utc": "2026-12-31T12:54:12Z",
-   "beste_werte": 1945,
-   "frueheste_erste": "2007-01-01",
+  "n__neu__colorado_firmenregister__aufloesungen.csv.gz": {
+   "erstmals_utc": "2027-01-02T11:58:56Z",
+   "beste_werte": 5808,
+   "frueheste_erste": "2005-01-01",
    "sichtungen": [
     {
-     "utc": "2026-12-31T12:54:12Z",
-     "lauf_id": "L20261231T125334Z",
-     "werte": 1945,
-     "erste": "2007-01-01",
-     "sha_inhalt": "ecdc6f440b0ea348a03ed2029b42c387b64a5c2ffdd55779eb023180482ecae5"
-    },
+     "utc": "2027-01-02T11:58:56Z",
+     "lauf_id": "L20270102T115830Z",
+     "werte": 5808,
+     "erste": "2005-01-01",
+     "sha_inhalt": "e6a7ce2354b3e747b075d665fe43a6812d04736457384aef570797f7235e584b"
+    }
+   ]
+  },
+  "n__neu__colorado_firmenregister__gruendungen.csv.gz": {
+   "erstmals_utc": "2027-01-02T11:58:56Z",
+   "beste_werte": 5824,
+   "frueheste_erste": "2005-01-01",
+   "sichtungen": [
     {
-     "utc": "2027-01-01T13:26:38Z",
-     "lauf_id": "L20270101T132606Z",
-     "werte": 1945,
-     "erste": "2007-01-01",
-     "sha_inhalt": "ecdc6f440b0ea348a03ed2029b42c387b64a5c2ffdd55779eb023180482ecae5"
+     "utc": "2027-01-02T11:58:56Z",
+     "lauf_id": "L20270102T115830Z",
+     "werte": 5824,
+     "erste": "2005-01-01",
+     "sha_inhalt": "112f49a2975c612e73b4dc34539fcc51a24a4d149f760524407e76c7a1707447"
+    }
+   ]
+  },
+  "n__neu__fmcsa_speditionslizenzen__neue_lizenzen.csv.gz": {
+   "erstmals_utc": "2027-01-02T11:59:01Z",
+   "beste_werte": 5308,
+   "frueheste_erste": "2000-01-01",
+   "sichtungen": [
+    {
+     "utc": "2027-01-02T11:59:01Z",
+     "lauf_id": "L20270102T115830Z",
+     "werte": 5308,
+     "erste": "2000-01-01",
+     "sha_inhalt": "6b98a11388008b24193b4cb179433bb7143163187f83f4528c03b45d78afa2d6"
     }
    ]
   },
@@ -6887,90 +7025,13 @@
      "werte": 577,
      "erste": "2007-01-01",
      "sha_inhalt": "a63d2f07a669362c3ad15d017683cf9eccb9e917db7f09fb74d3f85a3cb6d43a"
-    }
-   ]
-  },
-  "n__neu__indische_goldfeiertage__akshaya_tritiya.csv.gz": {
-   "erstmals_utc": "2026-12-31T12:54:13Z",
-   "beste_werte": 95,
-   "frueheste_erste": "1926-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-31T12:54:13Z",
-     "lauf_id": "L20261231T125334Z",
-     "werte": 95,
-     "erste": "1926-01-01",
-     "sha_inhalt": "f7f23bf1dfad2a1cf8bed44a7588107af9a34125a55bfd087045ade074ce2101"
     },
     {
-     "utc": "2027-01-01T13:26:39Z",
-     "lauf_id": "L20270101T132606Z",
-     "werte": 95,
-     "erste": "1926-01-01",
-     "sha_inhalt": "f7f23bf1dfad2a1cf8bed44a7588107af9a34125a55bfd087045ade074ce2101"
-    }
-   ]
-  },
-  "n__neu__indische_goldfeiertage__dhanteras.csv.gz": {
-   "erstmals_utc": "2026-12-31T12:54:13Z",
-   "beste_werte": 95,
-   "frueheste_erste": "1926-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-31T12:54:13Z",
-     "lauf_id": "L20261231T125334Z",
-     "werte": 95,
-     "erste": "1926-01-01",
-     "sha_inhalt": "487a97046068a61b8566f5365ae4abad105234546ef64c98843e11866c8b7615"
-    },
-    {
-     "utc": "2027-01-01T13:26:39Z",
-     "lauf_id": "L20270101T132606Z",
-     "werte": 95,
-     "erste": "1926-01-01",
-     "sha_inhalt": "487a97046068a61b8566f5365ae4abad105234546ef64c98843e11866c8b7615"
-    }
-   ]
-  },
-  "n__neu__japan_boersenfeiertage__schliesstage.csv.gz": {
-   "erstmals_utc": "2026-12-31T12:54:13Z",
-   "beste_werte": 475,
-   "frueheste_erste": "1990-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-31T12:54:13Z",
-     "lauf_id": "L20261231T125334Z",
-     "werte": 475,
-     "erste": "1990-01-01",
-     "sha_inhalt": "3fee4b246c16f7a1d7cab960eb019e0d0b98d85ac8001a630dcb14c285aa38b2"
-    },
-    {
-     "utc": "2027-01-01T13:26:39Z",
-     "lauf_id": "L20270101T132606Z",
-     "werte": 475,
-     "erste": "1990-01-01",
-     "sha_inhalt": "3fee4b246c16f7a1d7cab960eb019e0d0b98d85ac8001a630dcb14c285aa38b2"
-    }
-   ]
-  },
-  "n__neu__treasury_coupon_abrechnung__coupon_abrechnung_mrd.csv.gz": {
-   "erstmals_utc": "2026-12-31T12:54:19Z",
-   "beste_werte": 1012,
-   "frueheste_erste": "1980-01-01",
-   "sichtungen": [
-    {
-     "utc": "2026-12-31T12:54:19Z",
-     "lauf_id": "L20261231T125334Z",
-     "werte": 1012,
-     "erste": "1980-01-01",
-     "sha_inhalt": "d1963f93d0c9eba88cf50f579e021ea495a513c7a551a4f457357e520f40bbaa"
-    },
-    {
-     "utc": "2027-01-01T13:26:44Z",
-     "lauf_id": "L20270101T132606Z",
-     "werte": 1012,
-     "erste": "1980-01-01",
-     "sha_inhalt": "d1963f93d0c9eba88cf50f579e021ea495a513c7a551a4f457357e520f40bbaa"
+     "utc": "2027-01-02T11:59:05Z",
+     "lauf_id": "L20270102T115830Z",
+     "werte": 577,
+     "erste": "2007-01-01",
+     "sha_inhalt": "a63d2f07a669362c3ad15d017683cf9eccb9e917db7f09fb74d3f85a3cb6d43a"
     }
    ]
   },
@@ -6982,6 +7043,13 @@
     {
      "utc": "2027-01-01T13:26:45Z",
      "lauf_id": "L20270101T132606Z",
+     "werte": 4310,
+     "erste": "2004-01-05",
+     "sha_inhalt": "cf09eed03d0e9b6e59c1c259645ccf45ba9bcf8ab31048ee8ecec75c984ef78f"
+    },
+    {
+     "utc": "2027-01-02T11:59:13Z",
+     "lauf_id": "L20270102T115830Z",
      "werte": 4310,
      "erste": "2004-01-05",
      "sha_inhalt": "cf09eed03d0e9b6e59c1c259645ccf45ba9bcf8ab31048ee8ecec75c984ef78f"
@@ -6999,6 +7067,55 @@
      "werte": 2021,
      "erste": "2013-01-07",
      "sha_inhalt": "270687f4b507e8cb9f01d07d6e1d20f789b92a0389d90e0ce781e65ce0c7532f"
+    },
+    {
+     "utc": "2027-01-02T11:59:13Z",
+     "lauf_id": "L20270102T115830Z",
+     "werte": 2021,
+     "erste": "2013-01-07",
+     "sha_inhalt": "270687f4b507e8cb9f01d07d6e1d20f789b92a0389d90e0ce781e65ce0c7532f"
+    }
+   ]
+  },
+  "n__neu__usda_fgis_getreideexporte__mais.csv.gz": {
+   "erstmals_utc": "2027-01-02T11:59:13Z",
+   "beste_werte": 13682,
+   "frueheste_erste": "1983-01-01",
+   "sichtungen": [
+    {
+     "utc": "2027-01-02T11:59:13Z",
+     "lauf_id": "L20270102T115830Z",
+     "werte": 13682,
+     "erste": "1983-01-01",
+     "sha_inhalt": "91fd72cf637d89f1dd5b0d9ab76b96b492d062e005465379c358807485d8fc5a"
+    }
+   ]
+  },
+  "n__neu__usda_fgis_getreideexporte__sojabohnen.csv.gz": {
+   "erstmals_utc": "2027-01-02T11:59:13Z",
+   "beste_werte": 12958,
+   "frueheste_erste": "1983-01-01",
+   "sichtungen": [
+    {
+     "utc": "2027-01-02T11:59:13Z",
+     "lauf_id": "L20270102T115830Z",
+     "werte": 12958,
+     "erste": "1983-01-01",
+     "sha_inhalt": "5482deb5022f1d415046fe3666f3ec1459289e7797442a956a3555366b165834"
+    }
+   ]
+  },
+  "n__neu__usda_fgis_getreideexporte__weizen.csv.gz": {
+   "erstmals_utc": "2027-01-02T11:59:14Z",
+   "beste_werte": 13627,
+   "frueheste_erste": "1983-01-01",
+   "sichtungen": [
+    {
+     "utc": "2027-01-02T11:59:14Z",
+     "lauf_id": "L20270102T115830Z",
+     "werte": 13627,
+     "erste": "1983-01-01",
+     "sha_inhalt": "ea76640199cb9e19f6bfc8e5b9b64737fd631b842e246c9fe3f69b4f22afde89"
     }
    ]
   }
