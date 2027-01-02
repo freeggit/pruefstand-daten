@@ -344,6 +344,10 @@
   {
    "datum": "2027-01-01",
    "datei": "lernberichte/2027-01-01.md"
+  },
+  {
+   "datum": "2027-01-02",
+   "datei": "lernberichte/2027-01-02.md"
   }
  ],
  "reihen_letzter_suchlauf": [
@@ -3122,7 +3126,7 @@
   }
  ],
  "letzter_suchlauf_utc": "2027-01-01T15:00Z",
- "pruefung_lernrunde_utc": "2027-01-01T09:45:00Z",
+ "pruefung_lernrunde_utc": "2027-01-02T09:55:00Z",
  "letzter_code_hash": "f4d2e9190d85e532",
  "methode": "M4",
  "vorreg": [
