@@ -30,7 +30,7 @@
  "bausteine": 0,
  "stufen": {
   "suche": "vollständig",
-  "analyse": "ausstehend",
+  "analyse": "vollständig",
   "familie_v": "vollständig",
   "einchecken": "folgt (Ergebnis siehe Workflow; ein Laufeintrag auf claude/lernen belegt das gelungene Einchecken)",
   "tests": "übersprungen",
@@ -195,5 +195,5 @@
   "sec_sec_edgar_xly_8k_stand",
   "sec_sec_edgar_xly_8k_z252"
  ],
- "gesamt": "teilweise"
+ "gesamt": "vollständig"
 }
