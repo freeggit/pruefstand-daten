@@ -1,5 +1,5 @@
 {
- "erzeugt_utc": "2027-01-02T02:56:31Z",
+ "erzeugt_utc": "2027-01-02T03:05:00Z",
  "reihen": {
   "energie:preis_ch": {
    "dateien": [
@@ -38,10 +38,12 @@
     "data/hr/energie/erzeugung_ch_2026.csv.gz",
     "data/hr/energie/erzeugung_ch_2027.csv.gz"
    ],
-   "zeilen": 105115,
+   "zeilen": 105117,
+   "letzte": "2027-01-02T00:00:00Z",
+   "einheit": "MW",
+   "quelle": "energy-charts.info",
    "fehler": "2026: The read operation timed out",
-   "erste": "2015-01-01T00:00:00Z",
-   "letzte": "2027-01-01T22:00:00Z"
+   "erste": "2015-01-01T00:00:00Z"
   },
   "energie:preis_de": {
    "dateien": [
@@ -60,10 +62,12 @@
     "data/hr/energie/preis_de_2027.csv.gz"
    ],
    "zeilen": 138098,
-   "fehler": "2027: The read operation timed out",
-   "hinweis": "Zeitbudget 8 min erschöpft, fehlende Jahre folgen im nächsten Lauf",
-   "erste": "2015-01-01T00:00:00Z",
-   "letzte": "2027-01-02T22:45:00Z"
+   "letzte": "2027-01-02T22:45:00Z",
+   "einheit": "EUR/MWh",
+   "aufloesung": "1h",
+   "quelle": "energy-charts.info",
+   "fehler": "2026: The read operation timed out",
+   "erste": "2015-01-01T00:00:00Z"
   },
   "energie:erzeugung_de": {
    "dateien": [
@@ -82,9 +86,11 @@
     "data/hr/energie/erzeugung_de_2027.csv.gz"
    ],
    "zeilen": 420478,
+   "letzte": "2027-01-02T00:30:00Z",
+   "einheit": "MW",
+   "quelle": "energy-charts.info",
    "hinweis": "Zeitbudget 8 min erschöpft, fehlende Jahre folgen im nächsten Lauf",
-   "erste": "2015-01-01T00:00:00Z",
-   "letzte": "2027-01-02T00:30:00Z"
+   "erste": "2015-01-01T00:00:00Z"
   }
  },
  "teile": [
